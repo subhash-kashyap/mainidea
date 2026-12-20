@@ -1,0 +1,220 @@
+{
+ "slug": "pg-artistsship",
+ "title": "The Other Half of \"Artists Ship\"",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, November 2008. No page numbers, so quotes are cited by paragraph (para. 1 is the first paragraph after the date).",
+  "url": "https://paulgraham.com/artistsship.html"
+ },
+ "tree": {
+  "t": "Every check costs something, above all the best people",
+  "l": "Rules meant to prevent mistakes always have a price, and the biggest price is that the best suppliers and workers quietly walk away.",
+  "b": "A **check** here means any procedure an organization adds to protect itself, such as an approval step, a threshold or a sign-off. Graham's point is that the people who add checks only see the benefit.\n\nThe cost is real but mostly invisible. Some of it is wasted time and higher prices. The worst part is who stops showing up: the best supplier who won't bid, and the best programmer who won't stay.",
+  "q": "people who propose new checks almost never consider that the check itself has a cost.",
+  "p": "para. 4",
+  "c": [
+   {
+    "t": "Startups stumble, big companies guard",
+    "l": "Graham starts from a contrast he sees all the time: startups crash into things while big companies move carefully.",
+    "k": "context",
+    "b": "Graham ran Y Combinator, which funds startups, so he watched small companies up close and also saw what happened to them after big companies bought them. Several examples in the essay come from that work, such as a talk Joel Spolsky gave at Y Combinator and a conversation with programmers whose startup had been acquired.\n\nThe title answers Steve Jobs's maxim \"artists ship\". Graham argues it has a second half that companies forget.",
+    "q": "A startup walks like a toddler, bashing into things and falling over all the time.",
+    "p": "para. 1"
+   },
+   {
+    "t": "Checks pile up as organizations grow",
+    "l": "Companies collect safety rules over time, and the pile only grows.",
+    "c": [
+     {
+      "t": "A check is a scar from a disaster",
+      "l": "After something goes wrong, a company adds a rule so it can't happen again.",
+      "b": "Graham calls this a kind of learning. If a supplier goes bankrupt and fails to deliver, the company may start requiring every supplier to prove it is financially sound (**solvent**) before bidding.",
+      "q": "The gradual accumulation of checks in an organization is a kind of learning, based on disasters that have happened to it or others like it.",
+      "p": "para. 2"
+     },
+     {
+      "t": "New hires import old rules",
+      "l": "Probably more often, checks arrive with people hired from bigger companies who bring their old habits.",
+      "b": "These rules guard against disasters the company never actually had. They come along as customs, so nobody asks whether they fit."
+     },
+     {
+      "t": "Learning that only adds, never subtracts",
+      "l": "Because checks come from real disasters and trusted habits, they feel like plain prudence, so they build up and nobody weighs them.",
+      "k": "join",
+      "b": "Each disaster adds a rule, and each new hire adds more. Nothing in this process ever asks what a rule costs, so growth means more checks."
+     }
+    ]
+   },
+   {
+    "t": "The real cost of a check is hidden",
+    "l": "Every check costs something, and the worst costs are the ones nobody ever sees.",
+    "c": [
+     {
+      "t": "The visible cost: time on both sides",
+      "l": "Someone has to prepare the proof and someone has to check it.",
+      "b": "In the solvency example, the supplier spends effort gathering documents and the company spends effort reading them. This is the cost people might notice, and it is the smaller one."
+     },
+     {
+      "t": "The invisible cost: who never shows up",
+      "l": "The best supplier might not bid at all, because it can't spare the effort or just misses the bar.",
+      "b": "You never hear about the company that would have been your best partner, because it never appears. The loss leaves no trace in any report.",
+      "q": "the real costs are the ones you never hear about",
+      "p": "para. 5"
+     },
+     {
+      "t": "Thresholds creep upward",
+      "l": "Bars get set high because raising them seems to cost nothing.",
+      "b": "If no cost is visible, a cautious person always picks the stricter setting. That shuts out more good candidates who fall just short.",
+      "q": "which will of course have been set on the high side, since there is no apparent cost of increasing it.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Make every new check name its cost",
+      "l": "Anyone proposing a check should have to explain its cost as well as its benefit.",
+      "k": "join",
+      "b": "Visible time costs, invisible missing candidates and creeping thresholds all share one problem: nobody is asked to look for them. Graham's fix is a **meta-check**, a check on checks. Even a poor estimate reminds everyone that a cost exists.",
+      "q": "No matter how bad a job they did of analyzing it, this meta-check would at least remind everyone there had to be a cost, and send them looking for it.",
+      "p": "para. 6"
+     }
+    ]
+   },
+   {
+    "t": "Being hard to sell to costs you more",
+    "l": "The harder a company makes it to sell to it, the more it ends up paying, and the worse its suppliers get.",
+    "c": [
+     {
+      "t": "A $5,000 product becomes $50,000",
+      "l": "A committee meant to save money makes companies pay ten times as much for software.",
+      "b": "Joel Spolsky told Y Combinator that managers could usually buy software up to about $1,000 on their own. Above that, a committee had to approve it. Guiding a sale through the committee cost vendors so much that charging under $50,000 made no sense.",
+      "q": "The purpose of the committee is presumably to ensure that the company doesn't waste money. And yet the result is that the company pays 10 times as much.",
+      "p": "para. 8"
+     },
+     {
+      "t": "The cost grows faster than the hassle",
+      "l": "Past a point, the best makers stop bothering, and only firms that specialize in selling to you remain.",
+      "b": "The damage is not just a higher price. When the hassle gets big enough, the people best at making things leave, and the market fills with companies whose real skill is getting through your process.",
+      "e": "A government contract won by a firm that is great at paperwork and mediocre at the actual work."
+     },
+     {
+      "t": "The market can no longer protect you",
+      "l": "Competition only keeps prices fair and quality high if the good suppliers are still competing.",
+      "k": "join",
+      "b": "The committee raises prices, and the hassle drives out good makers. Together they break the thing that normally protects a buyer, which is the choice between many good options.",
+      "q": "Market mechanisms no longer protect you, because the good suppliers are no longer in the market.",
+      "p": "para. 9"
+     }
+    ]
+   },
+   {
+    "t": "Government checks can sink whole economies",
+    "l": "When governments add checks, the cost can be a crippled country, not just an overpriced purchase.",
+    "c": [
+     {
+      "t": "China stopped sailing, Europe took over",
+      "l": "China led Europe until about 1400, and restricting long trading voyages helped it fall behind.",
+      "b": "Graham gives this as one reason Europe pulled ahead. With China's ships kept home, Europeans did the exploring and eventually dominated much of the world, China included.",
+      "q": "Up till about 1400, China was richer and more technologically advanced than Europe.",
+      "p": "para. 10"
+     },
+     {
+      "t": "Sarbanes-Oxley emptied the IPO market",
+      "l": "A US law adding checks on public companies made it nearly impossible for young companies to go public.",
+      "b": "Sarbanes-Oxley is a 2002 US law that tightened rules for public companies. Lawmakers just wanted a few more checks. They forgot that companies about to go public (an **IPO**, initial public offering) are usually stretched thin.",
+      "q": "Sarbanes-Oxley has practically destroyed the US IPO market.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Checks crush the small and the new",
+      "l": "A burden a giant barely notices can stop a young company completely.",
+      "k": "join",
+      "b": "In both cases, a rule that looked harmless from the top fell hardest on the explorers and newcomers, the people who create future wealth. General Electric can absorb extra paperwork. A startup on the edge cannot."
+     }
+    ]
+   },
+   {
+    "t": "Software makes checks costlier than ever",
+    "l": "Graham thinks the cost of checks is rising, because software matters more and programmers suffer most from checks.",
+    "c": [
+     {
+      "t": "Ask where the cost jumps",
+      "l": "Once you admit checks have costs, you can ask whether they are rising and where they suddenly spike.",
+      "b": "Graham expects organizations that asked these questions would find frightening answers. Some costs rise gradually, and others jump all at once (**discontinuously**).",
+      "q": "Is the cost increasing or decreasing? Is it higher in some areas than others? Where does it increase discontinuously?",
+      "p": "para. 12"
+     },
+     {
+      "t": "Good programmers want more work",
+      "l": "Unlike most workers, the best programmers prefer being busy, because they want to release code and make a difference.",
+      "b": "Graham contrasts this with his own jobs in fast food and mowing lawns, where nobody wanted the rush hour or the long grass after a week of rain. Programmers enjoy it more when they ship more.",
+      "q": "Programmers are unlike many types of workers in that the best ones actually prefer to work hard.",
+      "p": "para. 14"
+     },
+     {
+      "t": "Instant release breeds more ideas",
+      "l": "In a startup you can think of a feature in the morning and have it live by lunch, and that speed sparks more ideas.",
+      "b": "A true startup has no outside checks on releases. Freedom to ship doesn't only save time. It changes how much you think of doing.",
+      "q": "If you have an idea for a new feature in the morning, you can write it and push it to the production servers before lunch. And when you can do that, you have more ideas.",
+      "p": "para. 16"
+     },
+     {
+      "t": "From instant to two weeks",
+      "l": "Three programmers whose startup was bought went from releasing instantly to waiting at least two weeks, and they hated it.",
+      "b": "At the big company, every release had to pass approvals. The delay didn't just slow them down. It made the job miserable.",
+      "q": "This didn't merely make them less productive. It made them hate working for the acquirer.",
+      "p": "para. 18"
+     },
+     {
+      "t": "They would pay to ship again",
+      "l": "All three would instantly give up 10% of their sale price to release code immediately, maybe even half.",
+      "b": "That is hundreds of thousands of dollars, perhaps millions, just to deliver more software to users. It shows how much the freedom to ship is worth to good programmers.",
+      "e": "Like a chef who would take a pay cut to cook again instead of filling out forms about cooking."
+     },
+     {
+      "t": "Worse performance at greater cost",
+      "l": "Letting them ship would have been safe and more productive, so the release checks bought the company nothing.",
+      "k": "join",
+      "b": "Programmers love shipping, and fast shipping makes more ideas. The two-week delay wasted both, and the programmers would have paid to escape it. So the checks made the company slower and less liked for no safety gain. It is the same pattern as the software committee.",
+      "q": "So the acquirer is in fact getting worse performance at greater cost.",
+      "p": "para. 20"
+     }
+    ]
+   },
+   {
+    "t": "If people can't ship, you lose your artists",
+    "l": "Too many checks don't just slow good makers down. They make the best ones refuse to work for you.",
+    "k": "join",
+    "b": "Every branch points to the same place. Checks pile up unexamined, their real cost is hidden, and that cost is the best people leaving. Suppliers leave hard buyers, young companies leave hostile markets, and programmers leave slow employers.",
+    "c": [
+     {
+      "t": "The best leave, not just slow down",
+      "l": "The worst danger of checks is not lower output but that good people won't come at all.",
+      "b": "Graham ties the two halves of the essay together. A buyer who is hard to sell to loses the best suppliers. An employer with too many release checks loses the best programmers.",
+      "q": "the greatest danger of applying too many checks to your programmers is not that you'll make them unproductive, but that good programmers won't even want to work for you.",
+      "p": "para. 21"
+     },
+     {
+      "t": "Artists insist on shipping",
+      "l": "Steve Jobs said \"artists ship\", meaning real creators finish and release, and Graham adds that they demand the chance to.",
+      "b": "The usual reading praises people who get things out the door. Graham points to the other half: shipping is a need, not just a skill. Take it away and the people who have it go elsewhere."
+     },
+     {
+      "t": "Jobs's maxim cuts both ways",
+      "l": "Since artists insist on shipping, an organization that blocks shipping will end up with no artists.",
+      "k": "join",
+      "b": "The best leave rather than wait, and they leave because shipping is what they live for. So a pile of checks quietly selects against the very people a company most needs.",
+      "q": "Artists aren't merely capable of shipping. They insist on it. So if you don't let people ship, you won't have any artists.",
+      "p": "para. 22"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

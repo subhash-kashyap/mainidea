@@ -1,0 +1,289 @@
+{
+ "slug": "pg-prepare",
+ "title": "How Universities Should Prepare Founders",
+ "author": "Paul Graham",
+ "year": "2026",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, August 2026. No page numbers, so citations name the part of the essay: the main text or a numbered note.",
+  "url": "https://paulgraham.com/prepare.html"
+ },
+ "tree": {
+  "t": "Teach students to build, then leave them free",
+  "l": "Universities make the best founders by teaching real subjects well, making startups feel possible, and giving students time for their own projects, not by teaching \"entrepreneurship\".",
+  "b": "Graham argues that universities are already nearly perfect at preparing founders. Founders need deep skill at building things, and good departments already teach that.\n\nOnly two things need to change. Students must come to believe that starting a startup is something people like them do. They also need room to work on projects of their own. Everything else universities tend to try, such as startup classes, competitions and innovation centers, is useless at best and harmful at worst.",
+  "q": "they need to make students feel that starting a startup is something they can do, and they need to encourage them to work on their own projects",
+  "p": "Main text",
+  "c": [
+   {
+    "t": "Seen from the next stop: Y Combinator",
+    "l": "Graham writes as the cofounder of Y Combinator, which takes in many founders right after university and has spent 20 years learning what a promising one looks like.",
+    "b": "Y Combinator (YC) is a startup program that funds and advises very young companies. Because so many founders arrive there straight from school, YC can judge how well universities prepared them, much as a graduate school judges undergraduate programs.\n\nThe essay was read in draft by YC partners and by university leaders, so it is aimed at administrators who actually set policy.",
+    "q": "Y Combinator is in the perfect position to answer this question, because we get them next. We're like grad school.",
+    "p": "Main text"
+   },
+   {
+    "t": "Good founders are good builders",
+    "l": "What predicts a successful founder is being good at building things and having the habit of actually doing it.",
+    "b": "YC partners don't look for business savvy or polish. They look for a skill and a habit: the ability to make things, and a track record of making them without being told to.\n\nThat skill comes from studying hard subjects, not from studying business.",
+    "q": "They want people who are good at building things and have a habit of doing it.",
+    "p": "Main text",
+    "c": [
+     {
+      "t": "Product is the hard part",
+      "l": "The difficult part of a startup is knowing what to build and being able to build it, which is technical knowledge, not management knowledge.",
+      "b": "Many people imagine the hard part of a startup is business: raising money, marketing, managing. Graham says the real bottleneck is the product. That kind of knowledge lives in fields like computer science, mechanical engineering and molecular biology.",
+      "q": "The hard part of startups is product: knowing what to build, and being able to build it.",
+      "p": "Main text"
+     },
+     {
+      "t": "Building means more than engineering",
+      "l": "Almost any skill that counts as creating something can help a founder, so there's no sharp line around which subjects qualify.",
+      "b": "Math, science, engineering and design are good bets, but they aren't the only ones. Graham refuses to fence the idea in, because useful kinds of building turn up in unexpected places. You also don't have to major in something to be good at it.",
+      "q": "It was useful to Steve Jobs to have studied calligraphy, for example; it was one of the reasons Apple dominated desktop publishing.",
+      "p": "Main text",
+      "e": "Jobs's interest in beautiful lettering helped the Mac handle fonts well, which helped it win at desktop publishing."
+     },
+     {
+      "t": "Founder types find powerful ideas themselves",
+      "l": "Future founders should seek out powerful ideas, and smart people are drawn to those ideas anyway, so the university just has to keep teaching them.",
+      "b": "Every department will claim to teach powerful ideas. Graham doesn't worry about that. Good future founders won't need to see through the empty claims. They will simply be too bored by weak classes to waste much time on them.",
+      "q": "smart people are naturally attracted to powerful ideas anyway.",
+      "p": "Main text"
+     },
+     {
+      "t": "Computer science still matters with AI",
+      "l": "Even if AI writes most code, studying computer science is worth it, because you still have to direct and judge that work.",
+      "b": "Computer science is interesting in itself and teaches problem solving in general. Someone whose code is written by AI is in the position of an engineering manager, and a good manager can do the work of the people they manage.",
+      "q": "you're still in the position of an engineering manager, and good engineering managers should be able to do the work of those working for them.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Founding is close to liberal education",
+      "l": "Because customers only judge the product, founders are free to study whatever they love, as long as they learn to build, so existing departments already do the job.",
+      "b": "Each part leads here. The hard part is product, building is broad, and strong students find powerful ideas without help. So no new \"entrepreneurship\" curriculum is needed. The ideal of liberal education, studying what genuinely interests you, fits founders better than almost any other career.",
+      "q": "Customers don't care what the founders studied in college.",
+      "p": "Main text",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Make startups feel possible",
+    "l": "Many capable students never start a startup simply because it doesn't occur to them that people like them can.",
+    "b": "The first change universities need is a change of belief. Whether students think founding is a normal option depends mostly on what is customary around them, and a university can shift that.",
+    "c": [
+     {
+      "t": "Belief in startups is unevenly spread",
+      "l": "Graduates of similar universities apply to YC at very different rates, which points to culture rather than talent.",
+      "b": "YC gets so many applications that its data shows interest in startups at each school. Harvard students are probably not very different from Yale or Princeton students. The difference is that founding is more customary at Harvard. So Yale and Princeton could roughly double their founders just by making the option feel real.",
+      "q": "Harvard alumni, for example, apply at about twice the rate of Yale and Princeton alumni.",
+      "p": "Main text"
+     },
+     {
+      "t": "Startup culture passes from student to student",
+      "l": "Once a school has a startup culture, newcomers pick up the idea from older students without anyone having to push it.",
+      "b": "The hard part is getting started. A school without that culture has to help the realization along on purpose until it sustains itself.",
+      "q": "New students learn that from older ones.",
+      "p": "Main text"
+     },
+     {
+      "t": "Real founders pop the bubble",
+      "l": "Meeting actual founders shows students that founding isn't only done by some other kind of person.",
+      "b": "Founders in person are doubly inspiring. They seem impressive, so the life looks desirable. They also seem ordinary, especially when they describe their clueless early mistakes, so the life looks reachable.",
+      "q": "they seem impressive, but they also seem human.",
+      "p": "Main text"
+     },
+     {
+      "t": "Young founders inspire more than famous ones",
+      "l": "A founder's pull on students is roughly how rich and famous they are divided by how much older they are.",
+      "b": "So a school doesn't need famous billionaires. A 25-year-old three years into a startup worth a couple hundred million dollars works just as well, because students can picture themselves in that person's place.",
+      "q": "they may only be a twentieth as rich and famous, but they're twenty times easier for students to identify with.",
+      "p": "Main text"
+     },
+     {
+      "t": "\"I want that, and I could\"",
+      "l": "The goal is for students to feel that founding is both desirable and within their reach.",
+      "b": "Culture spreads the belief once it exists. Where it doesn't exist yet, meeting relatable founders supplies it. Those founders show the life is worth wanting, through their success, and worth attempting, through their ordinariness and their closeness in age.",
+      "q": "It makes students think \"I want to be like that, and I could.\"",
+      "p": "Main text",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Own projects make founders",
+    "l": "Working on their own projects matters for four separate reasons, which is why YC cares about projects and not grades.",
+    "c": [
+     {
+      "t": "Projects teach a subject deeply",
+      "l": "Making something new is possibly the best way to understand a subject, because excitement drives you harder than exam fear.",
+      "q": "The excitement of creating something new is a much more powerful motivator than the fear of doing badly on an exam.",
+      "p": "Main text"
+     },
+     {
+      "t": "Projects reveal cofounders",
+      "l": "The only sure way to know if someone is good to work with is to work with them, and projects are how students do that.",
+      "b": "The most successful startups usually have more than one founder. Teams that have already built things together arrive tested.",
+      "q": "the only way to tell for sure if someone will be good to work with is to work with them.",
+      "p": "Main text",
+      "e": "Apple and Microsoft were each just the latest of many projects their founders had worked on together."
+     },
+     {
+      "t": "A startup is just a project",
+      "l": "Someone used to running their own projects won't find it strange to have no teacher or boss telling them what to do.",
+      "q": "They're used to telling themselves.",
+      "p": "Main text"
+     },
+     {
+      "t": "Best ideas come from side projects",
+      "l": "The best startup ideas look too odd to pick on purpose, so they come from building whatever seems interesting.",
+      "b": "Anyone hunting for startup ideas would reject the best ones as implausible. Who would expect a student directory to become a huge company?\n\nSuch projects only look random. Young people who are good at building things act as early signals of where technology is heading. What interests them is unusually likely to matter, even before they realize it.",
+      "q": "young people who are good at building things are technological bellwethers",
+      "p": "Main text",
+      "e": "Facebook began as a directory of Harvard students."
+     },
+     {
+      "t": "Projects over GPAs",
+      "l": "Projects are the best source of knowledge, teams and ideas at once, which is why YC partners study them and ignore grades.",
+      "b": "Each reason feeds one of the three things a startup needs. Deep learning gives the knowledge. Working together tests the team. Self-direction makes founding feel natural, and curiosity-driven building turns up the ideas.",
+      "q": "Projects are the best source of knowledge, the best source of founding teams, and the best source of startup ideas.",
+      "p": "Main text",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Free time is the missing ingredient",
+    "l": "Students can only do their own projects if universities give back some time and resist the urge to manage what they do with it.",
+    "c": [
+     {
+      "t": "Reading period built two giants",
+      "l": "Microsoft and Meta both started during Harvard's reading period, a few weeks when students were on campus with nothing due the next day.",
+      "b": "Reading period is the gap between the end of classes and final exams. It is meant for studying, but it happens to combine two rare conditions: everyone is around, and there is no deadline tomorrow. That daily deadline is a big drag on the most ambitious students.",
+      "q": "Merely eliminating it for a few weeks resulted in two trillion dollar companies.",
+      "p": "Main text"
+     },
+     {
+      "t": "Administrators prefer doing to allowing",
+      "l": "Universities resist freeing time because administrators feel achievement must come from active measures, not from leaving students alone.",
+      "q": "Achieving something merely by leaving students alone is alien to their nature.",
+      "p": "Main text"
+     },
+     {
+      "t": "Keep projects unofficial",
+      "l": "Projects should stay the students' own, because students care more about them and many projects break some rule.",
+      "b": "Making projects official kills two things. It kills the excitement of ownership. It also kills the projects that would not survive the rulebook, and novel projects are often untidy.\n\nBill Gates got in trouble for bringing Paul Allen, a non-student, into Harvard's computer lab to work on Altair Basic. Mark Zuckerberg was put on disciplinary probation over Facemash. Graham thinks such cases are more the rule than the exception.",
+      "q": "Right now there are students flying drones out of line of sight. Turn a blind eye to it.",
+      "p": "Main text"
+     },
+     {
+      "t": "Some will waste it, and that's fine",
+      "l": "Free time lets lazy students do worse, but they have little room to fall, while energetic students can rise a lot.",
+      "b": "This is a trade on averages. The laziest students already learn so little that they can't lose much. The most energetic can gain a great deal. So the average outcome improves a lot even if the typical, middle student barely changes.\n\nGraham compares it to income. The bottom is stuck at zero, since some people aren't working, so allowing more variation changes nothing there but a lot at the top.",
+      "q": "The price of giving the most energetic students room to do even better is that it leaves the least energetic ones room to do even worse.",
+      "p": "Main text"
+     },
+     {
+      "t": "It helps every ambitious student",
+      "l": "Freeing time isn't excessive just for founders, since all the most energetic students would explore something new.",
+      "b": "Founders will never be more than about a tenth of students, so rearranging the schedule only for them might be too much. But the benefit reaches every ambitious student, whatever they choose to explore.",
+      "q": "They'd all explore new things of one type or another if the pressure of work were relieved for even a week or two.",
+      "p": "Main text"
+     },
+     {
+      "t": "Give time back and look away",
+      "l": "The university's job here is a kind of restraint: lighten the load, then let students use the time without supervision or rules getting in the way.",
+      "b": "Reading period shows what unscheduled time can produce. Administrators' instincts and fears push the other way, toward oversight and activity. Graham's answer is to accept some waste and some rule-breaking as the price of letting the best projects happen, a price that pays off across all ambitious students.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "You can't teach startups",
+    "l": "Universities can't teach students how to start startups, and pretending to makes things worse.",
+    "c": [
+     {
+      "t": "Startups are learned only by doing",
+      "l": "Like chemistry or painting, founding must be learned in a lab, and the real lab is a program like YC, which doesn't fit inside a degree.",
+      "b": "A real startup class would mean actually starting startups. Inside a degree, that becomes absurd. The students would have no funding. They would be running a company that takes every waking hour while taking three or four other classes. If the company took off, they would have to drop it or drop out.",
+      "q": "if you tried to cram it into an undergrad degree program, it would become a joke.",
+      "p": "Main text"
+     },
+     {
+      "t": "Business plan contests teach the wrong lesson",
+      "l": "Pitching a made-up idea to pretend investors teaches that fundraising is the core of a startup, when the core is a product users want.",
+      "b": "Graham, an investor himself, calls fundraising a necessary evil. These contests probably focus on investors because investors make a single, interchangeable panel of judges, while each product has different users. Convenient measurement is no excuse for measuring the wrong thing.",
+      "q": "The people you need to impress are users, not investors, and the way you impress them is with prototypes, not words.",
+      "p": "Main text"
+     },
+     {
+      "t": "\"Entrepreneurship\" is the wrong word",
+      "l": "Entrepreneurship means starting any business, but startups are a tiny corner of that world with completely different rules.",
+      "b": "Graham puts the word in quotes on purpose. Lumping startups in with ordinary small businesses leads people to teach the wrong things.",
+      "q": "startups are a microscopically small subset of that world in which the rules are completely different.",
+      "p": "Note 2"
+     },
+     {
+      "t": "Business schools only add error",
+      "l": "Business schools were built to train managers for big industrial companies, not founders, so their influence on founder training can only mislead.",
+      "b": "That's why they are usually called Schools of Management. Their skills may help run a company past a certain size. The skills that matter for founding are already taught by other departments.",
+      "q": "they're the West Points of industrial capitalism.",
+      "p": "Note 6"
+     },
+     {
+      "t": "Build first, think startup later",
+      "l": "Would-be founders should do the opposite of a business plan contest: build things without worrying whether they'll become startups.",
+      "b": "Founding can't be taught in a classroom. Fake versions train students to chase investors, and borrowed words and business-school habits point the same wrong way. What's left is to reverse the contest. Skip the talk about startups and simply build.",
+      "q": "Instead of thinking about startups without building anything, they should be building things without thinking about whether they'll turn into startups.",
+      "p": "Main text",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The right plan is quiet and cheap",
+    "l": "Doing everything right looks like doing nothing and costs nothing, so universities must hold their nerve until results show.",
+    "b": "Put together, the parts describe a plan with no visible program. Teach building through existing subjects, make founding feel possible, give time back, and avoid fake startup teaching. Its quietness is its main weakness and its cheapness is its main strength.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Doing it right looks like idleness",
+      "l": "A university doing everything right would show parents nothing new, which tempts it to set up showy programs instead.",
+      "b": "Students would be learning deeply in classes they chose out of interest and building side projects with friends. None of it would carry an \"entrepreneurship\" label, so from outside it would look as if nothing was happening.",
+      "q": "Where are the classes on \"entrepreneurship\"? Where is the Innovation Center?",
+      "p": "Main text"
+     },
+     {
+      "t": "It costs nothing extra",
+      "l": "No deans of entrepreneurship or new buildings are needed, and adding them tends to make things worse.",
+      "b": "Unneeded programs can only have a bad effect, if they have any. Spare money should go to the departments that actually teach building.",
+      "q": "If you have spare money, give it to the people teaching computer science or mechanical engineering or molecular biology.",
+      "p": "Main text"
+     },
+     {
+      "t": "Stand firm and wait",
+      "l": "Avoiding the quiet path because it looks quiet is a mistake, since successful student startups will soon be noticed.",
+      "b": "Once an organic startup culture forms and several students each year start successful companies, anyone paying attention will see it.",
+      "q": "The solution is to stand firm, knowing that you're doing the right thing, and eventually the results will speak for themselves.",
+      "p": "Main text"
+     },
+     {
+      "t": "Graduates who build, startups already begun",
+      "l": "Students would leave with exactly what predicts founder success, plus side projects that are already early startups.",
+      "b": "This is where the essay lands. The quiet plan looks like nothing, costs nothing, and pays off over time. What it produces is the thing YC looks for, skill at building plus the habit of using it, along with real projects that some students will turn into companies.",
+      "q": "The students would graduate with exactly what predicts success in founders: the ability to build things and a habit of doing it.",
+      "p": "Main text",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

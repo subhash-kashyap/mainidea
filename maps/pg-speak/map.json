@@ -1,0 +1,190 @@
+{
+ "slug": "pg-speak",
+ "title": "Writing and Speaking",
+ "author": "Paul Graham",
+ "year": "2012",
+ "kind": "essay",
+ "themes": [
+  "Story, art and craft",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2012. It has no page numbers, so citations give the paragraph number of the main text (counted from the top) or the endnote number.",
+  "url": "https://paulgraham.com/speak.html"
+ },
+ "tree": {
+  "t": "Writing rewards ideas, speaking mostly doesn't",
+  "l": "Good writing is mostly good ideas, but good speaking is mostly performance, so the two skills pull in different directions.",
+  "b": "Graham admits he is a halting speaker who says \"um\" a lot. He wishes he were better at it, but much less than he wishes he were a better writer.\n\nThe reason is that what he really wants is to have good ideas. Ideas make up most of good writing and only a small part of good speaking. The essay explains why the gap exists, what talks are still good for, and why he chooses ideas over delivery.",
+  "q": "Having good ideas is most of writing well.",
+  "p": "para 2",
+  "c": [
+   {
+    "t": "Two talks that changed his mind",
+    "l": "Graham saw this gap when he was outshone by funny, polished speakers who turned out to have said very little.",
+    "k": "context",
+    "b": "At a conference he shared the bill with a speaker who had the whole room roaring with laughter while Graham seemed awkward next to him. Later, while putting his own talk online, he tried to picture a transcript of the other man's talk and realized it would hold almost nothing.\n\nYears later he went to hear a famous speaker, meaning to study how he did it. About ten sentences in, he decided he didn't want to be that kind of speaker at all.",
+    "q": "After about ten sentences I found myself thinking \"I don't want to be a good speaker.\"",
+    "p": "para 5"
+   },
+   {
+    "t": "In writing, ideas are most of style",
+    "l": "If you know what you're talking about, plain words are enough and readers will think you write well.",
+    "b": "Graham claims that what people call good writing style comes mostly from having something real to say. You don't need ornament. Clear thinking set down plainly reads as good style.\n\nSpeaking is the opposite. There, having good ideas is an alarmingly small part of being good at it.",
+    "q": "If you know what you're talking about, you can say it in the plainest words and you'll be perceived as having a good style.",
+    "p": "para 2",
+    "e": "A clear explanation of how a bike gear works, written in simple sentences, reads as better writing than a flowery one by someone half-sure of the mechanics."
+   },
+   {
+    "t": "Speaking well pulls against thinking well",
+    "l": "The habits that make a talk engaging take away the time and attention you would need to make its ideas good.",
+    "b": "Graham's claim is stronger than saying speaking skill is unrelated to ideas (\"orthogonal\", at right angles). He says it often pushes you the opposite way, through a series of tradeoffs.",
+    "q": "Being a really good speaker is not merely orthogonal to having good ideas, but in many ways pushes you in the opposite direction.",
+    "p": "para 6",
+    "c": [
+     {
+      "t": "Engagement needs ad libbing",
+      "l": "To hold an audience you must give it your full attention, and reading a prepared script splits that attention.",
+      "b": "Even a memorized script divides your attention between the audience and the text. Graham's advice is to bring only an outline and make up the sentences on the spot (\"ad lib\").\n\nThe cost is that you then think about each sentence only for as long as it takes to say it. Writing lets you spend as long on a sentence as you like.",
+      "q": "The way to get the attention of an audience is to give them your full attention",
+      "p": "para 6"
+     },
+     {
+      "t": "Improvised talks reuse old sentences",
+      "l": "In practice ad-libbed talks are partly built from lines the speaker has already written or said before.",
+      "b": "Talking for only as long as it takes to think is the worst case. Speakers usually do better because they recycle phrasing from earlier essays and talks. Graham compares this to medieval buildings made from reused stone (\"spolia\").\n\nHe finds it slightly dishonest, because you have to deliver the old lines as if you'd just thought of them.",
+      "q": "Like early medieval architecture, impromptu talks are made of spolia.",
+      "p": "note 2"
+     },
+     {
+      "t": "Rehearsing steals time from improving",
+      "l": "Every hour spent practicing a talk is an hour not spent making it better.",
+      "b": "If you rehearse a script enough, you can come very close to the engagement of ad libbing. Actors do exactly that. But actors rarely write their own scripts, so they aren't tempted to keep fixing the text. Any speaker who wrote the talk faces that choice between smoothness and substance.",
+      "q": "All the time you spend practicing a talk, you could instead spend making it better.",
+      "p": "para 7"
+     },
+     {
+      "t": "Live crowds spark ideas only sometimes",
+      "l": "Talking to an audience occasionally gives you a new thought, but far less reliably than slow writing does.",
+      "b": "Graham grants that the buzz of a live audience can make you think of new things. In general, though, it can't compete with writing, where each sentence gets as much time as it needs.",
+      "p": "para 6"
+     },
+     {
+      "t": "Smoothness and thinking compete for time",
+      "l": "Whether you improvise or rehearse, the polish a talk needs is paid for with thinking time.",
+      "k": "join",
+      "b": "Ad libbing caps your thinking at the speed of speech, and recycled lines only soften that cap. Rehearsal uses up the hours you could spend revising. Live energy only rarely makes up the difference. Whichever road you take, a smooth delivery costs ideas."
+     }
+    ]
+   },
+   {
+    "t": "Audiences are dumber than readers",
+    "l": "The same person thinks less carefully while sitting in an audience than while reading alone.",
+    "b": "The tradeoffs aren't only on the speaker's side. The listener's position also makes ideas count for less, and how much less depends on the audience.",
+    "q": "Any given person is dumber as a member of an audience than as a reader.",
+    "p": "para 8",
+    "c": [
+     {
+      "t": "Listeners get no time to think",
+      "l": "A listener can only think about each sentence for as long as it takes to hear it.",
+      "b": "This mirrors the speaker's problem. A reader can pause, reread and argue back. A listener is carried along at the speaker's pace.",
+      "p": "para 8"
+     },
+     {
+      "t": "Crude reactions spread best",
+      "l": "People in a crowd copy each other's reactions, and the cruder reactions spread the most easily.",
+      "b": "Graham compares it to sound: low notes travel through walls better than high ones. Laughter and excitement pass through a room easily. Careful judgment doesn't.\n\nHe admits that part of why he laughed so hard at the funny speaker was that everyone else was laughing.",
+      "q": "Every audience is an incipient mob, and a good speaker uses that.",
+      "p": "para 8"
+     },
+     {
+      "t": "Weaker audiences reward bullshit",
+      "l": "The less sharp the audience, the more good speaking turns into flattery, jokes and a rush of words.",
+      "b": "Audiences like to be flattered, to laugh, and to be swept along by a confident stream of talk. Writing has this problem too, but Graham says the slide is steeper with talks.",
+      "q": "As you decrease the intelligence of the audience, being a good speaker is increasingly a matter of being a good bullshitter.",
+      "p": "para 8"
+     },
+     {
+      "t": "Small rooms and academics are exceptions",
+      "l": "Very small audiences, and academic audiences hunting for new ideas, don't suffer the same drop.",
+      "b": "The decline seems to start once a group is too big for the talk to feel like a conversation, maybe around ten people. At academic talks, listeners make (or should make) a conscious effort to find the new ideas, even if they enjoy a joke along the way.",
+      "p": "notes 1 and 4"
+     },
+     {
+      "t": "The crowd itself rewards performance",
+      "l": "Big audiences hear too fast and react as a herd, so they reward a show more than substance.",
+      "k": "join",
+      "b": "No time to think, contagious crude reactions, and a taste for flattery all push in the same direction. Only small or deliberately careful audiences escape it. So even an honest speaker is judged by a standard that favors delivery over ideas."
+     }
+    ]
+   },
+   {
+    "t": "What talks are really for",
+    "l": "Talks are poor at carrying ideas but good at letting you meet someone and at moving you to act.",
+    "b": "Graham asks whether talks are useless. As a source of ideas they lose to writing, but they have other uses.",
+    "c": [
+     {
+      "t": "A talk is a stand-in meeting",
+      "l": "Hearing a talk is the closest most people get to a conversation with someone famous or busy.",
+      "b": "Graham says he usually goes to talks because he is interested in the speaker, not because he expects new ideas.",
+      "q": "Listening to a talk is the closest most of us can get to having a conversation with someone like the president",
+      "p": "para 9"
+     },
+     {
+      "t": "Talks are built to motivate",
+      "l": "Talks are good at stirring people up to do things, which may be what public speaking was always for.",
+      "b": "Graham notes that so many famous speakers are called motivational speakers, and suspects this is no coincidence. Getting people to act may be public speaking's real and original purpose.",
+      "q": "That may be what public speaking is really for.",
+      "p": "para 10"
+     },
+     {
+      "t": "That force cuts both ways",
+      "l": "The emotional power of a talk can be used for good or for ill, and Graham isn't sure which wins.",
+      "b": "The same crowd dynamics that make an audience dumber also make a speech powerful. Graham wishes he could say this power is mostly used for good, but he won't claim it.",
+      "p": "para 10"
+     },
+     {
+      "t": "Talks move people, they don't inform them",
+      "l": "The value of a talk lies in presence and emotion, not in the ideas it carries.",
+      "k": "join",
+      "b": "Meeting a speaker and being fired up are both about feeling and contact. That makes talks useful, and also risky, but it leaves the work of carrying ideas to writing."
+     }
+    ]
+   },
+   {
+    "t": "Choose ideas over delivery",
+    "l": "Since writing rewards ideas and speaking rewards performance, Graham puts his effort into ideas even at the cost of being a clumsy speaker.",
+    "k": "join",
+    "b": "Plain writing shows off good ideas. Speaking skill trades thinking for smoothness. Audiences favor performance. Talks are best for meeting and motivating people. Together these lead to his choice: he would rather have good ideas than be a good speaker, and he works that way.",
+    "c": [
+     {
+      "t": "Judge a talk by its transcript",
+      "l": "A useful test of a talk's substance is to imagine it written down and see what is left.",
+      "b": "This is the test that showed Graham the gap in the first place. The crowd-pleasing talk would have made a thin transcript. Writing strips away delivery and crowd effects and leaves only the ideas.",
+      "p": "para 3"
+     },
+     {
+      "t": "He rewrites instead of rehearsing",
+      "l": "Before a talk, Graham ends up revising his manuscript instead of practicing it, and accepts the ums that follow.",
+      "b": "He sits in a corner with a printout meaning to rehearse, but spends most of the time rewriting. Every talk he gives is read from pages full of crossings-out, so he stumbles on the new bits he never practiced. He accepts that cost because the ideas get better.",
+      "e": "Like a student who spends the night before a presentation fixing the argument on the slides instead of practicing the delivery."
+     },
+     {
+      "t": "Reading aloud serves the writing",
+      "l": "Speaking a text aloud is still worth doing, because hearing it exposes awkward parts of the writing.",
+      "b": "Robert Morris pointed out one way practice really does improve a talk: reading it aloud shows where it is clumsy. Graham agrees and reads most things he writes aloud at least once. Here speaking is used as a tool for better writing, not for performance.",
+      "p": "note 3"
+     },
+     {
+      "t": "Speech in the service of thought",
+      "l": "Graham keeps speaking but makes it serve the ideas: test talks by their transcripts, spend prep time on substance, and use your voice to edit.",
+      "k": "join",
+      "b": "The transcript test sets the standard. Rewriting instead of rehearsing puts his time where that standard points. Reading aloud turns the one real benefit of speaking into a writing tool. The result isn't giving up talks but putting thinking first and delivery second."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

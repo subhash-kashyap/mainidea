@@ -1,0 +1,265 @@
+{
+ "slug": "pg-investors",
+ "title": "How to Present to Investors",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Love, desire and persuasion"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com (August 2006, revised April 2007 and September 2010). No page numbers; citations give the numbered tip (\"Tip 3\") or \"Intro\" for the opening section.",
+  "url": "https://paulgraham.com/investors.html"
+ },
+ "tree": {
+  "t": "Explain what you built and who needs it",
+  "l": "In a short pitch to investors, almost everything comes down to two jobs: make them understand what you made, and make them believe people will want it.",
+  "b": "Graham wrote these tips after watching rough rehearsals before Y Combinator's Demo Day, where each startup gets only a few minutes in front of investors.\n\nHis advice is to forget polish and concentrate on the basics. Every tip serves the same two goals: say plainly what the product is, and show why users will want it. Everything else (business models, market sizes, resumes, team politics) is secondary.",
+  "q": "focus on just two goals: (a) explain what you're doing, and (b) explain why users will want it.",
+  "p": "Intro",
+  "c": [
+   {
+    "t": "Builders, not presenters, on Demo Day",
+    "l": "Y Combinator picks founders who are good at making things, so many have never pitched to a room of strangers before.",
+    "k": "context",
+    "b": "Y Combinator funds startups twice a year. After ten weeks it invites investors to Demo Day. A week earlier comes Rehearsal Day, a closed dress rehearsal seen only by the other founders.\n\nGraham notes that ten weeks is short, but great startups often began with a prototype built in a week or two of nonstop work. Startups break the rule that haste makes waste.\n\nThe pitches at rehearsal were rough, and the four partners kept giving the same advice. So they gathered it into this list, hoping it helps any startup facing investors who mostly aren't technical.",
+    "q": "people who are bad at explaining, talking to people who are bad at understanding.",
+    "p": "Intro",
+    "e": "Even Google was turned down by investors who didn't get it, probably a mix of weak explaining and weak understanding."
+   },
+   {
+    "t": "Say what it is, plainly and first",
+    "l": "Before investors can judge whether your product is good, they need to know what kind of product it is, so tell them right away.",
+    "c": [
+     {
+      "t": "Name your product in the first sentence",
+      "l": "Skip the warm-up and open by saying exactly what you've built.",
+      "b": "Investors judging a very early startup mainly want to know if you've made something compelling. They can't judge that until they know what it is, and a long preamble makes them impatient.\n\nA great speaker can sometimes break this rule. One founder spent half his talk on the limits of the desktop metaphor and got away with it. Most hackers aren't that captivating, so play it safe.",
+      "q": "Say what you're doing as soon as possible, preferably in the first sentence.",
+      "p": "Tip 1",
+      "e": "\"We're Jeff and Bob and we've built an easy to use web-based database. Now we'll show it to you and explain why people need this.\""
+     },
+     {
+      "t": "Narrow beats vague",
+      "l": "A precise description that seems too small works far better than a grand one that could mean anything.",
+      "b": "Early on, founders see endless possibilities, so the shortest honest description feels misleadingly small. They reach for something broader. That instinct backfires.",
+      "c": [
+       {
+        "t": "A description of anything says nothing",
+        "l": "The more things your description could cover, the less it actually tells the listener.",
+        "b": "Graham borrows an idea from calculus: as a description approaches \"could be anything\", its content approaches zero. Investors hear such a line as empty boilerplate and wait, increasingly impatient, for the sentence that explains what you made.",
+        "q": "as you approach (in the calculus sense) a description of something that could be anything, the content of your description approaches zero.",
+        "p": "Tip 3",
+        "e": "\"A system to allow people to collaboratively leverage the value of information\" goes in one ear and out the other."
+       },
+       {
+        "t": "Start gripping, then widen",
+        "l": "Open with a sharp, maybe too narrow description, then fill in the bigger picture as far as you can.",
+        "b": "Graham compares this to an algorithm that reaches the right answer by successive approximations: each step gets closer, and every step is usable. Begin with something that grabs attention, then add detail."
+       },
+       {
+        "t": "A working description in their head",
+        "l": "Like good software development, the pitch should always leave the investor with something that works, even if it's incomplete.",
+        "k": "join",
+        "b": "Programmers build a simple prototype first, then add features, keeping the code working at every point. A pitch does the same. The vague version never works. The narrow version works from the first sentence, and widening it keeps it working.",
+        "q": "In this case, \"working code\" means a working description in the investor's head.",
+        "p": "Tip 3"
+       }
+      ]
+     },
+     {
+      "t": "Business models are guesses, keep them brief",
+      "l": "Mention how you'll make money to show you've thought about it, but don't dwell, because it's probably wrong.",
+      "b": "Smart investors don't expect a correct business model this early. Graham describes a VC who invested in experienced founders while expecting their model to change three times before it worked.\n\nThe business model is guesswork about things outside your expertise. The problem you solve and what you've built are solid ground. A model that sounds foolish can also crowd out everything else, so investors remember you only for the bad plan.",
+      "q": "any business model you have at this point is probably wrong anyway.",
+      "p": "Tip 6"
+     },
+     {
+      "t": "Push resumes and rivals to the end",
+      "l": "Competitors and team background deserve a quick slide each after the product is clear, not your main minutes.",
+      "b": "Flash impressive resumes for about 15 seconds with a few words. For competitors, name the top three and say in one sentence each what they lack that you have.",
+      "e": "A final slide: \"Rival A: no offline mode. Rival B: costs ten times more. Rival C: needs IT staff to set up.\""
+     },
+     {
+      "t": "Every minute goes to the product",
+      "l": "Opening fast, staying concrete and trimming side topics all free your scarce time for what you made and why it's great.",
+      "k": "join",
+      "b": "Saying it in the first sentence gets the product on the table. The narrow description makes it stick. Keeping business models and resumes short stops them from pushing it aside. Together they spend the few minutes on the one thing investors are actually judging."
+     }
+    ]
+   },
+   {
+    "t": "Prove that people want it",
+    "l": "Investors fear you built something nobody needs, so give them concrete evidence of real demand.",
+    "c": [
+     {
+      "t": "Demo the problem being solved",
+      "l": "If you show the product, start from the problem and walk through how it solves it, not through a list of features.",
+      "b": "Graham once called a demo the clearest way to explain a product. Spend at most a tenth of your time on the problem and why it matters, then demo, showing features in an order driven by purpose.\n\nPlan for disaster: assume the network dies 30 seconds in and bring a copy of the server running on your laptop.\n\nIn a later revision he admits Demo Day pitches became so short they rarely include a demo and work just as well, so he thinks he once overstated demos.",
+      "q": "Show features in an order driven by some kind of purpose, rather than the order in which they happen to appear on the screen.",
+      "p": "Tip 2"
+     },
+     {
+      "t": "Give a few numbers about you",
+      "l": "Specific data about your own users sticks in memory, while big market-size figures say nothing about you.",
+      "b": "Share any real data, however early. But give no more than four or five numbers, and only ones specific to you.\n\nMarket size is beside the point. Whether the market is 500 million or 5 billion a year, what matters is how you'll get there, just as a young actor quoting Tom Hanks's pay says nothing about his own career.",
+      "q": "Yeah, sure, but first you have to become Tom Hanks.",
+      "p": "Tip 12",
+      "e": "\"The median visitor generates 12 page views\" is far more memorable than \"a 5 billion dollar market\"."
+     },
+     {
+      "t": "Tell stories of real users",
+      "l": "Talking about the specific problems of specific people answers the fear that your product rests only on theory.",
+      "b": "The biggest worry about early startups is that founders built something from their own a priori ideas about what the world needs, and nobody will want it. Stories about real users with real problems counter that directly.",
+      "c": [
+       {
+        "t": "Look for a proxy for demand",
+        "l": "Show what people already do, with clumsy tools or high prices, that proves they need your thing.",
+        "b": "Greg McAdoo said Sequoia looks for a \"proxy for demand\": current behavior that reveals a need.\n\nAnother sign is people paying a lot for something. It's easy to believe in demand for a cheaper alternative to something popular, as long as it keeps what made the original popular.",
+        "q": "What are people doing now, using inadequate tools, that shows they need what you're making?",
+        "p": "Tip 13",
+        "e": "People managing customer orders in giant shared spreadsheets are a proxy for demand for a simple web database."
+       },
+       {
+        "t": "Your own need is the best story",
+        "l": "A problem the founders themselves had is the most convincing story, followed by the needs of friends and family.",
+        "b": "Apple, Microsoft, Yahoo and Google all grew from something their founders needed. Experienced investors know this pattern, so these stories get their attention."
+       },
+       {
+        "t": "Demand that already exists",
+        "l": "The strongest user stories point to a need people are already living with, not one you predict.",
+        "k": "join",
+        "b": "Both kinds of story move demand from the future into the present. A proxy shows strangers already struggling. A founder's own need shows someone who has felt the problem firsthand. Either way the investor sees a real need, not a guess."
+       }
+      ]
+     },
+     {
+      "t": "Evidence of demand beats theory",
+      "l": "A purposeful demo, a few real numbers and true user stories together replace your hopes with proof that people want this.",
+      "k": "join",
+      "b": "The demo shows the problem being solved. The numbers show people actually using it. The stories show who needs it and why. Each answers the second goal, why users will want it, with evidence instead of claims."
+     }
+    ]
+   },
+   {
+    "t": "Hold their attention as you speak",
+    "l": "How you deliver decides whether the audience actually hears you or drifts off.",
+    "c": [
+     {
+      "t": "Don't talk and drive",
+      "l": "Have one person speak while another works the computer, so the speaker keeps facing the audience.",
+      "b": "Whoever runs the laptop ends up mumbling down at the screen. While you stand near the audience and look at them, politeness and habit keep them listening. Once you turn to fiddle with the computer, they stop.",
+      "q": "their minds drift off to the errands they have to run later.",
+      "p": "Tip 4"
+     },
+     {
+      "t": "One main voice, plus an expert witness",
+      "l": "Let your best one or two speakers do most of the talking instead of splitting the pitch evenly among founders.",
+      "b": "Wanting to show that founders are equal is a good instinct, because investors dislike unbalanced teams. But dividing the talk into turns is distracting. Show respect in subtler ways.\n\nOne exception: a founder who is a real expert in a technical field can speak for a minute about it. This \"expert witness\" adds credibility even when the audience can't follow every detail.",
+      "q": "You can demonstrate your respect for one another in more subtle ways.",
+      "p": "Tip 8",
+      "e": "If Jobs and Wozniak had ten minutes for the Apple II, Jobs might talk for nine and Woz for one on his design feats."
+     },
+     {
+      "t": "Speak slowly, artificial yet conversational",
+      "l": "Talking to a room needs a deliberately different voice, slower and clearer, that still sounds natural.",
+      "b": "Everyday conversation gives no practice in addressing a crowd, and the experienced presenters stood out at rehearsal. Graham suggests treating it as a conscious trick, like juggling.\n\nDon't become an announcer, which audiences tune out. Sound conversational while speaking in this artificial way. Memorizing a script is fine if it's written to sound like informal speech.\n\nErr on the slow side. An actors' rule: if it feels too slow, it's about right.",
+      "q": "Good writing is an elaborate effort to seem spontaneous.",
+      "p": "Tip 7"
+     },
+     {
+      "t": "Strip slides to almost nothing",
+      "l": "Use very few words on slides and never read them aloud, since crowded slides just get skipped.",
+      "b": "Aim for under 20 words per slide, and cut decorative clip art. Slides should sit in the background while you face the audience.\n\nThe same goes for products: cluttered sites look worse projected. At least enlarge the font, and maybe use the moment to simplify the design.",
+      "q": "ask of each word \"could I cross this out?\"",
+      "p": "Tip 11"
+     },
+     {
+      "t": "Keep the room facing you",
+      "l": "Every delivery tip serves one goal: the audience's attention stays on a clear human voice talking to them.",
+      "k": "join",
+      "b": "Splitting talking from driving keeps the speaker's eyes on the crowd. One main voice avoids distracting handoffs. A slow, natural manner is easy to follow. Bare slides don't compete with the speaker. Together they turn a nervous technical talk into something people actually take in."
+     }
+    ]
+   },
+   {
+    "t": "Be confident and honest about rawness",
+    "l": "Believe in what you made and show it, but don't pretend to be more polished or advanced than you are.",
+    "c": [
+     {
+      "t": "Show confidence, never claim it",
+      "l": "Since investors can't easily judge your product, your visible belief in it becomes key evidence, but it must come across without bragging.",
+      "b": "With little time and little technical background, many listeners rely on how impressed you seem with your own work. But saying you're passionate or your product is great gets ignored, or makes you look like a bullshitter. Confidence has to be implicit.",
+      "q": "Never say \"we're passionate\" or \"our product is great.\"",
+      "p": "Tip 9"
+     },
+     {
+      "t": "You're doing investors a favor",
+      "l": "If your product is truly good, telling investors about it helps them, so there's no reason to sound nervous or apologetic.",
+      "b": "Graham turns this into a test. If you don't believe letting people invest is a favor to them, maybe you should change what the company does. Otherwise, why are you spending your own time on it?",
+      "q": "If you've truly made something good, you're doing investors a favor by telling them about it.",
+      "p": "Tip 9"
+     },
+     {
+      "t": "Don't dress up as a corporation",
+      "l": "Being young, office-less or new to business is fine, and hiding it can hide your talent too.",
+      "b": "Google once looked like that too. Smart investors aren't looking for smooth, finished presentations. They want raw talent, and you only need to convince them you're smart and onto something good. Acting corporate or faking knowledge buries the very thing they're looking for.",
+      "q": "If you try too hard to conceal your rawness, by trying to seem corporate, or pretending to know about stuff you don't, you may just conceal your talent.",
+      "p": "Tip 10"
+     },
+     {
+      "t": "Candid, but don't volunteer flaws",
+      "l": "Be honest about what you haven't figured out, without making a show of it or pretending you're further along.",
+      "b": "Don't add a slide on everything that could go wrong. But don't exaggerate your progress either. Experienced investors spot spin easily.",
+      "q": "they're probably better at detecting bullshit than you are at producing it.",
+      "p": "Tip 10"
+     },
+     {
+      "t": "Raw talent that believes in itself",
+      "l": "The ideal impression is founders who are unpolished and honest about it, yet clearly sure they've made something good.",
+      "k": "join",
+      "b": "Shown confidence gives investors a signal they can trust. Seeing the pitch as a favor removes the apologetic tone. Not dressing up and being candid keep the talent visible and the trust intact. Confidence without pretense is exactly what investors in very early startups are scanning for."
+     }
+    ]
+   },
+   {
+    "t": "Be remembered as worth a second meeting",
+    "l": "A short pitch succeeds when investors leave remembering what you do and wanting to talk more.",
+    "k": "join",
+    "b": "Saying clearly what it is, proving demand, holding attention and seeming genuinely confident all lead to one modest but crucial result. The investor remembers you among dozens of pitches and wants a follow-up. Graham's last tips explain how to lock that in.",
+    "c": [
+     {
+      "t": "The goal is a next conversation",
+      "l": "You don't need to explain everything the company might become, only to earn the right to talk further.",
+      "b": "This shrinks the job. No ten-minute talk can show a startup's full future, and it doesn't need to. It only needs to make an investor curious enough to ask for more.",
+      "q": "simply to convince investors you're worth talking to further.",
+      "p": "Tip 3"
+     },
+     {
+      "t": "A soundbite they can't forget",
+      "l": "Give investors one catchy descriptive phrase about you, so your pitch doesn't blur into all the others.",
+      "b": "Professional investors hear so many pitches they merge together. The first cut is just being one they remember.\n\nHollywood uses \"x meets y\". Startups usually use \"the x of y\" or \"the x y\". Drop yours clearly, but as if casually, early in the talk.",
+      "q": "Viaweb's was \"the Microsoft Word of ecommerce.\"",
+      "p": "Tip 14"
+     },
+     {
+      "t": "If you can't say it, refocus",
+      "l": "Failing to describe your startup in one compelling phrase is a sign the plan itself is too fuzzy.",
+      "b": "Graham says hunting for the soundbite is a useful exercise for the founders, not just the audience. The difficulty of the description reveals the clarity of the idea.",
+      "q": "If you can't, your plans may not be sufficiently focused.",
+      "p": "Tip 14"
+     },
+     {
+      "t": "A clear pitch comes from a focused company",
+      "l": "The pitch works best when it simply reveals a startup that already knows what it does and believes in it.",
+      "k": "join",
+      "b": "Aiming for a next conversation keeps the pitch modest. The soundbite makes it memorable. The refocus test shows that a memorable line can't be faked, because it depends on a focused plan. Read with the \"favor\" test from the confidence tips, the essay's deepest point emerges: presenting well is mostly a matter of having built something clear and good, then saying so plainly."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

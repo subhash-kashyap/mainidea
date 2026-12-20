@@ -1,0 +1,155 @@
+{
+ "slug": "pg-weird",
+ "title": "Weird Languages",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, August 2021. No page numbers, so citations give the paragraph number counted from the top of the essay.",
+  "url": "https://paulgraham.com/weird.html"
+ },
+ "tree": {
+  "t": "Weird languages point to programming beyond glue",
+  "l": "Strange but well-designed programming languages are clues to rare, powerful kinds of programming that ordinary languages hide.",
+  "b": "Graham's claim is that the programming languages people use every day are good at one thing: connecting ready-made pieces of code. That covers almost all programming, so many programmers conclude that languages don't really differ.\n\nHe argues the opposite. The few languages that feel weird, when they are good ones, are weird *because* they support a different and more interesting kind of programming. Learning them is a way to discover that kind of programming, and to think thoughts you couldn't think before.",
+  "q": "If you want to learn what it consists of, the weirdness of weird languages is a good clue to follow.",
+  "p": "para 3",
+  "c": [
+   {
+    "t": "Equivalence claims describe the programmer, not languages",
+    "l": "When someone says all languages are basically the same, they are really telling you what kind of programming they've done.",
+    "b": "The statement sounds like a fact about languages. Graham reads it as a fact about experience: if your work only ever needed what every language offers, every language will feel the same to you.",
+    "q": "When people say that in their experience all programming languages are basically equivalent, they're making a statement not about languages but about the kind of programming they've done.",
+    "p": "para 1",
+    "c": [
+     {
+      "t": "Most programming is gluing library calls",
+      "l": "Almost all programming work means connecting functions that someone else already wrote.",
+      "b": "A *library* is a bundle of ready-made code for common jobs: reading files, sending web requests, drawing charts. *Glue programming* is the work of calling those pieces in the right order and passing data between them. Graham puts this at 99.5% of all programming.",
+      "q": "99.5% of programming consists of gluing together calls to library functions.",
+      "p": "para 2",
+      "e": "A script that downloads a web page, pulls out the prices, and saves them to a spreadsheet, using three libraries, is glue."
+     },
+     {
+      "t": "Popular languages are equally good at glue",
+      "l": "For connecting library calls, every mainstream language does the job about as well as any other.",
+      "b": "Calling a function and handing its result to another function is basic. Every popular language does it, so for glue work the choice of language barely matters."
+     },
+     {
+      "t": "A whole career can stay in the overlap",
+      "l": "A programmer can work for decades using only the features all popular languages share, and never notice what lies outside.",
+      "b": "Graham calls this shared ground the *intersection* of popular languages: the set of things they can all do. Since glue work lives entirely inside it, nothing forces a programmer to step out."
+     },
+     {
+      "t": "Sameness is a symptom of a narrow range",
+      "l": "Feeling that languages are interchangeable shows you've only done the kind of work where they are.",
+      "b": "Put the parts together. Glue is nearly all programming, every popular language handles glue equally well, and so a career can stay in the overlap. Then the sense that languages are equivalent is exactly what you would expect to feel, whether or not it is true of programming as a whole.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Good weirdness is a signal, not an accident",
+    "l": "When a good language feels strange, the strangeness usually exists to make some unusual kind of programming possible.",
+    "q": "Weird languages aren't weird by accident. Not the good ones, at least.",
+    "p": "para 4",
+    "c": [
+     {
+      "t": "The rare half percent is the interesting part",
+      "l": "The small slice of programming that isn't glue matters far more than its size suggests.",
+      "b": "Graham doesn't say this slice is useless or academic. He says it is *disproportionately* interesting: a tiny share of the work holds a big share of what is surprising and powerful.",
+      "q": "But the other .5% of programming is disproportionately interesting.",
+      "p": "para 3"
+     },
+     {
+      "t": "Weird features exist for unusual work",
+      "l": "A feature that popular languages lack usually reveals a form of programming they don't support.",
+      "b": "Designers of a good language don't add odd features for fun. If a feature is far outside the mainstream, that suggests it serves a purpose the mainstream doesn't address, some form of programming other than gluing library calls together."
+     },
+     {
+      "t": "Follow the weirdness to find the frontier",
+      "l": "Because good weirdness marks unusual programming, strangeness is a map to the interesting half percent.",
+      "b": "The interesting slice is small and easy to miss, and good weirdness reliably points at it. So the parts of a language that feel most foreign are the places to look if you want to find programming you haven't done yet.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Lisp macros are the case in point",
+    "l": "Lisp macros are Graham's concrete example of a weird feature that shows programming beyond glue.",
+    "b": "A *macro* in Lisp is code that writes code. It takes a piece of program as its input and turns it into a different piece of program before that program runs. This works smoothly in Lisp because Lisp programs are written in the same simple structure as Lisp data.",
+    "c": [
+     {
+      "t": "Macros feel weird even to Lisp users",
+      "l": "Many programmers who already use Lisp still find macros strange.",
+      "b": "So macros aren't weird only to outsiders. They stay unusual even for people who know the language well, which shows how far they sit from ordinary programming habits."
+     },
+     {
+      "t": "You can't add them without becoming Lisp",
+      "l": "Giving another language proper macros would mostly turn it into a version of Lisp.",
+      "b": "Macros aren't a missing feature that other languages could just bolt on. They depend on how Lisp is built, so adding them properly would change a language at its root.",
+      "q": "by their nature would be hard to implement properly in a language without turning it into a dialect of Lisp.",
+      "p": "para 5"
+     },
+     {
+      "t": "Write a language for the problem first",
+      "l": "With macros you can build a small language suited to a type of problem, then write your program in that language.",
+      "b": "Instead of forcing a problem into the shape of a general-purpose language, you first shape the language to fit the problem. The final program can then be short and read almost like a description of the task.",
+      "q": "solving problems by first writing a language for problems of that type, and then writing your specific application in it.",
+      "p": "para 5",
+      "e": "Before writing many game levels, you might build a mini-language where a level is described as \"wall here, door there, enemy patrols this path\", and then write each level in it."
+     },
+     {
+      "t": "Program-manipulating techniques remain unexplored",
+      "l": "Writing new languages is only one corner of a large, still-unmapped space of things you can do with programs that change programs.",
+      "b": "Graham stresses that building problem-specific languages is just one example. Macros open a whole family of techniques for manipulating programs, and even now that family is far from fully explored."
+     },
+     {
+      "t": "Macros prove there is programming beyond glue",
+      "l": "Macros are a real, working example of a weird feature that makes a different kind of programming possible.",
+      "b": "Each part supports the general argument. Macros are weird even to insiders, they are tied so closely to Lisp that other languages can't simply copy them, and they make techniques like language-building possible inside a still-open space of methods. That is exactly the pattern Graham predicted: good weirdness pointing at programming the mainstream doesn't reach.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Learn a weird language to think new thoughts",
+    "l": "To widen your idea of what programming can be, learn a good weird language and study what makes it different.",
+    "b": "This is the practical advice that follows from the argument. If weirdness marks interesting programming, then learning a weird language is a way to reach that programming yourself.",
+    "c": [
+     {
+      "t": "Choose weird languages with smart median users",
+      "l": "Pick a language most programmers find strange, but one whose typical user is smart.",
+      "b": "The filter matters because not all weirdness is meaningful. A language can be strange for no good reason. If the *median* user (the typical one, not the rare star) is smart, the strangeness is more likely the purposeful kind."
+     },
+     {
+      "t": "Focus on what differs from the overlap",
+      "l": "Skip what the language shares with popular languages and study only what sets it apart.",
+      "b": "The features it shares with mainstream languages teach you nothing new, since you could do those things anywhere. The value sits in the gap between this language and the intersection of popular ones."
+     },
+     {
+      "t": "Ask what is impossibly inconvenient elsewhere",
+      "l": "The key question is what this language lets you say that other languages make almost impossible to say.",
+      "b": "Graham's test isn't what can be done *at all*, since most languages can technically do most things. It is what can be said *conveniently*. A thing that is technically possible but painfully awkward in other languages is something programmers there will almost never do."
+     },
+     {
+      "t": "Saying new things teaches thinking new things",
+      "l": "Learning to express ideas you couldn't express before also teaches you to think ideas you couldn't think before.",
+      "b": "This is where the essay ends up. Choosing a good weird language, ignoring what it shares with the mainstream, and hunting for what it makes easy are all steps toward one result: new ways of saying things become new ways of thinking. On this view a language is a tool for thought as well as a tool for instructions, so a narrow language quietly narrows what a programmer imagines.",
+      "q": "In the process of learning how to say things you couldn't previously say, you'll probably be learning how to think things you couldn't previously think.",
+      "p": "para 6",
+      "e": "A programmer who learns macros may start seeing a repetitive task as a chance to build a small language for it, an option that never occurred to them before.",
+      "k": "join"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,243 @@
+{
+ "slug": "pg-ineq",
+ "title": "Economic Inequality",
+ "author": "Paul Graham",
+ "year": "2016",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, January 2016. No page numbers: quotes cite the opening, Part 1 to 3 (the sections between the essay's dividers), or the numbered endnote.",
+  "url": "https://paulgraham.com/ineq.html"
+ },
+ "tree": {
+  "t": "Fix the causes, not the inequality statistic",
+  "l": "Economic inequality is one number with many causes, some bad and some good, so we should attack the bad causes and real problems like poverty rather than the number itself.",
+  "b": "Graham argues that nearly everyone writing about inequality treats it as a single thing to be reduced. But the measure lumps together theft, rent-seeking, bad luck, poverty traps and genuine wealth creation.\n\nThe good part, people getting rich by making things others want, can't be removed without removing startups, and it grows with technology. So the useful question is not how to shrink the gap, but which specific problems hide behind it and how to fix those directly.",
+  "q": "But we can't start from the symptom and hope to fix the underlying causes.",
+  "p": "Part 3",
+  "c": [
+   {
+    "t": "A startup funder's uncomfortable puzzle",
+    "l": "Graham co-founded Y Combinator, which makes founders rich, so if inequality must always shrink, his whole job would be wrong.",
+    "k": "context",
+    "b": "Y Combinator helps people start startups. When a startup succeeds, its founders become rich, which by definition widens the gap between rich and poor.\n\nIf reducing inequality were always good, nobody should help founders. That conclusion struck him as plainly wrong, and working out why is the essay.",
+    "q": "Which means by helping startup founders I've been helping to increase economic inequality.",
+    "p": "Opening"
+   },
+   {
+    "t": "Inequality is many things in one number",
+    "l": "The single measure of inequality hides many different ways people become rich or poor, and you have to pull them apart to understand any of it.",
+    "b": "Inequality is measured as variation in income and variation in wealth. But behind those figures are tax loopholes, drug addiction, financial games and also people like Larry Page and Sergey Brin building Google.\n\nWriters squash these together for ideological reasons, because they only have high-level data (looking for keys under the lamppost because the light is better), or because they don't understand how technology creates wealth. Often all three.",
+    "q": "The most common mistake people make about economic inequality is to treat it as a single phenomenon.",
+    "p": "Part 1",
+    "c": [
+     {
+      "t": "The pie fallacy feels true from childhood",
+      "l": "Many people assume the rich get rich by taking from the poor, because as kids we really do live in a world of fixed shares.",
+      "b": "The pie fallacy is the belief that wealth is a fixed amount, so more for one person means less for another. It is usually a starting assumption rather than something people found in the evidence.\n\nGraham thinks it is so widespread because childhood works this way: parents hand out a set amount and siblings compete for it. Remembering that the adult economy is different takes conscious effort.",
+      "q": "To kids, wealth is a fixed pie that's shared out, and if one person gets more, it's at the expense of another.",
+      "p": "Part 1",
+      "e": "Two kids splitting a pizza: an extra slice for one really is a slice fewer for the other."
+     },
+     {
+      "t": "Creating wealth differs from taking it",
+      "l": "Some people get rich by making things others gladly pay for, while others only win when someone else loses.",
+      "b": "A woodworker makes a chair and you willingly pay for it: new wealth exists. A high-frequency trader makes a dollar only when the other side of the trade loses one.\n\nIf all the rich got rich by taking from the poor, you'd have the *degenerate case*, where the cause of wealth and the cause of poverty are the same. Real inequality usually isn't that case.",
+      "q": "If one woodworker makes 5 chairs and another makes none, the second woodworker will have less money, but not because anyone took anything from him.",
+      "p": "Part 1"
+     },
+     {
+      "t": "Ratios quietly suggest a transfer",
+      "l": "Describing inequality as one group's share versus another's makes it easy to imagine money literally moving between them.",
+      "b": "Inequality is usually reported as a ratio, such as the top 1 percent's income against the bottom half's. Even people who know about the pie fallacy drift from a figure of speech into believing income is actually being shifted from one group to another.\n\nOutside the degenerate case, no ratio or curve can describe inequality. It is a collection of separate stories.",
+      "q": "It's so easy to slip from talking about income shifting from one quantile to another, as a figure of speech, into believing that is literally what's happening.",
+      "p": "Part 1"
+     },
+     {
+      "t": "Ask real people why, and what they'd have done",
+      "l": "To understand inequality, look at individual rich and poor people, and ask what they would have done back when inequality was lower.",
+      "b": "Economists tend to start with precise statistics and then guess naively at causes. Graham suggests the opposite: find actual people and work out how they got where they are. This matters most for outliers, who often got there through things economists rarely study, like ending up on the wrong side of the War on Drugs.\n\nHis *would-have method*: ask what today's rich would have done in 1960. Most startup founders would have joined big companies or become professors. They are richer now because technology made fast-growing companies easier to start, not because of a political turn under Reagan.",
+      "q": "Before Mark Zuckerberg started Facebook, his default expectation was that he'd end up working at Microsoft.",
+      "p": "Part 1"
+     },
+     {
+      "t": "Inequality has good and bad causes",
+      "l": "Once you look underneath, some inequality comes from stealing or zero-sum games and some from creating wealth, and these need opposite treatment.",
+      "k": "join",
+      "b": "Each sibling points the same way. The pie fallacy assumes only one cause. The woodworker shows a second, harmless one. Ratios hide the difference, and studying individuals reveals it.\n\nSo inequality is not a single phenomenon with a single fix. Rent-seeking and zero-sum games are real, but so is wealth creation, which is different both morally and practically, since it is far harder to get rid of."
+     }
+    ]
+   },
+   {
+    "t": "Wealth creation is the core that remains",
+    "l": "Even if you shut down every crooked way to get rich, big differences in wealth would stay, because people would just get rich by creating wealth instead.",
+    "b": "Graham supports closing the crooked routes to riches. But variation in productivity, how much value different people produce, is the irreducible core of inequality: what's left when every other source is gone.\n\nThat core is not small. It grows with technology, absorbs people pushed out of other routes, and lifts the pay of those around it.",
+    "q": "I'm all for shutting down the crooked ways to get rich. But that won't eliminate great variations in wealth",
+    "p": "Part 2",
+    "c": [
+     {
+      "t": "Technology makes productivity gaps accelerate",
+      "l": "How much one person can create depends on their tools, and tools improve exponentially, so the gap between people keeps widening.",
+      "b": "A person with better technology can produce far more than one without it. Because technology compounds, the spread between the most and least productive keeps growing faster over time.\n\nThis is one of the two reasons wealth creation is such a stubborn source of inequality. The other is that it can expand to take in a lot of people.",
+      "q": "The rate at which individuals can create wealth depends on the technology available to them, and that grows exponentially.",
+      "p": "Part 1"
+     },
+     {
+      "t": "Blocked fortune-seekers become founders",
+      "l": "If you close off finance as a route to riches, ambitious people won't settle for salaries; they'll start startups and may get even richer.",
+      "b": "People who get rich are usually driven, not lazy. Those who go into finance want money, not finance itself. Block that path and they move to the next one.\n\nThey'll often succeed, since determination is the main factor in startup success. And this could widen inequality further: zero-sum games have a ceiling on winnings, while startups don't, and new startups create technology that speeds up productivity gaps even more.",
+      "q": "If the only way left to get rich is to start startups, they'll start startups.",
+      "p": "Part 2"
+     },
+     {
+      "t": "The Baumol penumbra raises pay around founders",
+      "l": "Anyone who could get rich on their own has to be paid enough to stay employed, so wealth creation lifts incomes well beyond the founders themselves.",
+      "b": "The idea borrows from economist William Baumol's observation that wages in one field are pulled up by what people could earn elsewhere. Graham calls the zone of raised pay around wealth creators a *penumbra*, a shadow surrounding the core.\n\nSo the irreducible core of inequality carries a large halo of high salaries with it.",
+      "q": "anyone who could get rich by creating wealth on their own account will have to be paid enough to prevent them from doing it.",
+      "p": "Part 2"
+     },
+     {
+      "t": "Founders now hold the upper hand",
+      "l": "Startups have become so cheap to start that founders keep more of their companies and more control, which concentrates wealth even further.",
+      "b": "Startups are almost entirely a product of the decades since the 1970s, and the last ten years brought a further shift. Founders now give up less ownership to investors (they are *less diluted*) and often keep control of the board.\n\nBoth raise inequality: founders own more stock, and founders tend to run companies better than investors would, making them worth more.",
+      "q": "Technology has decreased the cost of starting a startup so much that founders now have the upper hand over investors.",
+      "p": "Part 2"
+     },
+     {
+      "t": "The curve is thousands of years old",
+      "l": "The speed-up of productivity seen in Silicon Valley is the same exponential curve that was already visible in Stone Age tools.",
+      "b": "Stone tools show technology accelerating as early as the Mesolithic, too slowly to notice in one lifetime, as is normal at the flat early end of an exponential curve. Today's startups sit further along the same curve.\n\nLouis Brandeis said a country can have democracy or concentrated wealth, not both. Graham finds that plausible but would rather doubt Brandeis than bet against a trend that has run for millennia, because exponential growth tends to bite those who ignore it.",
+      "q": "But if I have to choose between ignoring him and ignoring an exponential curve that has been operating for thousands of years, I'll bet on the curve.",
+      "p": "Part 2"
+     },
+     {
+      "t": "Rising inequality is the default future",
+      "l": "Unless a country chooses something worse, growing inequality is where it is headed.",
+      "k": "join",
+      "b": "Put together, the siblings make a strong force. Technology widens productivity gaps. Closing other routes sends more people into wealth creation. The penumbra spreads high pay outward. Founders keep more of what they build. And the whole curve is ancient.\n\nGraham also notes that global inequality has been falling mainly because the kleptocracies ruling poor countries have eroded. As those playing fields level, he expects inequality to rise there too, with the US as the bellwether.",
+      "q": "I think rising economic inequality is the inevitable fate of countries that don't choose something worse.",
+      "p": "Part 2",
+      "c": [
+       {
+        "t": "Ending big wealth gaps means ending startups",
+        "l": "You can't stop great variations in wealth without stopping people getting rich, which means stopping them from starting companies.",
+        "b": "The chain is short: no big wealth gaps requires no one getting very rich, and preventing that requires preventing startups. Graham states the trade-off openly because it is usually left unsaid.\n\nRichard Florida told him of Europeans who wanted a more entrepreneurial, Silicon Valley-like Europe and could not accept that this would by definition bring more inequality.",
+        "q": "Eliminating great variations in wealth would mean eliminating startups.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Wealth creators would simply leave",
+        "l": "Ban getting rich by creating wealth in one country and ambitious people move their startups somewhere else.",
+        "b": "Ambitious people already cross the world for their careers, and startups can run from anywhere. A country that made it impossible to get rich at home would lose those people, not equalize them.\n\nThe *Gini coefficient* is the standard single number for inequality. It would go down, for the worst possible reason.",
+        "q": "Which would certainly get you a lower Gini coefficient, along with a lesson in being careful what you ask for.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Mid-century equality was an anomaly",
+        "l": "The roughly 40 equal years in the middle of the 20th century were a one-off, and possibly less equal than the statistics show.",
+        "b": "Graham argues, drawing on his essay The Refragmentation, that a unique mix of circumstances compressed American society both economically and culturally in that period. It is not a normal state to return to.\n\nThat era was also the golden age of tax avoidance. Tax receipts as a share of the economy stayed roughly flat after World War II even as tax rates swung wildly, which suggests much wealth was hidden, from tax collectors and from statisticians alike.",
+        "q": "In a period when people are trying to hide wealth from the government, it will tend to be hidden from statistics too.",
+        "p": "Note 10"
+       },
+       {
+        "t": "Don't design society against the curve",
+        "l": "Since rising inequality from wealth creation can't be stopped without fleeing talent or killing startups, a wise society builds around it.",
+        "k": "join",
+        "b": "Ending startups is a bad trade. Trying anyway just exports your founders. And the period that made equality look normal was a historical accident with hidden wealth.\n\nSo the evolution of technology, one of history's most powerful forces, should be treated as a given that policy works with rather than against."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "We can learn to live with large wealth gaps",
+    "l": "If some inequality will keep growing, we should think about how a healthy society can coexist with it, a question almost nobody asks.",
+    "b": "Graham asks whether a healthy society is possible with great variation in wealth, and what it would look like. He is hopeful, because the conditions that made concentrated wealth so dangerous in the past have changed.",
+    "c": [
+     {
+      "t": "The debate only asks how to shrink it",
+      "l": "Public discussion has focused entirely on reducing inequality, so thinking about how to live with it feels strangely new.",
+      "b": "If baseline growth in inequality is coming anyway, the more useful planning question is how to make that future go well. Graham points out how unfamiliar this framing feels, which itself shows how one-sided the conversation has been.",
+      "q": "We've barely given a thought to how to live with it.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Brandeis spoke from the Gilded Age",
+      "l": "The warning that concentrated wealth kills democracy came from an era of bought politicians, and getting rich no longer requires that.",
+      "b": "Brandeis was shaped by the Gilded Age of railroad and oil magnates, who often bought political influence. Today wrongdoing is harder to hide, and fortunes can be made by building products instead.\n\nSome people still get rich by buying politicians. Graham's point is that it is no longer a precondition for wealth.",
+      "q": "And to get rich now you don't have to buy politicians the way railroad or oil magnates did.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Silicon Valley wealth isn't wrecking democracy",
+      "l": "The huge fortunes Graham sees around him don't appear to be destroying democratic government.",
+      "b": "This is his direct observation of the place with some of the greatest new concentrations of wealth. It is offered as evidence that the feared link between concentrated wealth and the end of democracy is not automatic."
+     },
+     {
+      "t": "A healthy unequal society seems possible",
+      "l": "With wrongdoing harder to hide and fortunes no longer built on bought politicians, big wealth gaps need not destroy a free society.",
+      "k": "join",
+      "b": "The novelty of the question shows we haven't explored it. The Gilded Age context explains why Brandeis's fear made sense then. Silicon Valley suggests it holds less now.\n\nTogether they shift the goal from erasing the gap to making sure wealth can't be turned into the harms people actually fear."
+     }
+    ]
+   },
+   {
+    "t": "Aim at the real problems, not the symptom",
+    "l": "Inequality is a symptom of several real problems, and because you only fix what you aim at, we should target those problems directly.",
+    "k": "join",
+    "b": "This is where the essay's parts meet. Inequality mixes good and bad causes. Its good core can't be removed. A society can live with it. So the right move is to name the specific harms, such as poverty, blocked mobility, theft and unjust institutions, and go after each one.\n\nGraham says critics who insist inequality is really about poverty, or really about corrupt finance and healthcare, are making his point for him: the problem is those specific things, not inequality as such.",
+    "q": "If we aim at economic inequality, we won't fix these problems. So I say let's aim at the problems.",
+    "p": "Part 3",
+    "c": [
+     {
+      "t": "Poverty is not the same as inequality",
+      "l": "Being too poor to pay the water bill is a problem whatever the gap between you and a billionaire.",
+      "b": "Most people who want less inequality mainly want to help the poor, not hurt the rich. Many are being sloppy, saying inequality when they mean poverty.\n\nThe distinction matters. If Larry Page were only a few times richer than you, losing your water would be just as bad. Graham would attack poverty directly, even at some cost to the wealthy, rather than attack wealth hoping it helps the poor.",
+      "q": "When the city is turning off your water because you can't pay the bill, it doesn't make any difference what Larry Page's net worth is compared to yours.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Mobility is blocked by deep poverty",
+      "l": "Kids from modest homes can still become rich founders, but those who grow up desperately poor rarely do, and that is the thing to fix.",
+      "b": "Successful founders often didn't grow up rich, but few grew up desperately poor. The huge wealth gap between Larry Page's childhood home and a successful founder's did not stop him joining them.\n\nSo it isn't the size of the gap that blocks *social mobility*, the chance to move up, but a particular bundle of things that go wrong when children grow up poor enough.",
+      "q": "It's not economic inequality per se that's blocking social mobility, but some specific combination of things that go wrong when kids grow up sufficiently poor.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Stop rent-seeking because it's stealing",
+      "l": "People who get rich by tricking customers or buying loopholes and anti-competitive rules should be stopped for theft, not for widening the gap.",
+      "b": "*Rent-seeking* means making money by manipulating rules or markets rather than by creating value. Lobbying for tax loopholes or regulations that shut out competitors are examples.\n\nGraham notes that loopholes are not a new product of rising inequality: tax avoidance thrived in the more equal mid-20th century too. The reason to end them is that they are a form of stealing.",
+      "q": "Not because it's causing economic inequality, but because it's stealing.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Fix the injustice that converts wealth into power",
+      "l": "When being poor leads to worse treatment, such as by police, the cure is fair treatment, not just more money.",
+      "b": "Some problems have inequality as a cause, but usually some injustice is letting economic inequality turn into other kinds of inequality. That injustice is the real target.\n\nUS police treat the poor worse than the rich. Making people richer wouldn't fix it, since police would keep mistreating people who are weak in other ways. Similarly, America's very high incarceration rate drives poverty, and its roots go beyond those who profit from it.",
+      "q": "But the solution is not to make people richer. It's to make the police treat people more equitably.",
+      "p": "Note 7"
+     },
+     {
+      "t": "You make what you measure",
+      "l": "Whatever number you focus on tends to improve, but only that number, so choosing the wrong target leaves the real problem untouched.",
+      "b": "This Silicon Valley principle warns that a neighbouring metric won't come along for free. A university president who targets graduation rates will raise them, perhaps by making classes easier, so students may learn less.\n\nInequality sits far enough from poverty, mobility and theft that aiming at it will likely move the statistic and miss the problems.",
+      "e": "A school that rewards teachers for test scores gets higher scores, sometimes through drilling for the test rather than better understanding."
+     },
+     {
+      "t": "Understand the world behind the statistics",
+      "l": "Behind one number are good and bad causes, deep trends and accidents, so real change comes from understanding them and acting where it helps most.",
+      "k": "join",
+      "b": "Each sibling replaces the vague target with a precise one: poverty itself, the specific traps of growing up poor, theft through rigged rules, and unfair institutions. The measurement principle explains why precision matters: you only hit what you aim at.\n\nThe essay ends where it began. Statistics make it look as if the statistic is what needs fixing, but the work is in the world it summarizes.",
+      "q": "If we want to fix the world behind the statistics, we have to understand it, and focus our efforts where they'll do the most good.",
+      "p": "Part 3"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

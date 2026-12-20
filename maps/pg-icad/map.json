@@ -1,0 +1,315 @@
+{
+ "slug": "pg-icad",
+ "title": "Revenge of the Nerds",
+ "author": "Paul Graham",
+ "year": "2002",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com (May 2002), expanded from a keynote. No page numbers; citations give the essay's section headings.",
+  "url": "https://paulgraham.com/icad.html"
+ },
+ "tree": {
+  "t": "Language power is an edge most rivals ignore",
+  "l": "Programming languages differ a lot in power, and because most managers choose not to see this, anyone who uses a powerful language on a hard problem can beat them.",
+  "b": "Graham argues against a common business belief: that it doesn't really matter which programming language you use, so you might as well pick the popular one.\n\nHe holds that some languages, Lisp above all, let a small team build in months what others need years to build. Managers tend to pick the safe, average choice to protect themselves. That leaves a gap any bold competitor can exploit.",
+  "q": "Number 1, languages vary in power. Number 2, most managers deliberately ignore this. Between them, these two facts are literally a recipe for making money.",
+  "p": "A Recipe",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A 2002 keynote to a conference of ICAD users (a Lisp-based design tool), drawing on Graham's experience building Viaweb in Lisp.",
+    "b": "Graham co-founded Viaweb, an early web store builder written in Lisp that Yahoo bought and renamed Yahoo Store. The essay grew out of a talk to the International ICAD User's Group in May 2002, and it later became a chapter of *Hackers & Painters*.\n\nIt opens with a line from Guy Steele, co-author of the Java spec, admitting that Java was a step toward Lisp.",
+    "q": "We were after the C++ programmers. We managed to drag a lot of them about halfway to Lisp.",
+    "p": "Epigraph",
+    "k": "context"
+   },
+   {
+    "t": "Languages are not all equivalent",
+    "l": "The idea that any language will do is false, and you can show it without comparing a single feature.",
+    "c": [
+     {
+      "t": "The boss assumes languages are interchangeable",
+      "l": "The pointy-haired boss picks Java because it seems standard, safe, and easy to hire for, which only makes sense if all languages are about the same.",
+      "b": "The 'pointy-haired boss' is the Dilbert cartoon manager who knows nothing about technology but has strong opinions about it. His reasoning: Java is in the press, so it's a standard. Nobody gets blamed for a standard. Java programmers are plentiful, so quitters are easy to replace.\n\nEach step is sensible if one hidden premise holds: that languages are basically equivalent.",
+      "q": "The pointy-haired boss believes that all programming languages are pretty much equivalent.",
+      "p": "Are All Languages Equivalent?"
+     },
+     {
+      "t": "Java's own history refutes the boss",
+      "l": "Java was built because its makers thought C++ had problems, so the boss's favorite language proves languages differ.",
+      "b": "In 1992 the same boss would have said C++ with the same confidence. If languages were equivalent, his answer would never need to change, and no one would bother inventing new ones. James Gosling's first Java white paper says Java was designed to fix problems in C++. Follow the boss's logic to its source and you reach the opposite of his assumption.",
+      "e": "Nobody invents a new kind of hammer unless they think the old one fails at some jobs."
+     },
+     {
+      "t": "The false belief survives because it's comfortable",
+      "l": "If languages differ, choosing one becomes a hard problem, so believing they're all the same spares the boss from thinking.",
+      "b": "Once you admit languages differ, you must balance two things at once: how well each of about twenty languages fits your problem, and how easy it is to find programmers and libraries for each. The boss understands neither. If languages are equal, he just follows fashion, which even he can judge.",
+      "q": "The disadvantage of believing that all programming languages are equivalent is that it's not true. But the advantage is that it makes your life a lot simpler.",
+      "p": "Are All Languages Equivalent?"
+     },
+     {
+      "t": "Choosing a language is a real bet",
+      "l": "Since languages differ and the easy belief hides that, picking one is a serious decision about power, not a matter of fashion.",
+      "b": "The boss's argument fails at its premise (the first idea). Java's own origin proves it (the second). The comfort of the false belief explains why it lasts anyway (the third). What's left is that the language is a strategic choice, and someone has to measure power to make it well.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Lisp is the limit others approach",
+    "l": "A language from 1958 is still the most powerful, and popular languages keep slowly turning into it.",
+    "b": "Graham notices that the trendy languages, in order of coolness (Java, then Perl, then Python), are each a bit more like Lisp. Python borrows even features Lisp hackers think were mistakes, and simple Lisp programs translate into Python line by line.",
+    "q": "It's 2002, and programming languages have almost caught up with 1958.",
+    "p": "Are All Languages Equivalent?",
+    "c": [
+     {
+      "t": "Lisp was math, and math doesn't age",
+      "l": "Lisp began as a theory of computation, not a machine tool, which is why it hasn't gone stale like 1950s hardware.",
+      "b": "John McCarthy wanted a neater alternative to the Turing machine, the standard mathematical model of a computer. The right comparison for Lisp is not old hardware but an old algorithm like Quicksort, found in 1960 and still the fastest general-purpose sort.",
+      "q": "So the short explanation of why this 1950s language is not obsolete is that it was not technology but math, and math doesn't get stale.",
+      "p": "Catching Up with Math",
+      "c": [
+       {
+        "t": "A student turned a proof into a language",
+        "l": "McCarthy wrote a function called eval only to explain Lisp on paper, and his student Steve Russell turned it into a working interpreter anyway.",
+        "b": "To define *eval*, a Lisp function that computes the value of any Lisp expression, McCarthy had to write Lisp programs as Lisp data. He never meant this notation for real use. In late 1958 Steve Russell translated eval into IBM 704 machine code. Within weeks a thought experiment became a working language, and a more powerful one than McCarthy had planned.",
+        "q": "ho, ho, you're confusing theory with practice, this eval is intended for reading, not for computing.",
+        "p": "Catching Up with Math"
+       },
+       {
+        "t": "Two family trees, converging",
+        "l": "Lisp started powerful and got fast, while Fortran-style languages started fast and slowly got more powerful.",
+        "b": "Fortran I (1956) was close to assembly language with math added. It had no subroutines, only jumps. Lisp was theory that happened to run. Over decades the two lines moved toward each other, and modern mainstream languages now sit close to Lisp but still lack a few things.",
+        "q": "Lisp and Fortran were the trunks of two separate evolutionary trees, one rooted in math and one rooted in machine architecture.",
+        "p": "Catching Up with Math"
+       },
+       {
+        "t": "A runnable theory outlasts its machines",
+        "l": "Because Lisp was a theory that happened to run, it ages like an algorithm, and languages built around machines drift toward it instead.",
+        "b": "Russell's accident gave the theory a working body without changing what it was: a description of computation, not of the IBM 704. The converging family trees show the result over time. Languages tied to hardware kept improving toward the math, while the math only had to get faster. So the oldest design ends up as the destination.",
+        "e": "Euclid's geometry still works on today's computers, though no one uses his compass and straightedge as a tool.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Nine ideas, adopted one by one",
+      "l": "Lisp introduced nine new ideas, and the mainstream has been picking them up roughly in order ever since.",
+      "c": [
+       {
+        "t": "Seven ideas the mainstream absorbed",
+        "l": "Things now normal, like if-then-else and automatic memory cleanup, first came from Lisp.",
+        "b": "In order of adoption:\n\n- **Conditionals**: if-then-else. Fortran I had only a conditional jump.\n- **Functions as data**: you can store a function in a variable or pass it around like a number.\n- **Recursion**: a function calling itself.\n- **Dynamic typing**: values have types, variables don't.\n- **Garbage collection**: the language frees unused memory for you.\n- **Everything is an expression**: every piece of code returns a value, with no split between 'statements' and 'expressions'.\n- **Symbols**: names stored so they can be compared in one step.\n\nIn 2002 the first five were widespread, the sixth was arriving, and Python had a form of the seventh."
+       },
+       {
+        "t": "Code written as its own data",
+        "l": "Lisp programs are written as trees of lists, the same structure Lisp uses for data, which is why Lisp looks strange.",
+        "b": "Other languages turn your code into a hidden tree (a *parse tree*) before running it. In Lisp you write that tree directly, using lists, which are ordinary Lisp data. So a program can build and change programs as easily as it handles any other data.",
+        "q": "Lisp looks strange not so much because it has a strange syntax as because it has no syntax",
+        "p": "What Made Lisp Different"
+       },
+       {
+        "t": "The whole language is always there",
+        "l": "In Lisp you can run code while reading, compiling, or running other code, with no wall between those stages.",
+        "b": "Running code at read time lets you reshape Lisp's syntax. Running it at compile time is what makes macros possible. Compiling at runtime lets Lisp serve as an extension language inside programs like Emacs. Reading at runtime lets programs talk to each other in Lisp expressions, an idea Graham says XML later reinvented."
+       },
+       {
+        "t": "Programs that write programs: macros",
+        "l": "Ideas eight and nine together let you write code that writes code, and Lisp macros, still unique to Lisp, are the everyday form of it.",
+        "b": "The seven absorbed ideas show the mainstream drifting toward Lisp. Code-as-data and an always-present language are the two it hasn't taken. Combined, they give **macros**: code that runs at compile time and generates other code.\n\nGraham suggests no other language has them because you'd have to look as strange as Lisp to get them. And once you do, you've only made a new dialect of Lisp.",
+        "q": "A Lisp macro can be anything from an abbreviation to a compiler for a new language.",
+        "p": "What Made Lisp Different",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Lisp marks the ceiling of power",
+      "l": "Because Lisp is timeless math whose last ideas still aren't copied, it stands as the limit other languages approach without reaching.",
+      "b": "Its mathematical origin explains why it hasn't aged. The nine ideas show what it has that others gradually take. Macros show what they still lack. Graham notes that if you have a handful of basic operators plus functions written as lists, you can build all the rest of Lisp, and McCarthy shaped Lisp so that this would be true.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Power pays off on hard problems",
+    "l": "For simple jobs any language works, but for difficult software in a fierce market a powerful language is a huge lever.",
+    "c": [
+     {
+      "t": "Glue code doesn't care",
+      "l": "Most programming is small programs that connect other programs, and for those any familiar language with good libraries is fine.",
+      "e": "If you just need to pass data from one Windows app to another, Visual Basic is fine.",
+      "q": "As a rule, the more demanding the application, the more leverage you get from using a powerful language.",
+      "p": "Where Languages Matter"
+     },
+     {
+      "t": "ITA beat the giants with Lisp",
+      "l": "ITA Software's airfare search, a 200,000-line Lisp program, searched far more options than Travelocity and Expedia and outclassed them.",
+      "b": "ITA entered a market held by two entrenched players and, in Graham's words, seems to have humiliated them technologically. Its rivals reportedly still used mainframe-era methods. One of ITA's top hackers said they use a lot of macros."
+     },
+     {
+      "t": "The win is at the demanding end",
+      "l": "Language power matters most exactly where problems are hardest and competition is toughest.",
+      "b": "Glue code marks the end of the spectrum where language barely matters. ITA marks the other end, where hard problems and fierce competition meet. Choosing a powerful language is therefore a bet on the kind of problem you take on.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Uncommon languages cost less than feared",
+    "l": "The boss's three worries about rare languages are real but much smaller than he thinks.",
+    "b": "Graham names the three: your programs might not work well with programs in other languages, you might lack libraries, and you might struggle to hire. Because the boss doesn't understand these risks, he blows them up.",
+    "c": [
+     {
+      "t": "Compatibility matters less on servers",
+      "l": "If you control the whole system, as you do on your own servers, you can use any language and fix mismatches yourself.",
+      "b": "Writing for a user's desktop on top of a closed operating system may push you toward the system's own language. Server software escapes that, which Graham thinks explains the 'programming language renaissance' behind Perl and Python. As software moves onto servers, the pull toward middle-of-the-road tools weakens.",
+      "q": "there will be less and less pressure to use middle-of-the-road technologies.",
+      "p": "Centripetal Forces"
+     },
+     {
+      "t": "Libraries lose to power on real products",
+      "l": "Ready-made libraries win on small tasks, but for a product built by several people over months, language power outweighs them.",
+      "q": "In a project of that size, powerful languages probably start to outweigh the convenience of pre-existing libraries.",
+      "p": "Centripetal Forces"
+     },
+     {
+      "t": "Hiring is a red herring",
+      "l": "Good software comes from teams under ten, and you can find that many hackers for any language anyone has heard of.",
+      "b": "A more powerful language also shrinks the team you need. You need fewer people, and people who work in advanced languages tend to be smarter. If you can't find ten Lisp hackers, Graham says, your company is probably in the wrong city for software.",
+      "q": "The third worry of the pointy-haired boss, the difficulty of hiring programmers, I think is a red herring.",
+      "p": "Centripetal Forces"
+     },
+     {
+      "t": "Build for users, not for the suits",
+      "l": "Orthodox tech choices reassure investors, but only software users love decides whether you win.",
+      "b": "Once each worry shrinks (compatibility on servers, libraries on real products, hiring for small teams), the main thing left is outside pressure to look standard. Viaweb raised investors' eyebrows with Lisp, cheap Intel servers, and FreeBSD. Yet Lisp is why it built software worth buying. What looked to acquirers like an oddity was the cause of the result they wanted.",
+      "q": "If you win the users, everything else will follow.",
+      "p": "Centripetal Forces",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Being average costs years",
+    "l": "A weaker language makes you many times slower, and on hard problems it may stop you altogether.",
+    "c": [
+     {
+      "t": "Power shows up as shorter programs",
+      "l": "The best simple measure of a language's power is how few pieces it needs to express a program.",
+      "b": "High-level languages give you bigger bricks, so you need fewer to build the same wall. Length here means distinct elements, not characters.",
+      "q": "So the more powerful the language, the shorter the program",
+      "p": "The Cost of Being Average"
+     },
+     {
+      "t": "Build a language, then your program",
+      "l": "In bottom-up programming you first grow the language toward your problem, then write the program in that new layer.",
+      "b": "Graham likens this to how compression works: the shared layer plus the program is shorter than the program written from scratch. The program is easier to change, too, because the language layer often stays the same.",
+      "q": "you build on top of the base language a language for writing programs like yours, then write your program in it.",
+      "p": "The Cost of Being Average"
+     },
+     {
+      "t": "Length sets the schedule",
+      "l": "A program three times longer takes three times as long, and adding people doesn't fix it.",
+      "b": "Fred Brooks showed in *The Mythical Man-Month* that past a certain size, adding programmers slows a project down. So the cost of a longer program can't be bought back with headcount.",
+      "q": "beyond a certain size new hires are actually a net lose.",
+      "p": "The Cost of Being Average"
+     },
+     {
+      "t": "Lisp is 7 to 20 times shorter than C",
+      "l": "Reported ratios of Lisp to C run from 7 to 20, and the gap probably grows with harder problems and better programmers.",
+      "b": "ITA, which writes both Lisp and C/C++, reportedly said one line of Lisp can replace twenty of C. At that ratio, a feature that takes a C shop a year takes ITA under three weeks, and three months of ITA work would take a rival five years to copy.",
+      "e": "A rival spends a year shipping a new search feature, and ITA copies it before the press release has gone cold."
+     },
+     {
+      "t": "Weak languages hit a wall",
+      "l": "On hard enough problems, a low-level language makes the program too big to hold in your head, so it never gets done.",
+      "b": "The 20-to-1 math assumes the weaker team can write the program at all. In practice, a project that would take five years usually never finishes.",
+      "q": "If you're trying to solve a hard problem with a language that's too low-level, you reach a point where there is just too much to keep in your head at once.",
+      "p": "The Cost of Being Average"
+     },
+     {
+      "t": "Even 2 to 1 keeps you behind",
+      "l": "In a competitive market, a modest productivity gap is enough to make you lose every race.",
+      "b": "Power means shorter programs. Bottom-up design makes them shorter still. Shorter programs mean faster schedules that money can't match. The measured ratios are large, and past a certain difficulty the weaker side can't finish at all. You don't need ITA's extreme case. A small but steady edge, repeated on every feature, decides the market.",
+      "q": "But in a competitive market, even a differential of two or three to one would be enough to guarantee that you'd always be behind.",
+      "p": "The Cost of Being Average",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Hard problems drag you toward Lisp anyway",
+    "l": "Any language can in theory do anything, but on hard problems you end up rebuilding a powerful language by hand.",
+    "c": [
+     {
+      "t": "The accumulator test",
+      "l": "A tiny task, a function that makes running-total functions, takes one line in Lisp and gets clumsier or impossible in other languages.",
+      "b": "The task: a function that takes a number n and returns a function that adds i to n, keeps the new total, and returns it.\n\n- **Lisp**: two short lines.\n- **Perl, Smalltalk, JavaScript**: slightly longer, for reasons like manual parameter handling or required return statements.\n- **Python**: needs a list or a class to hold the total.\n- **Java**: works only for integers. A proper version is somewhere between awkward and impossible.\n\nThe fix in object-oriented languages is to fake a *closure* (a function that remembers variables around it) with a one-method class, which makes the programmer do the compiler's work."
+     },
+     {
+      "t": "Power is the ultimate elegance",
+      "l": "A program with fewer elements is simpler, even if its syntax looks uglier.",
+      "b": "Python fans call it a more elegant Perl. But on the accumulator test, Perl's version has fewer parts. Graham counts that as the deeper simplicity.",
+      "e": "A short sentence with odd spelling can say more than a neat paragraph."
+     },
+     {
+      "t": "Greenspun's Tenth Rule",
+      "l": "Big programs in weak languages end up containing a bad homemade copy of Lisp.",
+      "b": "Every common language is *Turing-equivalent*, meaning it can compute anything any other can. So in the limit you can solve any problem in any language, by writing a Lisp interpreter inside it. This happens so often, partially and badly, that it has a name.",
+      "q": "Any sufficiently complicated C or Fortran program contains an ad hoc informally-specified bug-ridden slow implementation of half of Common Lisp.",
+      "p": "Appendix: Power"
+     },
+     {
+      "t": "Patterns may be a human compiler at work",
+      "l": "Repeated design patterns in code can be signs that a programmer is hand-writing what a stronger language would generate.",
+      "b": "On a hard problem you have three choices: use a powerful language, write a de facto interpreter for one, or become a 'human compiler' who writes out its expansions by hand. Graham suspects the object-oriented world's celebrated 'patterns' are often the third. He cites Peter Norvig, who found 16 of the 23 patterns in *Design Patterns* invisible or simpler in Lisp."
+     },
+     {
+      "t": "A program should look only like its problem",
+      "l": "Any repeated shape in code beyond the problem itself means your abstractions are too weak, often a macro you should write.",
+      "b": "The accumulator test shows weaker languages forcing extra machinery. The elegance point says fewer parts is what simplicity means. Greenspun's rule and the human compiler show the extra machinery returning on big projects. Together they give Graham's test: leftover regularity is a missing abstraction.",
+      "q": "The shape of a program should reflect only the problem it needs to solve.",
+      "p": "Appendix: Power",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A recipe: be powerful where others play safe",
+    "l": "Since languages differ and managers ignore it, you win by using the most powerful language on the hardest problem while rivals stay average.",
+    "b": "The first part shows languages differ. The Lisp part shows where the ceiling is. The hard-problems part says where power pays. The costs part shows the risks are small, and the cost-of-average part shows the gains are large. The appendix shows hard problems demand power anyway. What turns this into an opportunity is that competitors won't act on it.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Bosses hide in the herd",
+      "l": "A manager's safest personal move is to copy everyone else, even if the company loses, because then nobody can blame him.",
+      "q": "the pointy-haired boss doesn't mind if his company gets their ass kicked, so long as no one can prove it's his fault.",
+      "p": "A Recipe"
+     },
+     {
+      "t": "'Best practice' delivers the average",
+      "l": "'Industry best practice' means 'don't do anything weird', which suits accounting but in technology gets you only the mean.",
+      "b": "The phrase shields the decision maker: the industry chose, not him. Graham thinks it came from accounting, where being cutting-edge is a bad sign. Imported into technology, where you often should be cutting-edge, it gives wrong answers. Erann Gat's account of 'best practice' at NASA's Jet Propulsion Laboratory (JPL) prompted Graham to take on the phrase.",
+      "q": "what \"industry best practice\" actually gets you is not the best, but merely the average.",
+      "p": "A Recipe"
+     },
+     {
+      "t": "Hardest problem, strongest language, wait",
+      "l": "Pick the hardest problem you can find, use the most powerful language you can get, and let rivals' cautious managers sink to average.",
+      "b": "Bosses hiding in the herd and the misused label of 'best practice' make the ignorance reliable. That makes it something you can plan around. ITA is Graham's example of the recipe working: a hard search problem, Lisp, and incumbents stuck with older methods.\n\nGraham's joking tip for sneaking Lisp past a boss: tell him it's XML.",
+      "q": "just take on the hardest problem you can find, use the most powerful language you can get, and wait for your competitors' pointy-haired bosses to revert to the mean.",
+      "p": "A Recipe",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

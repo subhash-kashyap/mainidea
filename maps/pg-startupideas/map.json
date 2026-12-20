@@ -1,0 +1,303 @@
+{
+ "slug": "pg-startupideas",
+ "title": "How to Get Startup Ideas",
+ "author": "Paul Graham",
+ "year": "2012",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, November 2012. No page numbers; citations name the essay's section headings (Problems, Well, Self, Noticing, School, Competition, Filters, Recipes, Organic, Notes).",
+  "url": "https://paulgraham.com/startupideas.html"
+ },
+ "tree": {
+  "t": "Good startup ideas are noticed, not thought up",
+  "l": "The best way to find a startup idea is not to brainstorm one but to become someone who spots real, missing things, ideally problems you have yourself.",
+  "b": "Graham's central claim is that the best ideas share three traits: the founders want the thing themselves, they can build it themselves, and few others realize it is worth doing. Microsoft, Apple, Yahoo, Google and Facebook all started this way.\n\nSitting down to invent ideas tends to produce bad ones that only sound good. Good ideas grow out of the founder's own experience. Graham calls these **organic** ideas.",
+  "q": "The way to get startup ideas is not to try to think of startup ideas. It's to look for problems, preferably problems you have yourself.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2012 after years of judging startup ideas at Y Combinator, and after making the classic mistake himself.",
+    "k": "context",
+    "b": "Paul Graham co-founded Viaweb, an early online store builder, and later Y Combinator, a program that funds very young startups. The essay draws on patterns he saw in thousands of applications. He also had help from founders like Paul Buchheit and Sam Altman.\n\nHe opens with his own failure. In 1995 he spent six months on a company to put art galleries online, and the galleries didn't want it."
+   },
+   {
+    "t": "Made-up ideas fool you",
+    "l": "Ideas invented on purpose usually sound plausible but solve problems nobody actually has.",
+    "c": [
+     {
+      "t": "The commonest mistake is solving non-problems",
+      "l": "Most startups fail by building something no one needs, because the founders trusted a model of the world in their heads instead of real users.",
+      "b": "Graham's art gallery company is his example. He imagined how the art business should work, built software for that picture, and only found out it was wrong when he tried to get galleries to pay. Even then he held on, because he had invested so much in the software.",
+      "q": "by far the most common mistake startups make is to solve problems no one has.",
+      "p": "Problems"
+     },
+     {
+      "t": "Sitcom ideas sound plausible",
+      "l": "If a TV writer had to invent a startup for a character, they'd come up with something believable but bad, and that's what deliberate brainstorming produces too.",
+      "b": "Y Combinator calls these \"made-up\" or \"sitcom\" ideas. The standard example is a social network for pet owners. There are millions of pet owners who spend money on their pets, so surely a few percent would visit?\n\nIn a note, Graham calls this structure stone soup: put up a sign saying \"this is the place for people interested in x\" and expect everyone to show up. But each person has dozens of interests like that, and nobody visits twenty communities regularly.",
+      "e": "A recipe-sharing app for busy parents: everyone you describe it to nods, and nobody you know would open it twice."
+     },
+     {
+      "t": "Polite interest adds up to nothing",
+      "l": "When friends say \"maybe I could see using that,\" they mean they won't, and lots of mild maybes add up to no users at all.",
+      "b": "Plausible ideas are dangerous because nobody rejects them outright. People imagine *other* people wanting the thing, not themselves, not now.\n\nGraham adds that plausible-sounding ideas vastly outnumber good ones, and many good ones don't even sound plausible. So the fact that an idea sounds reasonable tells you almost nothing.",
+      "q": "Sum that reaction across the entire population, and you have zero users.",
+      "p": "Problems"
+     },
+     {
+      "t": "Sounding right is not evidence",
+      "l": "Because invented ideas pass the plausibility test while failing the reality test, you need a different source of ideas and a much tougher check.",
+      "k": "join",
+      "b": "The founder's mistake of trusting a mental model, the sitcom writer's knack for believable fiction, and the polite maybes of friends all point the same way. The usual feedback loop approves bad ideas. The essay's answer is twofold: look for demand that is urgent, and change where your ideas come from."
+     }
+    ]
+   },
+   {
+    "t": "Good ideas start as deep wells",
+    "l": "A new startup should serve a few people who want it badly, not many people who want it a little.",
+    "c": [
+     {
+      "t": "Narrow and deep beats broad and shallow",
+      "l": "A small startup can't dig a huge crater like Google, so it has to choose between a wide shallow hole and a narrow deep well.",
+      "b": "Picture a graph with the people who might want your product along one axis and how much they want it on the other. Flip it upside down and each company is a hole. If many people urgently needed something easy to build, it would already exist, so a version one has to trade breadth for depth.\n\nMicrosoft's first product, Altair Basic, had only a couple thousand possible users, but without it they were programming in raw machine code. The first Facebook was only for Harvard students, and they wanted it a lot.",
+      "q": "you can either build something a large number of people want a small amount, or something a small number of people want a large amount. Choose the latter.",
+      "p": "Well"
+     },
+     {
+      "t": "Ask who wants it right now",
+      "l": "The test is whether someone needs it so badly they'll put up with a clumsy first version from a tiny company they've never heard of.",
+      "b": "In a note Graham sharpens this into **activation energy**: the need has to be strong enough to overcome the effort of switching. Switching search engines is easy, so a slightly better one can win. Enterprise software is hard to switch, so a newcomer must be far better. He suggests this is why search engines got so much better than enterprise software.",
+      "q": "Who wants this so much that they'll use it even when it's a crappy version one made by a two-person startup they've never heard of?",
+      "p": "Well"
+     },
+     {
+      "t": "Depth matters, narrowness comes free",
+      "l": "You aim for intensity of need, and a small, specific group of users is what you usually get as a side effect.",
+      "b": "Narrowness isn't the goal in itself. But depth and narrowness are linked so tightly that knowing exactly which group will love your idea is a good sign."
+     },
+     {
+      "t": "The niche needs a fast way out",
+      "l": "A well is necessary but not enough: the small market must lead quickly into much bigger ones.",
+      "b": "A product only Harvard students could ever want would have been a poor idea. Facebook worked because colleges are alike, so it could spread to every campus and then to everyone else just by opening the doors.\n\nMicrosoft followed a similar path: Basic for the Altair, then Basic for other machines, other languages, operating systems, applications, and finally going public.",
+      "q": "Facebook was a good idea because it started with a small market there was a fast path out of.",
+      "p": "Well"
+     },
+     {
+      "t": "A deep niche with a way out",
+      "l": "The ideal starting shape is a small group with an urgent need, positioned so success there spreads outward.",
+      "k": "join",
+      "b": "The well shape, the right-now test and depth-first thinking tell you where to start. The path-out requirement tells you whether it can grow. That raises the next problem: paths out are very hard to see in advance, so how do you choose?"
+     }
+    ]
+   },
+   {
+    "t": "Become the person who has good ideas",
+    "l": "Since you can't predict which ideas will grow, the real work is making yourself someone whose hunches tend to be right.",
+    "c": [
+     {
+      "t": "Paths out are hard to see",
+      "l": "Even great founders usually didn't know how big their idea was, only that they were onto something.",
+      "b": "Airbnb began as renting floor space to people at conventions, and its bigger future forced itself on the founders gradually. Graham says the most important fact about paths out of a niche is that they are hard to see. So choosing between ideas comes down to the quality of your hunches.",
+      "e": "Someone who rents a spare room once for a festival doesn't foresee a global travel business."
+     },
+     {
+      "t": "Live at the leading edge",
+      "l": "People at the front of a fast-changing field, as makers or just heavy users, have better hunches about what's worth doing.",
+      "b": "Graham borrows from Robert Pirsig: to paint a perfect painting, make yourself perfect and then paint naturally. Paul Buchheit says people at the edge of a rapidly changing field \"live in the future.\"\n\nZuckerberg's advantage was less that he could program than that he already lived online. Most 40-year-olds in 2004 would have been horrified at publishing their lives on the internet. To him it seemed natural.",
+      "q": "Empirically, the way to have good startup ideas is to become the sort of person who has them.",
+      "p": "Self"
+     },
+     {
+      "t": "Stimulus meets a prepared mind",
+      "l": "Ideas come when an ordinary event hits someone whose experience lets them see the opportunity in it.",
+      "b": "Lots of people heard about the Altair computer. Bill Gates and Paul Allen thought they could write a Basic interpreter for it. Lots of people forgot their USB stick. Drew Houston thought his files should live online, which became Dropbox. So the right verb is \"notice,\" not \"think up.\"",
+      "q": "it's generally the result of some external stimulus hitting a prepared mind.",
+      "p": "Self"
+     },
+     {
+      "t": "A year can get you to an edge",
+      "l": "If you're not at a leading edge, you can reach one, and learning to program is a reliable way that also lets you build what you notice.",
+      "b": "Anyone reasonably smart can reach an edge of programming, such as mobile apps, in about a year. That's a small cost next to the three to five years a startup takes. Other fields change fast too, but since software is eating the world, programming is enough on its own.\n\nBeing able to build means you can think \"I'll try a version tonight\" instead of \"that's interesting.\" Best of all is being both programmer and user, so the loop of building and testing happens inside one head. In a note Graham warns that this gets harder with age, as the walls between career paths grow higher."
+     },
+     {
+      "t": "Live in the future, build what's missing",
+      "l": "Once you are ahead of most people, your job is to spot the gaps that are obvious from where you stand and fill them.",
+      "k": "join",
+      "b": "Because paths out are hard to see, you rely on hunches. Hunches are good at the leading edge. Ideas arrive when stimuli hit that prepared mind. And you can deliberately put yourself at an edge. Together these give the formula. Apple, Yahoo, Google and Facebook weren't even meant to be companies at first. They grew from things founders built because something seemed missing.",
+      "q": "Live in the future, then build what's missing.",
+      "p": "Self"
+     }
+    ]
+   },
+   {
+    "t": "Switch off the filters that hide ideas",
+    "l": "Missing things are hard to see because our minds filter them out, so you have to deliberately turn those filters off.",
+    "c": [
+     {
+      "t": "Stop taking the world for granted",
+      "l": "Accepting how things are is efficient for daily life, but it hides problems, so question ordinary things on purpose.",
+      "b": "Don't only ask \"what's missing?\" Also drop other filters, above all \"could this be a big company?\", which you can apply later.\n\nGraham's example is the overflowing inbox. Is it because you get too much email, or because it's hard to get email out? What are people trying to do by emailing you? Is an inbox even the right tool for keeping things?",
+      "e": "Asking why you keep a pile of read emails you'll never open again, instead of just living with it."
+     },
+     {
+      "t": "Things that chafe are clues",
+      "l": "If something annoys you, it may be because you're already living a bit in the future and feel what's missing.",
+      "b": "Taking the status quo for granted also makes life bearable. Someone from 50 years ahead would find today constraining, just as we'd feel stuck if sent 50 years back.",
+      "q": "When something annoys you, it could be because you're living in the future.",
+      "p": "Noticing"
+     },
+     {
+      "t": "Good ideas look obvious",
+      "l": "The right problem should seem obvious, at least to you, so finding ideas is the odd task of seeing the obvious you hadn't seen.",
+      "b": "When Graham started Viaweb, online stores were hand-built page by page. To programmers it was plain that software would have to generate them. In a note he adds that programmers also saw the web would be big, having watched what graphical interfaces did for desktop computers.",
+      "q": "you're trying to see things that are obvious, and yet that you hadn't seen.",
+      "p": "Noticing"
+     },
+     {
+      "t": "The schlep filter is the worst",
+      "l": "People unconsciously avoid ideas that involve tedious, messy work, which leaves valuable ideas lying unclaimed.",
+      "b": "A **schlep** is a tedious, unpleasant chore. Most programmers dream of writing clever code and collecting money, so the convenient ideas are already taken.\n\nThousands of programmers knew payments were painful before Stripe, but shrank from dealing with them. Because fear kept others away, Stripe had it easier elsewhere: users were waiting for it. Graham argues this filter is mostly an illusion, since any good startup brings plenty of schleps anyway, with investors, hiring and firing.",
+      "q": "any sufficiently good idea will have as many.",
+      "p": "Filters"
+     },
+     {
+      "t": "The unsexy filter is milder",
+      "l": "We also skip problems we find boring, which is a mistake but a smaller one, because taste at the leading edge partly tracks value.",
+      "b": "Graham and his cofounders weren't interested in ecommerce as such, but saw it needed solving and built Viaweb anyway. Still, if you're at the edge of a fast field, what you find exciting is somewhat linked to what's valuable, and you'll work harder on it."
+     },
+     {
+      "t": "See the obvious you'd learned to ignore",
+      "l": "Questioning normal things, trusting irritation and dropping fear of tedium all let you notice gaps that were in plain view.",
+      "k": "join",
+      "b": "Each filter works the same way: it makes life easier by hiding something. Questioning the status quo removes the biggest one, annoyance points to where it fails, obviousness confirms you've found a real gap, and dropping the schlep and unsexy filters opens up ideas others walked past."
+     }
+    ]
+   },
+   {
+    "t": "Competition rarely kills startups",
+    "l": "Feeling late or facing rivals shouldn't stop you, because startups almost never die from competitors.",
+    "c": [
+     {
+      "t": "Feeling late is a good sign",
+      "l": "Since good ideas seem obvious, you'll often feel someone must already be doing it, and that worry itself suggests the idea is good.",
+      "b": "Ten minutes of searching usually settles it. Even if someone is working on the same thing, you're probably not too late. Only drop the idea if a competitor has the kind of lock-in that stops users from choosing you.",
+      "q": "Worrying that you're late is one of the signs of a good idea.",
+      "p": "Competition"
+     },
+     {
+      "t": "A beachhead of urgent users",
+      "l": "If some users urgently need something no competitor offers, you have a foothold, and it's big enough if those users are where everyone is heading.",
+      "b": "The question \"am I too late?\" is really \"does anyone urgently need this?\" A **beachhead** is that first small area you hold. Its size matters less than who's in it. A product that only works on the newest phones has a small but growing beachhead. In a note Graham states the general rule: focus on users, not competitors."
+     },
+     {
+      "t": "A crowded market needs a thesis",
+      "l": "Entering a busy market is fine, even promising, if you can say exactly what everyone in it is overlooking.",
+      "b": "\"We'll make an x that doesn't suck\" isn't enough. Best is showing incumbents lacked the courage of their own insights. Earlier search engines shied away from the fact that the better they worked, the faster users would leave their sites. Google followed through.\n\nA crowded market shows there's demand and that current solutions aren't good enough.",
+      "q": "better a good idea with competitors than a bad one without.",
+      "p": "Competition"
+     },
+     {
+      "t": "Win with a secret weapon or a hidden giant",
+      "l": "Every successful startup either brings a crucial edge into an existing market or enters one that looks small but turns out huge.",
+      "k": "join",
+      "b": "No startup gets an obviously big market with no rivals. So feeling late, finding a beachhead and having a thesis all lead to one of two routes: Google's way, a better weapon in a crowded field, or Microsoft's way, a small-looking market that grows enormous. Most winners mix both."
+     }
+    ]
+   },
+   {
+    "t": "Recipes are plan B",
+    "l": "When you need an idea now, there are tricks that work, but they need self-discipline because they mostly imitate the organic method.",
+    "c": [
+     {
+      "t": "Distrust the inspired feeling",
+      "l": "Ideas found by deliberate searching often feel like inspiration, but that feeling is misleading, so filter hard and stick to areas you know.",
+      "b": "Organic ideas only appear when something is truly missing. Deliberate searching produces many ideas, mostly bad, so you must supply the filtering yourself.\n\nA database expert shouldn't build a chat app for teenagers. Ideas in your own field seem harder to find only because your expertise raises your standards.",
+      "q": "you're giving yourself a Dunning-Kruger pass in that domain.",
+      "p": "Recipes"
+     },
+     {
+      "t": "Start from your own strong needs",
+      "l": "Look for things you truly need, especially where something unusual about you makes your needs different.",
+      "b": "Useful questions:\n\n- At your last job, did anyone say \"why doesn't someone make x? We'd buy it in a second\"?\n- What's unusual about you, ideally in a way more people will become?\n- If you're changing ideas, what needs did the old idea reveal? Hotmail began this way.\n- If you're young, what do you and your friends want that technology won't allow?\n\nThe need must be strong. Graham often asks founders whether they'd use their product if they hadn't written it, and the answer is surprisingly often no."
+     },
+     {
+      "t": "Make other people's problems your own",
+      "l": "Ask everyone what's missing or annoying, then solve one person's problem like a hired consultant, or even take their job.",
+      "b": "Keep conversations general and listen for sparks. You may see a problem someone didn't know they had because you know how to solve it. Acting as a consultant for one user makes you certain you've reached the bottom of the well, and most of the code will be reusable.\n\nRajat Suri took a job as a waiter before writing software for restaurants. In a note Graham passes on Paul Buchheit's trick: try to sell a bad product early, and founders often discover a real idea while failing.",
+      "e": "Spending a month answering phones at a clinic before building scheduling software for clinics."
+     },
+     {
+      "t": "Seek schleps and unsexy work",
+      "l": "Instead of hunting for the next Twitter, look for dull or painful problems people will pay to have solved.",
+      "b": "Ideas like Twitter are too rare to find by looking. A good shortcut is to ask what you wish someone else would build so you could use it, and what you'd pay for right now."
+     },
+     {
+      "t": "Watch dying industries and rising waves",
+      "l": "Look at what's collapsing, at ignored scruffy users, and at technologies getting rapidly cheaper, and ask what they make possible.",
+      "b": "Replacements usually come in from the side. Journalism serves readers, writers and advertisers in several ways, and could be replaced on any of them.\n\nBig players often ignore small, scruffy but sophisticated users, sometimes out of disdain. HP turned down Wozniak's computer partly because it used a TV as a monitor. Falling costs of gene sequencing and 3D printing are waves to ride.",
+      "q": "don't look for a replacement for x; look for something that people will later say turned out to be a replacement for x.",
+      "p": "Recipes"
+     },
+     {
+      "t": "Recipes simulate being the wave",
+      "l": "Every trick is a way to fake the vantage point of someone living in the future, which is why the organic route stays better.",
+      "k": "join",
+      "b": "Distrusting false inspiration, mining your own and others' needs, embracing schleps and scanning for waves all recreate, by effort, what the prepared mind does naturally. Looking for waves makes this plain.",
+      "q": "If you're at the leading edge of some rapidly changing field, you don't have to look for waves; you are the wave.",
+      "p": "Organic"
+     }
+    ]
+   },
+   {
+    "t": "Live in the future, build what interests you",
+    "l": "The real recipe is to get ahead of the curve and then build whatever seems interesting, trusting that what's missing will show up among those things.",
+    "k": "join",
+    "b": "This joins the whole essay. Made-up ideas fail, so you need real demand. Wells show what real demand looks like. Becoming the right person makes you see it. Dropping filters lets you notice it. Competition is no reason to stop, and recipes are only a fallback.\n\nGraham then upgrades \"build what's missing\" to \"build what seems interesting\", because if you take the long view, interesting projects lead you to missing things without the pressure of hunting for companies.",
+    "q": "Live in the future and build what seems interesting. Strange as it sounds, that's the real recipe.",
+    "p": "Organic",
+    "c": [
+     {
+      "t": "Toys are ideas missing only importance",
+      "l": "Projects dismissed as toys are cool and loved by users, and if you live in the future they may matter far more than outsiders think.",
+      "b": "Building cool things naturally means building missing things, since it wouldn't seem interesting to rebuild what exists. Microcomputers belonged to \"hobbyists.\" Google's early BackRub looked like a minor science project. Facebook was a way for undergrads to stalk each other. Y Combinator treats the kind of idea that know-it-alls on forums would dismiss as a toy as positive evidence.",
+      "q": "When something is described as a toy, that means it has everything an idea needs except being important.",
+      "p": "Noticing"
+     },
+     {
+      "t": "Clashing fields breed ideas",
+      "l": "Bringing programming skills into another field reveals problems, because insiders haven't used software on them and you don't yet take their status quo for granted.",
+      "b": "So a computer science student wanting a startup is better off taking a genetics class than an entrepreneurship class, or working a summer at a biotech company instead of a software firm.",
+      "e": "A programmer who volunteers at a farm notices the whole harvest schedule lives on a paper calendar."
+     },
+     {
+      "t": "In school, just build things with others",
+      "l": "Students should spend college pushing themselves into the future and building things together, not studying entrepreneurship.",
+      "b": "Entrepreneurship is learned by doing, like sex, and a class teaches only the words. Microsoft and Facebook both started in January, during Harvard's Reading Period, when students had no classes.\n\nDon't force projects to be startups: that's premature optimization. Building with peers gives you organic ideas and organic teams at once. Graham's note: the best thing colleges can do is leave students alone in the right way.",
+      "q": "you'll end up producing not just organic ideas, but organic ideas with organic founding teams, and that, empirically, is the best combination.",
+      "p": "School"
+     },
+     {
+      "t": "Research rarely becomes a startup",
+      "l": "Side projects that friends start using often make good startups, while PhD dissertations almost never do.",
+      "b": "Graham's guess is that work counting as research must fit such a narrow set of constraints that it rarely also solves users' problems. Side projects drift naturally toward what users need. He notes this applies to software startups, not biotech."
+     },
+     {
+      "t": "Give the gaps time to appear",
+      "l": "Keep a quiet background process noticing gaps while you work on interesting things, because you control your preparation but not when the spark comes.",
+      "k": "join",
+      "b": "Toys, crossed fields, building with friends and avoiding research's narrowness all produce the raw gaps. The final ingredient is time. Had Gates and Allen given themselves one month before the Altair appeared, they'd have chosen something worse. Drew Houston tried an SAT prep startup before Dropbox.\n\nGraham suggests a second self watching over your shoulder, perhaps keeping a nightly journal of gaps and anomalies, not startup ideas. Sam Altman adds that few founders take this time, so the best ideas face little competition, while made-up ideas are all the same ones.",
+      "q": "Work on hard problems, driven mainly by curiosity, but have a second self watching over your shoulder, taking note of gaps and anomalies.",
+      "p": "Noticing"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

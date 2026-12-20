@@ -1,0 +1,246 @@
+{
+ "slug": "pg-mean",
+ "title": "Mean People Fail",
+ "author": "Paul Graham",
+ "year": "2014",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Online essay (paulgraham.com, November 2014). No page numbers; quotes cited by paragraph of the main text or by endnote number.",
+  "url": "https://paulgraham.com/mean.html"
+ },
+ "tree": {
+  "t": "Being mean makes you fail",
+  "l": "In the kind of work that matters more and more, which is building new things, mean people tend to lose and good people tend to win.",
+  "b": "Graham notices that almost none of the most successful people he knows are mean, and asks why.\n\nHis answer has two layers. First, meanness actively hurts you as a startup founder: it clouds your thinking, drives away talent, and comes with the wrong motives. Second, the world is shifting toward games where you win by creating rather than by grabbing. In those games meanness stops being an edge and becomes a handicap.",
+  "q": "It struck me recently how few of the most successful people I know are mean.",
+  "p": "para 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this after years of watching startup founders up close at Y Combinator with his wife Jessica Livingston.",
+    "k": "context",
+    "b": "Graham cofounded Y Combinator, a firm that funds and advises very young startups, so he has met a huge number of founders and seen how they turned out.\n\nJessica came to startups from investment banking. Graham credits her with an unusual eye for character, and her steady surprise at how good people win in startups is part of what started the essay.",
+    "q": "Being married to her is like standing next to an airport baggage scanner.",
+    "p": "para 5"
+   },
+   {
+    "t": "The pattern holds, in some worlds",
+    "l": "Meanness is common, yet among successful founders, programmers and professors it is strikingly rare.",
+    "c": [
+     {
+      "t": "Meanness is everywhere online",
+      "l": "The internet let everyone publish, and that revealed how many mean people there are.",
+      "b": "Decades ago only famous people and professional writers could put their opinions in public. Now anyone can, so we see the full spread of human nastiness that used to stay private. The puzzle is therefore real: meanness is plentiful, so its absence at the top needs explaining.",
+      "q": "we can all see the long tail of meanness that had previously been hidden.",
+      "p": "para 2"
+     },
+     {
+      "t": "Top founders are rarely mean",
+      "l": "Good people keep turning out to be the successful founders, and bad people keep failing at it.",
+      "b": "This is Jessica's observation from years of watching founders. Coming from banking, where things may work differently, the contrast stood out to her.",
+      "q": "how consistently successful startup founders turn out to be good people, and how consistently bad people fail as startup founders.",
+      "p": "para 5"
+     },
+     {
+      "t": "Selection bias limits the claim",
+      "l": "Graham only knows certain fields, so meanness may still pay off elsewhere.",
+      "b": "**Selection bias** means your sample is skewed by who you happen to meet. Graham admits he sees mostly founders, programmers and professors. Successful hedge fund managers might be mean; he can't say.",
+      "q": "It seems quite likely that most successful drug lords are mean.",
+      "p": "para 4",
+      "e": "A teacher who only meets students in the chess club might wrongly conclude that all teenagers love chess."
+     },
+     {
+      "t": "Mean people don't rule a growing territory",
+      "l": "Even with the caveats, large parts of the world reward non-mean people, and those parts are expanding.",
+      "k": "join",
+      "b": "Meanness being common shows the rarity at the top isn't an accident. The founder pattern shows where it happens. Selection bias shrinks the claim to certain fields. What remains is a real and widening zone where mean people do badly, which the rest of the essay explains.",
+      "q": "there are at least big chunks of the world that mean people don't rule, and that territory seems to be growing.",
+      "p": "para 4"
+     }
+    ]
+   },
+   {
+    "t": "Three ways meanness sinks a founder",
+    "l": "Mean founders think worse, can't hire the best people, and lack the motive that keeps great companies going.",
+    "c": [
+     {
+      "t": "Meanness makes you stupid",
+      "l": "Fighting uses up your mind on narrow tricks instead of real problems.",
+      "c": [
+       {
+        "t": "Fights reward tricks, not big ideas",
+        "l": "Winning a fight depends on the particular people and situation, so it never produces general insight.",
+        "b": "Big ideas are **general**: they work in many cases. A fight is won by whatever move works against this one opponent right now. So the thinking a fight demands is the kind that teaches you nothing you can reuse.",
+        "q": "You don't win fights by thinking of big ideas but by thinking of tricks that work in one particular case.",
+        "p": "para 6"
+       },
+       {
+        "t": "Fighting costs as much as real work",
+        "l": "A fight takes just as much mental effort as solving a real problem but gets you nowhere.",
+        "b": "This is why Graham hates fights. For someone who cares how their brain is spent, it is painful to burn full effort on something that produces nothing lasting.",
+        "q": "your brain goes fast but you get nowhere, like a car spinning its wheels.",
+        "p": "para 6",
+        "e": "A team that spends a month in an internal blame war has worked hard all month and shipped nothing."
+       },
+       {
+        "t": "Startups win by transcending, not attacking",
+        "l": "The way to beat rivals is usually to race ahead of them, not stop and fight them.",
+        "k": "join",
+        "b": "Because fights produce only narrow tricks, and because they eat the same effort real work would, a startup that fights falls behind one that simply builds something better. Meanness pulls you into fights, so it pulls you off the winning path.",
+        "q": "Startups don't win by attacking. They win by transcending.",
+        "p": "para 7"
+       }
+      ]
+     },
+     {
+      "t": "Mean bosses lose the best people",
+      "l": "Talented people can work anywhere, so they won't put up with a mean founder.",
+      "b": "A mean founder can still hire people who need a job and will tolerate him. But the best people have choices, and a mean person can only win them over if he is extraordinarily persuasive. Good people help any organization, but for a tiny startup they decide whether it lives.",
+      "q": "But the best people have other options.",
+      "p": "para 8"
+     },
+     {
+      "t": "Benevolence powers the long run",
+      "l": "Founders who want to improve the world keep going long after money-driven founders have cashed out.",
+      "q": "if you want to build great things, it helps to be driven by a spirit of benevolence .",
+      "p": "para 9",
+      "c": [
+       {
+        "t": "Money-driven founders sell early",
+        "l": "Nearly every successful startup gets a big buyout offer, and founders who want money take it.",
+        "b": "So the founders who end up richest are, oddly, not the ones chasing money. Graham adds a nuance in a note: not everyone who sells is purely money-driven, but those who refuse are not. And wanting money can itself be kind, for example to support a family or to fund work that helps others.",
+        "q": "The ones driven by money take the big acquisition offer that nearly every successful startup gets en route.",
+        "p": "para 9"
+       },
+       {
+        "t": "Founders love their companies",
+        "l": "The ones who keep going truly believe their company makes the world better, even when that belief is blind.",
+        "b": "Not every successful startup actually improves the world. But like parents with their children, founders sincerely believe theirs does. That love may be blind, Graham says, but it is genuine, and it is what carries them past the buyout offer.",
+        "q": "Successful founders are in love with their companies.",
+        "p": "note 2"
+       },
+       {
+        "t": "Wanting to help is a natural advantage",
+        "l": "A desire to improve the world is what keeps the best founders going, so good people have an edge.",
+        "k": "join",
+        "b": "Money-driven founders drop out at the buyout. The ones who stay are moved by love for what they're building and a belief that it helps people. That makes benevolence not just nice but a practical advantage in building something big.",
+        "q": "people with a desire to improve the world have a natural advantage.",
+        "p": "para 9"
+       }
+      ]
+     },
+     {
+      "t": "Good founders think clearly, attract talent, keep going",
+      "l": "Together the three forces mean good people outbuild mean people in startups.",
+      "k": "join",
+      "b": "- Avoiding fights keeps a founder's mind on real problems.\n- Being decent lets them hire people who could work anywhere.\n- Wanting to help gives them a reason to keep going when cashing out is easy.\n\nEach force works alone, and together they make meanness a steady drag on a founder's chances."
+     }
+    ]
+   },
+   {
+    "t": "The games that matter are no longer zero-sum",
+    "l": "Success used to mean seizing scarce things, but now it increasingly means creating new things.",
+    "b": "A **zero-sum game** is one where one side's gain is exactly another side's loss, like splitting a fixed pie. In a positive-sum game, players can make the pie bigger. Graham argues that startups are not an odd exception but an early sign of where all work is heading.",
+    "c": [
+     {
+      "t": "Winning once meant grabbing scarce resources",
+      "l": "For most of history, success came from fighting over limited things, and meanness helped.",
+      "b": "The fighting could be literal, as when herding nomads pushed hunter-gatherers onto poor land. It could also be figurative, as when Gilded Age financiers battled each other to build railroad monopolies. Either way, ruthlessness was probably an advantage.",
+      "q": "For most of history, success meant success at zero-sum games.",
+      "p": "para 11"
+     },
+     {
+      "t": "Now you win by building new things",
+      "l": "More and more, success comes from new ideas and creations rather than control of what already exists.",
+      "b": "Graham anticipates an objection from investor Peter Thiel: founders still get rich by controlling monopolies. Graham agrees, but notes these are monopolies they *create* rather than *capture*. That difference changes what kind of person comes out on top.",
+      "q": "you win not by fighting to get control of a scarce resource, but by having new ideas and building new things.",
+      "p": "para 12",
+      "e": "A company that invents a new app owns a market that didn't exist before, instead of taking one from a rival."
+     },
+     {
+      "t": "New ideas need civil order",
+      "l": "Creating only pays off when what you create is safe from being destroyed or stolen.",
+      "c": [
+       {
+        "t": "Archimedes won by ideas, until war",
+        "l": "The ancient Greek inventor succeeded through new ideas, but an invading army killed him anyway.",
+        "b": "In the third century BC Archimedes was a winner of the ideas game. In a note Graham adds that the Roman commander had actually ordered him spared, yet he died in the chaos. Good intentions at the top don't protect thinkers when order collapses.",
+        "q": "In the third century BC, Archimedes won by doing that. At least until an invading Roman army killed him.",
+        "p": "para 13"
+       },
+       {
+        "t": "Economic violence also kills ideas",
+        "l": "Peace isn't enough; people also need protection from having their work seized or crushed.",
+        "b": "Graham points to the nineteenth century business magnates who wrecked one another, and to communist states that took from their own citizens. Even without war, this kind of economic violence removes the reason to create."
+       },
+       {
+        "t": "In chaos, staying alive is scarce",
+        "l": "When things are disordered enough, even a thinker must fight over resources, because survival itself is at stake.",
+        "q": "In sufficiently disordered times, even thinking requires control of scarce resources, because living at all is a scarce resource.",
+        "p": "note 4"
+       },
+       {
+        "t": "Creators must feel their work is safe",
+        "l": "Order means people trust that what they make can't be taken from them, and only then do ideas win.",
+        "k": "join",
+        "b": "Archimedes shows war can wipe out an idea-maker. Economic violence shows theft does the same in peacetime. Deep chaos turns even survival into a fight. Remove all three and creation becomes a game worth playing, which is why growing order lets the idea game spread.",
+        "q": "People need to feel that what they create can't be stolen.",
+        "p": "para 13"
+       }
+      ]
+     },
+     {
+      "t": "Thinkers got there first",
+      "l": "Mathematicians, writers and artists have long succeeded without being ruthless.",
+      "b": "Thinkers always needed protection for their work, and always won by ideas rather than by seizing things. So the shift began with them. Ask who in history succeeded without ruthlessness and you mostly get people who made things up.",
+      "q": "When you think of successful people from history who weren't ruthless, you get mathematicians and writers and artists.",
+      "p": "para 14"
+     },
+     {
+      "t": "The intellectuals' game is spreading",
+      "l": "As order makes creation safe, more of the economy works the way thinking always did.",
+      "k": "join",
+      "b": "The old world rewarded grabbing. The new one rewards building. Order is what makes building safe, and thinkers were the first to play this way. Now their way of winning is moving into business and the wider world.",
+      "q": "The games played by intellectuals are leaking into the real world",
+      "p": "para 14"
+     }
+    ]
+   },
+   {
+    "t": "Meanness has flipped from asset to handicap",
+    "l": "Because creating now beats grabbing, the old link between ruthlessness and success is reversing.",
+    "k": "join",
+    "b": "The first part shows good people win in a growing zone. The second shows why: meanness ruins thinking, hiring and motivation. The third shows the zone is spreading as the world moves to positive-sum games. Put together, meanness used to help you win and now increasingly makes you lose.",
+    "q": "this is reversing the historical polarity of the relationship between meanness and success.",
+    "p": "para 14",
+    "c": [
+     {
+      "t": "Startups preview the future of work",
+      "l": "Startups aren't a random field where kindness happens to pay; they show where all work is going.",
+      "q": "This kind of work is the future.",
+      "p": "para 10"
+     },
+     {
+      "t": "A new reason to raise kind kids",
+      "l": "Graham and Jessica now have a practical argument, not just a moral one, for teaching their children not to be mean.",
+      "b": "They are relaxed about plenty of childhood chaos but draw a hard line at meanness. The essay gives them something extra to say when they enforce it.",
+      "q": "We tolerate noise and mess and junk food, but not meanness.",
+      "p": "para 15"
+     },
+     {
+      "t": "Kindness is now practical, not just moral",
+      "l": "In a world of building, not being mean is simply part of how you succeed.",
+      "k": "join",
+      "b": "If startups show where work is heading, then the lesson for founders becomes a lesson for everyone, including children growing up into that world. Being good used to compete with getting ahead. Increasingly it is how you get ahead."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

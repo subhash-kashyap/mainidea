@@ -1,0 +1,198 @@
+{
+ "slug": "pg-relres",
+ "title": "Relentlessly Resourceful",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2009. No page numbers: quotes are cited by paragraph of the main text (para. N) or by endnote (note N).",
+  "url": "https://paulgraham.com/relres.html"
+ },
+ "tree": {
+  "t": "A good founder is relentlessly resourceful",
+  "l": "The quality that makes a good startup founder is refusing to be beaten by circumstances while constantly finding new ways around obstacles.",
+  "b": "Paul Graham, who ran the startup program Y Combinator, says he can finally name what he looks for in founders in two words. **Relentless** means you never stop pushing toward the goal. **Resourceful** means you keep inventing new ways to get there when the old ones fail.\n\nThe essay defines the quality by its opposite (being passive, or *hapless*), shows why both halves are needed, limits where it applies, argues it can often be taught, and then turns it into a practical tool.",
+  "q": "A couple days ago I finally got being a good startup founder down to two words: relentlessly resourceful.",
+  "p": "para. 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "After years of judging founders at Y Combinator, Graham found the phrase while writing a talk telling investors what to look for.",
+    "b": "Graham had spent about four years picking and coaching founders at Y Combinator. He knew the quality when he saw it but could only describe its opposite, or point to a sports metaphor.\n\nThe phrase came to him while preparing a talk for investors. He had to explain what to look for in founders, so he asked himself what the opposite of a hapless person would be like.",
+    "k": "context"
+   },
+   {
+    "t": "The opposite is haplessness, which means passivity",
+    "l": "The founder to avoid is one who lets events push them around instead of pushing back.",
+    "c": [
+     {
+      "t": "Hapless means passive, not unlucky",
+      "l": "Bad luck can hit anyone, but being hapless means you let the bad luck decide what happens to you.",
+      "b": "Dictionaries say *hapless* means unlucky. Graham thinks that misses the point. A team that plays brilliantly and loses because of a bad referee call is unlucky, but nobody would call it hapless.\n\nHapless describes a stance toward the world. The hapless person absorbs whatever happens and does nothing about it.",
+      "q": "To be hapless is to be battered by circumstances, to let the world have its way with you, instead of having your way with the world.",
+      "p": "para. 2",
+      "e": "A team that outplays its rivals but loses on a bad call is unlucky. A team that gives up after the first goal against it is hapless."
+     },
+     {
+      "t": "Our words for success grew out of luck",
+      "l": "In the past people had less control over their lives, so many words for good and bad outcomes started as words about fortune.",
+      "b": "Graham guesses the word's meaning has shifted over time. A few hundred years ago, when outcomes depended far more on circumstance, 'unlucky' and 'passive' were nearly the same thing. Language still carries that old assumption that success is something that happens *to* you.",
+      "q": "Finally she said \"Ah! Fortuna!\"",
+      "p": "note 1",
+      "e": "In Italy, Graham couldn't remember the word for 'success'. After he described it, the Italian he was talking to supplied 'fortuna', which also means luck."
+     },
+     {
+      "t": "\"Don't be hapless\" isn't a goal",
+      "l": "English has no opposite word for hapless, so founders can only be told what to avoid, not what to aim for.",
+      "b": "A warning tells you what not to do. It doesn't give you something to strive toward. Without a positive name for the quality, Graham had nothing to rally founders around."
+     },
+     {
+      "t": "Founders need a named target: active agency",
+      "l": "Put together, the problem is that we need a positive name for bending circumstances your way, the reverse of letting them bend you.",
+      "b": "Haplessness is passivity. The word for luck has crowded out the word for agency, and the language has no antonym ready. So the target has to be built from scratch: someone who acts on the world rather than being acted on. 'Relentlessly resourceful' fills that empty slot.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Both halves are needed: push and adapt",
+    "l": "Determination alone isn't enough, and neither is cleverness alone. A founder needs both at once.",
+    "c": [
+     {
+      "t": "Relentless: never stop pushing",
+      "l": "A good founder keeps going toward the goal no matter how many setbacks pile up.",
+      "b": "This is the determination half. The goal stays fixed and you keep coming back at it."
+     },
+     {
+      "t": "Relentless alone works only in dull domains",
+      "l": "Just pushing harder only succeeds where the obstacles are already well understood.",
+      "b": "Graham says pure relentlessness makes things go your way only in a few mostly uninteresting areas: tasks where you already know what the wall is made of and how hard you need to push."
+     },
+     {
+      "t": "New problems hide their hardness",
+      "l": "In any interesting field the obstacles are new, so you can't tell in advance whether brute force will work.",
+      "b": "Because the difficulties are novel, you can't just plow through them. You don't know how hard they are until you hit them. Some give way at once. Others will never give way no matter how hard you shove.",
+      "q": "you don't know whether you're about to plow through a block of foam or granite.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Resourceful: keep trying new things",
+      "l": "When one approach stalls, a good founder switches to another instead of repeating the failed one harder.",
+      "b": "Resourcefulness is the flexibility half. If the wall turns out to be granite, you go around it, under it, or find a different wall worth hitting.",
+      "e": "If cold emails to big companies get no replies, a resourceful founder tries meeting customers at conferences, through friends, or by building a free tool they'll find on their own."
+     },
+     {
+      "t": "Fixed goal, flexible route",
+      "l": "Combined, the two halves mean holding the destination steady while changing the path as often as reality demands.",
+      "b": "Relentlessness without resourcefulness smashes into granite forever. Resourcefulness without relentlessness drifts from idea to idea and never arrives. Together they make the founder Graham wants: determined about the end, inventive about the means.",
+      "e": "Graham's earlier metaphor was a good American football running back: he badly wants to get downfield but changes his path on the fly as defenders close in. The trouble was that the image means little to anyone outside the US.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "It fits startups, not every field",
+    "l": "This isn't a general recipe for success. It suits work where the obstacles are mostly outside you.",
+    "c": [
+     {
+      "t": "Startup obstacles are external",
+      "l": "In a startup, what blocks you is usually out in the world: customers, money, technology, competitors.",
+      "b": "'Resourceful' assumes there are outside obstacles to get around. In startups that is generally true, which is why the phrase fits."
+     },
+     {
+      "t": "In art the obstacle is inside you",
+      "l": "In writing or painting the main barrier is your own blindness, so the recipe there is to be actively curious.",
+      "b": "Nobody stands between a painter and a better painting except the painter. What helps there is not finding a way around something but noticing what you have been failing to see.",
+      "q": "the obstacle is your own obtuseness.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Startups have short spells of pure discovery",
+      "l": "Sometimes a startup is just figuring out something new, and then curiosity matters more, but those times are rare.",
+      "b": "Graham admits there are phases where a startup is almost doing research and curiosity is the right mode. They make up a small share of the whole, and he notes that the same is true even in research itself.",
+      "p": "note 2"
+     },
+     {
+      "t": "Big companies and schools reward something else",
+      "l": "Succeeding in a big company or most schools takes a messier mix that includes obedience and alliances.",
+      "b": "Graham doesn't spell out the big-company recipe, but says it is longer and messier: some resourcefulness, plus doing what you are told and building the right relationships. Relentless resourcefulness alone won't get you there."
+     },
+     {
+      "t": "The sharpest short description of a founder",
+      "l": "Other fields may share the trait, but for founders Graham doubts any description could be more precise.",
+      "b": "By marking where the phrase doesn't apply (art, research moments, big organizations), Graham shows it isn't empty praise like 'be good'. It names something specific to fighting external obstacles under uncertainty, which is exactly a founder's job.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "It can often be taught",
+    "l": "Many people who seem passive can learn to be relentlessly resourceful if it's drawn out of them.",
+    "c": [
+     {
+      "t": "Four years of teaching says yes",
+      "l": "From coaching founders at Y Combinator, Graham found the trait could be taught surprisingly often, though not to everyone.",
+      "b": "He hedges: he almost said 'most people', but admits he doesn't really know what most people are like and that he is biased toward believing people can change.",
+      "q": "I'm pathologically optimistic about people's ability to change.",
+      "p": "note 3"
+     },
+     {
+      "t": "Some are passive, others just latent",
+      "l": "A few people are passive by nature, but many have the ability buried and waiting.",
+      "q": "Some people are just constitutionally passive, but others have a latent ability to be relentlessly resourceful that only needs to be brought out.",
+      "p": "para. 10"
+     },
+     {
+      "t": "Authority trains it out of the young",
+      "l": "Young people who have always lived under teachers or bosses often have the trait hidden because it was never rewarded.",
+      "b": "School rewards following instructions. Someone who has spent their whole life there may look passive simply because initiative was never asked of them."
+     },
+     {
+      "t": "Unlock what obedience covered up",
+      "l": "Taken together, teaching the trait is mostly about releasing an ability that years of taking orders kept hidden.",
+      "b": "If the ability is often latent, and the cause is a life spent under authority, then the job of a mentor or program is less to install something new than to give permission and practice in acting on the world.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Naming the quality turns it into a tool",
+    "l": "Once you can say what makes a good founder, you can use it to size the startup world, judge yourself, pick partners and steer daily work.",
+    "b": "This is where the whole argument lands. The quality has been defined against passivity, built from two halves, fenced to its proper field and shown to be learnable. Now it can be put to use at every scale, from the whole economy down to the mirror in a founder's bathroom.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Founders, not markets, cap the number of startups",
+      "l": "There's no economic ceiling on how many startups there can be, so the real limit is how many people have this trait.",
+      "b": "Some people assume the economy can only absorb so many new companies. Graham disagrees: new wealth is like new mathematics, and there is no fixed supply of either. That leaves the pool of potential founders as the bottleneck, and a clear definition of a good founder lets you estimate its size.",
+      "q": "There's no reason to believe there is any limit on the amount of newly created wealth consumers can absorb, any more than there is a limit on the number of theorems that can be proven.",
+      "p": "para. 12"
+     },
+     {
+      "t": "A test for yourself",
+      "l": "If you're wondering whether to start a startup, ask whether you're relentlessly resourceful.",
+      "e": "Think back to the last time a plan fell apart. Did you wait for someone to fix it, or try three other ways until one worked?"
+     },
+     {
+      "t": "A test for cofounders",
+      "l": "When deciding whether to team up with someone, ask the same question about them.",
+      "b": "A cofounder who goes passive when things go wrong will slow the whole company, however talented they are otherwise."
+     },
+     {
+      "t": "The destination and the route",
+      "l": "\"Make something people want\" is where a startup is going, and \"be relentlessly resourceful\" is how it gets there.",
+      "b": "Graham would tape the phrase to his mirror. His famous startup motto names the goal, and this phrase names the daily behavior that reaches it. The two together cover both what to build and how to keep moving when building it gets hard.",
+      "q": "\"Make something people want\" is the destination, but \"Be relentlessly resourceful\" is how you get there.",
+      "p": "para. 14",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

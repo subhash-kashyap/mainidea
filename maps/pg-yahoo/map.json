@@ -1,0 +1,196 @@
+{
+ "slug": "pg-yahoo",
+ "title": "What Happened to Yahoo",
+ "author": "Paul Graham",
+ "year": "2010",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, August 2010. It has no page numbers, so citations name the essay's section headings (Money, Hackers, Notes).",
+  "url": "https://paulgraham.com/yahoo.html"
+ },
+ "tree": {
+  "t": "Easy money and a suit culture sank Yahoo",
+  "l": "Yahoo should have become what Google became, but cheap ad money hid the value of search, and its wish to be a media company drove away the good programmers it needed.",
+  "b": "Graham names two problems Yahoo had that Google didn't. The first was **easy money**: advertisers overpaid so much for banner ads that Yahoo had no reason to take search seriously. The second was **ambivalence about being a technology company**: Yahoo called itself a media company and treated programmers as order-takers.\n\nThe first flaw was hard for anyone to avoid. The second holds a lesson every software company can use.",
+  "q": "Yahoo had two problems Google didn't: easy money, and ambivalence about being a technology company.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "Graham saw it from inside Yahoo",
+    "l": "Graham joined Yahoo in 1998 when it bought his startup, at a time when Yahoo looked like the center of the internet.",
+    "b": "Yahoo bought Graham's company, Viaweb, in 1998, and he went to work there. Yahoo then had about 500 people and was expected to be the next big thing. He writes in 2010, after Google had clearly won, looking back at problems he says were already visible when he arrived.",
+    "k": "context"
+   },
+   {
+    "t": "Easy money hid the value of search",
+    "l": "Because advertisers paid far too much for any kind of traffic, Yahoo never felt the need to get search right.",
+    "c": [
+     {
+      "t": "Extracting true value would have paid less",
+      "l": "Yahoo shrugged at a better way to rank shopping results because advertisers were already paying more than their traffic was worth.",
+      "b": "Graham showed Jerry Yang a technology called **Revenue Loop**. Merchants bid a share of sales, and results were ranked by the bid times how much users actually bought. That ranks links by how much money each earns, and it also improves search, since user purchases train the results. It was like Google's later ad ranking, but from spring 1998.\n\nYang didn't care. Graham later understood why: a method that charged advertisers what traffic was really worth would have earned Yahoo less than they were already getting.",
+      "q": "If Yahoo merely extracted the actual value, they'd have made less.",
+      "p": "Money"
+     },
+     {
+      "t": "Banner ads were overpriced",
+      "l": "Big companies paid huge sums for banner ads because they compared them to print, not to what the ads actually earned them.",
+      "b": "Yahoo's sales team, led by Anil Singh, would fly to companies like Procter & Gamble and return with million-dollar orders. The prices looked cheap next to magazine ads, the only reference advertisers had. Measured by what the ads were worth, they were expensive, which made this income risky to depend on.",
+      "e": "A soap maker buying a million banner views because it looks cheaper than a full page in a magazine, without checking whether anyone buys more soap."
+     },
+     {
+      "t": "A Ponzi loop of startup ad money",
+      "l": "Investors funded startups because Yahoo was growing, and the startups spent that money on Yahoo ads, which made Yahoo grow more.",
+      "b": "This was an even more dangerous source of revenue. The loop fed itself: Yahoo's growth excited investors, investors funded new internet startups, startups bought Yahoo ads to get traffic, and Yahoo's growth went up again. When Graham saw this from his cubicle, his reaction was to shout \"Sell!\"",
+      "q": "By 1998, Yahoo was the beneficiary of a de facto Ponzi scheme.",
+      "p": "Money"
+     },
+     {
+      "t": "Brand ads made all traffic equal",
+      "l": "Advertisers only wanted many eyeballs, not the right ones, so Yahoo chased any traffic and tried to keep users on its own pages.",
+      "b": "Both the big consumer brands and the startups were doing **brand advertising**: they wanted their name seen, not aimed at a particular buyer. So the goal became raw traffic. That is why search engines started calling themselves **portals**, meaning sites where users stay, rather than sites they pass through on the way somewhere else.\n\nThe nearest Yahoo came to targeting was creating a pets page just to start a bidding war among three pet supply startups for top sponsor.",
+      "q": "So traffic became the thing to get at Yahoo. It didn't matter what type.",
+      "p": "Money"
+     },
+     {
+      "t": "Search looked too small to matter",
+      "l": "When Graham suggested buying Google, Yahoo said search was only a sliver of its fast-growing traffic.",
+      "b": "In late 1998 or early 1999 Graham told David Filo that Yahoo should buy Google, since most Yahoo programmers already used Google for search. Filo said it wasn't worth worrying about. Graham admits he didn't argue, because he too missed that search traffic is worth more than other traffic. He suspects even Google's founders didn't see it yet.",
+      "q": "Search was only 6% of our traffic, and we were growing at 10% a month. It wasn't worth doing better.",
+      "p": "Money"
+     },
+     {
+      "t": "Money is the most opaque obstacle to truth",
+      "l": "While big checks kept arriving, Yahoo's leaders couldn't see that search was the real prize, and Google had no such distraction.",
+      "b": "Each piece adds up to the same blindness. Advertisers overpaid, so a better pricing method looked like a loss. Startup money kept the growth loop spinning. Brand ads made all traffic look equal. Search then looked like 6% of the business rather than the most valuable part of it. Google, without a banner ad windfall, had to take search seriously.",
+      "q": "But they had the most opaque obstacle in the world between them and the truth: money.",
+      "p": "Money",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Yahoo pretended to be a media company",
+    "l": "Yahoo looked and worked like a software company but insisted it was a media company, and ended up being neither.",
+    "c": [
+     {
+      "t": "Selling ads seemed to mean media",
+      "l": "In 1995 software firms sold software and media firms sold ads, so an ad-funded Yahoo assumed it was media.",
+      "b": "Walking through Yahoo's offices you saw programmers, product managers and support staff, just like any software company. The label came from how it earned money. In 1995 it was hard to picture a tech company living on advertising.",
+      "q": "Technology companies made money by selling their software to users. Media companies sold ads. So they must be a media company.",
+      "p": "Hackers"
+     },
+     {
+      "t": "Fear of Microsoft",
+      "l": "Yahoo worried that if it acted like a technology company, Microsoft would crush it the way it crushed Netscape.",
+      "b": "Graham says younger readers can't feel how frightening Microsoft was in 1995: several times more powerful than Google in 2010, and much meaner. Yahoo had just watched it destroy Netscape, the first hot internet company. The fear was reasonable. Nobody could know Netscape would be its last victim.",
+      "q": "How were they to know that Netscape would turn out to be Microsoft's last victim?",
+      "p": "Hackers"
+     },
+     {
+      "t": "The disguise became real",
+      "l": "Pretending to be media might have fooled Microsoft, but Yahoo actually tried to become media and lost a clear identity.",
+      "b": "Project managers were called **producers** and parts of the company were called **properties**, borrowing film and publishing words. This half-commitment left Yahoo without a sharply defined sense of what it was.",
+      "q": "But what Yahoo really needed to be was a technology company, and by trying to be something else, they ended up being something that was neither here nor there.",
+      "p": "Hackers"
+     },
+     {
+      "t": "Programming treated as a commodity",
+      "l": "The worst result of playing media company was that Yahoo saw programmers as interchangeable parts, not the core of the business.",
+      "b": "Each reason pushed the same way. Earning from ads made the media label seem natural, fear of Microsoft made it seem safe, and taking the label seriously reshaped jobs and titles. The outcome was a company that didn't take programming seriously, unlike Microsoft in its day, Google and Facebook, which all had **hacker-centric cultures**, meaning programmers drive what gets built.",
+      "q": "But Yahoo treated programming as a commodity.",
+      "p": "Hackers",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Neglecting hackers starts a death spiral",
+    "l": "Once a tech company lets its programmers get worse, the good ones leave and it can't recover.",
+    "c": [
+     {
+      "t": "Programmers only typed up the plan",
+      "l": "At Yahoo, product managers and designers decided what to build and programmers just turned their specs into code.",
+      "b": "One obvious result was that Yahoo's products often weren't very good. Graham contrasts a visit to Google, then also about 500 people, where programmers in the cafeteria asked him what they should do about people gaming search results. Yahoo programmers wouldn't have asked.",
+      "q": "Theirs was not to reason why; theirs was to build what product managers spec'd.",
+      "p": "Hackers"
+     },
+     {
+      "t": "No obsession with the best people",
+      "l": "Yahoo liked good programmers but lacked the almost obnoxiously elitist hiring focus that the big winners had.",
+      "b": "Microsoft, Google and Facebook were all fixated on hiring the smartest programmers. Yahoo was hiring during the Bubble, when competition for programmers was fierce, and without that fixation its quality came out uneven. Graham calls this a worse problem than the mediocre products."
+     },
+     {
+      "t": "Good programmers follow good programmers",
+      "l": "The best programmers want to work with other great programmers, so a drop in quality drives more good people away.",
+      "b": "This is the engine of the **death spiral**. Each departure makes the company less attractive to the next strong hire. Graham says he can't think of a company that sank into technical mediocrity and then recovered.",
+      "q": "In technology, once you have bad programmers, you're doomed.",
+      "p": "Hackers"
+     },
+     {
+      "t": "Yahoo chose to be run by suits",
+      "l": "Most tech firms are eventually taken over by managers, but Yahoo seemed to speed this up on purpose.",
+      "b": "By 1998 Yahoo already felt prematurely old. If it had ever been a talent magnet like Google, that time was over when Graham arrived. A media company, the thinking went, should be run by suits. Google at the same size still felt like a startup.",
+      "q": "They didn't want to be a bunch of hackers. They wanted to be suits.",
+      "p": "Hackers"
+     },
+     {
+      "t": "Buying startups is a rare escape",
+      "l": "In theory a company can buy good programmers by buying their startups, but the companies wise enough to do it rarely need to.",
+      "b": "Programmers who would never join as employees can arrive through acquisitions. Graham notes the catch with a dry joke.",
+      "q": "But so far the only companies smart enough to do this are companies smart enough not to need to.",
+      "p": "Notes"
+     },
+     {
+      "t": "Mediocrity locks in early and stays",
+      "l": "At Yahoo the spiral began almost at once, so by the time it needed to change direction it lacked the people to do it.",
+      "b": "Weak programmer roles produced weak products. Weak hiring let quality slip. Good people then left or never came, and managers filled the space. The one possible exit, buying talent, demands the judgment a declining company has already lost. This is why Yahoo found it so hard to change course once search mattered.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Software companies must be hacker-centric",
+    "l": "Yahoo's lasting lesson is that any company needing good software has to put programmers at its center.",
+    "b": "Graham says there's little to learn from the first flaw, since almost no company could avoid being damaged by a bogus source of revenue. The second flaw is different: it was a choice, and startups can choose otherwise.",
+    "q": "In the software business, you can't afford not to have a hacker-centric culture.",
+    "p": "Hackers",
+    "k": "join",
+    "c": [
+     {
+      "t": "The rule covers more than it seems",
+      "l": "Being in the software business doesn't mean selling software, it means needing good software at all.",
+      "b": "Yahoo thought it was media, yet it lived or died by its software. Many companies that don't think of themselves as tech companies are in the same spot.",
+      "q": "The answer is: any company that needs to have good software.",
+      "p": "Hackers"
+     },
+     {
+      "t": "Programmers even in HR and marketing",
+      "l": "Early Facebook hired programmers even for jobs that normally involve no programming.",
+      "b": "Graham calls this the most impressive commitment to hacker culture he has heard of. Mark Zuckerberg described it at Startup School in 2007.",
+      "e": "A startup filling its recruiting job with an engineer, so hiring is judged by someone who can tell a great programmer from a merely good one."
+     },
+     {
+      "t": "Great programmers have better options",
+      "l": "Unless you pay a fortune or own a uniquely interesting field, top programmers won't pick a suit-run company over a hacker-run one.",
+      "b": "Graham sees only two reasons a great programmer would join a suit-centric firm: huge pay, or an interesting domain where no company is hacker-centric. Without good programmers, adding more staff or more \"quality\" procedures won't produce good software."
+     },
+     {
+      "t": "Worse than seeming irresponsible is losing",
+      "l": "Hacker culture can look reckless, but replacing it with \"adult supervision\" costs you the game.",
+      "b": "People who want to tame hacker culture call it a need for **adult supervision**, the phrase used at Yahoo. Graham's point ties the branch together: the rule is broad, Facebook shows how far to take it, and talent goes where hackers lead. So the messiness is the price of winning, and Yahoo shows what avoiding it costs.",
+      "q": "But there are worse things than seeming irresponsible. Losing, for example.",
+      "p": "Hackers",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

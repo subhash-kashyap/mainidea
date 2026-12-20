@@ -1,0 +1,209 @@
+{
+ "slug": "pg-publishing",
+ "title": "Post-Medium Publishing",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Paul Graham's online essay (September 2009). It has no page numbers, so quotes are cited by section: Opening, Selling, Next, and the numbered Notes.",
+  "url": "https://paulgraham.com/publishing.html"
+ },
+ "tree": {
+  "t": "Publishers sold paper, never content",
+  "l": "Publishers made their money by marking up physical copies, so when the physical medium disappears, there is little left that people will pay for.",
+  "b": "Publishers of news, music and books complain that people no longer pay for content. Graham says that misreads their own history. Prices always tracked the format: paperback or hardcover, CD or cassette. They never tracked how good the words or songs were.\n\nSo the problem is not that people stopped paying for content. They never really did. What they paid for was the object, and digital copies make the object unnecessary.",
+  "q": "In fact consumers never really were paying for content, and publishers weren't really selling it either.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "In 2009 newspapers and record labels were losing money fast, and they blamed readers and listeners for refusing to pay.",
+    "b": "Graham wrote this as an outsider who builds startups, not as someone in media. He was answering a common lament of the time: that the internet had taught people to expect content for free. He turns the lament around and asks what publishers were actually selling all along.",
+    "k": "context"
+   },
+   {
+    "t": "Price followed the format, not the quality",
+    "l": "If people were buying content, better content would have cost more, but it never did.",
+    "c": [
+     {
+      "t": "Better journalism costs no more per page",
+      "l": "Time and The Economist cost almost the same per page, even though most would call The Economist's reporting better.",
+      "b": "Graham does the arithmetic. Time cost $5 for 58 pages, about 8.6 cents a page. The Economist cost $7 for 86 pages, about 8.1 cents a page. The magazine with the more serious journalism was slightly cheaper per page.",
+      "q": "Better journalism is actually slightly cheaper.",
+      "p": "Opening"
+     },
+     {
+      "t": "Words treated like patterns on fabric",
+      "l": "Book publishers set prices from what it costs to print and ship a book, as if the words inside didn't matter.",
+      "b": "A clothing maker doesn't charge more because one print is prettier than another. Its prices come from cloth, dye and labor. Graham says publishers treated text the same way: as decoration on the product they were really selling.",
+      "q": "They treat the words printed in the book the same way a textile manufacturer treats the patterns printed on its fabrics.",
+      "p": "Opening",
+      "e": "A great novel and a forgettable one of the same length sit side by side on the shelf at the same paperback price."
+     },
+     {
+      "t": "Less paper needed, less money made",
+      "l": "The old newspaper business was really selling paper, and people now need much less of it.",
+      "b": "Picture an old-time editor with a scoop shouting that it will sell a lot of papers. Drop the final S and you have the business model: selling *paper*. Graham's revenue story follows directly. Income falls because demand for printed paper falls.",
+      "q": "The reason they make less money now is that people don't need as much paper.",
+      "p": "Opening",
+      "e": "Graham offered his weekend New York Times to a friend in a cafe, something he had done many times before, and felt sheepish, as if he were offering a printout of yesterday's news. The friend said no."
+     },
+     {
+      "t": "With the medium gone, nothing is left to sell",
+      "l": "Now that paper and discs are evaporating, publishers have lost the one thing they actually sold.",
+      "b": "The price evidence, the fabric comparison and the shrinking demand for paper all point the same way. Publishers lived off the medium. Some now say they were in the content business all along and will simply sell that. Graham doubts they ever were, and doubts that anyone can make a living that way.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Selling information is a separate, marginal trade",
+    "l": "There has always been a business selling information to people, but it was small and very different from publishing.",
+    "c": [
+     {
+      "t": "People pay for information that earns them money",
+      "l": "People reliably pay for information only when they expect it to make them money.",
+      "b": "When Graham was a child, stock-tip newsletters were printed on colored paper so the copiers of the day couldn't reproduce them well. Today companies pay for Bloomberg terminals and Economist Intelligence Unit reports. Outside this money-making niche, history gives little sign that people will pay for information.",
+      "q": "People will pay for information they think they can make money from.",
+      "p": "Selling"
+     },
+     {
+      "t": "The market for better content never appeared",
+      "l": "Nothing stopped anyone from charging more for better content in the print era, yet nobody did.",
+      "b": "If audiences really wanted to pay extra for quality, someone would have sold it to them long before the internet. Either the whole industry overlooked an obvious opportunity, or the opportunity doesn't exist. Graham suspects it doesn't."
+     },
+     {
+      "t": "Content is information you don't need",
+      "l": "Content is the stuff people enjoy but don't need, which is exactly why they won't pay much for it.",
+      "b": "Graham dislikes the word *content* because it suggests an undifferentiated slurry, where one article is as good as another. Then he admits that this is how publishers and audiences both treat it economically. Unlike stock tips that make money, content serves no need strong enough to justify a price, and history shows nobody built a quality market for it.",
+      "q": "Content is information you don't need.",
+      "p": "Note 1",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Apparent exceptions are really something else",
+    "l": "The cases that seem to show people paying for content turn out to rest on other things.",
+    "c": [
+     {
+      "t": "iTunes is a tollbooth, not a store",
+      "l": "Apple earns money from songs by owning the path onto the iPod and charging a small fee people barely notice.",
+      "b": "Apple controls the default route to the device. Each time you pick a song it takes a small amount, below the point where you'd stop to think. That is a toll, not a sale. A toll only works while it stays easy to ignore. Once it hurts, people route around it, which is easy with digital files.",
+      "q": "Basically, iTunes makes money by taxing people, not selling them stuff.",
+      "p": "Selling"
+     },
+     {
+      "t": "Device owners push e-book prices down",
+      "l": "Whoever owns the reading device sets the terms, and it wants books as cheap as possible.",
+      "b": "Cheap books make the device more attractive, and the device owner has a lot of power to force prices down. Prices will fall further once writers realize they can skip publishers altogether.",
+      "q": "Getting a book printed and distributed is a daunting prospect for a writer, but most can upload a file.",
+      "p": "Selling"
+     },
+     {
+      "t": "Software is needed, content is not",
+      "l": "Software sells for real money because people need particular programs, and because businesses can't risk using pirated copies.",
+      "b": "Software is information too, but nobody treats it like a song or an article. Many buyers are companies that get in trouble for piracy, and users depend on specific tools. Where software and content blur, as in casual games, the products are usually free. To earn like software companies, publishers would have to become software companies, and being a publisher gives no head start.\n\nIn a footnote Graham jokes that record labels would feel more at home running casinos than writing software.",
+      "q": "A Photoshop user needs Photoshop in a way that no one needs a particular song or article.",
+      "p": "Selling"
+     },
+     {
+      "t": "Broadcasting escapes, until free copies compete",
+      "l": "Premium cable and movies have held up because they don't sell copies, but free copies online still undercut them.",
+      "b": "Broadcasting is not publishing, because the viewer gets no copy. That is one reason movie revenues hadn't collapsed the way news and music had. Once handing out copies becomes the natural way to distribute something, though, clinging to older channels stops working. If free copies exist online, you are competing with publishing anyway.\n\nThe same goes for music labels hoping subscriptions will save them. Streaming the same files people can already get as mp3s is unlikely to work.",
+      "q": "They only have one foot in publishing.",
+      "p": "Selling"
+     },
+     {
+      "t": "Charging works only through control or real need",
+      "l": "Every apparent exception depends on owning the channel or meeting a real need, never on selling content as such.",
+      "b": "Each case points to the same rule:\n\n- iTunes and e-book stores earn by controlling the gate, and they keep tolls small.\n- Software earns because people need it.\n- Broadcasters earn by not handing out copies, a shelter that free copies wear away.\n\nNone of them shows a healthy market for copies of content itself.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Two ways forward: give it away or embody it",
+    "l": "If content can't be sold, you either give it away and earn indirectly, or put it into things people will pay for.",
+    "c": [
+     {
+      "t": "Give it away, earn around it",
+      "l": "Most media will probably go free and make money indirectly, through concerts, merchandise or advertising.",
+      "b": "Bands can give music away and sell concert tickets and t-shirts. Writers and publishers can publish for free and earn through one of many forms of advertising. Graham thinks advertising has more potential than publishers and investors believed in 2009. He also doubts the current players will be the ones to capture it.",
+      "q": "The optimal ways to make money from the written word probably require different words written by different people.",
+      "p": "Next"
+     },
+     {
+      "t": "Wrap it in objects worth buying",
+      "l": "Some content can still be sold if it comes inside a physical object people value, like a well-made printed book.",
+      "c": [
+       {
+        "t": "Cheap books only worked while print was required",
+        "l": "Publishers spent decades making books as cheaply as buyers would tolerate, which worked only because there was no other way to read them.",
+        "b": "Graham can see the history on his own shelves. Around the 1960s big publishers seem to have asked how cheaply they could make a book before people refused to buy it. The answer was one step short of a phonebook. Once reading no longer requires a printed copy, that strategy fails.",
+        "q": "As long as it isn't floppy, consumers still perceive it as a book.",
+        "p": "Next"
+       },
+       {
+        "t": "Lush objects suit only a few niches",
+        "l": "Some magazines and books could thrive as beautiful objects, but this will stay a small market.",
+        "b": "People overvalue physical things, so this market may be bigger than expected. Fashion magazines could be made lush in ways screens can't match, at least for a while. Most magazines can't do this. Graham expects truly fine books to be a niche within a niche, and publishers to lean more on gimmicks like autographed copies or editions with the buyer's photo on the cover."
+       },
+       {
+        "t": "Print's future depends on publishers' ingenuity",
+        "l": "How big the market for printed things stays depends less on reading trends than on how cleverly each publisher makes print worth buying.",
+        "b": "Cheapness worked only while print was the sole option, and lush objects suit only a few niches. What's left is a market shaped by effort. Once print is optional, publishers have to give people a reason to choose it, and the size of that market will come down to individual inventiveness.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Movies could go several ways",
+      "l": "Movies might turn into ads, make theaters a treat again, or lose their talent to game makers.",
+      "b": "Graham is least sure about movies. They could become advertising. Theaters could make the experience good enough that people prefer it to pirated films at home. Or the business could shrink and its people move to game studios. In a footnote he says he stopped going to theaters because of the ads shown before the film."
+     },
+     {
+      "t": "Old forms survive only by changing their business",
+      "l": "Every surviving path means earning around content or through objects, not selling copies the old way.",
+      "b": "Giving away and earning indirectly, embodying content in desirable objects, and remaking the movie experience all share one feature. None keeps the old model of marking up copies. Survival means a different business, often run by different people.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Bet on what new technology newly makes possible",
+    "l": "Since copies of content won't sell anymore, the future belongs to new forms that use the technology to offer something people couldn't get before.",
+    "b": "The four parts lead here:\n\n- Prices always followed the format, so losing the format leaves publishers with nothing to sell.\n- People pay for information only when it earns them money, and content doesn't.\n- The apparent exceptions rest on control or real need, not on selling content.\n- What's left for old forms is giving content away or embodying it, which means a new business.\n\nPut together, defending the old model is a losing game, and the interesting question becomes which new forms will appear.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Change creates as much as it kills",
+      "l": "Graham isn't worried about publishing's decline, because shifts like this tend to produce as much good as they destroy.",
+      "b": "He spends most of the essay on old forms only because he can't predict the new ones. The real story, he says, is what replaces them.",
+      "q": "This sort of change tends to create as many good things as it kills.",
+      "p": "Next"
+     },
+     {
+      "t": "Defending old revenue marks a loser",
+      "l": "Anything that reacts to new technology mainly to protect an existing income stream is probably going to lose.",
+      "b": "Streaming subscriptions built on files people already have, tolls that grow painful, and old distribution kept alive because it pays more all fit this pattern. They resist the medium's disappearance instead of using it."
+     },
+     {
+      "t": "Winners give people what they couldn't have before",
+      "l": "The new forms that succeed will use new technology to give people something they want and couldn't get before.",
+      "b": "This is Graham's recipe for spotting winners without predicting them. Since change creates as much as it destroys, look away from the defenders of old revenue and toward whatever offers something new. In publishing, that means new value built on the disappearance of the medium, not a fight to bring it back.",
+      "q": "When you see something that's taking advantage of new technology to give people something they want that they couldn't have before, you're probably looking at a winner.",
+      "p": "Next",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

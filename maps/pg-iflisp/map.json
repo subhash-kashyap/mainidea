@@ -1,0 +1,177 @@
+{
+ "slug": "pg-iflisp",
+ "title": "If Lisp Is So Great",
+ "author": "Paul Graham",
+ "year": "2003",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay from paulgraham.com, May 2003. No page numbers, so quotes are cited by paragraph, counting from the opening question.",
+  "url": "https://paulgraham.com/iflisp.html"
+ },
+ "tree": {
+  "t": "Popularity is not quality, in languages or novels",
+  "l": "Lisp is little used not because it is worse, but because it looks hard and popular languages keep getting more popular on their own.",
+  "b": "Graham answers a question he hears often: if Lisp is so good, why don't more programmers use it? His answer is that how many people use something tells you very little about how good it is.\n\nHe uses one comparison throughout. Lisp is like Jane Austen and the mainstream languages are like John Grisham. Grisham sells far more books, yet nobody thinks that makes him the better writer.",
+  "q": "In languages, as in so many things, there's not much correlation between popularity and quality.",
+  "p": "para 2",
+  "e": "A bestseller list shows what is selling this week, not which books will still be read in a hundred years.",
+  "c": [
+   {
+    "t": "A student's recurring question",
+    "l": "The essay began as Graham's answer to a student who asked, at one of his talks, why so few people use Lisp if it is so great.",
+    "b": "Graham says this was not the first time he had been asked. In 2003 he was known as a Lisp advocate, and the question was the obvious challenge to that position. The essay is his short, standing reply.",
+    "k": "context"
+   },
+   {
+    "t": "Lisp looks hard, like Austen",
+    "l": "Lisp scares people off at first sight, the way Austen's formal prose can, even though neither is bad underneath.",
+    "q": "Like Jane Austen, Lisp looks hard.",
+    "p": "para 6",
+    "c": [
+     {
+      "t": "Its syntax looks alien",
+      "l": "Lisp code looks nothing like the languages most programmers already know, so it feels foreign before you understand it.",
+      "b": "Lisp has almost no special syntax. Nearly everything is written as nested lists in parentheses. Graham calls this its syntax, \"or lack of syntax.\" To someone used to C-style languages, a page of Lisp looks unreadable, even though the simplicity is part of its power.",
+      "e": "A beginner sees a wall of parentheses and assumes the language must be complicated."
+     },
+     {
+      "t": "Austen opens with long words",
+      "l": "Pride and Prejudice starts with a stiff, formal sentence, which is an odd way to begin a love story and can put readers off.",
+      "b": "Graham quotes the famous first line about \"a truth universally acknowledged\" and jokes that these are long words for the start of a romance. The point is that a difficult surface can hide something enjoyable."
+     },
+     {
+      "t": "Graham feared it too",
+      "l": "At 19, Graham wrote in his notebook that he ought to learn Lisp but that it seemed too foreign.",
+      "q": "I suppose I should learn Lisp, but it seems so foreign.",
+      "p": "para 7"
+     },
+     {
+      "t": "Youth made him willing to learn",
+      "l": "He got past the fear because he was young and knew so little that almost everything was new to him anyway.",
+      "b": "Graham admits it was ignorance as much as virtue. When you know nothing, a strange language is no stranger than anything else, so the cost of switching feels small. Experienced programmers have more habits to give up."
+     },
+     {
+      "t": "The barrier is how it looks, not what it is",
+      "l": "The first obstacle to Lisp is how unfamiliar it looks, which says nothing about how good it is.",
+      "b": "The alien syntax, the Austen comparison and Graham's own early fear all point the same way. People judge Lisp by its look, and the look is unfamiliar. Only those who push past that first reaction find out what it is like to use.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Fear invents excuses",
+    "l": "People put off by Lisp give other reasons for avoiding it, and when one reason fails they move to the next.",
+    "c": [
+     {
+      "t": "The old excuse: too slow",
+      "l": "When C was the default language, people said Lisp ran too slowly, but Lisp dialects are now among the faster languages.",
+      "b": "Speed was a reasonable-sounding objection. Once it stopped being true, it disappeared as an argument. Yet people did not start using Lisp, which suggests speed was never the real reason."
+     },
+     {
+      "t": "The new excuse is circular",
+      "l": "Today people say they avoid Lisp because other languages are more popular, which just restates the question as an answer.",
+      "q": "Now the standard excuse is openly circular: that other languages are more popular.",
+      "p": "para 9"
+     },
+     {
+      "t": "That logic gives you Windows",
+      "l": "Choosing something only because everyone else chose it is how mediocre products end up dominating.",
+      "b": "Graham's jab at Windows makes the point that \"everyone uses it\" can keep a product on top long after better ones exist.",
+      "q": "Beware of such reasoning. It gets you Windows.",
+      "p": "para 10"
+     },
+     {
+      "t": "The excuses change, the fear stays",
+      "l": "Because the stated reasons keep shifting while the avoidance stays, the real cause is the first fear, not the excuses.",
+      "b": "\"Too slow\" was replaced by \"not popular\" without any change in behaviour. That pattern shows the reasons are cover stories for the discomfort from the first branch. It also leads into the next question, which is why \"popular\" is such a persuasive excuse.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Popularity feeds itself",
+    "l": "Every popular thing tends to stay popular, and programming languages do this even more strongly than most things.",
+    "c": [
+     {
+      "t": "Libraries follow the crowd",
+      "l": "More ready-made code gets written for popular languages, which makes them more useful, which makes them more popular.",
+      "b": "A library is a package of code others have already written that you can reuse. A language with many users attracts many library authors, and a big library collection attracts more users."
+     },
+     {
+      "t": "Languages spread like a virus",
+      "l": "New programs often have to work with old ones, and that is easier in the same language, so a language spreads from program to program.",
+      "q": "so languages spread from program to program like a virus.",
+      "p": "para 11",
+      "e": "A company whose systems are all in Java writes its next project in Java so the pieces fit together."
+     },
+     {
+      "t": "Managers want replaceable programmers",
+      "l": "Managers prefer popular languages because programmers who know them are easy to hire and easy to replace.",
+      "q": "And managers prefer popular languages, because they give them more leverage over developers, who can more easily be replaced.",
+      "p": "para 11"
+     },
+     {
+      "t": "A lock-in loop that ignores merit",
+      "l": "Libraries, compatibility and hiring all reward whatever is already common, so the leader stays ahead whether or not it is better.",
+      "b": "Each force makes popularity grow without any reference to quality. Together they explain why \"other languages are more popular\" feels convincing. It is true, but it is a fact about the loop and not about the languages.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Languages are not all equal",
+    "l": "Picking the popular option would make sense only if every language were about as good, and they are not.",
+    "c": [
+     {
+      "t": "If equal, go with the crowd",
+      "l": "If all languages were roughly equivalent, there would be little reason to use anything but the most popular one.",
+      "b": "Graham concedes this. When the options really are interchangeable, the benefits of popularity (libraries, compatibility, hiring) win."
+     },
+     {
+      "t": "They differ by a long shot",
+      "l": "Programming languages differ a great deal in power, so the crowd's benefits do not settle the choice.",
+      "q": "But they aren't all equivalent, not by a long shot.",
+      "p": "para 12"
+     },
+     {
+      "t": "Real differences make the choice worth thinking about",
+      "l": "Since languages truly differ, it can be worth giving up popularity's benefits to get a better tool.",
+      "b": "The concession and the denial fit together. Popularity is the right tiebreaker only when there is a tie, and Graham says there is not one.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Why the Austen readers persist",
+    "l": "Because languages really differ in quality, less popular ones like Lisp survive, kept alive by a minority who look past the surface.",
+    "b": "This brings the essay together. The first branch shows people are turned away by looks. The second shows that the excuses hide that fear. The third shows how popularity grows by itself. The fourth shows the quality differences are real. Put together, the unpopular but better option never wins the crowd, and it never dies either.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Survival is evidence of quality",
+      "l": "Given the strong forces pushing everyone toward the leader, a less popular language staying alive at all shows it offers something real.",
+      "b": "If all languages were equal, the lock-in loop would wipe out the small ones. That Lisp, like Austen, keeps its readers against those odds is itself a sign of its worth."
+     },
+     {
+      "t": "A few will always choose Austen",
+      "l": "However popular the bestseller, some people will always read the harder, better book instead.",
+      "q": "When everyone else is reading the latest John Grisham novel, there will always be a few people reading Jane Austen instead.",
+      "p": "para 12"
+     },
+     {
+      "t": "Choosing the unpopular tool is a bet on quality",
+      "l": "Using Lisp means trusting your own judgment of quality over the crowd's signal, and accepting that you will be in the minority.",
+      "b": "Graham's final picture is not of Lisp winning. It is of a stable minority who decide by quality rather than popularity, and he presents that as a sensible position, not an odd one.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

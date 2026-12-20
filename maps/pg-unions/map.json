@@ -1,0 +1,169 @@
+{
+ "slug": "pg-unions",
+ "title": "An Alternative Theory of Unions",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Paul Graham's online essay, May 2007. No page numbers, so quotes are cited by paragraph number in the essay.",
+  "url": "https://paulgraham.com/unions.html"
+ },
+ "tree": {
+  "t": "High union wages were boom overspending",
+  "l": "The well-paid union factory jobs of the mid twentieth century came from fast-growing companies overpaying for workers, not from heroic organizing.",
+  "b": "Graham offers a different account of the 'golden age' of union jobs. In his view, manufacturing then was like a hot startup sector. When you must grow fast or die, you pay whatever it takes for reliable inputs, and for those companies workers were a key input.\n\nSo the high pay was real but temporary. It reflected a growth phase, not a moral achievement. That explains why it faded.",
+  "q": "The early twentieth century was just a fast-growing startup overpaying for infrastructure.",
+  "p": "para 10",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham saw the pattern through his work with startups, while people were debating the widening gap between rich and poor.",
+    "k": "context",
+    "b": "In 2007 many people worried about rising inequality looked back to the mid twentieth century as a golden age of high-paying union manufacturing jobs that lifted the median income.\n\nGraham, who funded and advised startups, says it was watching how young fast-growing companies spend money that made him see where those jobs came from. He doesn't call the high-paying union job a myth, but thinks people read too much into it."
+   },
+   {
+    "t": "In a growth race, efficiency comes second",
+    "l": "When a market is growing quickly, winning depends on speed, so companies happily overpay to remove obstacles.",
+    "q": "In a rapidly growing market, you don't worry too much about efficiency.",
+    "p": "para 2",
+    "c": [
+     {
+      "t": "Grab the simple, expensive fix",
+      "l": "If a dull problem is slowing you down and money can solve it, you spend the money and move on.",
+      "b": "Time and attention are the scarce things in a fast market. Haggling over a mundane cost wastes both. Paying extra is often the cheapest choice overall.",
+      "e": "A startup buys more server capacity than it strictly needs rather than spend weeks squeezing the bill down."
+     },
+     {
+      "t": "Nobody wins by saving on inputs",
+      "l": "Companies in a land grab win by growing first, not by paying less for basic supplies than rivals do.",
+      "b": "Graham's example is eBay. Its success came from capturing the market, not from cheaper servers. Cost cutting on infrastructure barely matters next to growth.",
+      "q": "EBay didn't win by paying less for servers than their competitors.",
+      "p": "para 2"
+     },
+     {
+      "t": "Overpaying for inputs is rational in a boom",
+      "l": "During fast growth, paying above the going rate for essential supplies is smart, not wasteful.",
+      "k": "join",
+      "b": "The first part shows that speed beats thrift. The second shows that thrift on inputs doesn't decide who wins. Together they mean that a growing company should pay a premium to keep its key inputs flowing, and that this premium tells you about the market, not about what the input is truly worth."
+     }
+    ]
+   },
+   {
+    "t": "Mid-century manufacturing was the startup",
+    "l": "Making cars and other goods was a booming, consolidating industry then, and workers were its servers.",
+    "c": [
+     {
+      "t": "Consolidation forced grow or die",
+      "l": "Small makers were merging into national corporations with huge economies of scale, so speed decided survival.",
+      "b": "Hard as it is to picture now, manufacturing was the growth industry of the mid twentieth century. Firms making everything from cars to candy were being rolled up into a new kind of company with national reach. *Economies of scale* means that bigger producers make each item more cheaply, which rewards whoever gets big first."
+     },
+     {
+      "t": "Workers were the critical infrastructure",
+      "l": "For these companies, a steady supply of labor mattered more than cheap labor.",
+      "b": "Graham maps the startup lesson onto the factory. Workers played the role servers play for an internet company. If the line stopped, growth stopped.",
+      "q": "A reliable supply was more important than low cost.",
+      "p": "para 3"
+     },
+     {
+      "t": "Executives paid to avoid delays",
+      "l": "A 1950s auto boss would rather meet wage demands than let a new model slip.",
+      "b": "Graham imagines the reasoning inside the executive's head. A strike or shortage that delayed the next model cost far more than any raise.",
+      "q": "sure, give 'em whatever they ask for, so long as the new model isn't delayed.",
+      "p": "para 4"
+     },
+     {
+      "t": "Workers earned more than their work's worth",
+      "l": "Factory wages were above what the work itself was worth, and paying them was the sensible business choice.",
+      "k": "join",
+      "b": "Consolidation made speed vital, workers were the input speed depended on, and executives bought reliability with raises. Put together, wages rose above the work's underlying value. Graham stresses this wasn't a mistake. Given the conditions, insisting on low pay would have been stupid.",
+      "q": "those workers were not paid what their work was worth.",
+      "p": "para 5"
+     }
+    ]
+   },
+   {
+    "t": "The dot-com bubble shows the same pattern",
+    "l": "Web consultants in the late nineties were paid fortunes for trivial work, and everyone knows it was a fluke.",
+    "c": [
+     {
+      "t": "Trivial work, huge fees",
+      "l": "During the Internet Bubble, companies paid enormous sums for very simple websites.",
+      "b": "Graham picks this as a less politically loaded example. Companies rushing to get online paid whatever consultants asked, because being late felt worse than overpaying."
+     },
+     {
+      "t": "No one expects it back",
+      "l": "People who lived through the bubble see those fees as a temporary oddity, not a lost standard.",
+      "b": "Nobody looks back at bubble consulting rates as a fair wage that was later stolen. They see it as a product of a strange moment.",
+      "q": "Surely everyone realizes that was just a temporary aberration.",
+      "p": "para 6"
+     },
+     {
+      "t": "Unions were just Razorfish",
+      "l": "The union era was the same kind of temporary windfall, only longer and wrapped in ideology.",
+      "k": "join",
+      "b": "Razorfish was a famous web consultancy that soared during the bubble and shrank after it. Graham's point: the union era had the same cause as those fees, a boom that made buyers overpay. It just lasted decades instead of years.\n\nThe long span and the political ideas attached to unions stop people from judging it as coolly as they judge bubble consulting.",
+      "q": "Basically, unions were just Razorfish.",
+      "p": "para 8"
+     }
+    ]
+   },
+   {
+    "t": "The heroic story fails to explain decline",
+    "l": "If brave organizers created good union jobs, the theory has no good reason why unions are shrinking now.",
+    "c": [
+     {
+      "t": "The puzzle of shrinking unions",
+      "l": "A theory that credits union organizers for high wages must also say why those wages are disappearing.",
+      "b": "A good explanation should cover both the rise and the fall. The organizer-hero story explains the rise but leaves the fall a mystery."
+     },
+     {
+      "t": "Falling back on 'our ancestors were giants'",
+      "l": "The only answer left is that earlier workers had a moral courage people today lack.",
+      "b": "Graham calls this the default explanation of people who feel they live in a fallen civilization. It blames decline on a loss of virtue, which is hard to test and conveniently flattering to the past.",
+      "q": "Our ancestors were giants.",
+      "p": "para 9"
+     },
+     {
+      "t": "The boom theory explains rise and fall",
+      "l": "Treating unions as a growth-era overpayment explains why the pay came and why it went, with no appeal to lost virtue.",
+      "k": "join",
+      "b": "The heroic theory can't explain shrinking unions, and its rescue, moral decline, is weak. The boom theory needs no such patch. Once manufacturing stopped being a growth industry, the reason to overpay workers vanished."
+     }
+    ]
+   },
+   {
+    "t": "We aren't fallen, the boom just moved",
+    "l": "Today's world hasn't lost some noble principle; fast-growing companies now overspend on other things.",
+    "k": "join",
+    "b": "Each part feeds this. The startup lens supplies the mechanism, mid-century manufacturing shows it applied to workers, the bubble shows the same mechanism people already accept as temporary, and the decline puzzle shows the heroic alternative falling short. Together they say that high union pay followed a boom, and booms move.",
+    "q": "We simply live in a time when the fast-growing companies overspend on different things.",
+    "p": "para 10",
+    "c": [
+     {
+      "t": "The golden age is a misleading benchmark",
+      "l": "Using mid-century union pay as the normal standard for fair wages mistakes a special moment for a baseline.",
+      "b": "People worried about inequality treat that era as how things should be. If it was a boom-time aberration, measuring today against it builds in a false expectation."
+     },
+     {
+      "t": "Ideology clouds a cold look",
+      "l": "Political feelings about unions make people reluctant to see the era as plainly as they see bubble consulting.",
+      "b": "The facts are similar in both cases. What differs is the story attached. Graham asks readers to set the story aside and look at the economics."
+     },
+     {
+      "t": "High pay follows growth, not virtue",
+      "l": "Workers get paid well wherever companies are racing to grow, so the spoils go to whoever supplies today's booms.",
+      "k": "join",
+      "b": "If the golden age is a poor benchmark and ideology hides the mechanism, what's left is a simple rule: premium pay goes to the inputs that fast-growing companies can't afford to run short of. In 1950 that was factory labor. In the late nineties it was web builders.",
+      "e": "In a boom for some new technology, the people who build it can command salaries far above their pay in a quiet year."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

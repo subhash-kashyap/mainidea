@@ -1,0 +1,236 @@
+{
+ "slug": "pg-bronze",
+ "title": "Why Smart People Have Bad Ideas",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, April 2005. It has no page numbers, so citations give the essay's own section headings (or Notes).",
+  "url": "https://paulgraham.com/bronze.html"
+ },
+ "tree": {
+  "t": "Smart founders must learn to choose what people want",
+  "l": "Bright people pick bad startup ideas because nobody taught them to ask what customers will pay for, but once they learn that one skill they become unusually powerful.",
+  "b": "Graham noticed that many of the strongest applicants to his first seed program had weak ideas. He traces this to his own failed first company, Artix, and finds three mistakes behind it, all of which come down to never asking which thing people would pay most for.\n\nHis claim is hopeful. Choosing problems is not a gift that only business people have. Hackers can learn it fast, and when they do, their brainpower turns into something much stronger.",
+  "q": "A hacker who has learned what to make, and not just how to make, is extraordinarily powerful.",
+  "p": "Copper and Tin",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this while sorting 227 applications to the first Summer Founders Program, Y Combinator's experiment in funding very young founders.",
+    "b": "He and some friends wanted to find out how young a capable startup founder could be, so they ran the program over the summer to let college students apply. They expected to sort applicants into promising and unpromising. They soon needed a third pile: promising people with unpromising ideas.\n\nThat pile reminded Graham of his own past. Before Viaweb, the online store builder that made him rich, he and Robert Morris started Artix, a plan to put art galleries on the Web. It went nowhere. The essay picks that failure apart.",
+    "k": "context",
+    "e": "Microsoft wasn't Gates and Allen's first company either. Before it came Traf-o-data, which did far less well."
+   },
+   {
+    "t": "Three mistakes behind a bad idea",
+    "l": "Artix failed because it was the first idea that came along, because it was chosen for being cool, and because it was chosen out of fear of competition.",
+    "b": "Graham treats his own failure as a case study. Each mistake is common, and each pushes a founder away from asking whether people will actually pay.",
+    "c": [
+     {
+      "t": "The still life effect locks in random ideas",
+      "l": "You grab the first idea that comes to mind, dive in, and then the time you have already spent convinces you it must be the right one.",
+      "b": "The name comes from painting. You set up a still life (objects arranged on a table) in a few impatient minutes, start painting, and days later you are stuck staring at a dull composition you can no longer change. Artix was like that. Graham was already visiting galleries as a struggling artist, so galleries plus the Web was simply the first combination he thought of.",
+      "q": "the biggest cause of bad ideas is the still life effect: you come up with a random idea, plunge into it, and then … feel you've put so much time into it that this must be the idea.",
+      "p": "The Still Life Effect",
+      "c": [
+       {
+        "t": "Big projects grow out of small ones",
+        "l": "Something you start casually quietly turns into months of work, and at every stage switching feels too late.",
+        "b": "Nobody decides to spend a month on a still life arranged in four minutes. You start a quick sketch, and at each point (a day, a week, a month) you feel you have invested too much to start over. A startup idea grows the same way.",
+        "e": "Graham once spent a month painting three versions of a still life he had set up in about four minutes."
+       },
+       {
+        "t": "Attachment is real, but it fades",
+        "l": "Even a company name grips you hard, yet a forced replacement can feel natural within days.",
+        "b": "Viaweb was first called Webgen. When someone else turned out to own that name, the founders offered him 5% of the company to keep it. He said no. They disliked Viaweb at first, but within three days they loved it and Webgen sounded old-fashioned. If a name grips that hard, an idea grips much harder, because it gets wound through all your thinking.",
+        "q": "A name only has one point of attachment into your head. An idea for a company gets woven into your thoughts.",
+        "p": "The Still Life Effect",
+        "e": "Graham found Viaweb by writing a program that paired \"Web\" with every three-letter word, which turned up Webpig and Webfat before Webvia."
+       },
+       {
+        "t": "Plunge in, then judge in morning light",
+        "l": "Keep diving into ideas, but later step back on purpose and ask whether this is the thing people will pay most for.",
+        "b": "Graham doesn't want founders to stop plunging, because plunging is good. The fix comes at the other end. Because the investment in time and attachment distorts your judgment, you have to correct for it deliberately and ask the hard question anyway.",
+        "q": "to realize that having invested time in something doesn't make it good.",
+        "p": "The Still Life Effect",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Cool work rarely pays",
+      "l": "Artix appealed because putting galleries online seemed cool, and work that people enjoy tends to earn little.",
+      "c": [
+       {
+        "t": "Where there's muck, there's brass",
+        "l": "Unpleasant work pays, and pleasant work doesn't, because lots of people are willing to do what they enjoy.",
+        "b": "This is supply and demand. If many people would happily do a job for fun, nobody needs to pay much for it. The extreme case is designing programming languages, which pays almost nothing because people love doing it for free.",
+        "q": "where there's muck, there's brass.",
+        "p": "Muck"
+       },
+       {
+        "t": "Business needs undivided loyalty",
+        "l": "Graham wanted one foot in the art world while starting Artix, and that half-commitment was a big mistake.",
+        "b": "The purpose of a company, a startup above all, is to make money. A founder who is secretly loyal to something else, like art or coolness, will steer away from the decisions that bring in money.",
+        "q": "Going into business is like a hang-glider launch: you'd better do it wholeheartedly, or not at all.",
+        "p": "Muck"
+       },
+       {
+        "t": "Make money first, be cool second",
+        "l": "A startup can be cool, but money has to be the aim, because it is too hard to make money by accident.",
+        "b": "Graham isn't telling anyone to do the grimmest work there is, like spam or patent lawsuits. He is saying which goal comes first. Muck explains why cool work pays poorly. Divided loyalty explains why a half-committed founder won't fight that. Together they mean money has to be the priority or it won't happen.",
+        "q": "the aim had better be to make money and maybe be cool, not to be cool and maybe make money.",
+        "p": "Muck",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Timidity sends you to poor markets",
+      "l": "Graham chose gallery websites because he feared real e-commerce would be full of well-funded rivals.",
+      "c": [
+       {
+        "t": "The scary competitors had no teeth",
+        "l": "Startups with millions in venture money turned out to be slow, and their software was weak.",
+        "b": "Venture-backed companies were busy spending money rather than building good software. The big players were often consulting firms pretending to sell products. When Graham finally entered e-commerce, competing was surprisingly easy.",
+        "q": "In 1995, the e-commerce business was very competitive as measured in press releases, but not as measured in software.",
+        "p": "Hyenas"
+       },
+       {
+        "t": "There is no single thing called business",
+        "l": "Business that looks mysterious is really a list of ordinary tasks, and most of them are not hard.",
+        "b": "Graham felt confident about programming but not about \"business\". Broken down, it is selling, promotion, figuring out what people want, pricing, support, paying bills, collecting payment, incorporating and raising money. Some of these are a fixed one-time pain whatever your size. Others, like selling, depend more on energy and imagination than on training.",
+        "q": "In fact there is no such thing as \"business.\"",
+        "p": "Hyenas"
+       },
+       {
+        "t": "Hiding from lions leaves you eating scraps",
+        "l": "Running from imagined competition lands you in a market so poor it can barely feed you.",
+        "b": "Overrating rivals and fearing the vague idea of business both pushed Artix toward a quiet corner of the market. But the lions were toothless, and the corner was nearly empty of money. Playing safe was the risky choice.",
+        "q": "Artix was like a hyena, content to survive on carrion because we were afraid of the lions.",
+        "p": "Hyenas",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "All three skip the money question",
+      "l": "Each mistake keeps founders from asking which of all the possible things would earn the most, and going with the first idea is the worst offender.",
+      "b": "The still life effect stops you from comparing ideas at all. Wanting to be cool points you at work that pays poorly. Timidity points you at markets with little money in them. Graham saw all three in the applications, but the first was by far the most common.",
+      "q": "Most of the groups applying have not stopped to ask: of all the things we could do, is this the one with the best chance of making money?",
+      "p": "A Familiar Problem",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "School trains solving, not choosing",
+    "l": "Young founders skip the money question because their whole education gave them problems instead of asking them to pick one.",
+    "c": [
+     {
+      "t": "Grading requires a set problem",
+      "l": "To grade efficiently, schools have to give everyone the same problem decided in advance, so students never practice choosing.",
+      "b": "Students spend fifteen to twenty years jumping through hoops someone else set up, with maybe two or three course projects where they picked their own. Graham blames grading, not intelligence, and admits he doesn't know how a school could teach problem choice in practice.",
+      "q": "They've spent 15-20 years solving problems other people have set for them.",
+      "p": "A Familiar Problem"
+     },
+     {
+      "t": "Good problems lie in plain sight",
+      "l": "Valuable, unsolved problems are everywhere, yet applicants clustered around the same vague social apps.",
+      "b": "A week of the Wall Street Journal should give anyone ideas for two or three startups. Instead, the most common pitch was some mix of blog, calendar, dating site and Friendster, with multiplayer games second. Nobody proposed micropayments, even though newspapers were dying for a way to charge small amounts online.",
+      "q": "it seems perverse to go poking around in this fog when there are valuable, unsolved problems lying about in the open for anyone to see.",
+      "p": "A Familiar Problem"
+     },
+     {
+      "t": "Good at solving, bad at choosing",
+      "l": "Training has made bright young people skilled at answering questions but unpracticed at picking which questions matter.",
+      "b": "School never asks students to choose problems, so when they are free to choose, they don't look far. That is why the ideas pile up in the same fog while obvious openings go untouched. Because it comes from training, it can also be untrained.",
+      "q": "They're good at solving problems, but bad at choosing them.",
+      "p": "A Familiar Problem",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Hackers can learn what customers want",
+    "l": "Choosing the right problem is a learnable skill, and engineers don't need business people to do it for them.",
+    "c": [
+     {
+      "t": "The business-person rule is wrong",
+      "l": "An expert claimed startups need a manager to be the voice of the customer, and Graham calls this nonsense.",
+      "b": "The expert cited a figure that 80% of MIT spinoffs succeed if they include a management person from the start. Graham points to Google, founded by two computer science grad students. The business people who helped Google most, he jokes, were the ones who crashed its rival AltaVista.",
+      "q": "Hackers are perfectly capable of hearing the voice of the customer without a business person to amplify the signal for them.",
+      "p": "Copper and Tin"
+     },
+     {
+      "t": "The hard part is noticing you must ask",
+      "l": "Once someone points out that customer wants are a problem to solve, you can't stop seeing it.",
+      "b": "It is like an ambiguous picture that is both a duck and a rabbit. Once someone tells you about the rabbit, you see it every time. The big step is the shift in what you pay attention to, not years of training.",
+      "q": "The hard part about figuring out what customers want is figuring out that you need to figure it out.",
+      "p": "Copper and Tin",
+      "e": "Trevor Blackwell's recipe: watch people with money to spend, see what they waste time on, build a fix, and try selling it to them."
+     },
+     {
+      "t": "Pleasing customers is easy for hackers",
+      "l": "Next to the hard technical problems hackers already solve, giving users what they want is simple.",
+      "b": "The difficulty was never ability, only focus. Point a strong technical mind at small but profitable questions and it can create wealth very fast.",
+      "q": "Anyone who can write an optimizing compiler can design a UI that doesn't confuse users, once they choose to focus on that problem.",
+      "p": "Copper and Tin"
+     },
+     {
+      "t": "The missing skill is quick to acquire",
+      "l": "Engineers need neither a business partner nor years of study, only a change in where they look.",
+      "b": "The business-person rule fails, the key insight is a one-time shift in perception, and the work itself is easy for people this capable. So the gap that school left can be closed fast.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Brainpower plus empathy makes bronze",
+    "l": "Add the ability to see from the customer's side to raw intelligence and you get something far stronger than either alone.",
+    "b": "This is Graham's main image. Copper and tin are both soft, but combined they make bronze, which is so much harder it seems like a different metal. The three mistakes, the training gap and the learnability of the skill all lead here.",
+    "q": "adding this ability to raw brainpower is like adding tin to copper. The result is bronze, which is so much harder that it seems a different metal.",
+    "p": "Copper and Tin",
+    "k": "join",
+    "c": [
+     {
+      "t": "Startups put geniuses on mundane problems",
+      "l": "A startup wins by having people smart enough for research work on everyday, profitable problems instead.",
+      "b": "Big companies try to match the right person to each job. Startups deliberately overqualify and aim brilliant people at small, practical questions. Because great people need big rewards to do tedious work, startups pay in equity, a share of ownership, not just salary.",
+      "q": "That's the essence of a startup: having brilliant people do work that's beneath them.",
+      "p": "Copper and Tin",
+      "e": "Think Einstein designing refrigerators."
+     },
+     {
+      "t": "Learn to see from others' viewpoint",
+      "l": "The tin in the alloy is the ability to see from other people's point of view, which most smart people lack.",
+      "b": "Graham recommends Dale Carnegie's How to Win Friends and Influence People, a book he first thought was a joke. He found it tackles a hard problem well. He suggests an old edition from the 1940s or 50s over the rewritten modern one.",
+      "q": "how to see things from other people's point of view, instead of thinking only of yourself.",
+      "p": "Copper and Tin"
+     },
+     {
+      "t": "Skip the Artix phase if you can",
+      "l": "Failing with a bad idea teaches the lesson, but it is better to learn it without paying for the failure.",
+      "b": "Most founders, Graham included, learn to make what people want only after a painful first flop. The real experiment of the summer, he says, is whether young founders can grasp this quickly without burning time and money on their own Artix.",
+      "q": "Doing an Artix teaches you to make something people want in the same way that not drinking anything would teach you how much you depend on water.",
+      "p": "Copper and Tin"
+     },
+     {
+      "t": "Make something people want",
+      "l": "The whole essay boils down to one rule, which Graham printed on the back of the program's T-shirts.",
+      "b": "Pointing great minds at ordinary problems, seeing through customers' eyes, and learning this without a wasted first company all come to the same instruction. It replaced the original joke slogan, \"If you can read this, I should be working.\" The phrase went on to become Y Combinator's motto.",
+      "q": "Make something people want.",
+      "p": "Copper and Tin",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

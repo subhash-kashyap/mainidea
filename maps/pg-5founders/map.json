@@ -1,0 +1,246 @@
+{
+ "slug": "pg-5founders",
+ "title": "Five Founders",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Design and products"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, April 2009. It has no page numbers, so citations name the essay's numbered founder section (or 'intro').",
+  "url": "https://paulgraham.com/5founders.html"
+ },
+ "tree": {
+  "t": "Great founders leave lessons you keep using",
+  "l": "Graham picks the five most interesting founders by asking whose ideas he actually repeats to startups, and together their lessons sketch what makes a startup work.",
+  "b": "Inc asked Paul Graham, who runs the startup investor Y Combinator (YC), to name the five most interesting startup founders of the past 30 years. Fame and wealth are easy measures. He chose a harder and more personal one: influence.\n\nA founder counts if Graham uses them as an example when advising startups, or catches himself quoting them. Each of the five turns out to stand for one lesson: design, candid thinking, talent, user love and force of will.",
+  "q": "Who do I use as examples when I'm talking to companies we fund? Who do I find myself quoting?",
+  "p": "intro",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A magazine asked for a top-five list, and Graham turned the request into a short essay on what he has learned from founders.",
+    "k": "context",
+    "b": "In April 2009 Inc magazine asked Graham for the five most interesting startup founders of the last 30 years. He was already funding many startups through YC, so his list reflects the people he leans on while advising them.\n\nHe was told not to include founders of YC companies, and broke that rule once."
+   },
+   {
+    "t": "Interesting means influential",
+    "l": "The best test of how interesting a founder is: how much their thinking has shaped yours.",
+    "b": "\"Interesting\" is vague, so Graham swaps it for something he can check. He asks three questions: who influenced me most, whom do I use as examples, and whom do I quote?\n\nThis test favours founders whose ideas travel. A famous founder with no reusable lesson would score low. A little-known one whose single remark you repeat every week would score high.",
+    "e": "The teacher you still quote years later mattered more to you than the famous one you can barely remember."
+   },
+   {
+    "t": "Build something a few people love",
+    "l": "Two of the five teach that the product itself must be genuinely loved, through great design and through intense fans.",
+    "c": [
+     {
+      "t": "Design is not a frivolous extra",
+      "l": "Steve Jobs made design a central part of what a company is, not decoration added at the end.",
+      "b": "Graham notes that plenty of people in Silicon Valley are clever and driven. What made Jobs unique was his sense of design. Before Apple, most companies treated design as a nice-to-have. After Apple, competitors learned that design decides whether people want a product.",
+      "q": "Before him, most companies treated design as a frivolous extra. Apple's competitors now know better.",
+      "p": "§1 Steve Jobs",
+      "c": [
+       {
+        "t": "Apple shaped startup culture itself",
+        "l": "Jobs was the original young founder, and much of how startups think and behave is borrowed from Apple.",
+        "q": "A lot of startup culture is Apple culture.",
+        "p": "§1 Steve Jobs"
+       },
+       {
+        "t": "Insanely great moved from art into business",
+        "l": "The ambition to make something \"insanely great\" already existed among artists, but bringing it into a 1980s company was new.",
+        "b": "Companies then aimed to be adequate, reliable and profitable. Aiming for greatness the way a novelist or painter does was an outsider's standard. Jobs imported it."
+       },
+       {
+        "t": "Staying interesting for 30 years",
+        "l": "Unusually, Jobs kept producing things people eagerly awaited for three decades, because he ran the company that made them.",
+        "b": "Graham admits Jobs may not literally design the products. His point is that they would not exist if Jobs were not CEO. Taste at the top decides what gets made.",
+        "q": "People await new Apple products the way they'd await new books by a popular novelist.",
+        "p": "§1 Steve Jobs"
+       },
+       {
+        "t": "Taste at the top is a competitive weapon",
+        "l": "When the person running the company has real taste, design stops being optional and becomes the company's edge.",
+        "k": "join",
+        "b": "Jobs brought artistic ambition into business, shaped startup culture and kept people waiting for new products for 30 years. All three trace back to one thing: a CEO whose taste set the standard. That standard is what rivals had to copy."
+       }
+      ]
+     },
+     {
+      "t": "A few lovers beat many likers",
+      "l": "Paul Buchheit's lesson: at the start, it is better to have a small number of users who really love you than lots who only kind of like you.",
+      "b": "Graham repeats this to every startup he funds and ranks it among the ten sentences he would keep if he could tell startups only ten.\n\nThe reasoning is that love is a strong signal and a strong base. People who love a product stay, tell friends and forgive early flaws. Lukewarm users drift away. You can grow from a core of fans, but not from a crowd that barely cares.",
+      "q": "it's better, initially, to make a small number of users really love you than a large number kind of like you.",
+      "p": "§4 Paul Buchheit",
+      "e": "A new café that twenty regulars adore will outlast one that a thousand passers-by tried once and shrugged at.",
+      "c": [
+       {
+        "t": "One person behind three Google hits",
+        "l": "Few people know that Buchheit wrote the original Gmail, the first prototype of AdSense and the motto \"Don't be evil\".",
+        "b": "Gmail, in Graham's view, is the most impressive thing Google has after search. AdSense became a major source of Google's income. That record gives Buchheit's advice about users unusual weight."
+       },
+       {
+        "t": "Track records predict more ideas",
+        "l": "Someone who produced several big ideas will probably produce more, which is why the Valley watched his new startup, Friendfeed.",
+        "q": "Someone responsible for three of the biggest ideas at Google is going to come up with more.",
+        "p": "§4 Paul Buchheit"
+       },
+       {
+        "t": "Depth of love outranks breadth of reach",
+        "l": "A builder who has made products people love knows that intensity among a few users matters more than early numbers.",
+        "k": "join",
+        "b": "Buchheit's hits show he can make things people care about, and his new startup shows he keeps doing it. His lesson comes from that experience: chase how much users care before you chase how many there are."
+       }
+      ]
+     },
+     {
+      "t": "The product must be loved, not merely acceptable",
+      "l": "Great design and devoted early users are two sides of the same demand: make something people truly want.",
+      "k": "join",
+      "b": "Jobs shows how to earn love through the quality of the thing itself. Buchheit shows why that love matters most at the start, when a small group of fans is worth more than a big indifferent audience."
+     }
+    ]
+   },
+   {
+    "t": "All you need at first is good hackers",
+    "l": "Larry Page and Sergey Brin bet that hiring the smartest people and pointing them at a measurable problem was enough to win.",
+    "b": "Graham treats the two Google founders as one, admitting this is unfair, because Google looked like a true collaboration.\n\n\"Hackers\" here means very good programmers. Other companies said talent mattered. Google acted as if, in the early stages, talent was nearly the only thing that mattered.",
+    "q": "all you need is good hackers: if you hire all the smartest people and put them to work on a problem where their success can be measured, you win.",
+    "p": "§3 Larry & Sergey",
+    "c": [
+     {
+      "t": "Everyone claimed talent mattered",
+      "l": "Before Google, Valley companies already said they wanted the best hackers, but Google pushed the idea further than anyone.",
+      "b": "Graham's aside \"So they claimed, at least\" suggests that for most companies it was a slogan. Google made it the whole strategy."
+     },
+     {
+      "t": "Success must be measurable",
+      "l": "Smart people win when they work on a problem where you can clearly tell whether they are succeeding.",
+      "b": "Measurement keeps talented people honest and focused. Search quality, for example, can be tested and compared, so good work shows up and bad work cannot hide.",
+      "e": "A chess club can tell who is improving from game results, while a club with no scores can only argue about it."
+     },
+     {
+      "t": "Business-school stuff can come later",
+      "l": "Everything business schools think business is made of can be figured out along the way.",
+      "b": "Marketing, management structures and sales plans: Google treated all of these as problems smart people could solve once they came up, not as things to master before starting."
+     },
+     {
+      "t": "The hypothesis was tested and held",
+      "l": "Google's success acts as an experiment showing the talent-first bet works.",
+      "q": "If this was their hypothesis, it's now been verified experimentally.",
+      "p": "§3 Larry & Sergey"
+     },
+     {
+      "t": "Optimal, not perfect",
+      "l": "A company built on talent will be messy in places, but it will still do better than one built any other way.",
+      "k": "join",
+      "b": "Hire the best people, give them a problem with a clear score and solve the rest as it comes. Each piece accepts imperfection in exchange for speed and quality where it counts, and Google's results suggest the trade is worth it.",
+      "q": "The results won't be perfect, but they'll be optimal.",
+      "p": "§3 Larry & Sergey"
+     }
+    ]
+   },
+   {
+    "t": "Think candidly and pragmatically",
+    "l": "From TJ Rodgers, a CEO who writes, Graham learned the startup way of thinking: blunt honesty, discarding stale ideas and caring about what works.",
+    "b": "Rodgers, who founded the chip maker Cypress Semiconductor, is far less famous than Jobs. Graham calls him perhaps the best writer among Silicon Valley CEOs and says he learned more from him about startup thinking than from anyone else.",
+    "q": "brutally candid; aggressively garbage-collecting outdated ideas; and yet driven by pragmatism rather than ideology.",
+    "p": "§2 TJ Rodgers",
+    "c": [
+     {
+      "t": "Where it came from",
+      "l": "Graham's first Rodgers essay, on free markets versus government subsidies for tech, hit him so hard he remembers reading it in a Harvard Square subway station.",
+      "k": "context",
+      "q": "It felt as if someone had flipped on a light switch inside my head.",
+      "p": "§2 TJ Rodgers"
+     },
+     {
+      "t": "Brutal candor",
+      "l": "Say plainly what is true, even when it is uncomfortable.",
+      "b": "Candor saves time. A founder who tells the truth about what is failing can fix it, while one who softens everything keeps repeating the mistake."
+     },
+     {
+      "t": "Throw out outdated ideas aggressively",
+      "l": "Actively clear away beliefs that no longer fit the facts, the way a program frees memory it no longer needs.",
+      "b": "\"Garbage-collecting\" is a programming term for automatically freeing memory that is no longer used. Applied to thinking, it means not letting old assumptions pile up and clutter your judgment."
+     },
+     {
+      "t": "Pragmatism over ideology",
+      "l": "Choose what actually works, not what fits a fixed set of beliefs.",
+      "b": "Graham's \"and yet\" matters. Someone this blunt and this quick to discard ideas might become a zealot. Rodgers instead stays tied to results."
+     },
+     {
+      "t": "Learn the mind, not just the words",
+      "l": "Graham learned most by reconstructing the kind of mind that produced Rodgers's essays, not by memorising specific points.",
+      "k": "join",
+      "b": "Candor, clearing out stale ideas and pragmatism are not separate tips. Together they describe a way of thinking you can absorb and reuse on new problems, which is worth more than any single argument."
+     }
+    ]
+   },
+   {
+    "t": "A few founders get whatever they want",
+    "l": "Sam Altman taught Graham that some people have such force of will that they will succeed no matter what.",
+    "b": "Graham borrows a religious phrase, \"the doctrine of the elect\", the belief that certain people are chosen in advance. He says it applies to startups, but far less than most people think.",
+    "q": "there are a few people with such force of will that they're going to get whatever they want.",
+    "p": "§5 Sam Altman",
+    "c": [
+     {
+      "t": "Investing is not picking horses",
+      "l": "Mostly, startup investing is not about spotting winners in advance the way you would bet on a race.",
+      "b": "Success usually depends on what founders do after they start, not on traits you can read off them at the beginning.",
+      "q": "startup investing does not consist of trying to pick winners the way you might in a horse race.",
+      "p": "§5 Sam Altman"
+     },
+     {
+      "t": "But rare exceptions exist",
+      "l": "A small number of founders are so determined that you can predict they will get what they are after.",
+      "e": "Most students' grades depend on the year they have, but now and then someone is so relentless you can tell they will get into the programme they want."
+     },
+     {
+      "t": "He broke the list's own rule",
+      "l": "Graham was told not to include YC founders, yet Altman made the list anyway, which itself shows his force of will.",
+      "q": "Sam Altman can't be stopped by such flimsy rules.",
+      "p": "§5 Sam Altman"
+     },
+     {
+      "t": "Will is the rare trait worth betting on",
+      "l": "Since winners usually can't be picked, overwhelming determination stands out as one of the few signs that can.",
+      "k": "join",
+      "b": "Graham rejects the horse-race view in general, admits a few real exceptions and offers Altman, who bent the rules to appear here, as the living example. The lesson is narrow but sharp: unstoppable will is rare, and when it is present it is decisive."
+     }
+    ]
+   },
+   {
+    "t": "Borrow founders' judgment as questions",
+    "l": "The point of studying great founders is that you can carry their judgment around by asking what each would do.",
+    "k": "join",
+    "b": "Graham does not just admire these five. He turns them into tools he uses when advising startups.\n\nEach sibling supplies one such tool. Measuring founders by influence picks out people whose lessons travel. Jobs and Buchheit give the product questions, Page and Brin the hiring question, Rodgers the way of reasoning and Altman the question of ambition.",
+    "q": "On questions of design, I ask \"What would Steve do?\" but on questions of strategy or ambition I ask \"What would Sama do?\"",
+    "p": "§5 Sam Altman",
+    "c": [
+     {
+      "t": "A name can store a lesson",
+      "l": "Tying a lesson to a person makes it easy to recall and apply in the moment.",
+      "b": "\"What would Steve do?\" packs a whole standard of design into four words. A person is easier to imagine than an abstract principle, so the question comes to mind at the right time.",
+      "e": "A cook stuck on a dish asking \"What would my grandmother do?\" brings back a lifetime of her kitchen habits at once."
+     },
+     {
+      "t": "Each founder covers a different decision",
+      "l": "The five map onto separate areas a startup faces: design, users, hiring, thinking and ambition.",
+      "b": "- Jobs for how the product should look and feel\n- Buchheit for which users to win first\n- Page and Brin for whom to hire\n- Rodgers for how to reason\n- Altman for strategy and how far to reach"
+     },
+     {
+      "t": "Taste, talent and will make a startup",
+      "l": "Put together, the five lessons say a startup succeeds through a loved product, smart people, clear thinking and the will to push through.",
+      "k": "join",
+      "b": "Each borrowed question handles one area, and together they cover nearly everything an early startup must get right. Graham's list of influences works as a compact theory of startups, told through people rather than rules."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

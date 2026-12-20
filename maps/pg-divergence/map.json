@@ -1,0 +1,201 @@
+{
+ "slug": "pg-divergence",
+ "title": "Could VC Be a Casualty of the Recession?",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, December 2008. It has no page numbers, so quotes are cited by paragraph, counting from \"VC funding will probably dry up\" as paragraph 1.",
+  "url": "https://paulgraham.com/divergence.html"
+ },
+ "tree": {
+  "t": "Cheap startups could leave VCs behind",
+  "l": "Starting a company has become so cheap that founders may keep going through the recession without venture capital, and may never come back to it.",
+  "b": "Venture capitalists (VCs) are firms that invest big sums in young companies in exchange for a share of them. In past downturns, when VCs stopped investing, people stopped starting companies too. The two moved together.\n\nGraham argues that link has quietly broken. If the 2008 recession pushes founders to try life without VC money and they find it works, the habit could stick after the economy recovers. That would be a serious problem for the VC industry.",
+  "q": "It's now possible for VCs and startups to diverge. And if they do, they may not reconverge once the economy gets better.",
+  "p": "para. 2",
+  "c": [
+   {
+    "t": "A piece too controversial for its client",
+    "l": "Graham wrote this for a report on entrepreneurship, and the company that asked for it decided not to use it because it was too controversial.",
+    "k": "context",
+    "b": "It was written in December 2008, a few months after the stock market crash, and Graham compares it with the slump that followed the Internet Bubble around 2001.\n\nHe writes as the head of Y Combinator (YC), a program that puts small amounts of money into very early startups twice a year. That means he sees founders at the earliest, cheapest stage, before VCs get involved."
+   },
+   {
+    "t": "Starting a startup now costs almost nothing",
+    "l": "Four changes have pushed the cost of launching an internet company so low that it barely matters.",
+    "q": "These changes have pushed the cost of starting a startup down into the noise.",
+    "p": "para. 3",
+    "c": [
+     {
+      "t": "Hardware and software got cheap or free",
+      "l": "Computers keep getting cheaper, and open source software costs nothing.",
+      "b": "**Moore's law** is the long trend of computer chips getting more powerful for the same price, which made the hardware a startup needs cheap. **Open source** means software anyone can use and change for free, so a startup doesn't have to buy its basic tools."
+     },
+     {
+      "t": "The web made reaching customers free",
+      "l": "A startup can find and serve customers online without paying for shops, shipping or big ad campaigns.",
+      "b": "Marketing and distribution, getting the word out and getting the product into people's hands, used to cost real money. On the web, a product can spread by links and word of mouth, and customers use it right in their browser."
+     },
+     {
+      "t": "Better languages mean smaller teams",
+      "l": "More powerful programming languages let a few people build what used to take many.",
+      "b": "Salaries are a big cost for any company. If two or three programmers can build the product, the payroll shrinks to almost nothing."
+     },
+     {
+      "t": "Founders' rent is the biggest bill",
+      "l": "In many startups the main cost is just the founders' own living expenses.",
+      "b": "Once hardware, software, marketing and team size stop costing much, what's left is what the founders need to eat and pay rent. Graham says this is true of most startups YC funds, and some have been profitable on revenue of $3,000 a month.",
+      "e": "Two founders sharing a cheap apartment and writing code all day spend more on groceries than on running their product.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Any profit makes the runway infinite",
+    "l": "Even a tiny profit changes a startup's position completely, because it never has to run out of money.",
+    "c": [
+     {
+      "t": "Founders always count their runway",
+      "l": "Every founder keeps track of how long the money in the bank will last.",
+      "b": "**Runway** is the time until the cash runs out. When it does, the startup has three choices: be profitable, raise more money, or shut down. That countdown shapes every decision, including how badly the founders need investors."
+     },
+     {
+      "t": "Crossing into profit is a change in kind",
+      "l": "Once income covers costs, even barely, the countdown stops for good.",
+      "b": "Graham compares it to the stars stretching into lines when the starship Enterprise jumps to warp speed. It isn't a bit more runway, it's no countdown at all.",
+      "q": "Once you cross the threshold of profitability, however low, your runway becomes infinite.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Small revenue matters because costs are tiny",
+      "l": "$3,000 a month is nothing as revenue, but it can be enough to make a cheap startup profitable.",
+      "b": "The point isn't that $3,000 is a good business. It's that when costs are this low, the bar for profit is low enough that many startups can clear it quickly, even in a bad economy.",
+      "e": "A small web tool that charges a few hundred customers $10 a month can cover two founders' rent and food."
+     },
+     {
+      "t": "VC money became optional",
+      "l": "For many startups, venture funding went from something they couldn't live without to something merely nice to have.",
+      "b": "Runway is the reason founders need investors. A cheap startup that gets to profit has infinite runway, so it doesn't need anyone's money to survive. Graham uses the VCs' own phrase against them.",
+      "q": "For many startups, VC funding has, in the language of VCs, gone from a must-have to a nice-to-have.",
+      "p": "para. 5",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The split happened unseen",
+    "l": "Startups stopped needing VCs years ago, but nobody noticed because founders kept taking the money anyway.",
+    "c": [
+     {
+      "t": "Costs fell while startups were out of fashion",
+      "l": "Startups became cheap during the slump after the Internet Bubble, when few people were starting them, so almost no one noticed.",
+      "b": "By the time startups came back into fashion around 2005, investors were writing checks again, so nobody had a reason to test how cheaply a company could run."
+     },
+     {
+      "t": "Founders eat when fed",
+      "l": "Founders took VC money even when they didn't need it, out of tradition and because it was there.",
+      "b": "Startups had always taken venture money, so new ones did too. And when money is offered, people tend to take it. As long as checks kept coming, founders never had to find out how little they really needed investors.",
+      "q": "partly because startups, like dogs, tend to eat when given the opportunity.",
+      "p": "para. 6"
+     },
+     {
+      "t": "37signals found the limit by accident",
+      "l": "A few companies discovered they didn't need VCs because of unusual circumstances, the best known being 37signals.",
+      "b": "37signals started as a consulting firm, so it was earning money before it had a product. It came into startup life from the other direction and never needed investors to survive.",
+      "e": "A design agency builds a project management tool for its own use, starts selling it, and already has paying clients covering the bills."
+     },
+     {
+      "t": "Two parts resting, not bolted",
+      "l": "Founders and VCs still look joined, but the bolt between them came off around 2000, so a hard shock could knock them apart.",
+      "b": "Cheap costs removed the real dependence. Rising fashion and easy money hid that, and founders' habits kept them taking checks. So the two sides only look connected because the same forces have pushed on both. The recession could be the sharp impact that shows the bolt is gone.",
+      "q": "Because the components have so far been subjected to the same forces, they still seem to be joined together, but really one is just resting on the other.",
+      "p": "para. 7",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "YC already sees founders drifting away",
+    "l": "From its spot at the cheapest, earliest end of startups, Y Combinator is already seeing founders carry on without investors.",
+    "c": [
+     {
+      "t": "The crash didn't slow applications",
+      "l": "Investors got more cautious after the market crash, but more people than ever applied to start startups.",
+      "b": "YC's application deadline came on October 17, 2008, well after markets fell. It still got a record number of applications.",
+      "q": "even so we got a record number, up 40% from the same cycle a year before.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Unlike 2001, nobody is giving up",
+      "l": "After the Internet Bubble, would-be founders thought startups were finished, but this time they don't.",
+      "b": "Graham says part of the difference is that even in a bad economy it isn't hard to build something that earns $3,000 a month. If investors stop paying, founders can just shrug.",
+      "q": "Then there was a widespread feeling among potential founders that startups were over, and that one should just go to grad school.",
+      "p": "para. 9"
+     },
+     {
+      "t": "A growing startup turned investors down",
+      "l": "After a funding round collapsed over a trivial detail, one fast-growing startup said it was happier without investors.",
+      "b": "The deal fell through at the last minute over whether the founders had correctly filed their 83(b) forms, a routine tax filing. Graham calls that the kind of trifle that breaks deals when investors feel they have the upper hand.\n\nWhen he offered to introduce them to more investors, they said no. They had spent four months dealing with investors and were glad to stop. They put off a hire and moved to a cheaper apartment instead.",
+      "q": "their traffic and revenue graphs look like a jet taking off.",
+      "p": "para. 10"
+     },
+     {
+      "t": "Profitable on $15,000",
+      "l": "One startup, Ticketstumbler, became profitable on YC's small investment alone and hopes never to raise more.",
+      "b": "This surprised even YC, which was built on the idea that startups are cheap. Graham says several other recent founders have the same feeling.",
+      "q": "we never anticipated that founders would grow successful startups on nothing more than YC funding.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Investors are starting to seem not worth it",
+      "l": "Put together, these signs show founders deciding that dealing with VCs costs more than the money is worth.",
+      "b": "Record applications show founders aren't waiting for investors. The 2001 contrast shows this slump is different. The startup that turned investors down shows even strong companies can manage without them, and Ticketstumbler shows a tiny investment can be enough. Graham calls the shared mood an \"investors aren't worth the trouble\" vibe.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The split could last past the recession",
+    "l": "If founders learn to do without VCs now, they may not return when good times come back, and VCs will have to keep investing or fade.",
+    "c": [
+     {
+      "t": "Founders may move on for good",
+      "l": "When the economy recovers and VCs want to invest again, they may find founders no longer want them.",
+      "b": "This is the real danger. In a normal slump, VCs pause and then pick up where they left off. But if founders spend a few years learning they can manage without venture money, the old routine may not come back."
+     },
+     {
+      "t": "Founders copy each other fast",
+      "l": "Founders form a close community, and whatever works for some spreads to the rest within months, including how they fund themselves.",
+      "b": "If one founder tries a new programming language or hosting service and it works, half the others are using it six months later. Today's founders want money from VCs, and from Sequoia in particular, because Google's founders Larry Page and Sergey Brin took Sequoia's money. One famous example sets the pattern.",
+      "q": "Imagine what it would do to the VC business if the next hot company didn't take VC at all.",
+      "p": "para. 13"
+     },
+     {
+      "t": "Losing to nobody hurts every VC",
+      "l": "When one VC firm beats another to a deal, the industry still wins, but when a startup takes no VC at all, the whole industry loses.",
+      "b": "VCs think they're in a **zero sum game**, where one firm's win is another's loss. Graham says the real picture is worse. Their main competitor is not Benchmark, another VC firm, but \"None\", a founder who simply doesn't raise.",
+      "q": "If you lose a deal to Benchmark, you lose that deal, but VC as an industry still wins. If you lose a deal to None, all VCs lose.",
+      "p": "para. 14"
+     },
+     {
+      "t": "Keep writing checks or become irrelevant",
+      "l": "If founders keep starting companies through the recession, VCs must keep investing through it too, or they risk being left out for good.",
+      "b": "Founders who leave may not come back. Founders copy each other, so one hot company that skips VC could change what everyone does. And every founder who goes without VC is a loss for the whole industry. Together these mean VCs can't sit out the downturn and expect founders to be waiting when they return.",
+      "q": "And if they do, VCs will have to keep writing checks, or they could become irrelevant.",
+      "p": "para. 15",
+      "k": "join"
+     }
+    ],
+    "k": "join",
+    "b": "Cheap costs mean startups can survive without VC money. Infinite runway means many no longer need it. The hidden split means the old link is already gone, and YC's evidence shows founders acting on that. So the recession could turn a quiet change into a lasting break."
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

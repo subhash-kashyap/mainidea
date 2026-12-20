@@ -1,0 +1,204 @@
+{
+ "slug": "pg-charisma",
+ "title": "It's Charisma, Stupid",
+ "author": "Paul Graham",
+ "year": "2004",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, November 2004, corrected June 2006. It has no page numbers, so citations name the part of the essay: Main text, Postscript, or a numbered Note.",
+  "url": "https://paulgraham.com/charisma.html"
+ },
+ "tree": {
+  "t": "The more charismatic candidate wins",
+  "l": "Since TV became common, every US presidential election has gone to the candidate who seemed more charismatic, whatever the pundits say about issues.",
+  "b": "Paul Graham offers a deliberately blunt theory. Commentators explain each election as a shift to the left or the right, but a much simpler pattern fits the results: the livelier, more appealing person wins.\n\nHe leans on **Occam's razor**, the rule that you should prefer the simpler of two explanations. If you reject his theory, you have to explain why voters' views on the issues happened to line up with charisma every single time.",
+  "q": "In US presidential elections, the more charismatic candidate wins.",
+  "p": "Main text",
+  "c": [
+   {
+    "t": "Written after Kerry lost in 2004",
+    "l": "Graham wrote this right after the 2004 election and later rewrote it when a reader showed him he had misread 1968.",
+    "k": "context",
+    "b": "The essay is dated November 2004, just after George W. Bush beat John Kerry. In June 2006 Graham corrected it. He had first treated 1968 wrongly, and he thanks Eric Raymond for pointing that out. The corrected version turns 1968 into a case that supports the theory, and it names 1960 as the last real exception.\n\nGraham is a programmer and investor, not a political scientist. He frames the essay as a pattern spotted in data, the way a scientist or a trader might."
+   },
+   {
+    "t": "Eleven elections fit the pattern",
+    "l": "Going back election by election, the more charismatic candidate keeps coming out on top.",
+    "c": [
+     {
+      "t": "Clinton won on energy, not ideology",
+      "l": "Graham voted for Clinton because he seemed lively and hungry for the job, not because Graham had moved left.",
+      "q": "Clinton just seemed more dynamic. He seemed to want the job more. Bush seemed old and tired.",
+      "p": "Main text",
+      "b": "Graham starts with his own vote in 1992 and guesses many voters felt the same. He argues Clinton was no sign of a national swing left. When Clinton tried early on to move the military leftward, he met fierce resistance and settled for a face-saving compromise.\n\nClinton then beat Bob Dole in 1996, another big gap in charisma."
+     },
+     {
+      "t": "Gore 2000 was a near experiment",
+      "l": "Gore kept Clinton's policies but lacked his charm, so 2000 tests charisma with the issues held roughly steady.",
+      "q": "Gore had Clinton's policies, but not his charisma, and he suffered proportionally.",
+      "p": "Main text",
+      "b": "In a **controlled experiment** you change one thing and keep the rest fixed. Gore offered nearly the same platform as Clinton, so the main thing that changed was the person.\n\nGore did win the popular vote. Graham's answer is that campaigns aim for the electoral vote because that decides the race. Bush would presumably have won more of the popular vote if he had campaigned for it."
+     },
+     {
+      "t": "Kerry was smarter but stiff",
+      "l": "In 2004 Kerry was more articulate than Bush, yet came across as wooden, and lost.",
+      "b": "Graham grants that Kerry was the smarter and more articulate candidate. That counted for less than seeming warm and at ease. Being clever is not the same as being charismatic."
+     },
+     {
+      "t": "Carter, Reagan and Bush fit too",
+      "l": "Each earlier winner since 1964 was the more appealing personality of the two, whatever the pundits credited.",
+      "b": "- **1976:** pundits blamed Watergate, but Carter had a famous grin and Ford seemed a boring klutz.\n- **1980:** pundits saw a swing right, but Reagan, a former actor, outshone a worn-out Carter.\n- **1984:** Reagan over Mondale, a gap like Clinton over Dole.\n- **1988:** the first Bush, not very charismatic himself, faced the even less charismatic Dukakis.\n\nGraham says 1964 and 1972 apparently fit as well.",
+      "e": "In 1976 the explanation offered was \"distrust after Watergate,\" but the same result is predicted by \"the guy with the big grin beat the klutz.\""
+     },
+     {
+      "t": "A coincidence too big to explain away",
+      "l": "If issues really decided elections, it would be a remarkable fluke that they matched charisma eleven times running.",
+      "k": "join",
+      "q": "Surprising, isn't it, that voters' opinions on the issues have lined up with charisma for 11 elections in a row?",
+      "p": "Main text",
+      "b": "Each case alone could be argued about. Clinton's energy, the Gore experiment, Kerry's stiffness and the earlier wins together form a streak. Occam's razor puts the burden on the doubter: the simple theory explains every result, so a rival theory has to explain why the issues always fell the charismatic way.\n\nIn the Postscript Graham puts it as a scientist would: the theory explains the data 100%, so it deserves attention however unlikely it sounds."
+     }
+    ]
+   },
+   {
+    "t": "TV is what made charisma decisive",
+    "l": "Television let voters see candidates directly, and that is when appeal on screen started to settle elections.",
+    "c": [
+     {
+      "t": "Nixon in 1968 hid from comparison",
+      "l": "Nixon knew Humphrey had more charisma, so he refused to debate him on TV and showed voters only scripted ads.",
+      "q": "He knew he couldn't afford to let the two of them be seen side by side.",
+      "p": "Main text",
+      "b": "At first 1968 looks like a counterexample, because the less charismatic Nixon won. Graham argues it supports the theory. Drawing on Joe McGinniss's book *The Selling of the President 1968*, he notes that Nixon dodged the head-to-head test entirely.\n\nTelevised debates were still a new custom then, so he could get away with it. Voters never saw the real Nixon next to his rival."
+     },
+     {
+      "t": "1960 is the last true exception",
+      "l": "Kennedy probably won through vote fraud, not charisma alone, at a time when TV had not yet reached every home.",
+      "b": "Graham calls 1960 the most recent real counterexample. Kennedy apparently needed fraud by party machines in Illinois and Texas to win. But TV was young: only 87% of households had one.\n\nGraham adds that most of the missing households lacked TV because they couldn't afford it. He guesses that those voters were also the ones most open to charisma."
+     },
+     {
+      "t": "No more Calvin Coolidges",
+      "l": "Once TV arrived, a dry, low-key person like Coolidge could no longer become president.",
+      "q": "TV required a new kind of candidate. There would be no more Calvin Coolidges.",
+      "p": "Main text",
+      "b": "Historians call 1960 a watershed because TV clearly helped Kennedy. Calvin Coolidge, president in the 1920s, was famous for saying very little. Graham uses him as the type of leader the screen would now filter out."
+     },
+     {
+      "t": "Charisma rules once voters see the candidates",
+      "l": "Wherever voters can watch the two candidates side by side on screen, the more charismatic one wins.",
+      "k": "join",
+      "b": "Nixon's trick shows how strong the effect is, because he could only escape it by avoiding the comparison. The 1960 case shows the effect was not yet complete before TV was in nearly every home. The end of the Coolidge type shows what it permanently changed. Together they fix the start of the pattern: it holds from the TV era on."
+     }
+    ]
+   },
+   {
+    "t": "Pundits invent political reasons afterward",
+    "l": "Commentators explain each result with a big political shift because that is the kind of story they look for.",
+    "c": [
+     {
+      "t": "Writers take politics too seriously",
+      "l": "People who write about politics assume elections turn on politics, so they read every result as a change in the country's views.",
+      "q": "People who write about politics, whether on the left or the right, have a consistent bias: they take politics seriously.",
+      "p": "Main text",
+      "b": "Graham's point is that a shift left or right can be a *result* of who wins, and that makes it easy to mistake it for the *cause*. A new president moves policy, and afterward it looks as if the voters had wanted that policy all along."
+     },
+     {
+      "t": "Like reporters explaining stock moves",
+      "l": "Financial reporters attach a reason to every random market move, and political commentators do the same with elections.",
+      "b": "Each day the market closes up or down, and a reporter finds good or bad news to match. Graham suggests a thought experiment: give reporters false closing numbers but all the real news. They would not notice. They would simply pick whichever news fit the number.\n\nIf an explanation would fit the opposite outcome just as easily, it isn't explaining anything.",
+      "e": "\"Stocks fell on Middle East fears\" one day, and \"stocks rose on strong chip earnings\" the next, even when both pieces of news were around on both days."
+     },
+     {
+      "t": "A different 2004 winner, a different story",
+      "l": "Had the Democrats run someone as charismatic as Clinton in 2004, pundits would have written a completely different explanation.",
+      "b": "Graham claims such a candidate would have won. Then the headlines would have called the vote a referendum on the Iraq war. What they actually said was that Democrats were out of touch with evangelical Christians in middle America. The same country would have been described in opposite terms."
+     },
+     {
+      "t": "Morning-after stories fit any outcome",
+      "l": "The usual explanations follow the result instead of predicting it, so they can't tell us why candidates win.",
+      "k": "join",
+      "b": "The bias explains why pundits reach for political shifts. The stock analogy shows that such accounts are built to fit whatever happened. The 2004 counterfactual shows the same facts would have been used to support the opposite story. So the standard explanations do not compete with the charisma theory as evidence. They are labels added after the fact."
+     }
+    ]
+   },
+   {
+    "t": "Issues cancel out, leaving charisma",
+    "l": "Both parties tune their positions so precisely that the issues roughly even out, and charisma is what's left to decide.",
+    "c": [
+     {
+      "t": "Parties split the difference on issues",
+      "l": "Parties know exactly which issues matter to which voters and adjust their message until neither side has an edge.",
+      "q": "they tend to split the difference on the issues, leaving the election to be decided by the one factor they can't control: charisma.",
+      "p": "Main text",
+      "b": "Graham does not say issues are irrelevant to voters. They matter a great deal, and that is exactly why both parties poll and fine-tune their positions so carefully. Their efforts largely cancel each other out. A candidate's personal appeal cannot be engineered the same way, so it becomes the deciding factor."
+     },
+     {
+      "t": "Voters needn't be shallow for this",
+      "l": "The theory doesn't say voters ignore issues, only that charisma tips the balance once the issues are even.",
+      "q": "I'm not proposing that charisma is the only factor, just that it's the only one left after the efforts of the two parties cancel one another out.",
+      "p": "Postscript",
+      "b": "This answers readers who found the theory insulting to voters. Picture a tug of war between two evenly matched teams. A small extra push decides it. Charisma is that small push, not the whole contest."
+     },
+     {
+      "t": "Belief in government attracts dull candidates",
+      "l": "Graham guesses the Democrats' faith in government draws earnest but dull people, which helps explain their losses.",
+      "q": "Perhaps this tends to attract people who are earnest, but dull.",
+      "p": "Main text",
+      "b": "Graham says Dukakis, Gore and Kerry were so alike in this way that they might have been brothers. The party's selection process lets an occasional Clinton through, even if scandal tends to come along with him."
+     },
+     {
+      "t": "Skeletons in the closet don't lose",
+      "l": "Charismatic people tend to have messier pasts, but scandals rarely cost them the election, so parties shouldn't reject them too quickly.",
+      "q": "All you have to do is say you've reformed, and stonewall about the details.",
+      "p": "Note 4",
+      "b": "Graham's example is the second Bush. He probably used more drugs in his twenties than any earlier president, yet won with a base of evangelical Christians. A spotless but dull candidate gives up the one advantage that actually decides races."
+     },
+     {
+      "t": "Charisma is the leftover factor",
+      "l": "Charisma wins not because voters care about nothing else, but because it is the one thing the parties can't balance away.",
+      "k": "join",
+      "b": "The parties cancel each other on issues, so the effect does not require shallow voters. Since charisma is what's left, a party's habit of choosing dull, earnest people costs it elections. A charismatic candidate's baggage costs less than his appeal gains. All four points describe one mechanism: charisma decides what is left over once the parties have neutralized each other."
+     }
+    ]
+   },
+   {
+    "t": "Once seen, the anomaly will vanish",
+    "l": "When parties realize charisma decides elections, they'll all nominate charismatic people, and the advantage will disappear.",
+    "k": "join",
+    "q": "The phenomenon is like a pricing anomaly; once people realize it's there, it will disappear.",
+    "p": "Postscript",
+    "b": "The evidence shows the pattern. TV explains when it began. The pundits' habits explain why no one saw it. The cancelling of issues explains how it works. Put together, they also predict its end. Graham answers readers who found the theory depressing by treating it like a market inefficiency, which lasts only until people notice and act on it.",
+    "c": [
+     {
+      "t": "Like a pricing anomaly in markets",
+      "l": "A price pattern that lets traders profit disappears once enough traders spot it and use it.",
+      "b": "In finance, a **pricing anomaly** is a predictable pattern that shouldn't exist if everyone had the same information. Once it is widely known, people trade on it until it's gone. Graham suggests elections work the same way: a known edge stops being an edge.",
+      "e": "If everyone learned a stock always rises on Mondays, they'd buy on Fridays, and the Monday jump would vanish."
+     },
+     {
+      "t": "Parties will nominate only charismatic people",
+      "l": "Parties that see it's a waste to run dull candidates will stop doing it.",
+      "b": "Nominating an uncharismatic candidate is, on this theory, giving away the race. A party that learns this will screen for charisma, and so will its rival."
+     },
+     {
+      "t": "Simpler than \"the economy, stupid\"",
+      "l": "Clinton's 1992 staff thought the economy was the key, but the real key may have been even simpler.",
+      "b": "Clinton's campaign office had a big sign reading \"It's the economy, stupid,\" meant to keep everyone focused on one message. Graham's title plays on it. Once the charisma theory is known, the simple secret stops being a secret, and the parties will compete on it too."
+     },
+     {
+      "t": "Elections would become what pundits imagine",
+      "l": "With equally charismatic candidates, charisma cancels out and elections finally turn on the issues.",
+      "k": "join",
+      "b": "Knowing the anomaly kills it. Parties that act on that knowledge make charisma equal on both sides. Even the famous slogan's simple insight gets absorbed. The irony is that the commentators' picture of elections as contests over issues would then become true, but only because everyone accepted that it had been false."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

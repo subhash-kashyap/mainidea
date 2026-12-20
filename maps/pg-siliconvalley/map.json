@@ -1,0 +1,222 @@
+{
+ "slug": "pg-siliconvalley",
+ "title": "How to Be Silicon Valley",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, May 2006. No page numbers, so quotes are cited by the essay's section headings (\"Opening\" for the untitled start).",
+  "url": "https://paulgraham.com/siliconvalley.html"
+ },
+ "tree": {
+  "t": "A silicon valley is people, grown not built",
+  "l": "Any town could become a startup hub if it drew the right investors and young nerds and then let startups multiply on their own.",
+  "b": "Graham's answer to \"can Silicon Valley be copied?\" is yes, in principle, anywhere. The active ingredient is not land, buildings or government money. It is a small set of people.\n\nGet the right people to want to live somewhere, and the hub follows. You still need time, because startups breed new startups in a chain reaction.",
+  "q": "If you could get the right ten thousand people to move from Silicon Valley to Buffalo, Buffalo would become Silicon Valley.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay grew out of a 2006 keynote at the Xtech conference, and Graham writes partly from having lived in towns that failed to become hubs.",
+    "b": "Graham grew up in Pittsburgh and went to college at Cornell in Ithaca. Both have top computer science departments, and neither produced a startup scene. He uses that firsthand experience to explain what was missing.\n\nHe was writing as a founder and investor. A later part of the same talk became a separate essay, \"Why Startups Condense in America\".",
+    "k": "context"
+   },
+   {
+    "t": "Geography is no longer destiny",
+    "l": "Cities used to rise or fall on their location, but now a great city can be made anywhere the right people choose to live.",
+    "b": "For most of history, great cities sat on waterways. Cities made money by trade, and shipping by water was the only cheap way to move goods.\n\nIdeas don't need rivers. Once wealth comes mainly from what people think up, the question \"how do you make a silicon valley?\" becomes \"who are the right people, and how do you get them to move?\"",
+    "q": "Up till a couple decades ago, geography was destiny for cities.",
+    "p": "Opening",
+    "e": "Graham guesses that even thirty well-chosen people moving to Buffalo might be enough to make it a real startup hub."
+   },
+   {
+    "t": "Only rich people and nerds are essential",
+    "l": "A tech hub needs two kinds of people on the spot, investors and technical builders, because everyone else will follow them.",
+    "b": "Graham borrows a term from chemistry. A *limiting reagent* is the ingredient that runs out first and so caps how much of a reaction can happen. Startups need lawyers, office managers and so on, but those people will relocate. The founders and the people who fund them are the only ones there at the very start.",
+    "q": "They're the limiting reagents in the reaction that produces startups, because they're the only ones present when startups get started.",
+    "p": "Two Types",
+    "c": [
+     {
+      "t": "Hubs appear only where both live",
+      "l": "In the US, a town becomes a startup hub if, and only if, it has both rich people and nerds.",
+      "b": "Graham's evidence runs both ways:\n\n- **Miami** has plenty of rich people but few nerds, because nerds don't like it there. Few startups.\n- **Pittsburgh** and **Ithaca** have top computer science schools but no rich people, because the weather is bad and there is no interesting old city to make up for it. Plenty of hackers, nobody to fund them.\n\nWhere both were present, as with MIT (Route 128), Stanford and Berkeley (Silicon Valley), Seattle and Austin, hubs formed.",
+      "e": "Carnegie-Mellon is among the best computer science departments in the country, yet Pittsburgh never became a startup town."
+     },
+     {
+      "t": "Investors must be pros, not bureaucrats",
+      "l": "Government can't stand in for private investors, because good startup investors are experienced, motivated insiders and bureaucrats are the opposite.",
+      "b": "Real startup investors usually have years in the tech business. That helps them pick winners and lets them give advice and connections, not just money. Their own money is at stake, so they pay close attention.\n\nBureaucrats, Graham argues, mostly do things badly without anyone noticing, because they only compete with other bureaucrats. As investors they would face pros. Even corporate venture arms usually aren't trusted to decide alone. They may only join deals that a respected private firm leads.\n\nGovernment research funding works tolerably for one reason: it leans on professors' reputations. Startup founders are often unknowns with no institution vouching for them.",
+      "q": "It would be like mathematicians running Vogue, or perhaps more accurately, Vogue editors running a math journal.",
+      "p": "Not Bureaucrats"
+     },
+     {
+      "t": "Buildings aren't the active ingredient",
+      "l": "Office parks don't make a silicon valley, because startups are born before they need offices and they stay wherever they get funded.",
+      "b": "Visitors to Silicon Valley see buildings, so planners build \"technology parks\". Graham says this mistakes the result for the cause. The crucial moment is a few founders in an apartment, and a startup tends to stay wherever it is when it gets funded.\n\nThe Valley's defining trait is not that Intel, Apple and Google have offices there. It is that they were *started* there.",
+      "q": "The key stage is when they're three guys operating out of an apartment.",
+      "p": "Not Buildings",
+      "e": "A French tech park, Sophia Antipolis, boasted of hosting Cisco, IBM and Nortel, all big established firms rather than startups."
+     },
+     {
+      "t": "Reproduce the kitchen table",
+      "l": "Copying Silicon Valley means copying its founding moment, two or three founders deciding to start a company with experienced money nearby.",
+      "b": "Each part points the same way. Both groups must be present, the money must come from real investors, and buildings come later. What you are really trying to recreate is founders at a kitchen table with investors close by, so you have to attract those specific people.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Nerds go where life suits nerds",
+    "l": "Nerds and investors are highly mobile and go where life is good, so a would-be hub must be the kind of place they want to live.",
+    "b": "Most startup investors are nerds themselves, so both groups like much the same things. The question becomes what a town needs to have to pull them in.",
+    "c": [
+     {
+      "t": "A top university is the magnet",
+      "l": "Smart people go where other smart people are, which in practice means a world-class university.",
+      "b": "There is no US tech hub without a first-rate university, or at least a first-rate computer science department. It must be good enough to pull the best people from thousands of miles away, in competition with MIT and Stanford.\n\nGraham thinks this may be easier than it sounds. Professors choose jobs mainly by the quality of the other faculty. Hire a large group of the best young researchers all at once, a whole department at a time so friends come together, and you'd have a great university almost overnight. He estimates 200 hiring bonuses of 3 million dollars each, about half a billion extra. It is better to start from scratch than to upgrade an old school, where friction would waste energy.",
+      "q": "What attracts professors is good colleagues.",
+      "p": "Universities"
+     },
+     {
+      "t": "The town needs personality",
+      "l": "Creative people want towns that don't feel mass-produced, so you have to keep out big single-developer projects.",
+      "b": "Like the wider \"creative class\", nerds prefer well-preserved old neighborhoods to cookie-cutter suburbs, and local shops to national chains. Graham defines *personality* as the feeling that each building was made by a different group of people.\n\nOld towns tend to have it because they are dense (laid out before cars) and varied (built one building at a time). A new town could get the same result with building codes that require density and a ban on large developments. In a note he suggests that tearing down several separate buildings to redevelop them as one project is almost always a loss of personality.",
+      "q": "A town with personality is one that doesn't feel mass-produced.",
+      "p": "Personality"
+     },
+     {
+      "t": "Nerds want quiet pleasures, not glamour",
+      "l": "Nerds like relaxed towns where people walk around smiling, and they won't pay a fortune just to be near the fashionable.",
+      "b": "Nerds are a distinct slice of the creative class. New York draws many creative people but few nerds. It offers excitement and glamour at a high price, and people endure it rather than enjoy it. Los Angeles fails a different way, because nobody walks.\n\nNerds will pay extra to live where the smart people are really smart. Smartness is less in demand than glamour, so it costs less. They prefer cafes to clubs, used bookshops to fashion shops, hiking to dancing, sunlight to tall buildings. Their paradise is Berkeley or Boulder.",
+      "q": "A nerd looks at that deal and sees only: pay a fortune for a small, dark, noisy apartment.",
+      "p": "Nerds",
+      "e": "A friend visiting Boston from New York asked why everyone on the subway was smiling. They weren't, they just looked cheerful next to New Yorkers."
+     },
+     {
+      "t": "Young, odd-tolerant towns win",
+      "l": "Young nerds start startups, so the town must feel young and must welcome odd ideas, because good startup ideas look crazy at first.",
+      "b": "A hub can't be weighed down by a large, settled population that resists change. Graham thinks reviving declining industrial cities like Detroit with startups is a waste of time. A small town, or one young people already flock to, is a better start.\n\nThe Bay Area drew the young and searching long before tech, and earned a reputation for nuttiness. Graham sees that tolerance as an asset, since a startup idea that was obviously good would already have been done. He links this to politics. US high-tech cities are all liberal, not because liberals are smarter but because those places tolerate oddness. He argues towns praised as \"solid\" or \"traditional\" will never become hubs.",
+      "q": "It's because liberal cities tolerate odd ideas, and smart people by definition have odd ideas.",
+      "p": "Youth",
+      "e": "\"How many people are going to want computers in their houses?\" and \"What, another search engine?\" were once sensible-sounding objections."
+     },
+     {
+      "t": "The center must be alive",
+      "l": "Young people don't want to live in suburbs, so a city whose downtown has died probably can't become a startup hub.",
+      "b": "Many American cities have been turned inside out, with empty centers and growth only in the suburbs. Every startup hub, including San Francisco, Boston and Seattle, has kept an intact center. Boston's survived 1960s \"urban renewal\" mostly because its neighborhoods fought back."
+     },
+     {
+      "t": "A great university in an appealing young town",
+      "l": "Put a world-class university in a dense, characterful, young, tolerant town with a living center, and both nerds and investors will want to stay.",
+      "b": "The university draws the talent, and the town keeps it. Personality, nerd-friendly pleasures, youthful openness and a lively center are what make graduates stay and investors move in. Graham names Boulder and Portland as the US cities closest to this, each \"only a great university short\" of becoming a silicon valley.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Startups beget startups",
+    "l": "A hub grows organically as startup employees found new companies and startup winners fund them, and that is the only way to build the needed expertise.",
+    "b": "The original Silicon Valley needed only a great university near an attractive town. What turned that into a hub was a lineage of companies, each spawning the next.",
+    "q": "People who work for startups start their own. People who get rich from startups fund new ones.",
+    "p": "Time",
+    "c": [
+     {
+      "t": "Everything traces back to Shockley",
+      "l": "Silicon Valley's giants descend from one 1956 company whose founder chose Palo Alto because he remembered it as a nice place.",
+      "b": "William Shockley, a co-inventor of the transistor, moved to Palo Alto to start his company because he had grown up there. It was then a charming college town with perfect weather, an hour from San Francisco.\n\nShockley was difficult. In 1957 his top people, \"the traitorous eight\", left to found Fairchild Semiconductor. Among them, Gordon Moore and Robert Noyce later founded Intel, and Eugene Kleiner founded the venture firm Kleiner Perkins. Kleiner Perkins funded Google decades later, through John Doerr, who had come to the Valley to work at Intel.",
+      "e": "Even Valley companies that make nothing from silicon usually have several links back to Shockley Semiconductor."
+     },
+     {
+      "t": "Growth takes years per cycle",
+      "l": "You can build a university in a couple of years, but the startup community grows only as fast as companies succeed, roughly five years a generation.",
+      "b": "Because each new wave of founders and investors comes out of the last wave's successes, nobody can speed up the cycle by spending more. Time is the unavoidable ingredient."
+     },
+     {
+      "t": "It's all or nothing",
+      "l": "A city either has a self-sustaining startup chain reaction or it doesn't, with no real middle ground.",
+      "b": "If hubs grow by startups breeding startups, a place below critical mass fizzles out instead of growing slowly. Size doesn't save you.",
+      "q": "You either have a self-sustaining chain reaction, or not.",
+      "p": "Time",
+      "e": "Chicago is America's third largest metro area, yet as a source of startups it is negligible next to Seattle, number fifteen."
+     },
+     {
+      "t": "The seed can be small",
+      "l": "The spark only needs to gather enough experts in a new technology in a place they like enough to stay.",
+      "b": "Shockley Semiconductor was not even very successful. It was big enough because it brought a critical mass of transistor experts to a town they didn't want to leave."
+     },
+     {
+      "t": "A slow chain reaction from a small spark",
+      "l": "A small, well-placed group can start a hub, but the reaction must run for years and either catches fully or not at all.",
+      "b": "The Shockley story shows a small seed is enough. The five-year cycle explains why it takes so long. The all-or-nothing pattern explains why half measures fail. Together they say: get a critical mass of the right people into a place they love, then wait.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A rival can still beat the Valley",
+    "l": "A new hub must compete with Silicon Valley's pull, which is strong but can be beaten by a place the best founders prefer.",
+    "b": "The original Valley had no incumbent to fight. Any new one does.",
+    "c": [
+     {
+      "t": "Venture firms pull startups toward them",
+      "l": "Investors prefer to fund startups within an hour's drive and buy up distant ones, which keeps drawing companies to existing hubs.",
+      "b": "In Shockley's day there were no venture funds. His company and Fairchild were subsidiaries of larger firms, which set up wherever the experts wanted to live.\n\nToday's investors notice nearby startups more, don't want to travel to board meetings, and believe startups do better in hubs, so they ask distant ones to move. Acquisitions add a second pull. Cheap startup costs may weaken the first effect, but the second stays strong.",
+      "e": "Of three much-admired Web 2.0 companies started outside the usual hubs, two had already been bought and pulled in."
+     },
+     {
+      "t": "Founders hold the real power",
+      "l": "The best people beat the best-known investors, and a startup that does well enough never has to move.",
+      "b": "Centralizing forces make new hubs harder, not impossible. A town with enough pull over the right founders could hold its own against the Valley and maybe surpass it.",
+      "q": "A startup with the best people will beat one with funding from famous VCs, and a startup that was sufficiently successful would never have to move.",
+      "p": "Competing"
+     },
+     {
+      "t": "The Valley has become sprawl",
+      "l": "The charming town Shockley chose is now suburban sprawl, which leaves an opening for a rival that stays livable.",
+      "b": "San Francisco and Berkeley are great but about forty miles away. Silicon Valley proper is, in Graham's words, soul-crushing suburban sprawl, rescued only by fabulous weather."
+     },
+     {
+      "t": "Livability is the rival's leverage",
+      "l": "Because founders decide and the Valley has lost its charm, a town that avoids sprawl and attracts the best people can compete.",
+      "b": "Venture gravity is real, but it bends to where the best founders want to be. The Valley's sprawl is the gap. Being a better place to live is the one weapon that works against its head start.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Let a silicon valley grow",
+    "l": "You can't build a silicon valley from the top down. You plant the right people in the right place and let the chain reaction take off.",
+    "b": "Each branch points to the same conclusion. The right people matter more than location. A great university in a livable young town attracts them. Startups then breed startups over time. And livability is how a newcomer beats the incumbent.",
+    "q": "You don't build a silicon valley; you let one grow.",
+    "p": "Personality",
+    "k": "join",
+    "c": [
+     {
+      "t": "Asking how to build one dooms it",
+      "l": "A government that sets out to build a silicon valley has likely already failed, because it is the biggest large-scale developer of all.",
+      "b": "Personality comes from many separate hands building one piece at a time. A single top-down planner, especially a government, produces the mass-produced feel that drives nerds away. Bureaucrats also make poor investors. Framing the project as construction gets both things wrong."
+     },
+     {
+      "t": "A university is a seed, not a plant",
+      "l": "A great university alone won't sprout startups unless it sits in a town where investors want to live and graduates want to stay.",
+      "b": "Graham's metaphor: the university must be planted in the right soil or it won't germinate. Plant it in the wrong place and you get Carnegie-Mellon, a great school in a city with no startups."
+     },
+     {
+      "t": "Be where the next traitorous eight stay",
+      "l": "All a city really needs is to be the place the next group of brilliant defectors looks at and decides to stay.",
+      "b": "This brings the essay back to Shockley's team. One small band of experts who loved where they were started everything. A city that offers that kind of place, a great university in a dense, varied, young, tolerant town without sprawl, gives the chain reaction its first spark. Then it has to leave the growing to the people.",
+      "q": "All a city needs is to be the kind of place the next traitorous eight look at and say \"I want to stay here,\" and that would be enough to get the chain reaction started.",
+      "p": "Competing",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

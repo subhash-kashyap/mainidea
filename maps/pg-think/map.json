@@ -1,0 +1,260 @@
+{
+ "slug": "pg-think",
+ "title": "How to Think for Yourself",
+ "author": "Paul Graham",
+ "year": "2020",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Paul Graham's essay as published on paulgraham.com, November 2020. It has no page numbers, so citations name the essay's three parts (split by its divider lines) or its numbered notes.",
+  "url": "https://paulgraham.com/think.html"
+ },
+ "tree": {
+  "t": "Original work needs a mind you can cultivate",
+  "l": "Some work only pays off if you see what others miss, and the habits of an independent mind can be protected and grown.",
+  "b": "Graham starts from a plain observation. In some jobs, being right is not enough. You also have to be right about something other people haven't noticed yet.\n\nThat ability, which he calls **independent-mindedness**, is mostly inborn. But you can pick work that suits it, choose company that feeds it, examine what you let into your head, and train its three parts: care about truth, resistance to being told what to think, and curiosity.",
+  "q": "There are some kinds of work that you can't do well without thinking differently from your peers.",
+  "p": "Part 1",
+  "c": [
+   {
+    "t": "Some work only rewards being right and new",
+    "l": "In a few kinds of work you win only by being both correct and original, and in most you don't.",
+    "c": [
+     {
+      "t": "Science, investing, startups and essays need novelty",
+      "l": "In these fields, an idea everyone already shares is worth nothing.",
+      "b": "A scientist can't publish what others already know. An investor can't profit from a prediction that's already in the stock price. A founder can't win with an idea everyone agrees is good, because others will already be doing it. An essayist who tells readers what they know is boring.\n\nThe winning ideas sound bad to most people but aren't, like software for a tiny hobbyist computer or renting airbeds on strangers' floors.",
+      "e": "If every investor expects a company to do well, the share price has already gone up, so being right earns you nothing."
+     },
+     {
+      "t": "Most work only needs you to be right",
+      "l": "For an administrator and most other jobs, being correct is enough, and others can be correct too.",
+      "b": "There is a little room for novelty almost everywhere. But Graham sees a fairly sharp line between work where independence is essential and work where it isn't.",
+      "q": "All you need is to be right. It's not essential that everyone else be wrong.",
+      "p": "Part 1"
+     },
+     {
+      "t": "The trait is mostly inborn",
+      "l": "Independent-mindedness seems to come more from nature than upbringing, so a mismatch with your work makes you unhappy.",
+      "b": "A naturally independent person finds middle management frustrating. A naturally conventional person doing original research is \"sailing into a headwind\". Graham suspects your unconscious mind already knows which kind of work you want."
+     },
+     {
+      "t": "People misjudge their own independence",
+      "l": "Conventional people feel like free thinkers, and independent people often don't realize how odd their ideas are.",
+      "b": "Schools test and rank us on solving set problems, so we learn roughly how smart we are. They ignore independence, or try to suppress it, so we get no feedback on it.\n\nGraham guesses something like **Dunning-Kruger** (the effect where the least skilled are the most confident) may apply: the most conventional feel sure they are independent, while the truly independent worry they aren't enough. Strong opinions fool people too. Holding a belief fiercely is, if anything, a sign of conformity.",
+      "q": "It's just a coincidence that their beliefs are identical to their peers'.",
+      "p": "Part 1"
+     },
+     {
+      "t": "Know your type before choosing your work",
+      "l": "Because the trait is fixed, important and easy to misread, honestly judging it is key to picking work that fits.",
+      "k": "join",
+      "b": "Novelty-driven fields need the trait. Most other work doesn't. Since you can't easily change it, a mismatch costs you happiness. And since nobody tests it and people fool themselves, you have to look hard at where you really stand. Graham wishes someone had told him this as a kid."
+     }
+    ]
+   },
+   {
+    "t": "The people around you set your limits",
+    "l": "Who you spend time with shapes which ideas you dare to say, and so which ideas you have.",
+    "c": [
+     {
+      "t": "Not knowing the conventions protects you",
+      "l": "Many nerds stay independent simply by not noticing what everyone is supposed to believe.",
+      "b": "Graham admits this may be cause and effect reversed. A conventional person would feel anxious not knowing what others think and would go and find out.",
+      "q": "It's hard to be a conformist if you don't know what you're supposed to conform to.",
+      "p": "Part 2"
+     },
+     {
+      "t": "Conformist company shrinks what you can think",
+      "l": "Among conventional people you hold back ideas, and ideas you can't say tend to stop coming.",
+      "b": "High school is the classic trap. Independent kids haven't been able to sort themselves out yet, and the place is small, inward-looking and insecure, which strengthens conformism. Its lesson: if something later feels \"like high school\", leave. For Graham that place is Twitter.\n\nGrowing startups have the same problem. Founders and early staff are almost always independent, but conventional people far outnumber them, so hiring dilutes the spirit. Founders end up speaking more freely with other founders than with their own employees. Possible fixes include hiring only independent people, keeping teams physically apart as Lockheed's Skunk Works did, and growing revenue without growing headcount.",
+      "q": "If you're surrounded by conventional-minded people, it will constrain which ideas you can express, and that in turn will constrain which ideas you have.",
+      "p": "Part 2"
+     },
+     {
+      "t": "One or two independent friends are enough",
+      "l": "You don't need a whole crowd of free thinkers, just a couple you talk with often.",
+      "b": "Such people are usually as eager to talk as you are, because they need you too. Good universities remain a great place to find them. Most students are still conventional, but there are clumps of independent ones instead of almost none."
+     },
+     {
+      "t": "Mix many kinds of thinkers, past and present",
+      "l": "Knowing many different groups weakens the pull of any one, and reading history lets you borrow minds from other times.",
+      "b": "\"Different\" here means thinking differently, not looking different, so such people may be right around the corner. Graham asks anyone with unusual knowledge what they know that others don't, and he asks because he really wants to know. Being part of several worlds also lets you carry ideas from one to another.\n\nHistory works the same way across time. He reads it to get inside past people's heads, the way you'd travel far to get a better fix on a point.",
+      "e": "A plumber or a beekeeper you meet at a party usually knows something surprising that most people don't."
+     },
+     {
+      "t": "Build a circle that frees your thinking",
+      "l": "Stay a bit unaware of the norms, avoid conformist rooms, keep a few independent friends, and spread your influences wide.",
+      "k": "join",
+      "b": "Each tactic attacks the same force from a different side. Ignorance of the norms gives conformity nothing to grip. Escaping high-school-like places removes the pressure. A few kindred friends make surprising ideas feel normal to say. Many varied influences, living and dead, keep any single group from setting your mind."
+     }
+    ]
+   },
+   {
+    "t": "Let nothing into your head unexamined",
+    "l": "Beyond choosing company, actively check the ideas you absorb, spoken or unspoken.",
+    "c": [
+     {
+      "t": "Silently ask \"Is that true?\"",
+      "l": "When someone tells you something, quietly weigh it yourself instead of swallowing it.",
+      "b": "The point is not to make others prove everything. You take on the burden of judging. Graham says you'll be surprised how often the answer is not an immediate yes."
+     },
+     {
+      "t": "Hunt for the new ideas behind broken ones",
+      "l": "Treat accepted beliefs as a puzzle: some will turn out wrong, so guess which, and look at what they were hiding.",
+      "b": "This should feel like an exciting quest for novelty, not dull mental hygiene. With any imagination you'll find too many leads, not too few.",
+      "q": "The end goal is not to find flaws in the things you're told, but to find the new ideas that had been concealed by the broken ones.",
+      "p": "Part 2"
+     },
+     {
+      "t": "Watch ideas spread like fashions",
+      "l": "Step back and you can see opinions move through groups in waves, just like a shirt style.",
+      "b": "The strongest influences are implicit, so you catch them by watching how other people get their ideas. Intellectual fashions exist in every field, but some are swamped by them. Politics is boring partly because anyone can hold an opinion on it, unlike set theory.",
+      "e": "A few people wear a certain shirt, then more, until half the room has it. Opinions catch on the same way."
+     },
+     {
+      "t": "Look where no one else is looking",
+      "l": "Questioning claims and spotting fashions keeps your mind your own and steers you toward unexplored ground.",
+      "k": "join",
+      "b": "Asking \"Is that true?\" filters explicit claims. Watching waves of fashion catches implicit ones. Treating it all as a hunt turns the filter into a source of new ideas. Unfashionable ideas are disproportionately likely to lead somewhere interesting.",
+      "q": "The best place to find undiscovered ideas is where no one else is looking.",
+      "p": "Part 2"
+     }
+    ]
+   },
+   {
+    "t": "Independence has three muscles",
+    "l": "Thinking for yourself breaks into care about truth, resistance to being told what to think, and curiosity.",
+    "c": [
+     {
+      "t": "Fastidiousness about truth",
+      "l": "Being picky about truth means carefully judging how sure you are of each belief.",
+      "c": [
+       {
+        "t": "Label every belief with a degree",
+        "l": "Independent minds rate each belief by how likely it is, instead of rounding to yes or no.",
+        "b": "Most people let belief rush to the extremes. Independent people will hold anything, from wild guesses to near certainties, but on topics they care about each idea carries a considered confidence level. Being picky doesn't mean never lying. It means never being fooled.",
+        "q": "the unlikely becomes impossible, and the probable becomes certain.",
+        "p": "Part 3"
+       },
+       {
+        "t": "Ideologies are a mystery sandwich",
+        "l": "Accepting a whole bundle of beliefs on faith disgusts a truth-picky mind.",
+        "b": "Graham compares it to someone fussy about food being handed a submarine sandwich stuffed with ingredients of unknown age and origin. Each belief should be inspected on its own."
+       },
+       {
+        "t": "Defiance without it breeds niche conformists",
+        "l": "Rejecting convention without caring about truth leads to conspiracy theories, which are another kind of obedience.",
+        "b": "These theories are often built to capture such people, so their followers obey a stricter master than ordinary convention. Political extremists feel like rebels but are often more swayed by their peers than average people are.",
+        "q": "They think themselves nonconformists, but actually they're niche conformists.",
+        "p": "Note 7"
+       },
+       {
+        "t": "A virtue that grows by wanting it",
+        "l": "Care about truth is the base of real independence, and it strengthens just by thinking about it.",
+        "k": "join",
+        "b": "Graded beliefs, distaste for ideologies and the conspiracy trap all show the same thing: without this pickiness, independence goes wrong. The good news is that thinking about what you're fussy about makes the fussiness grow. It can be taught to children too. Graham got a strong dose from his father. Widened to reject pandering, bogusness and pomposity, it extends into the arts."
+       }
+      ]
+     },
+     {
+      "t": "Resistance to being told what to think",
+      "l": "The most visible part of independence, often misread as merely saying no.",
+      "c": [
+       {
+        "t": "It is a delight, not just immunity",
+        "l": "In the most independent people, it is an active pleasure in ideas that overturn common wisdom.",
+        "b": "Words like \"unconventional\" make it sound purely negative. Graham says it is a positive force.",
+        "q": "It's not mere skepticism, but an active delight in ideas that subvert the conventional wisdom, the more counterintuitive the better.",
+        "p": "Part 3"
+       },
+       {
+        "t": "Novelty and humor share surprise",
+        "l": "New ideas often make us laugh, so a sense of humor tends to go with independent thinking.",
+        "b": "Some of the most novel ideas first looked almost like practical jokes. The link isn't perfect. Gödel and Dirac weren't known for jokes. But a humorless person who is otherwise typical is very likely conventional.",
+        "q": "novelty and humor share a certain kind of surprisingness",
+        "p": "Part 3"
+       },
+       {
+        "t": "Mostly innate, so shore it up with company",
+        "l": "This is the hardest part to increase, but independent friends help you keep it.",
+        "k": "join",
+        "b": "Because it is a playful delight close to humor, it shows early: adults who have it usually showed it, \"all too visibly\", as children. You can't do much to grow it, which is why the right company matters so much for protecting it."
+       }
+      ]
+     },
+     {
+      "t": "Curiosity",
+      "l": "The most interesting part, because it is what actually produces new ideas.",
+      "c": [
+       {
+        "t": "Curiosity is where new ideas come from",
+        "l": "If you want a short answer for where novel ideas start, it's curiosity, the feeling people have just before them.",
+        "e": "Wondering why a thing works the way it does usually comes right before a fresh idea about it."
+       },
+       {
+        "t": "Curiosity and independence predict each other",
+        "l": "In Graham's experience every independent person he knows is deeply curious, and every conventional one isn't.",
+        "b": "The exception is small children, who are all curious. Perhaps even conventional minds must be curious at first, to learn what the conventions are. Almost everyone is also curious about gossip."
+       },
+       {
+        "t": "Gluttons who keep eating after they're full",
+        "l": "Independent people are the ones whose curiosity doesn't switch off once they know the rules.",
+        "k": "join",
+        "b": "Curiosity breeds new ideas, and it tracks independence. Put together: everyone starts curious, but conventional people stop once they've learned the conventions, while independent people keep going.",
+        "q": "the independent-minded are the gluttons of curiosity, who keep eating even after they're full.",
+        "p": "Part 3"
+       }
+      ]
+     },
+     {
+      "t": "The muscles work together and stand in",
+      "l": "Two of the parts clear space in your mind, curiosity fills it, and any one can make up for the others.",
+      "k": "join",
+      "b": "Pickiness about truth and resistance both leave gaps where conventional beliefs would sit. Curiosity brings new ideas to fill them. They also substitute like muscles. Enough truth-pickiness creates gaps without much defiance. An empty space makes you more curious. Strong curiosity pushes out default beliefs by itself.\n\nSo there is no single model of an independent mind. Some are openly subversive, others quietly curious, but \"they all know the secret handshake\".",
+      "q": "fastidiousness about truth and resistance to being told what to think leave space in your brain, and curiosity finds new ideas to fill it.",
+      "p": "Part 3"
+     }
+    ]
+   },
+   {
+    "t": "Do what you're curious about",
+    "l": "If you want new ideas, let curiosity, not just love of the work, guide what you do.",
+    "k": "join",
+    "b": "All the threads meet here. Some work demands novelty and the trait is hard to change, so choosing work matters. Company and self-questioning protect the mind. Of the three muscles, curiosity is the one that generates ideas, can stand in for the others, and can be grown. So the practical advice ends with choosing work by curiosity.",
+    "q": "your motto should not be \"do what you love\" so much as \"do what you're curious about.\"",
+    "p": "Part 3",
+    "c": [
+     {
+      "t": "Curiosity is the most personal component",
+      "l": "Care about truth and resistance are general, but each person is curious about very different things.",
+      "b": "Few adults are curious about everything, and you can't choose what interests you. So you have to find your topics, or invent them if needed."
+     },
+     {
+      "t": "Indulging curiosity makes it grow",
+      "l": "Unlike most appetites, feeding curiosity makes it bigger rather than satisfying it.",
+      "q": "Questions lead to more questions.",
+      "p": "Part 3",
+      "e": "Looking up one odd fact about octopuses leads you to ten new questions about how they think."
+     },
+     {
+      "t": "Leave work that starves your curiosity",
+      "l": "If your current work barely engages your curiosity, change something.",
+      "b": "The first step in cultivating curiosity is avoiding situations that suppress it. This loops back to the start of the essay: the kind of work you pick shapes the kind of mind you keep."
+     },
+     {
+      "t": "Curiosity is the compass to novel ideas",
+      "l": "Because it is personal, grows when fed and dies in dull work, curiosity is the best guide to where your new ideas lie.",
+      "k": "join",
+      "b": "Its individuality tells you which direction is yours. Its habit of growing when indulged means following it keeps producing questions. Its fragility means you must protect it by choosing the right work. Together these make it the compass for anyone whose goal is to discover something new."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,228 @@
+{
+ "slug": "pg-goodart",
+ "title": "How Art Can Be Good",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Story, art and craft",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, December 2006. It has no page numbers, so citations name the essay's section headings (Opening, Audience, Error, Making It) or the endnote number.",
+  "url": "https://paulgraham.com/goodart.html"
+ },
+ "tree": {
+  "t": "Good art is real because humans share a nature",
+  "l": "Art is good when it interests people, and since people are built alike, what interests them is not random, so there really is good art and good taste.",
+  "b": "Graham sets out to kill the slogan \"taste is subjective.\" His move is to define good art by what art is for, which is interesting an audience. Then he points out that the audience, humanity, has a lot in common.\n\nIf good art exists, then **good taste** exists too. Good taste is just the ability to recognize good art. The rest of the essay explains why we can't simply poll people to find it, how a single person can get closer to it, and why the whole question matters most to the people who make things.",
+  "q": "There is such a thing as good art. It's art that interests its human audience, and since humans have a lot in common, what interests them is not random.",
+  "p": "Error",
+  "c": [
+   {
+    "t": "A childhood faith in relativism",
+    "l": "Graham grew up believing no one's taste was better than anyone else's, and went to art school, where he saw that belief at work.",
+    "k": "context",
+    "b": "He wrote the essay because he was tired of hearing \"taste is subjective\" and wanted to end it for good. He also explains why the idea is so appealing to children. Adults are always telling kids they have a lot to learn, but on taste a kid's opinion counts exactly as much as any adult's. His advice is to be suspicious of anything you believed as a kid that you badly wanted to believe.",
+    "q": "To a kid, this idea is crack.",
+    "p": "Note 2"
+   },
+   {
+    "t": "No good taste means no good art",
+    "l": "If no one's taste is better, then no artwork is better either, and that leads to absurd results.",
+    "c": [
+     {
+      "t": "Taste and good art stand or fall together",
+      "l": "If some art were good, the people who liked it would have better taste, so throwing out taste also throws out good art.",
+      "b": "The two ideas are linked. Saying \"there is no good taste\" quietly also says there are no good artworks and no artists who are good at their craft."
+     },
+     {
+      "t": "Makers face taste as a daily choice",
+      "l": "Anyone making something keeps having to decide whether a change makes it better.",
+      "b": "For a painter, taste is a practical question, not a debate topic. Would changing that corner improve the picture? If nothing is ever better than anything else, the question has no answer and the work has no point.",
+      "q": "If there's no such thing as better, it doesn't matter what you do.",
+      "p": "Opening"
+     },
+     {
+      "t": "The blank canvas would equal the Sistine Chapel",
+      "l": "With no standard of good, buying a ready-made blank canvas would be as great an achievement as Michelangelo's ceiling.",
+      "b": "It would even be *more* impressive, since it gets the same result with less effort. That conclusion is plainly wrong, and its wrongness is the thread Graham pulls to unravel relativism.",
+      "e": "Hanging a store-bought white canvas and calling it your masterpiece."
+     },
+     {
+      "t": "The absurdity demands a real standard",
+      "l": "Since the blank canvas clearly isn't as good as the Sistine Chapel, there must be some real sense in which art can be better or worse.",
+      "k": "join",
+      "b": "The link between taste and art means you can't keep one and drop the other. The maker's daily choices only make sense if \"better\" exists. The blank canvas case shows that denying it is absurd. Together they set the puzzle: where does the standard come from?"
+     }
+    ]
+   },
+   {
+    "t": "Art's job is to interest an audience that shares a lot",
+    "l": "Good art is art that does its job, which is interesting people, and people react to many things in the same way.",
+    "b": "\"Interest\" can mean many things. Some art is meant to shock, some to please, some to grab you, some to sit quietly in the background. All of it has to work on an audience, though, and the audience has a great deal in common.",
+    "q": "Art has a purpose, which is to interest its audience.",
+    "p": "Audience",
+    "c": [
+     {
+      "t": "Shared wiring: faces, colors, depth, edges",
+      "l": "Nearly all humans are built to notice faces, primary colors, 3D shapes and clear edges.",
+      "b": "Babies recognize faces almost from birth, and faces seem to have evolved alongside our interest in them. Primary colors are special because of how our eyes work. Images of 3D objects grab us because of how vision works, and underneath that, edge-finding makes sharp shapes more engaging than blur.\n\nThis doesn't mean good paintings need faces. It means every viewer's \"visual piano\" has that key on it. Advertising shows how reliably faces work.",
+      "q": "the face is the body's billboard.",
+      "p": "Audience",
+      "e": "A painting with a face in it pulls the eye before a landscape hanging next to it does."
+     },
+     {
+      "t": "Tastes spread in rings like ripples",
+      "l": "Some things appeal to you and your friends, some to your generation, some to all humans, and maybe some to any thinking being.",
+      "b": "So the question isn't simply \"are there standards or not.\" There are rings of wider and wider agreement, with overlapping ripples in the middle for groups such as men or a given culture. Math may be the outermost ring. Graham expects that even space aliens would mostly agree with us about which of two proofs is more elegant, which is what Erdos meant by proofs from \"God's book.\"",
+      "q": "tastes are a series of concentric rings, like ripples in a pond.",
+      "p": "Audience"
+     },
+     {
+      "t": "\"Good\" means good for all humans",
+      "l": "When people call art simply good, they mean it would engage any human, and that is a meaningful test.",
+      "b": "Good art is always good *for some audience*. Saying art is just \"good\" still makes sense because there's a default audience: the set of all possible humans. \"Human\" is fuzzy at the edges, but we share enough for the test to have teeth.\n\nIt also answers the old worry about whose opinion counts. You don't have to pick a few people and crown their views correct. Whoever you pick, they'll find faces engaging."
+     },
+     {
+      "t": "Good art is a property of objects",
+      "l": "If almost everyone reacts to a thing the same way, that reaction counts as a fact about the thing, like being poisonous.",
+      "b": "Philosophers often said beauty lives in the viewer's head, so it is \"subjective,\" not a property of objects. Graham's point is that the choice is a false one. Being toxic to humans is a property of a substance even though it is defined by its effect on people. Being good art works the same way.",
+      "q": "You don't have to choose between something being a property of the subject or the object if subjects all react similarly.",
+      "p": "Audience"
+     },
+     {
+      "t": "\"Better\" means \"more interesting to people\"",
+      "l": "Because human preferences aren't random, an artist can ask what would make the work more interesting to people, and the question has a real answer.",
+      "k": "join",
+      "b": "Shared wiring gives solid ground. The rings show how wide that ground reaches. The all-humans audience makes plain \"good\" meaningful. The toxicity comparison shows the result is a fact about the artwork. Together they resolve the blank canvas puzzle: the Sistine Chapel ceiling is simply more interesting to people."
+     }
+    ]
+   },
+   {
+    "t": "A vote would only measure error",
+    "l": "Even though appeal to humans is the test, polling people fails, because tricks, fame and social pressure drown out their real reactions.",
+    "b": "For things nature makes, a vote might work. Graham would eat the apple the world voted most delicious. A painting voted best would be a gamble, because made things come loaded with distortions.",
+    "c": [
+     {
+      "t": "Artists trick their audience",
+      "l": "Unlike apple trees, artists often deliberately manipulate how we judge their work.",
+      "c": [
+       {
+        "t": "The fake-quick-sketch trick",
+        "l": "Illustrators sometimes make work look done faster than it was, so viewers are wowed by the apparent skill.",
+        "b": "Every artwork sets expectations by how finished it looks. Nobody expects photo accuracy from a quick sketch, so a \"quick sketch\" that is secretly labored looks miraculous.",
+        "e": "Saying something clever as if it just occurred to you, when you worked it out the day before."
+       },
+       {
+        "t": "A trick shows contempt for the audience",
+        "l": "What makes something a trick is that it's made by someone who looks down on the people it's aimed at.",
+        "b": "The 1950s Ferrari designers were probably building cars they themselves loved. Graham imagines GM marketers telling designers that SUV buyers just want to look manly, so skip the suspension and make the thing look big and tough. Sometimes artists use tricks without knowing it, by copying art that does.",
+        "q": "Roughly, it's something done with contempt for the audience.",
+        "p": "Error"
+       },
+       {
+        "t": "Tricks bypass judgement instead of earning it",
+        "l": "Both kinds of trick win approval by exploiting how viewers react, not by being genuinely good.",
+        "k": "join",
+        "b": "The false-finish trick exploits our expectations, and the contempt test explains the motive behind it. Together they show why a crowd's approval can be manufactured, which is part of why a vote fails."
+       }
+      ]
+     },
+     {
+      "t": "Fame drowns out the painting",
+      "l": "Recognizing a famous work is so overwhelming that most people never actually respond to it as a picture.",
+      "b": "The Mona Lisa sits behind thick glass in a crowd of people taking selfies. The Louvre could swap in a copy and no one would notice. It's actually a small, dark painting. Labeled as a portrait by an unknown fifteenth century artist, it would get walked past.",
+      "q": "For the average person, brand dominates all other factors in the judgement of art.",
+      "p": "Error"
+     },
+     {
+      "t": "We trick ourselves into liking things",
+      "l": "Afraid of seeming uncultured, adults don't just say they like approved art, they actually train themselves to like it.",
+      "q": "they actually make themselves like things they're supposed to.",
+      "p": "Error"
+     },
+     {
+      "t": "The signal is real but unmeasurable by polling",
+      "l": "Human appeal is a valid test, but tricks, fame and self-deception are so strong that a poll mostly picks up the distortions.",
+      "k": "join",
+      "b": "Tricks come from the artist, fame from the culture, and self-deception from the viewer. Stack them together and the true human reaction is buried. Graham compares it to finding north with a compass that has a magnet sitting next to it.",
+      "q": "There are sources of error so powerful that if you take a vote, all you're measuring is the error.",
+      "p": "Error"
+     }
+    ]
+   },
+   {
+    "t": "Use yourself as the instrument, after removing the error",
+    "l": "You're human, so you can approximate the basic human reaction by cleaning the distortions out of your own judgement.",
+    "b": "The two main kinds of error are tricks played by the artist and biases from your own circumstances. Tricks are easier to defeat, and circumstances are harder, but you can move in the right direction on both.",
+    "c": [
+     {
+      "t": "Catalog tricks until they stop working",
+      "l": "Once you understand how a trick is done, it usually loses its power over you.",
+      "b": "When some art gives off a whiff of dishonesty, stop and work out what's going on. This applies to shiny stuff made to dazzle ten-year-olds and to showy avant-garde stuff made to impress would-be intellectuals alike. With enough examples you become a connoisseur of trickery in general, like a professional magician.",
+      "e": "At ten, Graham was awed by airbrushed lettering that looked like shiny metal. Once he learned how it was done, it looked cheesy, like trying to win an argument by shouting."
+     },
+     {
+      "t": "Wear down a famous work's fame",
+      "l": "Go back to a famous painting again and again, and stand close, until you see it as a painting rather than a celebrity.",
+      "b": "After a few days the fame wears off. Up close you see details that reproductions lose, so you're seeing them for the first time instead of recognizing a familiar image."
+     },
+     {
+      "t": "Travel in time and space",
+      "l": "Learning what other cultures and past eras loved loosens the grip of whatever you grew up with.",
+      "b": "You can never become a fully universal person, if only because time runs one way. You can still widen your taste, and you can use breadth as a test.",
+      "q": "But if you find a work of art that would appeal equally to your friends, to people in Nepal, and to the ancient Greeks, you're probably onto something.",
+      "p": "Error"
+     },
+     {
+      "t": "Good taste is tasting art like apples",
+      "l": "People with good taste are the ones who are hard to trick and don't just like what they grew up with.",
+      "k": "join",
+      "b": "Most people judge art like someone tasting a dish of half apples, half jalapenos. All they taste is the peppers. Seeing through tricks and fame, and widening your experience, strips the peppers away so you taste the apple itself.\n\nPeople who did this would still differ somewhat, but they'd agree on a lot. They'd nearly all prefer the Sistine Chapel to a blank canvas. That shows you *can* pick out some people as having better taste. Even real apples can fool the eye: Red Delicious was bred to look good in stores, not to taste good.",
+      "q": "they're the ones who actually taste art like apples.",
+      "p": "Error"
+     }
+    ]
+   },
+   {
+    "t": "Believing in good art frees makers to make it",
+    "l": "The biggest payoff of the argument is not better art criticism but artists who are once again allowed to aim for greatness.",
+    "k": "join",
+    "b": "Everything before this builds the case: denying good art is absurd, shared human nature grounds it, error explains why it's hard to see, and a cleaned-up judgement can see it. Graham doesn't expect critics to say anything more useful once \"good\" is allowed. Much of what was historically said about good taste was nonsense, which is partly why relativism caught on. The real beneficiaries are the people who make things.",
+    "c": [
+     {
+      "t": "The art world is afraid of the word \"good\"",
+      "l": "People whose job is judging art hide behind safe words like \"significant\" or \"important.\"",
+      "b": "Curators are partly trapped. For recent art, what gets shown is driven by market price, which is largely set by rich collectors. So curators often must include work they think is bad, and neutral language is not always dishonesty."
+     },
+     {
+      "t": "Art school has retired the idea of good",
+      "l": "Ambitious students arrive hoping to be great and are told instead to explore their personal vision.",
+      "b": "Without a standard of good, effort shifts from the work to the theory around it, and people get very good at talking about art. When a student in Graham's class asked why artists don't paint like the fifteenth century masters anymore, the room went silent. The professor said, \"we're interested in different questions now.\"",
+      "q": "the first thing they learn is that the concept of good has been retired.",
+      "p": "Making It",
+      "e": "An artist's statement like \"my work represents an exploration of gender and sexuality in an urban context\" doing the job the work itself used to do."
+     },
+     {
+      "t": "Florence made great things by believing it could",
+      "l": "Fifteenth century Florentine artists competed fiercely to outdo each other because they took greatness to be real.",
+      "b": "They worked like mathematicians or physicists today. Florence's wealth helped, and photography hadn't yet killed portrait income or made brand rule the art market. Graham isn't saying good art equals old European art. He means copy their energy and honesty, not their style.",
+      "q": "one of the reasons artists in fifteenth century Florence made such great things was that they believed you could make great things.",
+      "p": "Making It"
+     },
+     {
+      "t": "Aim for greatness, and people will notice",
+      "l": "Wanting to make great things is not naive or outdated, because good art is real and a real audience can recognize it.",
+      "k": "join",
+      "b": "The art world's nervousness and the art schools' retreat are what get in the way. Florence shows what happens when makers believe greatness is possible. The Florentines' belief was not a useful illusion. They were right, and since good art is a property of the work that humans can detect, effort put into it will find people who see it.",
+      "q": "There is such a thing as good art, and if you try to make it, there are people who will notice.",
+      "p": "Making It"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,238 @@
+{
+ "slug": "pg-goodwriting",
+ "title": "Good Writing",
+ "author": "Paul Graham",
+ "year": "2025",
+ "kind": "essay",
+ "themes": [
+  "Story, art and craft",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Online essay at paulgraham.com, May 2025. It has no page numbers, so citations give the paragraph number of the main text (counting from the first) or the endnote number.",
+  "url": "https://paulgraham.com/goodwriting.html"
+ },
+ "tree": {
+  "t": "Writing that sounds good tends to be right",
+  "l": "How well your sentences sound and how correct your ideas are turn out to be closely linked, not separate qualities.",
+  "b": "There are two ways writing can be good. It can **sound** good, with nice flowing sentences. Or its **ideas** can be right. You might expect these to be as unrelated as a car's speed and its paint colour.\n\nGraham argues they are connected. Polishing how a piece sounds helps you fix its ideas. More deeply, the natural rhythm of a sentence comes from the shape of the thought inside it. The link has limits, but it is strong enough that it is hard to be right without sounding right.",
+  "q": "I think writing that sounds good is more likely to be right.",
+  "p": "para 1",
+  "c": [
+   {
+    "t": "Two kinds of good look unrelated",
+    "l": "Sounding good and being right seem like separate goals, so a connection between them needs explaining.",
+    "b": "Graham calls this the most exciting kind of idea: one that seems both preposterous and true. Before explaining it, he sets out what each kind of good means and why he believes they are linked.",
+    "c": [
+     {
+      "t": "Right means the right true things",
+      "l": "Getting ideas right means more than saying true things. It means picking the conclusions that matter and developing each to the right depth.",
+      "b": "An essay can contain only true sentences and still be bad, because it chases minor points or skims the important ones. Graham's \"right\" includes judgement about what to say and how far to take it.",
+      "q": "getting the ideas right is not just a matter of saying true things, but saying the right true things.",
+      "p": "para 4"
+     },
+     {
+      "t": "He is never forced to choose",
+      "l": "However hard Graham pushes on both goals, the best-sounding sentence and the best-reasoned sentence never pull apart.",
+      "b": "If two goals are truly unrelated, pushing one far enough always costs you the other. A car built for top speed gives up comfort or price. Writing does not behave like that. Fixing sentences that sound bad seems to help get the ideas right.",
+      "e": "A designer who wants a phone both thinner and longer-lasting eventually hits a trade-off. A writer improving rhythm and accuracy usually does not."
+     },
+     {
+      "t": "The one exception: ideas are trees, essays are lines",
+      "l": "Squeezing a new point into the middle of a finished essay can damage the flow, because branching ideas must be forced into a single line of text.",
+      "b": "This is the nearest thing to a case where sound and sense clash. Graham says the real cause is the mismatch between branching thought and linear prose, not a conflict between sound and truth. Sometimes the only fix is an endnote.",
+      "q": "the ultimate source of this problem is that ideas are tree-shaped and essays are linear.",
+      "p": "note 1"
+     },
+     {
+      "t": "So the link calls for an explanation",
+      "l": "Right needs care to define, and the trade-off you would expect never shows up, so something must tie sound and sense together.",
+      "b": "Defining \"right\" as developing ideas well shows what is at stake. The missing trade-off is the evidence that the two are linked. The one exception turns out to come from somewhere else. Together these set up the question of how sound could possibly help sense.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Polishing sound helps you fix ideas",
+    "l": "Working to make sentences sound better improves the ideas, both without your noticing and by helping you spot problems.",
+    "c": [
+     {
+      "t": "Rewriting shakes the bin of ideas",
+      "l": "Any forced rewrite tends to leave the ideas better, the way shaking a bin makes its contents pack tighter.",
+      "c": [
+       {
+        "t": "The line-too-long discovery",
+        "l": "When laying out his first book, Graham rewrote sections to cut a single line, and the result was always better.",
+        "b": "Sometimes a section ran one line past the page. Instead of fiddling with spacing, Graham rewrote the text to be a line shorter. The constraint was completely arbitrary, yet he always ended up preferring the new version. He thinks almost anyone could improve a random paragraph by making it slightly shorter or longer.",
+        "q": "You'd expect such an arbitrary constraint to make the writing worse. But I found, to my surprise, that it never did.",
+        "p": "para 5"
+       },
+       {
+        "t": "Shaking only allows tighter packing",
+        "l": "Random shakes make objects in a bin pack cleverly, because gravity blocks every move toward looser packing.",
+        "b": "No single shake is aimed at fitting two objects together. But gravity acts as a one-way filter: moves that loosen the packing get undone, moves that tighten it stay. Repeat this enough and the objects find remarkably neat arrangements.",
+        "q": "Gravity won't let them become less tightly packed, so any change has to be a change for the better.",
+        "p": "para 7",
+        "e": "Shake a box of cereal and it settles lower than when it was first poured."
+       },
+       {
+        "t": "You won't rewrite toward less truth",
+        "l": "When you redo an awkward sentence, you'd never accept a version that is less true, so changes to the ideas only go upward.",
+        "b": "Your own sense of truth plays the role of gravity. A rewrite might change the ideas in all sorts of ways, but you couldn't bear one that made them worse. So the only changes that survive are improvements.",
+        "q": "If you have to rewrite an awkward passage, you'll never do it in a way that makes it less true.",
+        "p": "para 8"
+       },
+       {
+        "t": "Shake too hard and it backfires",
+        "l": "A huge artificial constraint, like alternating one- and two-syllable words, would start to hurt the ideas.",
+        "b": "Shake a bin violently and things come loose. In the same way, the trick works for small arbitrary pressures, not crushing ones that leave no room to say what you mean.",
+        "p": "note 2"
+       },
+       {
+        "t": "Arbitrary pressure plus a truth filter improves ideas",
+        "l": "Small random pushes to rewrite, filtered by your refusal to say less true things, steadily ratchet the ideas toward better.",
+        "b": "The layout story is the evidence. The bin is the mechanism. Your sense of truth is the gravity that makes it one-way. The limit shows the pushes must stay gentle. This is the unconscious way sound helps sense.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The writer is the first reader",
+      "l": "Smooth writing is easier to reread, and rereading is where a writer catches mistakes.",
+      "c": [
+       {
+        "t": "Writing is mostly rereading",
+        "l": "Graham spends far more time reading his drafts than writing them, rereading some parts 50 or 100 times.",
+        "b": "Each reread replays the thoughts in the passage. Flowing writing costs less effort to read, so the writer can afford more passes and pay more attention to the ideas themselves.",
+        "q": "Because the writer is the first reader.",
+        "p": "para 10"
+       },
+       {
+        "t": "Feel for what catches",
+        "l": "Rereading is like sanding wood: you run over it again and again, feeling for any spot that catches.",
+        "b": "A rough patch in an easy-to-read essay stands out. In clumsy prose, everything catches, so a real error in reasoning hides among the general friction.",
+        "q": "like someone sanding a piece of wood, does anything catch? Does anything feel wrong?",
+        "p": "para 10"
+       },
+       {
+        "t": "Smoothness makes errors visible",
+        "l": "The easier a draft is to read, the more clearly its real mistakes stand out, so you can fix them on purpose.",
+        "b": "Heavy rereading gives you many chances to notice problems, and smooth prose makes each problem easier to feel. This is the conscious way sound helps sense.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Polish fixes ideas unconsciously and consciously",
+      "l": "Making writing sound good shakes the bin of ideas and also makes the remaining mistakes easier to see.",
+      "b": "The bin explains the improvement you get without trying. The first-reader point explains the improvement you get by looking. Both show that sound helps you reach right ideas. Graham then asks a stranger question: is sounding good tied to being right in itself?",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Good sound comes from the shape of ideas",
+    "l": "Writing sounds good when its rhythm matches the natural rhythm of the thought behind it.",
+    "c": [
+     {
+      "t": "Some words sound like what they mean",
+      "l": "At the smallest scale, many English words echo their meaning in their sound.",
+      "b": "Graham's examples are glitter, round, scrape, prim and cavalcade. But he says the sound of good writing depends much more on how words are put together than on single words.",
+      "e": "\"Scrape\" is harsh and drawn out, like the action it names."
+     },
+     {
+      "t": "Good rhythm is irregular on purpose",
+      "l": "Prose rhythm isn't steady like music or verse, because it has to follow ideas of many different shapes.",
+      "b": "Simple ideas want short, plain statements. Subtle ideas need longer, more complicated sentences to tease out their implications. A fixed beat would force every idea into the same shape, so it would sound worse, not better.",
+      "q": "the rhythm of good writing has to match the ideas in it, and ideas have all kinds of different shapes.",
+      "p": "para 13"
+     },
+     {
+      "t": "An essay is a cleaned-up train of thought",
+      "l": "Thinking has its own natural rhythm, and a good essay keeps that rhythm while tidying the mess.",
+      "b": "Graham compares it to dialogue, which is conversation with the stumbles removed. So when an essay sounds right, it's not just pleasing. It has the rhythm its thinking naturally has.",
+      "q": "An essay is a cleaned up train of thought, in the same way dialogue is cleaned up conversation, and a train of thought has a natural rhythm.",
+      "p": "para 14"
+     },
+     {
+      "t": "Bad sound signals muddled meaning",
+      "l": "Good writers treat \"this doesn't sound right\" as a cue to ask what they actually mean.",
+      "b": "Graham often doesn't separate the two problems at all. While writing this very essay, a paragraph repeated phrases from the one before it. When the repetition annoyed him enough to fix, he found it reflected a problem in the underlying ideas, and he fixed both at once.",
+      "q": "I just think Ugh, this doesn't sound right; what do I mean to say here?",
+      "p": "para 14"
+     },
+     {
+      "t": "Sound is a plane's shape, not a car's colour",
+      "l": "How writing sounds is part of how it works, the way a plane that looks right tends to fly right.",
+      "b": "Word sounds are a small link. The real link is rhythm: good rhythm is the natural rhythm of a thought, so you can use it to check the thought. Graham cites the aircraft designer Kelly Johnson: if it looks good, it will fly well.",
+      "q": "The sound of writing turns out to be more like the shape of a plane than the color of a car.",
+      "p": "para 15",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The link has limits",
+    "l": "Sound predicts sense only when the writing develops the ideas, and it guarantees consistency rather than truth.",
+    "c": [
+     {
+      "t": "Only when writing develops ideas",
+      "l": "The link holds when you think by writing, not when you write up ideas you got some other way.",
+      "b": "If you build something or run an experiment and then write a paper about it, the ideas live in the work. The paper can be badly written and still describe good ideas. Textbooks and popular surveys can be bad for the same reason: the author is describing other people's ideas, not developing their own.",
+      "e": "A brilliant lab result can sit inside a clumsy, hard-to-read paper."
+     },
+     {
+      "t": "Beautiful lies need method acting",
+      "l": "A liar can write something beautiful and false, but only by first nearly believing it.",
+      "b": "Like an honest writer, the liar presents a smooth, well-formed train of thought. The difference is where it attaches to the world. The reasoning would hold if certain false premises were true. Graham's example: if a country had a fixed number of jobs, immigrants really would be taking them.",
+      "q": "The way to write something beautiful and false is to begin by making yourself almost believe it.",
+      "p": "para 18"
+     },
+     {
+      "t": "Sound tracks consistency, honesty adds truth",
+      "l": "Good-sounding writing is more likely to hang together, and if the writer is honest, hanging together and being true meet.",
+      "q": "Better sounding writing is more likely to be internally consistent. If the writer is honest, internal consistency and truth converge.",
+      "p": "para 19"
+     },
+     {
+      "t": "Clumsy writing is a reliable warning",
+      "l": "You can't assume beautiful writing is true, but you can usually assume clumsy writing got the ideas wrong.",
+      "b": "Only being developed by thinking makes sound track sense, and liars can fake smoothness by building on false premises. So beauty is not proof. But the reverse test survives all these limits: awkwardness is a good sign that the thinking went wrong somewhere.",
+      "q": "something that seems clumsily written will usually have gotten the ideas wrong too.",
+      "p": "para 20",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Sound and sense are two ends of one rope",
+    "l": "The two kinds of good writing are joined by many loose strands, so it is hard to move one without moving the other.",
+    "b": "The bin, the first reader, rhythm, and the clumsiness warning are separate strands. None of them alone is a rigid law, and the limits show each can slip. Twisted together, they make a strong connection.",
+    "q": "the goodness of good writing is not a rod but a rope, with multiple overlapping connections running through it.",
+    "p": "para 21",
+    "k": "join",
+    "c": [
+     {
+      "t": "Many strands, not one rigid bar",
+      "l": "No single mechanism links sound and sense. Several overlapping ones do, each with its own weak spots.",
+      "b": "A rod would mean beautiful writing is always true. A rope means the link can bend, as with liars or written-up experiments, while still holding overall."
+     },
+     {
+      "t": "Pull one end and the other follows",
+      "l": "Improving how writing sounds usually improves the ideas, and getting the ideas right usually makes it sound better.",
+      "b": "Graham ends with the short form of the whole essay: it's hard to be right without sounding right."
+     },
+     {
+      "t": "Caring how sentences sound isn't frivolous",
+      "l": "Because sound and sense move together, fussing over how a sentence sounds is real work on the ideas.",
+      "b": "If sound and sense were unrelated, polishing prose would be decoration. Because they are joined like a rope, treating an awkward sentence as a problem worth fixing is one of the best tools a writer has for thinking clearly.",
+      "e": "When a sentence keeps snagging on reread, rewriting it until it flows often reveals that you didn't yet know what you meant.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

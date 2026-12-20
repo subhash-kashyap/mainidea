@@ -49,7 +49,7 @@ vercel.json               hosting: Vercel runs build_all.py on every push and se
 
 Top level: `slug, title, author, year, kind, themes (1 to 2 from the list in shelf.py), source{label}, tree`.
 
-Papers: `kind: "paper"` puts a map under **Research papers** on the shelf (its own filter, a paper-style cover, rows by theme). Papers can also carry `venue` (journal, shown on the cover), `sub` (a subcategory row inside its theme, such as "Indian origins" or "AI and chatbots") and `source.url` / `source.license`. Only map papers that are legally free to read (open access, PubMed Central, author or institutional copies, public-domain government documents).
+Kinds: `kind: "article"` or `"essay"` puts a map under **Essays and blogs** (with `sub` set to the author, e.g. "Paul Graham"). `kind: "paper"` puts a map under **Research papers** on the shelf (its own filter, a paper-style cover, rows by theme). Papers can also carry `venue` (journal, shown on the cover), `sub` (a subcategory row inside its theme, such as "Indian origins" or "AI and chatbots") and `source.url` / `source.license`. Only map papers that are legally free to read (open access, PubMed Central, author or institutional copies, public-domain government documents).
 
 Each node: `t` title (short), `l` one-line gist, `b` body (markdown, a few short paragraphs), `q` quote (exact, optional), `p` page or location of the quote, `e` the book's own example, `k` "join" or "context" (optional), `c` children. Added by enrichment: `img {src, cap, alt, p}` and `w [{t, label}]`.
 

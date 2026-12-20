@@ -1,0 +1,298 @@
+{
+ "slug": "pg-essay",
+ "title": "The Age of the Essay",
+ "author": "Paul Graham",
+ "year": "2004",
+ "kind": "essay",
+ "themes": [
+  "Story, art and craft",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Online essay, September 2004. No page numbers; citations name the essay's section headings (Mods, No Defense, Trying, The River, Surprise, Observation, Disobedience).",
+  "url": "https://paulgraham.com/essay.html"
+ },
+ "tree": {
+  "t": "A real essay is a try, not a defense",
+  "l": "A real essay is something you write to figure out what you think, not a fixed opinion you defend the way school taught you.",
+  "b": "Graham sets the essay you wrote in high school against the real thing. The school version picks a thesis about literature and defends it. The real version starts with a question about anything at all and follows it wherever the most surprising ideas lead.\n\nHe explains how the school form got so strange, what a real essay does instead, how to find the surprises that make one worth reading, and why the habit underneath all of it is disobedience.",
+  "q": "An essay is something you write to try to figure something out.",
+  "p": "Trying",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this to tell the other side of the story about the dull essays everyone had to write in high school.",
+    "k": "context",
+    "b": "He opens with the familiar recipe: topic sentence, introduction, supporting paragraphs, conclusion, all in the service of some claim like \"Ahab is a Christ-like figure.\" Everyone he talked to while writing remembered English class as pointless. He wanted to show what an essay really is, and how he writes one."
+   },
+   {
+    "t": "School essays are two historical accidents",
+    "l": "The school essay is about literature and defends a thesis only because of old habits whose reasons have been forgotten.",
+    "c": [
+     {
+      "t": "Writing got welded to literature",
+      "l": "Writing classes ended up being about books because of a chain of accidents in how universities grew.",
+      "c": [
+       {
+        "t": "Studying old texts was once urgent work",
+        "l": "Around 1100, Europe rediscovered the ancient classics, and absorbing them really was the most important scholarly job for centuries.",
+        "b": "The ancient civilizations were so far ahead that it was as if visitors had arrived from another solar system. Studying their texts was a kind of intellectual archaeology. That work was largely finished by about 1350, but schools change more slowly than scholarship. Studying ancient texts was still the backbone of the curriculum in the 19th century.",
+        "e": "By 1350 someone who wanted to learn science could find better teachers than Aristotle among people alive at the time."
+       },
+       {
+        "t": "Modern literature copied the classics' prestige",
+        "l": "If old texts deserved study, people asked, why not new ones? So English literature became a university subject.",
+        "b": "The honest answer was that the archaeology was no longer needed. Nobody wanted to say so, because it implied classicists were working on minor problems. Newer colleges taught English literature from the 1820s. Harvard only got a professor of it in 1876, and Oxford in 1885. Oxford had a chair of Chinese before it had one of English."
+       },
+       {
+        "t": "Research universities left writing without a subject",
+        "l": "When professors had to do research, writing teachers had nothing to research, so they took up literature.",
+        "b": "The German model of the research university spread through the US from Johns Hopkins in 1876. A math professor could do original math, but what original research can you do on composition? The closest thing was English literature. Writing passed to English professors, and that had two costs. An expert on literature need not write well, any more than an art historian must paint well. And the subject of student writing turned into literature, because that was what the professors cared about. In 1892 a national education body recommended merging literature and composition in high schools, and high schools copied the universities."
+       },
+       {
+        "t": "Students are three steps from real work",
+        "l": "High schoolers imitate English professors, who imitate classical scholars, who inherited work that mattered 700 years ago.",
+        "k": "join",
+        "b": "Each step feeds the next. The classics gave literature its prestige. Research pressure handed writing to literature professors. Schools then copied the universities. Without knowing it, students end up writing imitations of what English professors published in their journals decades earlier, so of course the exercise feels pointless.",
+        "q": "we're now three steps removed from real work",
+        "p": "Mods"
+       }
+      ]
+     },
+     {
+      "t": "Thesis defense comes from law schools",
+      "l": "Taking a side and arguing it is a lawyer's habit that medieval universities passed down to us.",
+      "c": [
+       {
+        "t": "Medieval universities trained advocates",
+        "l": "Early universities were closer to law schools than seminaries, and they trained students to argue either side.",
+        "b": "Rhetoric, the art of arguing persuasively, made up a third of the undergraduate curriculum. The usual form of discussion was the disputation, a formal debate. The old meaning survives in the \"thesis defense\": the thesis was the position you took, and the dissertation was the argument defending it."
+       },
+       {
+        "t": "The five-paragraph essay is a trial",
+        "l": "The topic sentence is your case, the body paragraphs are your blows, and the conclusion is a closing speech.",
+        "b": "Graham never understood why school conclusions just restated the first paragraph in different words. Once you know the form comes from the courtroom, it makes sense.",
+        "q": "It's the concluding remarks to the jury.",
+        "p": "No Defense"
+       },
+       {
+        "t": "Defending a position locks the question",
+        "l": "Arguing a fixed side hides subtleties, and worse, it never lets you change the question you're asking.",
+        "b": "Advocacy may be a necessary evil in a legal dispute. But it is a poor way to reach the truth, and Graham thinks lawyers would agree. If the real insight lies in asking something different, a defender can't get there.",
+        "q": "The real problem is that you can't change the question.",
+        "p": "No Defense"
+       },
+       {
+        "t": "Convince because you're right, not clever",
+        "l": "Good writing should persuade because its answers are correct, so a weak spot calls for rethinking, not cleverer arguing.",
+        "k": "join",
+        "b": "This is what the courtroom origin, the trial-shaped form and the locked question all point to. Graham asks friends which parts of a draft bore them and which seem unconvincing. He cuts the boring parts. He fixes the unconvincing ones by talking the matter over, and usually he ends up changing what he was saying, not just how he said it.",
+        "q": "As the reader gets smarter, convincing and true become identical, so if I can convince smart readers I must be near the truth.",
+        "p": "No Defense"
+       }
+      ]
+     },
+     {
+      "t": "The school essay isn't an essay at all",
+      "l": "A literature-bound piece that defends a thesis may be a valid kind of writing, but historically it doesn't deserve the name essay.",
+      "k": "join",
+      "b": "Both accidents feed this. The pull toward literature makes school writing boring, and the defense structure makes it closed-minded. Writing that sets out to persuade is a real form, but calling it an essay is a historical mistake. An essay is something else."
+     }
+    ]
+   },
+   {
+    "t": "An essay is an attempt to figure something out",
+    "l": "Montaigne named his writings \"essais\", meaning attempts, because he wrote to find out what he thought.",
+    "c": [
+     {
+      "t": "Start with a question, not a thesis",
+      "l": "You can't start with a thesis, because you don't have one yet and may never have one.",
+      "b": "In 1580 Michel de Montaigne published what he called essais. The French verb essayer means \"to try\". So an essay starts with a question and goes looking.",
+      "q": "You notice a door that's ajar, and you open it and walk in to see what's inside.",
+      "p": "Trying"
+     },
+     {
+      "t": "Writing creates the ideas",
+      "l": "Putting thoughts into words doesn't just record them, it produces most of them.",
+      "b": "Why write instead of just thinking? This was Montaigne's great discovery. Graham says \"helps\" is far too weak a word, because most of what ends up in his essays only occurred to him once he sat down to write.",
+      "q": "Expressing ideas helps to form them.",
+      "p": "Trying"
+     },
+     {
+      "t": "An audience forces you to think well",
+      "l": "Knowing others will read your writing makes you think harder, so writing only for yourself tends to fizzle out.",
+      "b": "When Graham writes just for himself and hits a difficulty, he ends with a few vague questions and drifts off for a cup of tea. Many published pieces fizzle the same way. Newsmagazine staff writers pick explosive questions and then back away into \"balance\": this group says one thing, that group says another, the issue is complex.",
+      "q": "Just as inviting people over forces you to clean up your apartment, writing something that other people will read forces you to think well.",
+      "p": "Trying"
+     },
+     {
+      "t": "Thinking out loud, for readers",
+      "l": "A real essay is you thinking for yourself, kept honest by the readers who will see it.",
+      "k": "join",
+      "b": "The question gives the essay its starting point. The act of writing produces the ideas. The audience keeps the thinking sharp and stops it trailing off. School writing claims only to explain things to a reader. A real essay is written for yourself, but with readers in mind."
+     }
+    ]
+   },
+   {
+    "t": "Follow the most interesting path",
+    "l": "An essay should wander from idea to idea, always taking the most interesting next step, the way a river finds the sea.",
+    "c": [
+     {
+      "t": "An essay must still reach answers",
+      "l": "Questions alone aren't enough; a published essay should tell readers something they didn't already know.",
+      "b": "Sometimes a promising question goes nowhere. Those essays are like experiments with inconclusive results, and you don't publish them. What you end up telling the reader doesn't matter much, as long as it's interesting."
+     },
+     {
+      "t": "Meandering is a sign of honesty",
+      "l": "Writing that heads straight to a conclusion fixed in advance isn't searching, so a real search ought to wind.",
+      "b": "Defend-a-position writing knows where it's going. It blusters past obstacles and hand-waves across swampy ground. The Meander is a winding river in Turkey, and it winds not out of frivolity but because that is the most economical route to the sea.",
+      "q": "It would be suspicious if it didn't meander.",
+      "p": "The River"
+     },
+     {
+      "t": "Flow interesting, and backtrack at walls",
+      "l": "The river's rule is to always flow downhill; the essayist's rule is to always go to the most interesting next idea.",
+      "b": "Graham knows roughly what he wants to write about, but not where he'll end up. From paragraph to paragraph he lets the ideas take their course. When he hits a wall, he does what a river does and backs up.",
+      "e": "While writing this essay he ran out of ideas on one thread and went back seven paragraphs to start over in another direction.",
+      "q": "For the essayist this translates to: flow interesting.",
+      "p": "The River"
+     },
+     {
+      "t": "Clean up the thought, keep it alive",
+      "l": "An essay is a train of thought tidied up, the way dialogue is tidied-up conversation, without losing its spontaneity.",
+      "b": "Real thought is full of false starts and would be exhausting to read. So you cut and fill to bring out the central thread, like an illustrator inking over a pencil sketch. But don't change so much that the original life is lost."
+     },
+     {
+      "t": "Err on the side of the river",
+      "l": "An unexpected but interesting detour beats a dutiful march along a set course.",
+      "k": "join",
+      "b": "Each part pushes the same way. You need real answers, but you find them by wandering, choosing the interesting step, backing up when stuck and tidying only lightly. An essay isn't a reference work that you read hoping for one specific answer."
+     }
+    ]
+   },
+   {
+    "t": "Interesting means surprising",
+    "l": "What makes an idea worth writing about is that it overturns something the reader thought they knew.",
+    "c": [
+     {
+      "t": "Aim for maximum surprise",
+      "l": "Machines should never surprise you, but essays should surprise you as much as possible.",
+      "b": "Geoffrey James said interfaces should follow the principle of least astonishment. A button that looks like it stops a machine should stop it, not speed it up. Essays should do the opposite.",
+      "q": "Essays should aim for maximum surprise.",
+      "p": "Surprise"
+     },
+     {
+      "t": "Surprises correct what you thought you knew",
+      "l": "A surprise isn't just new information; it contradicts a belief, which makes it the most valuable kind of fact.",
+      "b": "Graham compares surprises to a food that is not merely healthy but undoes the harm of what you've already eaten. Afraid of flying, he used to quiz friends back from trips, and the best question was what surprised them. It pulls out information even unobservant people didn't know they had noticed."
+     },
+     {
+      "t": "Use yourself as a stand-in reader",
+      "l": "Write only about things you've thought about a lot; whatever still surprises you will probably surprise most readers.",
+      "b": "Finding surprises is half the work of essay writing. Expressing yourself well is the other half.",
+      "e": "In another essay Graham realized that because you can only judge programmers by working with them, nobody knows who the best programmers are overall. He found it weird even after writing it."
+     },
+     {
+      "t": "Almost anything gets interesting up close",
+      "l": "The topic barely matters, because nearly anything holds surprises if you dig in deeply enough.",
+      "b": "A possible exception is work that has had all the variation squeezed out of it, like fast food. Even there, looking back, Graham found material. He just didn't notice it at sixteen, when he was \"about as observant as a lump of rock.\"",
+      "e": "At Baskin-Robbins, small kids asked for \"yellow\" and stared blankly when asked if they meant French Vanilla or Lemon. Fathers bought ice cream like generous kings, while mothers gave in under pressure."
+     },
+     {
+      "t": "Deep topics plus an eye for the unexpected",
+      "l": "To write essays you need two things: a few subjects you've thought about a lot, and a knack for spotting the unexpected.",
+      "k": "join",
+      "b": "Aiming for surprise sets the goal. Knowing that surprises overturn beliefs tells you what to look for. Using yourself as the test reader tells you where to look. And since nearly any subject will do, the knack for spotting surprises is the scarce ingredient."
+     }
+    ]
+   },
+   {
+    "t": "Spotting surprises can be learned",
+    "l": "Noticing the unexpected isn't just a gift; it's a skill that grows with habits you can practise.",
+    "c": [
+     {
+      "t": "Surprises compound like knowledge",
+      "l": "The more oddities you've seen, the easier new ones are to notice, so life should get more surprising as you age.",
+      "b": "Learning history works the same way. At first it's a whirl of names and dates. Each fact then becomes a hook for the next, so knowledge piles up faster and faster. Once you know the Normans took England in 1066, you notice they also took southern Italy, then that they were Vikings, and so on. Graham also jots surprises in notebooks. He never rereads them, but writing them down seems to leave something in his head.",
+      "q": "Kids are the ones who have it all figured out. They're just mistaken.",
+      "p": "Observation"
+     },
+     {
+      "t": "Ask why about what seems wrong",
+      "l": "The useful questions are why-questions about things that seem off, backed by the belief that we're achieving only a fraction of what we could.",
+      "b": "Graham treats it as an axiom that we achieve only 1% of what we could. This works against the rule drummed into children that things are the way they are because they have to be. Everyone found English class pointless, but nobody dared to think it was simply a mistake.",
+      "e": "Why do we laugh when a character we like slips on a banana peel? There's a whole essay's worth of surprises in that."
+     },
+     {
+      "t": "Laughter is a clue",
+      "l": "Things that seem wrong in a funny way are especially worth chasing, because surprise is what makes us laugh.",
+      "b": "Graham is pleased when someone laughs at a draft, even though he's aiming for good ideas, not jokes. The link may be surprise. Surprises make us laugh, and surprises are what an essay is meant to deliver."
+     },
+     {
+      "t": "Being cool blocks surprise",
+      "l": "Cool people avoid looking foolish, but finding surprises means admitting you were wrong and wandering into unfamiliar fields.",
+      "b": "The essence of cool is to be impressed by nothing. Surprise-hunters should do the opposite: study many different things, because some of the best surprises are connections between fields.",
+      "e": "Jam, bacon, pickles and cheese were all invented as ways to preserve food. So, in a sense, were books and paintings.",
+      "q": "To be surprised is to be mistaken.",
+      "p": "Observation"
+     },
+     {
+      "t": "History is all the data so far",
+      "l": "Study social and economic history, which shows that good ideas often sit unnoticed right under our noses.",
+      "b": "Graham thinks history is too important to treat as just one subject.",
+      "e": "Bronze Age swords grew out of daggers whose hilts were separate from the blade. Longer swords kept snapping at the hilt, yet it took five hundred years for someone to cast hilt and blade in one piece.",
+      "q": "Another way to describe it is all the data we have so far.",
+      "p": "Observation"
+     },
+     {
+      "t": "With surprises, the rich get richer",
+      "l": "Each surprise makes the next one easier to find, and the right habits of mind speed that up.",
+      "k": "join",
+      "b": "Compounding is the engine. Asking why about what seems wrong, watching for laughter, giving up on looking cool and reading widely in history all add fuel to it. Together they turn noticing into a skill you can grow."
+     }
+    ]
+   },
+   {
+    "t": "Don't do as you're told",
+    "l": "The deepest advice is disobedience: follow what you're not supposed to, believe nothing just because you should, and write anyway.",
+    "k": "join",
+    "b": "This is where everything else leads. The school essay is obedience to forgotten habits. The real essay tries instead of defending, follows interest instead of a plan, hunts surprise instead of the expected, and needs the nerve to notice what others ignore.",
+    "c": [
+     {
+      "t": "Chase the threads you're not supposed to",
+      "l": "Pay attention to things that seem inappropriate, unimportant or off-task, because your curiosity usually knows something.",
+      "b": "Threads that grab you have an uncanny way of leading back to what you care about most. Graham's fascination with extreme comb-overs looks shallow, but the real question is how the man doesn't see how odd he looks. The answer is that he got there gradually over twenty years. The same force can work for good: most good software starts as a small core (\"how hard can it be?\") and slowly grows into a full operating system. Could a painting or a novel grow the same way?",
+      "q": "Gradualness is very powerful.",
+      "p": "Disobedience"
+     },
+     {
+      "t": "Don't write what readers expect",
+      "l": "Ignore what you're supposed to believe and how school taught you to write, because nobody learns from the expected.",
+      "b": "This draws together the essay's other lessons. You can't change the question if you obey the thesis. You can't follow the river if you stick to a plan. You can't deliver surprise if you write what the reader already anticipates."
+     },
+     {
+      "t": "Insiders guarded the essay",
+      "l": "Magazines used to publish essays only by approved experts, judging them by who wrote them rather than what they said.",
+      "b": "A magazine might print a short story by an unknown if it was good. An essay on some subject had to come from someone at least forty whose job title named that subject. That's a problem, because insiders can't say certain things precisely because they're insiders. So the most important disobedience is simply to write essays at all."
+     },
+     {
+      "t": "The Web judges writing by what it says",
+      "l": "Online, anyone can publish an essay, and it rises or falls on its content, not its author's credentials.",
+      "q": "Who are you to write about x? You are whatever you wrote.",
+      "p": "Disobedience"
+     },
+     {
+      "t": "This may be the golden age of the essay",
+      "l": "Just as popular magazines made a golden age of the short story, the Web may make one for the essay.",
+      "k": "join",
+      "b": "Following forbidden threads gives you ideas. Refusing the expected makes them surprising. The fall of the insiders' gate, together with judging work on its merits, lets them reach readers. Graham adds that he didn't realize this when he started writing, which makes the ending itself an example of the essay as a try.",
+      "q": "The Web may well make this the golden age of the essay.",
+      "p": "Disobedience"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

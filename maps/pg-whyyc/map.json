@@ -1,0 +1,166 @@
+{
+ "slug": "pg-whyyc",
+ "title": "Why YC",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay by Paul Graham, March 2006, revised August 2009. The text has no page numbers, so citations give the paragraph number (para. 1 is the opening line about the founder's question).",
+  "url": "https://paulgraham.com/whyyc.html"
+ },
+ "tree": {
+  "t": "YC exists because it's a great hack",
+  "l": "Paul Graham says Y Combinator was started mainly because nudging smart people into founding startups is a clever, efficient trick on the economy.",
+  "b": "A founder asked whether Y Combinator (YC), the startup investor Graham co-founded, was started for fun. Graham's answer is no, and also not for money or charity.\n\nThe real motive is the one a **hacker** feels. Here a hacker means someone who loves finding the small, clever change that makes a complex system work better. Graham saw that a small push, applied in the right place, could create startups that would never have existed. That cleverness was the draw.",
+  "q": "We did it because it seems such a great hack.",
+  "p": "para. 5",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A founder YC had funded asked Graham why they started YC, and whether it was mostly for fun.",
+    "b": "Graham co-founded YC in 2005 with Robert Morris (\"Rtm\"), Trevor Blackwell and Jessica Livingston. He and Rtm and Trevor had earlier built Viaweb, an early online store builder they sold to Yahoo. He wrote this short essay in 2006 to answer the founder's question, and revised it in 2009.",
+    "k": "context"
+   },
+   {
+    "t": "Fun is a bonus, not the reason",
+    "l": "Working with old friends is enjoyable, but enjoyment alone can't explain building something this demanding.",
+    "c": [
+     {
+      "t": "A band reunion with old partners",
+      "l": "YC let Graham work with Rtm and Trevor again, something he had missed for years after Viaweb.",
+      "b": "After the sale, Graham always had a \"background process\" running in his head, looking for a new project the three could do together. He slips and calls YC \"Viaweb\" every couple of days.",
+      "q": "There is definitely an aspect of a band reunion to Y Combinator.",
+      "p": "para. 2",
+      "e": "Like musicians who split up years ago and finally find a reason to tour together again."
+     },
+     {
+      "t": "Startups are mostly schleps",
+      "l": "Building a company is mostly tedious, grinding work, so nobody sane starts one for fun.",
+      "b": "Viaweb was started explicitly to make money. Graham was tired of living freelance project to freelance project and wanted to solve money once and for all. It was sometimes fun but not designed for it. A **schlep** is a tiresome, unglamorous chore.",
+      "q": "All startups are mostly schleps.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Pleasure can't carry the weight",
+      "l": "The fun of reuniting is a welcome side benefit, but a deeper motive must explain why they took on the work.",
+      "b": "The reunion supplies the joy. The schleps show that joy alone wouldn't justify the effort. Together they push the real reason somewhere else.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Neither money nor charity drives it",
+    "l": "Graham rejects both the selfish motive (profit) and the virtuous one (helping young founders).",
+    "q": "The real reason we started Y Combinator is neither selfish nor virtuous.",
+    "p": "para. 4",
+    "c": [
+     {
+      "t": "Returns are unknown for years",
+      "l": "YC can't be about money, because the founders had no idea whether it would pay off and wouldn't know for a long time.",
+      "b": "Startup investing pays back slowly and unpredictably. Someone chasing a sure profit would not pick a bet whose results stay hidden for years.",
+      "q": "we have no idea what our average returns might be, and won't know for years.",
+      "p": "para. 4"
+     },
+     {
+      "t": "Helping founders is a comfort, not a cause",
+      "l": "They like helping young founders, but mostly as a consolation they'd tell themselves if the investments failed.",
+      "b": "Graham jokes that if every investment tanks, they will at least have done something unselfish. Whether the project counts as generous or greedy depends on an outcome they don't control. He calls that oddly nondeterministic: the result, not the intention, decides the label.",
+      "q": "It's oddly nondeterministic.",
+      "p": "para. 4"
+     },
+     {
+      "t": "The usual motives don't fit",
+      "l": "Profit is too uncertain and charity is too much of an afterthought, so neither explains why YC exists.",
+      "b": "The unknown returns rule out greed as the driver. The consolation joke rules out goodwill as the driver. That leaves room for a third kind of motive, which most people wouldn't name.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Small force at the right place",
+    "l": "A modest push, applied at exactly the right spot, can release a large flow of new companies.",
+    "c": [
+     {
+      "t": "Untapped founders are everywhere",
+      "l": "Thousands of smart people could start companies but never do.",
+      "b": "The raw material for many more startups already exists. What's missing is the small extra nudge, such as a bit of money, advice, or permission, that tips them into acting.",
+      "q": "There are thousands of smart people who could start companies and don't",
+      "p": "para. 5",
+      "e": "A talented programmer stays in a steady job simply because nobody ever offered a clear first step."
+     },
+     {
+      "t": "A stream of startups that wouldn't exist",
+      "l": "YC's push creates companies that would otherwise never have been founded at all.",
+      "b": "The point isn't to pick winners among companies that were coming anyway. It's to add new ones to the world.",
+      "q": "with a relatively small amount of force applied at just the right place, we can spring on the world a stream of new startups that might otherwise not have existed.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Leverage is the appeal",
+      "l": "What excites Graham is the ratio: tiny input, big output.",
+      "b": "Lots of latent founders plus a well-placed nudge produces many new startups. That lopsided payoff is exactly what makes something a good hack rather than just hard work.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The economy is a device you can tweak",
+    "l": "Graham treats the world's economy like a machine a hacker can open up and improve.",
+    "c": [
+     {
+      "t": "A complex machine with inefficiencies",
+      "l": "Like any complicated device, the economy has spots where a small change would make it run better.",
+      "b": "Here that inefficiency is all the capable people who never start companies. A hacker sees waste like that as a puzzle begging to be fixed."
+     },
+     {
+      "t": "Luckily, it's open source",
+      "l": "Anyone is free to reach in and tinker with the economy, the way anyone can modify open source software.",
+      "b": "**Open source** software is code anyone can read and change. Graham's joke is that the economy works the same way: no permission is needed to start a firm that funds startups and changes how it runs.",
+      "q": "In this case, the device is the world's economy, which fortunately happens to be open source.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Anyone can hack the economy",
+      "l": "Because the economy is a tweakable machine that's open to all, a clever outsider can improve it directly.",
+      "b": "Seeing the economy as a device shows where to push. Its openness means you're allowed to push. Together they turn a vague wish into a project.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A hacker's tweak that happens to do good",
+    "l": "YC is driven by the pure pleasure of a clever improvement, and its goodness is a side effect.",
+    "b": "Fun was a bonus, money and charity didn't fit, leverage made the push worth it, and the open economy made it possible. What's left is the hacker's motive, which turns out to benefit the world as well.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Startups are good, so it's virtuous",
+      "l": "Since Graham believes startups are good for the world, creating more of them does good.",
+      "q": "In a way this is virtuous, because I think startups are a good thing.",
+      "p": "para. 6"
+     },
+     {
+      "t": "But the drive is amoral",
+      "l": "The real pull is a hacker's urge to make a machine run more efficiently, with no moral aim behind it.",
+      "b": "**Amoral** means outside morality, neither good nor bad. The itch is the same one a hacker feels about any gadget: spot the tiny tweak and make it.",
+      "q": "really what motivates us is the completely amoral desire that would motivate any hacker who looked at some complex device and realized that with a tiny tweak he could make it run more efficiently.",
+      "p": "para. 6",
+      "e": "Someone who rewires a slow script to run ten times faster, just because they noticed it could be done."
+     },
+     {
+      "t": "Good results don't need good intentions",
+      "l": "A well-aimed hack can improve the world even when the person doing it mainly enjoys the cleverness.",
+      "b": "Startups being good makes the outcome virtuous. The amoral itch supplies the energy. Graham's point is that these can coexist: the pleasure of a clever fix is a reliable engine, and here it points somewhere useful.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

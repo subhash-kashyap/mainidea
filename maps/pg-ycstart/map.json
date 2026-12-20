@@ -1,0 +1,200 @@
+{
+ "slug": "pg-ycstart",
+ "title": "How Y Combinator Started",
+ "author": "Paul Graham",
+ "year": "2012",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2012. No page numbers; quotes are cited by paragraph number (para 1 is the opening paragraph).",
+  "url": "https://paulgraham.com/ycstart.html"
+ },
+ "tree": {
+  "t": "YC found its big idea by doing, not planning",
+  "l": "Y Combinator started as a small, half-serious experiment, and its most important features were stumbled on by acting fast and noticing what worked.",
+  "b": "Paul Graham tells the origin story of Y Combinator (YC), the startup investor he founded with Jessica Livingston, Robert Morris and Trevor Blackwell. The founders began with a modest plan to make seed funding standard and sensible.\n\nThe idea that came to define YC, funding startups in batches at the same time, was there from the start. But they only did it as a quick way to learn. They kept getting lucky, and they had the sense to keep whatever turned out to work.",
+  "q": "Or rather we had the idea, but we didn't realize its significance.",
+  "p": "para 9",
+  "c": [
+   {
+    "t": "Decided on one walk home",
+    "l": "YC was decided on a single evening walk in 2005, because Jessica wanted out of her job and Graham wanted to start investing.",
+    "k": "context",
+    "b": "Jessica was unhappy at an investment bank and was waiting on a slow Boston venture fund that might hire her. Graham kept telling her how venture capital should change. He had also noticed that seven years had passed since he could afford to angel invest, and he still hadn't started. He wanted to work with Robert Morris and Trevor Blackwell again too.\n\nOn the walk home they decided to start their own firm. Graham put in $100k and Robert and Trevor $50k each, so YC began with $200k. It was first called Cambridge Seed. They renamed it within days because they saw it could be national, and they didn't want a name tied to one place.",
+    "q": "Between Harvard Square and my house the idea gelled.",
+    "p": "para 4"
+   },
+   {
+    "t": "The first plan: fix seed funding",
+    "l": "The original goal was narrow: give startups their very first money on fair, standard terms.",
+    "c": [
+     {
+      "t": "Fund hackers, younger, in smaller bets",
+      "l": "Graham believed investors should make more and smaller investments in young technical founders, not business types.",
+      "b": "These were the complaints he had been voicing to Jessica about the venture business. In his words, investors should fund \"hackers instead of suits\". He later describes these as the ideas still underlying YC."
+     },
+     {
+      "t": "Early money used to be chaotic",
+      "l": "Before YC, a startup's first money came from whoever happened to have it, on paperwork nobody really understood.",
+      "b": "A founder might get the first $10k from a friend's rich uncle. Often the investor, the founders and even the lawyer didn't know what the documents should look like, so the terms could be a disaster. Graham points to Facebook's early life as a Florida LLC (a kind of company badly suited to a startup) as an example of how random things were.",
+      "e": "A student raises money from a family friend, signs a contract copied from the internet, and later finds the deal scares off every serious investor."
+     },
+     {
+      "t": "Julian's deal for Viaweb was the model",
+      "l": "Graham's own first investor gave cash plus real help for 10%, and that deal was fair to both sides.",
+      "b": "Viaweb, Graham's first startup, started with $10k from Julian Weber. Julian was a lawyer and a former president of the National Lampoon, business-savvy but not a \"suit\". He set up the company properly, taught them about business and stayed calm in crises.\n\nGraham first thought Julian got a great deal. Then he realized Viaweb would never have made it without him. That convinced him there was room for an investor who gave small money plus help.",
+      "q": "So even though it was a good deal for him, it was a good deal for us too.",
+      "p": "para 8"
+     },
+     {
+      "t": "A standard source of seed funding",
+      "l": "Put together, the plan was to be the first dependable, standard place to get a startup's first money.",
+      "k": "join",
+      "b": "The belief in backing young hackers said who to fund. The mess of early deals showed what needed fixing. Julian's deal showed the price could be fair to everyone. Together they gave YC its first identity, something that had not existed before.",
+      "q": "We were going to be something there had not been before: a standard source of seed funding.",
+      "p": "para 7"
+     }
+    ]
+   },
+   {
+    "t": "The key idea came by accident",
+    "l": "Funding many startups at once turned out to be YC's most important idea, but they first did it only as a shortcut to learning.",
+    "c": [
+     {
+      "t": "Batches began as a way to learn",
+      "l": "They funded a group of student startups in one summer because it was the fastest way to learn how to be angel investors.",
+      "b": "Investors had always funded startups one at a time, whenever a deal came along. Graham calls this \"asynchronous\". YC's first move was to fund a bunch at once over a summer, which is \"synchronous\". The reason wasn't that this seemed better. It was simply the quickest crash course in investing.",
+      "q": "Initially we didn't have what turned out to be the most important idea: funding startups synchronously, instead of asynchronously as it had always been done before.",
+      "p": "para 9"
+     },
+     {
+      "t": "Summers cost students little",
+      "l": "Spending a summer on a startup risked so little for undergrads that the founders felt no guilt encouraging it.",
+      "b": "Opportunity cost means what you give up by choosing one thing over another. For a student, a summer job is not much to give up. That made the experiment feel harmless to everyone involved.",
+      "q": "No one takes summer jobs that seriously.",
+      "p": "para 9",
+      "e": "Skipping a summer of stacking shelves to build an app with friends costs a student a few weeks' wages, not a career."
+     },
+     {
+      "t": "They launched fast",
+      "l": "Students were already making summer plans, so YC announced its Summer Founders Program quickly instead of polishing it.",
+      "b": "Graham notes the irony that they followed the same advice they give startups. Waiting would have meant missing that year's students entirely.",
+      "q": "we did what we're always telling startups to do: we launched fast.",
+      "p": "para 10"
+     },
+     {
+      "t": "A summer's shape fit perfectly",
+      "l": "The length and structure of a summer program happened to be exactly right for what YC does.",
+      "b": "Graham calls this luck. The format chosen for convenience proved so suitable that the YC cycle barely changed afterward.",
+      "q": "The structure of the YC cycle is still almost identical to what it was that first summer.",
+      "p": "para 11"
+     },
+     {
+      "t": "Batches became the method",
+      "l": "Once they saw how well funding startups together worked, they made it the way they would always invest, with two batches a year.",
+      "k": "join",
+      "b": "Learning was the motive and cheap summers made it possible. Launching fast made it happen that year, and the summer format made it work. Together these turned a one-off experiment into YC's core design. The insight came from watching results, not from the original plan."
+     }
+    ]
+   },
+   {
+    "t": "Reputation lagged behind reality",
+    "l": "YC looked like a joke at first, even to its founders, and it took a while for people to see the startups were real.",
+    "c": [
+     {
+      "t": "The first batch was a write-off",
+      "l": "The founders expected to lose the first batch's money and treated it as tuition and charity.",
+      "q": "We thought of the money we were investing as a combination of an educational expense and a charitable donation.",
+      "p": "para 12"
+     },
+     {
+      "t": "The founders were surprisingly good",
+      "l": "The first group of founders turned out to be strong builders and good people, many still friends years later.",
+      "b": "Graham counts this as more luck. As the summer went on, he and Jessica were more and more impressed by how well the startups were doing."
+     },
+     {
+      "t": "The Y Combinator effect",
+      "l": "Visitors kept arriving expecting a kids' club and leaving convinced the companies might succeed.",
+      "b": "Graham and Jessica named the moment someone realized YC was \"not totally lame\" the Y Combinator effect. Guest speakers at the weekly dinners came in condescending and left impressed.",
+      "q": "When people came to YC to speak at the dinners that first summer, they came in the spirit of someone coming to address a Boy Scout troop.",
+      "p": "para 13"
+     },
+     {
+      "t": "Take toys seriously",
+      "l": "Because YC was once dismissed as a toy, it now likes to fund ideas others dismiss as toys.",
+      "k": "join",
+      "b": "Low expectations, a strong batch and visitors' surprise together taught one lesson: how something looks at first can be badly wrong about what it is. YC turned its own experience into an investing habit.",
+      "q": "That's one of the reasons we especially like funding ideas that might be dismissed as \"toys\" because YC itself was dismissed as one initially.",
+      "p": "para 14"
+     }
+    ]
+   },
+   {
+    "t": "The leap to Silicon Valley",
+    "l": "YC's second batch moved to California in a last-minute decision that turned out to be right.",
+    "c": [
+     {
+      "t": "More startup people, better weather",
+      "l": "A visit to Foo Camp reminded Graham how many more startup people lived in the Bay Area than in Boston, and how nice the weather was.",
+      "b": "Foo Camp is a gathering of tech people. Graham had lived in the Bay Area in the 1990s, and going back showed him the density of founders and investors there."
+     },
+     {
+      "t": "Be the YC of Silicon Valley",
+      "l": "Graham didn't want a copycat to become the Silicon Valley version of YC, so he decided YC itself would be.",
+      "b": "Going to California was both what he wanted personally and the boldest move for the company. He notes how rarely those two coincide.",
+      "q": "doing the winter batch in California seemed like one of those rare cases where the self-indulgent choice and the ambitious one were the same.",
+      "p": "para 16"
+     },
+     {
+      "t": "No time, so Mountain View",
+      "l": "They wanted Berkeley, but with no time to find a building they borrowed part of Trevor's space in Mountain View.",
+      "b": "Mountain View was a fallback, and it turned out to be the ideal place for something like YC. The rush was real: the building was barely ready.",
+      "q": "The first dinner in California, we had to warn all the founders not to touch the walls, because the paint was still wet.",
+      "p": "para 17"
+     },
+     {
+      "t": "Haste landed them in the ideal spot",
+      "l": "A quick choice driven by density, ambition and lack of time put YC in the best possible place.",
+      "k": "join",
+      "b": "The Bay Area's founders gave the reason to go. Fear of a copycat gave the urgency. The time crunch picked the exact building. The pattern repeats: move fast under pressure, then find the result was luckier than planned."
+     }
+    ]
+   },
+   {
+    "t": "Act fast, then keep what works",
+    "l": "YC's story shows that a new venture often finds its real strengths by moving quickly and paying attention, not by getting the plan right first.",
+    "k": "join",
+    "b": "The seed-funding plan gave YC a reason to exist. The accidental batch gave it its method. Its slow-growing reputation taught it to value overlooked ideas, and the rushed move gave it its home. In each case the founders acted before they fully understood, then kept what proved itself.",
+    "c": [
+     {
+      "t": "Having an idea is not seeing it",
+      "l": "The founders already had batch funding in hand but did not grasp that it was their most important idea.",
+      "b": "This is the essay's central twist. The value of an idea can stay hidden even to the people using it, until results make it obvious."
+     },
+     {
+      "t": "Luck kept rewarding speed",
+      "l": "Graham says they got lucky again and again, and each time it was right after a fast decision.",
+      "b": "They were lucky in the summer format, in the first founders, and in Mountain View. None of those chances would have come if they had waited for a perfect plan, a perfect batch or a building in Berkeley."
+     },
+     {
+      "t": "Low stakes let them experiment",
+      "l": "Because nobody, including the founders, took the first summer seriously, they were free to try something new.",
+      "b": "Small money, cheap student summers and low expectations meant failure would have cost little. That freedom is what let the batch experiment happen at all."
+     },
+     {
+      "t": "Notice results, then commit",
+      "l": "The real skill was seeing what was working and making it permanent.",
+      "k": "join",
+      "b": "Seeing an idea, being lucky and keeping the stakes low only matter if someone notices the outcome. YC's founders watched the first summer and switched to two batches a year. They kept the cycle almost unchanged afterward. Graham's advice to startups, launch fast and learn, is exactly how YC itself was built.",
+      "q": "it took a while for reputation to catch up with reality.",
+      "p": "para 14"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

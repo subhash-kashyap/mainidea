@@ -1,0 +1,177 @@
+{
+ "slug": "pg-foundervisa",
+ "title": "The Founder Visa",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, April 2009. It has no page numbers, so quotes are cited by paragraph number in the essay text (para 1 is the opening paragraph).",
+  "url": "https://paulgraham.com/foundervisa.html"
+ },
+ "tree": {
+  "t": "A founder visa is the cheapest startup booster",
+  "l": "The best thing the US government could do for startups is create a visa just for people who want to found them, and it would cost almost nothing.",
+  "b": "Paul Graham argues that the US is not short of good tax rules or labor laws for startups. It is short of founders, because many of the people who want to start companies there are not allowed in.\n\nHis fix is a new visa class for startup founders. A small number of these visas would produce many new companies, would add jobs rather than take them, could use investors to judge who qualifies, and would cost the government close to nothing to try.",
+  "q": "The single biggest thing the government could do to increase the number of startups in this country is a policy that would cost nothing: establish a new class of visa for startup founders.",
+  "p": "para 1",
+  "c": [
+   {
+    "t": "A rare political pitch from a startup investor",
+    "l": "Graham usually stays out of politics, but in 2009 a new US administration seemed open to ideas, so he offered one.",
+    "b": "In April 2009 Graham was running Y Combinator, a firm that funds very young startups. A new administration had just taken office, and he judged it might actually listen to outside suggestions.\n\nHe had the essay read in draft by several well-known startup investors and founders. They are the same kind of people his proposal later relies on to pick out real startups.",
+    "k": "context"
+   },
+   {
+    "t": "The bottleneck is people, not rules",
+    "l": "What limits the number of new US startups is not laws or taxes but the founders who are kept out of the country.",
+    "q": "It's that we won't let the people who want to start them into the country.",
+    "p": "para 2",
+    "c": [
+     {
+      "t": "The usual suspects are not the main limit",
+      "l": "Taxes, employment law and heavy corporate regulation get the blame, but none of them is the biggest brake on startups.",
+      "b": "Debates about helping startups usually focus on tax policy, rules about hiring and firing, and laws like Sarbanes-Oxley. That law was passed in 2002 after corporate scandals and made public companies follow strict accounting and reporting rules.\n\nGraham does not say these things do no harm. He says they are not what limits the *number* of startups the most."
+     },
+     {
+      "t": "Would-be founders are kept out",
+      "l": "Many people who want to start companies in the US cannot get permission to live and work there.",
+      "b": "A startup needs someone to start it. If ambitious people from other countries want to found companies in the US but have no visa that lets them do it, those companies are never created at all, whatever the tax rate is.",
+      "e": "A programmer from abroad with a promising idea and an investor ready to fund her may still have to build the company in another country, or not build it."
+     },
+     {
+      "t": "Fix the door, not the paperwork",
+      "l": "Since missing founders are the real limit, the most useful reform is to let founders in.",
+      "b": "Taken together, the two points move attention away from tweaking rules for companies that already exist and toward the supply of people who create new ones. If the shortage is founders, then adding founders is the direct fix.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A small number of visas has big effects",
+    "l": "Even 10,000 founders a year would mean thousands of new companies, enough to show up in the economy.",
+    "c": [
+     {
+      "t": "10,000 founders means about 2,500 startups",
+      "l": "If each startup has about four founders, 10,000 visas would create roughly 2,500 new companies every year.",
+      "b": "Graham does simple arithmetic. He even says four founders per startup is probably too many, and fewer founders per company would mean more companies from the same number of visas.",
+      "q": "If we assume 4 people per startup, which is probably an overestimate, that's 2500 new companies. Each year.",
+      "p": "para 3"
+     },
+     {
+      "t": "A few winners carry the result",
+      "l": "Most of these companies would stay small, but among thousands a few would grow huge.",
+      "b": "Startup success is very uneven. Most startups stay small or fail, and a tiny number become enormous. With 2,500 new tries a year, the odds are good that some of them become very large companies, and those few would account for much of the benefit.",
+      "q": "They wouldn't all grow as big as Google, but out of 2500 some would come close.",
+      "p": "para 3"
+     },
+     {
+      "t": "Tiny for immigration, huge for founders",
+      "l": "10,000 people barely registers against total immigration, but it is a large boost to the small group of people who start companies.",
+      "b": "The US admits far more than 10,000 immigrants a year, so the program would hardly change overall immigration. But startup founders are a rare group, so adding 10,000 of them each year would grow that group by a lot.",
+      "q": "10,000 people is a drop in the bucket by immigration standards, but would represent a huge increase in the pool of startup founders.",
+      "p": "para 7"
+     },
+     {
+      "t": "High leverage from a modest change",
+      "l": "A change that is small in immigration terms could still have a large, visible effect on the economy.",
+      "b": "The arithmetic gives thousands of companies. The uneven odds mean a few of them could become giants. The small size relative to immigration means the change is politically modest. Together these make the visa a lever where a small push moves something big.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Founders add jobs instead of taking them",
+    "l": "Visa founders would not compete with Americans for existing jobs, and their companies would hire Americans as they grew.",
+    "c": [
+     {
+      "t": "Banned from existing jobs",
+      "l": "The visa could forbid holders from working for existing companies, so they could only work on companies they founded.",
+      "b": "A common worry about immigration is that newcomers take jobs from local workers. Graham meets this head on. The terms of the visa itself could rule out taking an ordinary job, so the holder has to build something new.",
+      "q": "By definition these 10,000 founders wouldn't be taking jobs from Americans",
+      "p": "para 4"
+     },
+     {
+      "t": "Growing companies hire locals",
+      "l": "As their startups grew, the founders would need employees, and most of them would be Americans.",
+      "b": "A startup that succeeds keeps hiring. So each visa holder is not one person filling one job but a possible source of many new jobs.",
+      "e": "A two-founder startup that takes off might employ dozens of local engineers, salespeople and support staff within a few years."
+     },
+     {
+      "t": "A net gain for American workers",
+      "l": "Taking no jobs while creating new ones means the policy adds to American employment.",
+      "b": "The first point removes the cost: no existing jobs are taken. The second adds the benefit: new jobs appear. Together they turn the usual immigration argument around, so the visa becomes a way to create jobs rather than a threat to them.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Let investors define what counts as a startup",
+    "l": "The government can avoid the hard job of defining a startup by treating funding from recognized startup investors as the test.",
+    "c": [
+     {
+      "t": "Defining a startup looks hard",
+      "l": "A visa needs clear rules for who qualifies, and saying what counts as a real startup seems tricky.",
+      "b": "Without a good test, the visa could be abused by people calling any small business a startup just to get in. Officials writing the rules would have trouble telling real high-growth companies from fake ones."
+     },
+     {
+      "t": "Investors already do this sorting",
+      "l": "Startup investors work hard to find the best startups, because their own money depends on choosing well.",
+      "b": "People who fund early startups spend their careers judging which young companies are real and promising. Their own money rides on getting it right, which gives them a strong reason to judge carefully."
+     },
+     {
+      "t": "Piggyback on their judgment",
+      "l": "Instead of building its own test, the government could count investment from a recognized startup investor as proof of a real startup.",
+      "b": "This is the core of the design. The market, meaning investors putting in real money, does the filtering, and the government just checks that the filtering happened.",
+      "q": "The government could not do better than to piggyback on their expertise",
+      "p": "para 5"
+     },
+     {
+      "t": "Accredit investors like universities",
+      "l": "The government could decide who counts as a startup investor the same way it decides which schools count for student visas.",
+      "b": "Student visas already depend on outside institutions. The government keeps a list of accredited universities instead of judging each student's studies itself. Graham suggests a similar list for investors, and says the startup world could help build it because its members know one another.",
+      "q": "We'll establish our own accreditation procedure. We know who one another are.",
+      "p": "para 6"
+     },
+     {
+      "t": "The market does the selecting",
+      "l": "With investors as the filter, the visa can target real startups without the government having to judge companies itself.",
+      "b": "The definition problem is real. Investors already solve it for their own reasons. Piggybacking turns their choices into the test, and accreditation makes the system workable using a model the government already runs. The result is a cheap, reliable way to pick which founders qualify.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A free experiment with a visible payoff",
+    "l": "Because the visa costs almost nothing and its effects would show clearly, the sensible move is simply to try it.",
+    "b": "Each part of the argument feeds this conclusion. Because people are the bottleneck, the visa targets the right thing. Because small numbers have big effects, the payoff would be visible. Because founders add jobs, there is little political downside. Because investors define startups, the program is simple to run. What remains is a low-cost bet worth placing.",
+    "k": "join",
+    "c": [
+     {
+      "t": "It costs practically nothing",
+      "l": "The policy needs no big spending, only a new visa category and a list of accredited investors.",
+      "b": "Most economic policies cost money through tax breaks, subsidies or new agencies. This one mostly changes who is allowed in, and leans on investors and existing visa machinery to do the work."
+     },
+     {
+      "t": "The results would be easy to see",
+      "l": "Graham expects the effect to be so visible that the lawmaker who proposed it would become famous.",
+      "b": "Thousands of new companies a year, some growing very large, would be hard to miss. That gives a politician a personal reason to back the idea, on top of the public one."
+     },
+     {
+      "t": "Only trying it settles the question",
+      "l": "No forecast can prove the visa works, but a cheap trial can, so the case is to run the experiment.",
+      "b": "Graham admits his numbers are estimates. When a test is nearly free and the possible gain is large, arguing about predictions makes less sense than running the test and watching what happens.",
+      "q": "The only way to know for sure would be to try it, and that would cost practically nothing.",
+      "p": "para 7",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

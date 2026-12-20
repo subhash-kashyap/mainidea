@@ -1,0 +1,287 @@
+{
+ "slug": "conflict-vs-mistake",
+ "title": "Conflict vs. Mistake",
+ "author": "Scott Alexander",
+ "year": "2018",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Blog post on Slate Star Codex, January 24, 2018. It has no page numbers, so quotes are cited by paragraph number (para 1 is the opening paragraph about Jacobite).",
+  "url": "https://slatestarcodex.com/2018/01/24/conflict-vs-mistake/"
+ },
+ "tree": {
+  "t": "Some treat politics as a cure, others as a war",
+  "l": "Some people see politics as experts fixing honest errors, others see it as a power struggle between sides, and you can't understand the second group by treating them as a mistaken version of the first.",
+  "b": "Scott Alexander describes two ways of seeing politics. **Mistake theorists** think bad government comes from getting things wrong, so the cure is better knowledge and better debate. **Conflict theorists** think bad government comes from one group winning at another group's expense, so the cure is for the right side to gain power.\n\nThe twist is that the two views don't just disagree about answers. They disagree about what kind of activity politics even is. So each side misreads the other, and the usual tools of argument (charity, evidence, debate) belong to only one side's toolkit.",
+  "q": "conflict theorists aren't mistake theorists who just have a different theory about what the mistake is",
+  "p": "para 30",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Alexander was trying to imagine how a Marxist would answer a magazine that accused socialists of ignoring the hard technical problems of running a government.",
+    "k": "context",
+    "b": "The magazine *Jacobite* had argued that socialists never talk about things like **principal-agent problems** (when the people you hire pursue their own goals instead of yours) or **rent-seeking** (using political influence to grab wealth instead of creating it). Its claim was that socialists expect ideology to solve everything, which is why they assume bad governments are run by evil people.\n\nTo think about how a Marxist might reply, Alexander borrowed a split proposed by a commenter, no_bear_so_low, between conflict and mistake views. He warns up front that what follows is a massive oversimplification."
+   },
+   {
+    "t": "Mistake theory: politics is medicine",
+    "l": "Mistake theorists see the State as a sick patient and everyone in politics as doctors arguing honestly about the right treatment.",
+    "q": "Mistake theorists treat politics as science, engineering, or medicine. The State is diseased. We're all doctors, standing around arguing over the best diagnosis and cure.",
+    "p": "para 4",
+    "c": [
+     {
+      "t": "Debate is shared diagnosis",
+      "l": "Mistake theorists think argument helps everyone pool what they know, so the group slowly gets closer to the truth.",
+      "b": "On this view the sides are basically **symmetrical**. In a fight over interest rates, both camps are about the same size, both have some real experts and some loud trolls, and both want a good economy. The only difference that matters is which one turns out to be right.\n\nSo what counts is not who wins a given round, but keeping up an environment where truth wins out over time.",
+      "q": "Who wins on any particular issue is less important creating an environment where truth can generally prevail over the long term.",
+      "p": "para 6"
+     },
+     {
+      "t": "Policy is hard and counterintuitive",
+      "l": "Mistake theorists love examples where a well-meant policy backfires, because they show we need research rather than gut feeling.",
+      "b": "Their favorite examples: school anti-drug programs that seem to raise drug use, studies suggesting a higher minimum wage can hurt the poor, and the death penalty costing more than life in prison. The lesson they draw is to study carefully and, in the end, trust scientific authorities.",
+      "q": "This is why we can't trust our intuitions about policy, and we need to have lots of research and debate",
+      "p": "para 10",
+      "e": "A town bans plastic bags to cut waste, then finds people buy thicker bin bags that use more plastic overall."
+     },
+     {
+      "t": "Intelligence matters, passion distorts",
+      "l": "Mistake theorists think the world improves when experts, politicians and voters get smarter, and that loud passion mostly gets in the way.",
+      "b": "The ideal chain: smart technocrats find the best policy, smart politicians pick and follow those technocrats, and smart voters elect those politicians.\n\nPassion is suspect because wrong people can shout as loudly as right ones. Alexander's picture: two doctors puzzling over a hard case while the patient's aunt pays someone to yell \"IT'S LUPUS!\" outside, or protesters block the hospital until the doctors agree. That isn't help. It's pressure bending the analysis.",
+      "q": "All that passion does is use pressure or even threats to introduce bias into the important work of debate and analysis.",
+      "p": "para 14"
+     },
+     {
+      "t": "Judge the argument, not its source",
+      "l": "For mistake theorists, free speech and open debate are vital, and who funded an idea matters less than whether it holds up.",
+      "b": "Alexander's example: you'd flee a hospital owned by Pfizer where doctors were fired for prescribing other drugs and studies of side effects were buried. Without open debate, diagnosis becomes a farce.\n\nFor the same reason, mistake theorists find it silly to complain about big political donors like George Soros or the Koch brothers. Check the reasoning, ignore the sponsor.",
+      "q": "The important thing is to evaluate the arguments; it doesn't matter who developed them.",
+      "p": "para 18"
+     },
+     {
+      "t": "Bad outcomes come from bad reasoning",
+      "l": "Mistake theorists explain even ugly politics as the result of errors in thinking.",
+      "c": [
+       {
+        "t": "Racism is a thinking error",
+        "l": "Mistake theorists treat racism as a mistaken belief, a bias that wrongly concludes some group is worse.",
+        "b": "It is also useful to them as a kind of master mistake, a story that explains other choices they find baffling, such as electing Donald Trump or opposing a policy they like.",
+        "q": "Mistake theorists think racism is a cognitive bias.",
+        "p": "para 20"
+       },
+       {
+        "t": "Democracy gives the uninformed too much say",
+        "l": "When mistake theorists criticize democracy, it's because ordinary voters often get facts wrong.",
+        "b": "Their example is voters rejecting carbon taxes because they don't believe in global warming. Their dream is expert rule shielded from public moods.",
+        "q": "They fantasize about a technocracy in which informed experts can pursue policy insulated from the vagaries of the electorate.",
+        "p": "para 22"
+       },
+       {
+        "t": "Revolution adds no new options",
+        "l": "Mistake theorists think seizing power doesn't help, because the winners still face the same hard policy problems.",
+        "b": "If communism had good policies for running a state, the argument goes, you could test them now, no revolution needed. If it doesn't, the revolution only changes who is stuck with the problem.",
+        "q": "Karl Marx could have saved everyone a lot of trouble by being Bernie Sanders instead.",
+        "p": "para 24"
+       },
+       {
+        "t": "Fix the thinking and the outcomes follow",
+        "l": "Since racism, bad votes and failed revolutions all come down to errors, mistake theorists think better knowledge is the real cure.",
+        "k": "join",
+        "b": "Racism as bias, voters as uninformed and revolution as pointless all share one root: the problem is never that someone gains from the bad outcome, only that someone misunderstood. So the answer each time is more expertise, not more power."
+       }
+      ]
+     },
+     {
+      "t": "Good government is a knowledge problem",
+      "l": "Put together, mistake theory says politics is a hard puzzle that good-faith people solve by thinking well and arguing openly.",
+      "k": "join",
+      "b": "Debate pools knowledge, counterintuitive results show why knowledge is needed, intelligence supplies it, open speech protects it, and every bad outcome is traced back to missing it. The missing ingredient is always understanding, never power."
+     }
+    ]
+   },
+   {
+    "t": "Conflict theory: politics is war",
+    "l": "Conflict theorists see politics as a fight between groups with opposing interests, mainly the powerful few and the many.",
+    "b": "The question is never just which policy works. It is whether the State exists to enrich the Elites or to help the People.",
+    "q": "Conflict theorists treat politics as war.",
+    "p": "para 5",
+    "c": [
+     {
+      "t": "Debate is bargaining between opponents",
+      "l": "Conflict theorists see debate as a minor clarifying step in a contest that power, not principle, decides.",
+      "b": "Alexander's comparison is asking your boss for a raise. You can \"debate\", but you both know you're on opposite sides, and the result depends on leverage. Lofty appeals to fairness are a warning sign.",
+      "q": "If your boss appeals too many times to objective moral principles, he's probably offering you a crappy deal.",
+      "p": "para 7"
+     },
+     {
+      "t": "The sides are unequal",
+      "l": "Conflict theorists start from the fact that one side is small but rich and the other is large but poor.",
+      "b": "The Elites have money and influence; the People have numbers. So the Elites' strategy is to spread confusion and division, and the People's strategy must be to stay united. Politics is about how well each side plays its hand.",
+      "q": "Conflict theorists treat the asymmetry of sides as their first and most important principle.",
+      "p": "para 9"
+     },
+     {
+      "t": "Complexity is often a cover story",
+      "l": "Conflict theorists suspect that warnings about unexpected side effects are usually excuses to protect the rich.",
+      "b": "The Elites have yachts while the People starve. Someone suggests a modest transfer, and an Elite-paid expert shows up with a polished presentation explaining it would somehow cause disaster. Enough people believe it that nothing changes.",
+      "q": "Conflict theorists think this is more often a convenient excuse than a real problem.",
+      "p": "para 11"
+     },
+     {
+      "t": "Passion matters, cleverness misleads",
+      "l": "Conflict theorists think the world improves when the powerless organize and fight, and they distrust clever experts.",
+      "b": "The powerful already cooperate well, so the weak only win by uniting: activists spreading the word, organizers building unions, protesters ready to respond, voters who show up and can spot fake allies.\n\nYou don't need genius to see that a farm worker earning $9 an hour deserves more when the CEO makes $9 million. Cleverness is what the other side uses to talk you out of it.",
+      "q": "The supergenius is the guy with the PowerPoint presentation saying this will make the Yellowstone supervolcano erupt.",
+      "p": "para 15"
+     },
+     {
+      "t": "Enemy speech is a weapon",
+      "l": "Conflict theorists treat open debate with the other side like letting enemy propaganda into your camp, so who funds an idea matters a lot.",
+      "b": "Alexander compares it to a 1950s anti-communist facing Soviet agents going door to door, or a soldier picking up leaflets dropped by enemy planes telling him to surrender.\n\nThis is also why stopping George Soros or the Koch brothers feels like the most important thing in the world, depending on which side you're on.",
+      "q": "Anybody who says it's good to let the enemy walk in and promote enemy ideas is probably an enemy agent.",
+      "p": "para 17"
+     },
+     {
+      "t": "Bad outcomes come from opposing interests",
+      "l": "Conflict theorists explain ugly politics as someone getting what they want at someone else's expense.",
+      "c": [
+       {
+        "t": "Racism is a fight over rank",
+        "l": "Conflict theorists see racism not as a mistaken belief but as a group protecting its place at the top.",
+        "b": "On this view racists aren't confused about anything. The story is useful to conflict theorists because it explains odd alliances, such as working-class white people siding with rich white business owners.",
+        "q": "they're correct that white supremacy puts them on top, and hoping to stay there.",
+        "p": "para 21"
+       },
+       {
+        "t": "Democracy gives ordinary people too little power",
+        "l": "When conflict theorists criticize democracy, it's because money buys elections and representatives sell out.",
+        "q": "They fantasize about a Revolution in which their side rises up, destroys the power of the other side, and wins once and for all.",
+        "p": "para 23"
+       },
+       {
+        "t": "Expert rule will be captured",
+        "l": "Conflict theorists think technocracy is useless, because the powerful will bribe the experts or ignore them.",
+        "b": "The only path is for the powerless to defeat the powerful, after which you won't need technocrats anyway. Alexander turns the earlier joke around: Bernie Sanders could have saved himself trouble by seeing the game was rigged and becoming Karl Marx.",
+        "q": "Whatever the right policy package is, the powerful will never let anyone implement it.",
+        "p": "para 25"
+       },
+       {
+        "t": "Change the balance of power and outcomes follow",
+        "l": "Since racism, bought elections and captured experts all serve someone's interest, conflict theorists think only shifting power fixes them.",
+        "k": "join",
+        "b": "Racism as group interest, democracy as too weak and technocracy as easily bought share one root: someone benefits from the bad outcome and will defend it. Arguing with them won't work, so the cure is power."
+       }
+      ]
+     },
+     {
+      "t": "Good government is a power problem",
+      "l": "Put together, conflict theory says the right answers are usually obvious, and what blocks them is the strength of the side that loses from them.",
+      "k": "join",
+      "b": "Debate is bargaining, the sides are unequal, complexity is a smokescreen, passion is what the weak side needs, enemy speech is a weapon, and every bad outcome has a beneficiary. The missing ingredient is always power, never understanding."
+     }
+    ]
+   },
+   {
+    "t": "Each side explains the other its own way",
+    "l": "Mistake theorists think conflict theorists are confused, and conflict theorists think mistake theorists are the enemy.",
+    "c": [
+     {
+      "t": "Mistake theorists see a beginner's error",
+      "l": "To mistake theorists, conflict theorists just haven't learned that most harm comes from error, not malice.",
+      "b": "They think conflict theorists miss basic rules like the **Principle of Charity** (read others in their most reasonable light) and **Hanlon's Razor** (don't blame malice when stupidity explains it). That is exactly what the *Jacobite* article did: it accused Marxists of not having read the relevant research, like one doctor scolding another for skipping the latest paper.",
+      "q": "The correct response is to teach them Philosophy 101.",
+      "p": "para 26"
+     },
+     {
+      "t": "Conflict theorists see a hidden opponent",
+      "l": "To conflict theorists, mistake theorists are either paid by the powerful or part of a class protecting its own privileges.",
+      "b": "Even the most sincere mistake theorists, trying to stay neutral, end up helping the powerful without knowing it. The response conflict theorists favor is not to teach them but to defeat them.",
+      "q": "in the struggle between the powerful and the powerless neutrality always favors the powerful",
+      "p": "para 28"
+     },
+     {
+      "t": "The reply is an attack, not an explanation",
+      "l": "The real conflict theorist answer to Jacobite was not a careful rebuttal but an article calling the opposing theory racist.",
+      "b": "Alexander asks readers to guess what the response looked like. If you imagined something like his own essay, a calm case that conflict theory describes the world better, you've missed the point. The actual answer, in *The Baffler*, said public choice theory is racist and its believers are white supremacists.",
+      "q": "They're not going to respond to your criticism by politely explaining why you're incorrect.",
+      "p": "para 30"
+     },
+     {
+      "t": "Charity can't fully reach a view that rejects it",
+      "l": "Trying to understand, on its own terms, a view that says not to engage with other views on their terms is a built-in paradox.",
+      "k": "join",
+      "b": "Each side's reading of the other is predicted by its own theory, so the two frames seal themselves off. Mistake theorists can't fix this by being extra charitable: turning conflict theory into a friendly plan to cure the State together would get it wrong. Alexander admits he isn't sure whether his own description is uncharitable.",
+      "q": "If you succeed, you've failed, and if you fail, you've succeeded.",
+      "p": "para 31"
+     }
+    ]
+   },
+   {
+    "t": "Each theory has easy and hard versions",
+    "l": "Within each camp, some people think the problems are simple and the villains or fools obvious, while others think things are genuinely difficult.",
+    "c": [
+     {
+      "t": "Easy and hard mistake theorists",
+      "l": "Easy mistake theorists blame dumb people making simple errors; hard mistake theorists think the questions are truly complicated.",
+      "b": "Easy version: people who deny the evidence on global warming are just stupid. Hard version: the evidence itself is messy, like the tangle of conflicting minimum wage studies.",
+      "q": "the disposition to view questions as hard or easy in general seems to separate into different people and schools of thought",
+      "p": "para 33"
+     },
+     {
+      "t": "Easy and hard conflict theorists",
+      "l": "Easy conflict theorists see cartoon villains; hard conflict theorists see clashes between different values that each make sense.",
+      "b": "Easy version: bad people want war and oil, good people want peace. Hard version: some people want to end poverty by spreading modern industrial life, while others want to protect traditional cultures with all their flaws. Both are understandable, and they really do collide.",
+      "e": "A dam would bring electricity to a poor region but flood a village whose way of life goes back centuries."
+     },
+     {
+      "t": "Temperament, not topic, sets the version",
+      "l": "Whether someone sees problems as simple or hard seems to be a lasting habit of mind, not just a response to the issue in front of them.",
+      "k": "join",
+      "b": "Some questions really are easier than others, but people seem to bring a general leaning to all of them. That means the same person can misjudge a whole rival camp by treating every disagreement as an easy case of stupidity or villainy."
+     }
+    ]
+   },
+   {
+    "t": "Take conflict theory seriously and argue for real",
+    "l": "Alexander concludes that he has been wrongly dismissing conflict theorists as simply confused, and that he must actually persuade rather than scoff.",
+    "k": "join",
+    "b": "The two portraits show politics can be read two ways. The mutual misreadings show why the camps talk past each other. The easy and hard split shows where Alexander himself went wrong: he was a hard mistake theorist about policy but an easy one about conflict theorists.",
+    "c": [
+     {
+      "t": "He treated conflict theorists as easy mistakes",
+      "l": "Alexander admits his blog dismissed conflict theorists as people who just hadn't learned to be charitable.",
+      "b": "He wonders whether many readers have spent their lives seeing others as behaving inexplicably badly for the same reason. He also notes his blog draws commenters from every political camp except Marxists, and suspects that's because he gave every view respect but theirs.",
+      "q": "This blog has formerly been Hard Mistake Theory Central, except that I think I previously treated conflict theorists as making an Easy Mistake.",
+      "p": "para 35"
+     },
+     {
+      "t": "Mistake theory still looks more useful, for now",
+      "l": "He still leans toward mistake theory, but grants both views can be partly true and reality can be messier than either.",
+      "b": "He flags open questions for later: whether these are claims about how things are or how they should be, where tribal loyalty fits, and whether voters are rational at all. He also concedes that the idea that everyone in government is already a good person who just needs the right facts looks less believable these days.",
+      "q": "Right now I think conflict theory is probably a less helpful way of viewing the world in general than mistake theory.",
+      "p": "para 36"
+     },
+     {
+      "t": "Persuading means actually convincing",
+      "l": "If he wants others to share his view, he has to make the case, not just sneer that people still believe such things.",
+      "b": "The classic easy mistake theorist move is to shake your head at how anyone could still think that in this day and age. Alexander rejects it as a substitute for argument.",
+      "q": "if I want to convince other people to my position here, I actually have to convince them",
+      "p": "para 36"
+     },
+     {
+      "t": "A hard case, argued one situation at a time",
+      "l": "Which frame fits better is a genuinely hard question that has to be settled case by case, not assumed in advance.",
+      "k": "join",
+      "b": "Admitting his past misreading, keeping a tentative preference, and committing to real persuasion all point the same way: treat conflict vs. mistake as a hard question, the very kind he already respects in policy debates, rather than an easy one.",
+      "q": "overall I'm less sure of myself than before and think this deserves more treatment as a hard case",
+      "p": "para 36"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Slate Star Codex",
+ "sub": "Why we disagree"
+}

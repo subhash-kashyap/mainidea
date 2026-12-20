@@ -1,0 +1,289 @@
+{
+ "slug": "pg-disagree",
+ "title": "How to Disagree",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Paul Graham's online essay (March 2008). It has no page numbers, so citations give the essay's section headings, with 'Opening' for the text before DH0.",
+  "url": "https://paulgraham.com/disagree.html"
+ },
+ "tree": {
+  "t": "Disagree well by refuting the central point",
+  "l": "Now that everyone answers everyone online, we should learn to aim our disagreement at what was actually said, and at its heart, instead of at the person or their tone.",
+  "b": "Graham lays out a ladder of seven kinds of disagreement, from insults at the bottom to refuting someone's main point at the top. He calls it the disagreement hierarchy, and each rung is named DH0 to DH6.\n\nThe ladder doesn't tell you who is right. It tells you how much a reply *could* prove, and it gives readers and writers words for spotting weak arguments, including their own.",
+  "q": "If we're all going to be disagreeing more, we should be careful to do it well.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Writing became a conversation",
+    "l": "The web let readers talk back to writers in comments, forums and their own blogs, which wasn't possible twenty years earlier.",
+    "k": "context",
+    "b": "Graham wrote this in 2008, when comment threads and blogs were turning one-way publishing into a back-and-forth. The essay is his attempt to give that new mass conversation some manners and some tools.",
+    "q": "Twenty years ago, writers wrote and readers read.",
+    "p": "Opening"
+   },
+   {
+    "t": "Disagreement is growing, and could turn angry",
+    "l": "There's more disagreeing now because of how we communicate, not because people got angrier, but all that disagreeing could still make them angrier.",
+    "c": [
+     {
+      "t": "Disagreeing motivates people more",
+      "l": "People who feel moved to reply are usually the ones who object, so most responses push back.",
+      "q": "Agreeing tends to motivate people less than disagreeing.",
+      "p": "Opening"
+     },
+     {
+      "t": "Agreeing leaves little to add",
+      "l": "If you agree, the author has probably covered the interesting parts already. If you disagree, you get to explore new ground.",
+      "e": "Under a post about remote work, 'Great point!' is a dead end, while 'This ignores junior staff' opens a whole thread."
+     },
+     {
+      "t": "Online, harsh words come easily",
+      "l": "The structure explains the rise, but the danger is that so much disagreement, typed rather than spoken, drifts into anger.",
+      "q": "Particularly online, where it's easy to say things you'd never say face to face.",
+      "p": "Opening"
+     },
+     {
+      "t": "More disagreement needs a map of its kinds",
+      "l": "Since we'll all be disagreeing more, it helps to name the stages between name-calling and careful refutation.",
+      "k": "join",
+      "b": "Rising volume and the reasons for it make disagreement unavoidable. The pull toward anger makes its quality matter. Together they call for a shared vocabulary of better and worse ways to disagree, which is the ladder that follows."
+     }
+    ]
+   },
+   {
+    "t": "Attacking the writer proves nothing",
+    "l": "The bottom two rungs aim at the person, not the argument, so they can't show the argument is wrong.",
+    "c": [
+     {
+      "t": "Name-calling has no weight, however polished",
+      "l": "DH0, the lowest and probably most common form, is just an insult, and a fancy vocabulary doesn't make it any stronger.",
+      "b": "Calling an author 'a self-important dilettante' sounds smarter than a crude insult in all caps, but it carries exactly as little information about whether the author is right.",
+      "q": "more articulate name-calling has just as little weight.",
+      "p": "DH0. Name-calling"
+     },
+     {
+      "t": "Ad hominem may be relevant, never decisive",
+      "l": "DH1 attacks the arguer's motives or position, which can be worth noting but never refutes what they said.",
+      "b": "*Ad hominem* is Latin for 'to the person'. If a senator argues senators should be paid more, pointing out that he's a senator is relevant to the case. But it doesn't tell you whether his reasoning is sound.",
+      "q": "If there's something wrong with the senator's argument, you should say what it is; and if there isn't, what difference does it make that he's a senator?",
+      "p": "DH1. Ad Hominem"
+     },
+     {
+      "t": "Lack of credentials isn't an argument",
+      "l": "Saying an author has no authority on a topic is a useless kind of ad hominem, because good ideas often come from outsiders.",
+      "b": "If inexperience led the author into mistakes, point to the mistakes. If it didn't, it doesn't matter.",
+      "q": "The question is whether the author is correct or not.",
+      "p": "DH1. Ad Hominem",
+      "e": "A teenager's bug report on a big software project is right or wrong regardless of their age."
+     },
+     {
+      "t": "Judge the claim, not the claimant",
+      "l": "Whether it's crude, polished, or about credentials, talking about the person leaves the argument untouched.",
+      "k": "join",
+      "b": "Name-calling shows that insults carry no weight. Ad hominem shows that even relevant facts about a person aren't a rebuttal. The authority variant shows that status is a poor stand-in for being right. All three point the same way: move from the writer to the writing."
+     }
+    ]
+   },
+   {
+    "t": "Answering how, not what, stays weak",
+    "l": "The middle rungs finally respond to the writing, but to its tone or with a bare 'no', so they still prove little.",
+    "c": [
+     {
+      "t": "Tone matters less than truth",
+      "l": "DH2 complains about how something was said, but being right or wrong matters far more than sounding polite or rude.",
+      "q": "Is the author flippant, but correct? Better that than grave and wrong.",
+      "p": "DH2. Responding to Tone"
+     },
+     {
+      "t": "Tone is hard to judge fairly",
+      "l": "Readers with strong feelings about a topic can hear rudeness in writing that strikes others as neutral.",
+      "q": "Someone who has a chip on their shoulder about some topic might be offended by a tone that to other readers seemed neutral.",
+      "p": "DH2. Responding to Tone"
+     },
+     {
+      "t": "Contradiction states the opposite without support",
+      "l": "DH3 is the first reply to what was actually said, but it just asserts the opposing view with little or no evidence.",
+      "b": "It often comes bundled with a tone complaint: first 'I can't believe how dismissive the author is', then 'the opposite is true'. Sometimes seeing the other side stated plainly is enough to convince you, but usually it isn't.",
+      "q": "Sometimes merely seeing the opposing case stated explicitly is enough to see that it's right. But usually evidence will help.",
+      "p": "DH3. Contradiction"
+     },
+     {
+      "t": "Only reasons can show someone wrong",
+      "l": "Objecting to tone or flatly saying 'no' gets you closer to the content, but without reasons it still can't settle anything.",
+      "k": "join",
+      "b": "Tone is minor and slippery, so complaining about it says little. Contradiction at least addresses the claim, but bare assertion convinces only by luck. The step up from here is adding reasoning and evidence."
+     }
+    ]
+   },
+   {
+    "t": "Real disagreement takes on the argument",
+    "l": "The top three rungs bring reasons, a quoted target, and finally the author's main point, and each one is more convincing than the last.",
+    "c": [
+     {
+      "t": "Counterargument often hits the wrong target",
+      "l": "DH4 is contradiction plus reasoning or evidence, and it can convince, but it's often aimed at something slightly different from what was said.",
+      "b": "This is the first rung that might prove something. Graham notes that up to here, replies 'can usually be ignored as proving nothing'. The trouble is knowing exactly *what* a counterargument proves.",
+      "c": [
+       {
+        "t": "Arguers often talk past each other",
+        "l": "Two people arguing hard are frequently arguing about two different things, and sometimes they actually agree.",
+        "q": "More often than not, two people arguing passionately about something are actually arguing about two different things.",
+        "p": "DH4. Counterargument",
+        "e": "One person argues 'cars are bad for cities', the other argues 'people need to get to work'. Both can be true at once."
+       },
+       {
+        "t": "Shift targets only out loud",
+        "l": "Arguing against something slightly different is fine if you think the author missed the real issue, as long as you say that's what you're doing.",
+        "q": "But when you do that, you should say explicitly you're doing it.",
+        "p": "DH4. Counterargument"
+       },
+       {
+        "t": "Pin down what you're arguing against",
+        "l": "Reasons only land when both sides agree on the exact claim under attack, which is why the next rung ties the reply to the author's words.",
+        "k": "join",
+        "b": "Talking past each other is the usual failure, and an openly declared shift is the honest exception. Both show that a counterargument needs a fixed, shared target."
+       }
+      ]
+     },
+     {
+      "t": "Refutation quotes the mistake",
+      "l": "DH5 finds a specific passage that seems wrong, a 'smoking gun', quotes it, and explains why it's mistaken.",
+      "c": [
+       {
+        "t": "No quote may mean a straw man",
+        "l": "If you can't find words the author actually wrote to disagree with, you may be attacking a position nobody holds.",
+        "b": "A *straw man* is a weaker, made-up version of someone's view that is easy to knock down.",
+        "q": "If you can't find an actual quote to disagree with, you may be arguing with a straw man.",
+        "p": "DH5. Refutation"
+       },
+       {
+        "t": "Quoting can fake a refutation",
+        "l": "Some writers quote an opponent to look rigorous, then reply with nothing better than contradiction or insult.",
+        "q": "Some writers quote parts of things they disagree with to give the appearance of legitimate refutation, then follow with a response as low as DH3 or even DH0.",
+        "p": "DH5. Refutation"
+       },
+       {
+        "t": "The quote must be followed by real reasons",
+        "l": "A quote anchors the reply to what was really said, but only the explanation of why it's wrong makes it a refutation.",
+        "k": "join",
+        "b": "The straw-man risk shows why you need the quote. The fake-refutation trick shows the quote isn't enough on its own. Together: quote, then reason."
+       }
+      ]
+     },
+     {
+      "t": "Refute what everything depends on",
+      "l": "DH6, the strongest form, refutes the author's central point, because a refutation is only as strong as what it knocks down.",
+      "c": [
+       {
+        "t": "Nitpicking is ad hominem in disguise",
+        "l": "Refuting minor points like grammar or a wrong name or number usually just aims to discredit the person, unless the argument rests on them.",
+        "q": "Unless the opposing argument actually depends on such things, the only purpose of correcting them is to discredit one's opponent.",
+        "p": "DH6. Refuting the Central Point"
+       },
+       {
+        "t": "Commit to what the main point is",
+        "l": "To refute the core you have to state openly what you think the core is, which exposes your reading to correction.",
+        "q": "And that means one has to commit explicitly to what the central point is.",
+        "p": "DH6. Refuting the Central Point"
+       },
+       {
+        "t": "Knocking out a support is enough",
+        "l": "The passage you attack doesn't have to be the main claim itself, only something the main claim relies on.",
+        "q": "It's enough to refute something it depends upon.",
+        "p": "DH6. Refuting the Central Point",
+        "e": "To refute 'we should build the bridge because it will cut traffic', it's enough to show the traffic study counted the wrong roads."
+       },
+       {
+        "t": "The model reply: name it, quote it, break it",
+        "l": "A truly effective refutation says 'the author's main point seems to be x', quotes them, and then explains why it's wrong.",
+        "k": "join",
+        "b": "Avoiding nitpicks keeps you on what matters. Committing to the main point makes your target clear. Attacking a load-bearing support gives you a practical way in. Together they make a three-step template: state the point, quote it, show why it fails."
+       }
+      ]
+     },
+     {
+      "t": "Each rung adds work and force",
+      "l": "Moving up adds reasons, then a quoted target, then a central target, so replies get more convincing but also rarer.",
+      "k": "join",
+      "b": "Counterargument brings reasoning, refutation ties it to real words, and refuting the central point aims it where it counts. Because each step takes more effort, the ladder is shaped like a pyramid, with crowds at the bottom and few at the top.",
+      "q": "the higher you go the fewer instances you find.",
+      "p": "DH5. Refutation"
+     }
+    ]
+   },
+   {
+    "t": "The ladder grades form, not truth",
+    "l": "A rung describes the shape of a reply, not whether it's correct, so it caps how convincing a reply can be without guaranteeing anything.",
+    "c": [
+     {
+      "t": "It can't pick a winner",
+      "l": "A reply at the very top can still be completely wrong, because the levels say nothing about correctness.",
+      "q": "DH levels merely describe the form of a statement, not whether it's correct.",
+      "p": "What It Means"
+     },
+     {
+      "t": "It sets a ceiling, not a floor",
+      "l": "A top-rung reply might fail to convince, but a reply at tone-level or below never can.",
+      "q": "A DH6 response might be unconvincing, but a DH2 or lower response is always unconvincing.",
+      "p": "What It Means"
+     },
+     {
+      "t": "Low rungs can be set aside",
+      "l": "Since form limits force, a reader can safely dismiss insults and tone complaints and save their attention for replies that engage the argument.",
+      "k": "join",
+      "b": "The ladder can't crown a winner, but its ceiling is reliable. That gives you a quick filter: anything below counterargument proves nothing, whatever it sounds like."
+     }
+    ]
+   },
+   {
+    "t": "Named rungs make arguing honest and kind",
+    "l": "Giving the kinds of disagreement names helps readers resist bluster, helps writers improve, and makes conversations less mean.",
+    "k": "join",
+    "b": "This is what the parts add up to. The rising tide of disagreement creates the need. The low and middle rungs show what fails. The top rungs show what works. The ceiling makes the labels trustworthy. The payoff is better thinking and less cruelty.",
+    "c": [
+     {
+      "t": "Readers get a pin for popping bluster",
+      "l": "Names for weak moves help readers see through speakers who seem to win just by using forceful words.",
+      "b": "Graham suggests that winning by forceful words alone is probably the defining quality of a *demagogue*, a leader who sways crowds with emotion rather than reasons.",
+      "q": "we give critical readers a pin for popping such balloons.",
+      "p": "What It Means"
+     },
+     {
+      "t": "Writers can spot their own rung",
+      "l": "Most bad arguing is accidental, so seeing where your reply sits on the ladder can nudge you up toward real refutation.",
+      "q": "Most intellectual dishonesty is unintentional.",
+      "p": "What It Means",
+      "e": "Someone drafting an angry comment about an article's tone notices they never said what was wrong, and rewrites it to quote the claim they doubt."
+     },
+     {
+      "t": "Meanness lives at the bottom",
+      "l": "There's far more nastiness down at ad hominem than up at refuting the central point, because a real point doesn't need cruelty.",
+      "b": "When you have something solid to say, meanness doesn't help you. It distracts from your point.",
+      "q": "If you have something real to say, being mean just gets in the way.",
+      "p": "What It Means"
+     },
+     {
+      "t": "Most people don't enjoy being mean",
+      "l": "People are mean mostly because they can't help it, not because they like it.",
+      "q": "Most people don't really enjoy being mean; they do it because they can't help it.",
+      "p": "What It Means"
+     },
+     {
+      "t": "Better arguments make happier people",
+      "l": "Climbing the ladder improves conversations, and because it also makes people less mean, it makes most of them happier.",
+      "k": "join",
+      "b": "Readers who can pop bluster and writers who can see their own rung both push the conversation upward. Up there meanness has no use, and since few people enjoy it, dropping it is a relief. The deepest benefit of disagreeing well is a kinder, happier experience for everyone in the conversation."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

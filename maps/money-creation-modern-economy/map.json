@@ -1,0 +1,316 @@
+{
+ "slug": "money-creation-modern-economy",
+ "title": "Money Creation in the Modern Economy",
+ "author": "Michael McLeay, Amar Radia and Ryland Thomas",
+ "year": "2014",
+ "kind": "paper",
+ "themes": [
+  "Politics and power",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Bank of England Quarterly Bulletin 2014 Q1, pages 14 to 27 (printed bulletin page numbers)",
+  "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+  "license": "free from the Bank of England"
+ },
+ "tree": {
+  "t": "Banks create most money, central banks only steer it",
+  "l": "Most money today is not printed by the central bank but typed into existence by ordinary banks when they lend, and the central bank limits this mainly by setting interest rates.",
+  "b": "The paper, written by economists at the Bank of England, sets out to correct how money creation is usually taught. Most money is **bank deposits**, the balances in your account, and banks create those deposits when they make loans.\n\nTwo popular stories get this backwards: that banks just pass savers' money on to borrowers, and that the central bank fixes a pot of reserves which banks then \"multiply up\" into loans.\n\nBanks still can't create money without limit. Profit, risk, regulation, the choices of the people who receive the money and, above all, the interest rate set by the central bank keep it in check. When rates can go no lower, the central bank can create money directly through **quantitative easing**.",
+  "q": "Most of the money in circulation is created, not by the printing presses of the Bank of England, but by the commercial banks themselves",
+  "p": 25,
+  "e": "When your bank approves a £200,000 mortgage, it doesn't hand over anyone else's savings. It simply raises the number in your account, and £200,000 of new money now exists.",
+  "c": [
+   {
+    "t": "A central bank correcting the textbooks",
+    "l": "The Bank of England wrote this after the 2008 crisis to explain plainly how money really works, against what many textbooks teach.",
+    "b": "The article came out in the Bank's Quarterly Bulletin in early 2014, alongside a companion piece introducing what money is and a short video filmed in the Bank's gold vaults.\n\nIts view was not new. A line of economists, sometimes called the **endogenous money** school (Moore, Howells, Palley), had long argued that money is created from inside the economy by lending, not handed down from outside. James Tobin's 1963 paper on banks as \"creators of money\" supplies the idea of limits. What was new was a central bank stating it so directly, at a time when quantitative easing had people asking where money comes from.",
+    "k": "context"
+   },
+   {
+    "t": "Lending creates deposits",
+    "l": "Every new bank loan adds a matching new deposit to someone's account, and that deposit is new money.",
+    "c": [
+     {
+      "t": "Money is mostly bank IOUs",
+      "l": "Nearly all the money people hold is bank deposits, which are just promises from banks to pay.",
+      "b": "**Broad money** is all the money households and companies hold. It has two pieces: **currency** (notes and coins, mostly promises from the central bank) and **bank deposits** (promises from commercial banks).\n\nDeposits dwarf cash. A deposit is a record of how much the bank owes you, an IOU you can spend by transferring it.",
+      "q": "Of the two types of broad money, bank deposits make up the vast majority, 97% of the amount currently in circulation.",
+      "p": 15,
+      "e": "For every £100 people in the UK hold, about £3 is notes and coins and about £97 is numbers in bank accounts."
+     },
+     {
+      "t": "A loan writes new money into existence",
+      "l": "When a bank lends, it doesn't hand over existing cash, it simply credits the borrower's account, and new money appears.",
+      "b": "Both sides of the balance sheet grow at once. The borrower gets a new deposit (an asset) and a new debt (a liability). The bank gets a new loan (an asset) and owes a new deposit (a liability).\n\nNothing about the central bank's money changes at that moment. The new money exists purely as the bank's promise.",
+      "q": "some economists have referred to bank deposits as 'fountain pen money', created at the stroke of bankers' pens when they approve loans.",
+      "p": 16,
+      "e": "A mortgage of £200,000 shows up as £200,000 in the buyer's account the moment it is approved."
+     },
+     {
+      "t": "Repaying a loan destroys money",
+      "l": "Paying back a bank loan cancels the deposit and the debt together, so money disappears.",
+      "b": "Creation runs in reverse. When a borrower pays off a loan from their account, the bank shrinks both the deposit and the loan. Lending and repaying are the biggest daily sources of money appearing and vanishing.\n\nThe fall in bank lending after 2008 is a big reason UK money growth slowed so sharply.",
+      "q": "Just as taking out a new loan creates money, the repayment of bank loans destroys money.",
+      "p": 16,
+      "e": "A month of credit card shopping creates new deposits for the shops. Paying the bill in full at month's end wipes all that new money out again."
+     },
+     {
+      "t": "Other trades create and destroy money too",
+      "l": "Banks also create money when they buy assets from the public, and destroy it when the public buys long-term bank bonds or shares.",
+      "b": "- **Buying assets:** when a bank buys government bonds from a company, it pays by crediting the seller with deposits, so new money appears.\n- **Long-term funding:** when investors pay deposits to buy a bank's long-term debt or shares, those deposits turn into non-money liabilities, so money shrinks.\n- **Money going abroad:** deposits passed to foreign residents or switched into foreign currency aren't destroyed, but they may stop counting as the country's money.\n\nSo the amount of new money can end up different from the amount of new lending."
+     },
+     {
+      "t": "The money stock moves with bank balance sheets",
+      "l": "Because money is bank IOUs, the amount of it rises and falls with what banks lend, buy and borrow.",
+      "b": "Deposits are 97% of money, deposits are created by loans and asset purchases, and they are destroyed by repayments and long-term funding. Put together, the stock of money is a mirror of the banking system's balance sheet. To understand money, you have to understand why banks lend.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The textbook story runs backwards",
+    "l": "Two common beliefs, that banks lend out savings and that central banks multiply reserves into money, get the order of cause and effect reversed.",
+    "c": [
+     {
+      "t": "Saving doesn't give banks more to lend",
+      "l": "Banks are not middlemen passing savers' money to borrowers, because a deposit is a debt the bank owes, not cash it can lend out.",
+      "b": "In the **intermediation** view, households save, deposits pile up, and banks lend those deposits on. But a deposit is a liability of the bank, a record of what it owes you, not an asset it can hand to someone else.\n\nWhen households save more in bank accounts, that money mostly comes out of what would have gone to companies as payment for goods. The total doesn't grow.",
+      "q": "Saving does not by itself increase the deposits or 'funds available' for banks to lend.",
+      "p": 15,
+      "e": "If you skip a restaurant meal and leave £50 in your account, the restaurant's account has £50 less. The banking system as a whole has no extra money to lend."
+     },
+     {
+      "t": "Reserves are not multiplied up",
+      "l": "The idea that a fixed pile of central bank reserves limits and multiplies into lending is wrong, because reserves don't constrain loans.",
+      "b": "**Reserves** are accounts that commercial banks hold at the central bank, used to settle payments with each other. The **money multiplier** theory says the central bank picks a quantity of reserves and banks expand it by a steady ratio into loans and deposits.\n\nIn reality reserves can only move between banks, since the public can't hold reserve accounts, so they can't be \"lent out\" to customers. The UK has no reserve requirements forcing banks to hold reserves in proportion to deposits. Studies of the US find changes in reserves unrelated to changes in loans.",
+      "q": "In no way does the aggregate quantity of reserves directly constrain the amount of bank lending or deposit creation.",
+      "p": 16
+     },
+     {
+      "t": "Central banks set the price, not the quantity",
+      "l": "Instead of rationing reserves, the central bank fixes the interest rate on them and supplies whatever amount banks need.",
+      "b": "The Bank of England pays a chosen interest rate on reserves and, in normal times, provides reserves on demand in exchange for other assets. Base money (reserves plus currency) is whatever banks need for settling payments and meeting customers' cash withdrawals.\n\nSo the lever is a price, the interest rate, not a quantity.",
+      "q": "Rather than controlling the quantity of reserves, central banks today typically implement monetary policy by setting the price of reserves, that is, interest rates.",
+      "p": 15
+     },
+     {
+      "t": "Causation runs from loans to reserves",
+      "l": "Banks decide how much to lend first, that lending sets how much money exists, and only then do banks ask for the reserves they need.",
+      "b": "Putting the three corrections together gives the real sequence:\n\n- banks see profitable lending opportunities, which depend on the central bank's rate\n- their loans create deposits\n- more deposits mean banks want more reserves and cash for withdrawals and payments\n- the central bank supplies them\n\nBase money is a consequence of lending, not its cause. Data even show broad money leading the business cycle while base money lags.",
+      "q": "So, in reality, the theory of the money multiplier operates in the reverse way to that normally described.",
+      "p": 21,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Banks cannot create money without limit",
+    "l": "Even though lending creates money, banks face real brakes from competition, risk, regulation and how people use the money.",
+    "b": "Tobin argued in 1963 that banks don't have a \"widow's cruse\", the biblical jar of oil that refills itself. The article sorts the limits into three sets: limits on the banks themselves, the behaviour of the people who end up holding the money, and, ultimately, monetary policy.",
+    "c": [
+     {
+      "t": "Each bank must lend profitably",
+      "l": "A single bank can only keep lending while the interest it earns beats what it pays for funding in a competitive market.",
+      "c": [
+       {
+        "t": "Lending more means cutting loan rates",
+        "l": "To get people to borrow more, a bank usually has to offer cheaper loans than its rivals, which eats into its earnings.",
+        "b": "A bank's business model is the **spread**: it earns more interest on loans than it pays on deposits and other funding, and uses the gap to cover costs and make a profit. Attracting extra borrowers normally means lowering its loan rate relative to competitors, which shrinks that spread."
+       },
+       {
+        "t": "New deposits leak to rival banks",
+        "l": "The money a bank creates by lending usually gets spent and moves to another bank, taking reserves with it.",
+        "b": "In the paper's house example, a bank lends to a buyer, and the buyer pays the seller, who most likely banks elsewhere. The deposit moves to the seller's bank, and the buyer's bank settles by sending reserves.\n\nThe lending bank is left with the loan but fewer reserves. Banks make many loans a day, so financing them all this way would soon drain their reserves.",
+        "e": "You borrow from Bank A to buy a house, the seller banks with Bank B, and Bank A has to hand Bank B reserves to settle the payment."
+       },
+       {
+        "t": "Replacing lost funding costs money",
+        "l": "To keep lending, a bank must win deposits or other funding back, usually by paying savers higher interest.",
+        "b": "Other banks are creating deposits too, so a bank can try to attract some of them by offering better savings rates. It can also borrow from other banks or issue other liabilities. Whatever the source, the funding has a cost, and that cost is tied to the central bank's rate."
+       },
+       {
+        "t": "Competition squeezes the spread",
+        "l": "Cheaper loans on one side and pricier deposits on the other soon make extra lending unprofitable, which caps money creation.",
+        "b": "Cutting loan rates to win borrowers, losing deposits to rivals, and paying more to win funding back all push from opposite sides on the same spread. At some point another loan stops paying. Because the rates on both sides follow the central bank's policy rate, this market limit already depends on monetary policy.",
+        "q": "Competition for loans and deposits, and the desire to make a profit, therefore limit money creation by banks.",
+        "p": 18,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Risk puts a brake on lending",
+      "l": "Banks must guard against depositors leaving suddenly and borrowers not paying back, and both protections make lending costlier.",
+      "c": [
+       {
+        "t": "Liquidity risk calls for stable funding",
+        "l": "Because loans last years and many deposits can be withdrawn instantly, banks need some locked-in funding that savers must be paid more to provide.",
+        "b": "**Liquidity risk** is the danger of not having enough cash-like assets when many depositors withdraw at once. Banks reduce it by attracting fixed-term deposits, holding liquid assets like government bonds, or issuing long-term debt.\n\nSavers want compensation for tying up their money, so stable funding costs more, which limits how much a bank wants to lend. Issuing long-term debt can also destroy money directly."
+       },
+       {
+        "t": "Credit risk raises the price of extra loans",
+        "l": "Some borrowers won't repay, and the more a bank lends the riskier its average borrower gets, so each extra loan earns less.",
+        "b": "**Credit risk** is the chance a borrower defaults. Banks hold capital to absorb unexpected losses and build expected losses into the interest rate. Riskier loans, such as mortgages that cover most of a house's value, carry a higher rate.",
+        "q": "As banks expand lending, their average expected loss per loan is likely to increase, making those loans less profitable.",
+        "p": 19
+       },
+       {
+        "t": "Safety makes lending costlier",
+        "l": "Staying safe from runs and defaults costs banks money, so prudence itself limits how much money they create.",
+        "b": "Stable deposits cost more, and riskier borrowers must be charged more until lending to them no longer pays. Both turn risk into a price, and a higher price for lending means less lending and less new money.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Herd lending needs a regulator's brake",
+      "l": "When all banks lend more at once they don't lose deposits to each other, so rules on capital and liquidity have to hold them back.",
+      "b": "The competition brake works on one bank at a time. If every bank expands together, each one gains deposits from the others' loans as fast as it loses its own. That can happen when the economy looks strong or when banks believe lending has become safer.\n\nA mistaken sense of safety, \"risk illusion\", is one reason lending ballooned before the 2008 crisis. Markets don't always make banks protect themselves enough, so **prudential regulation** sets capital and liquidity requirements. After the crisis the UK also created the Financial Policy Committee to watch risks to the whole system."
+     },
+     {
+      "t": "Money holders decide whether new money survives",
+      "l": "What the people who receive new money do with it decides whether it quickly vanishes or keeps circulating and pushing up spending.",
+      "b": "Borrowers borrow to spend, so new money passes straight to others. Whether those others want to hold it, relative to assets like property or shares, decides how much money stays in the economy.",
+      "c": [
+       {
+        "t": "Reflux: money used to repay debt vanishes",
+        "l": "If the person who receives the money uses it to pay off their own loan, the new money is destroyed again.",
+        "b": "Tobin's point, also known as the **reflux theory**: money created by one loan can flow straight back to the banks as repayment of another, leaving the economy where it started.",
+        "e": "A first-time buyer takes a mortgage to buy an elderly person's home. The seller pays off their own mortgage and moves in with family, so the new money disappears."
+       },
+       {
+        "t": "Hot potato: unwanted money gets spent",
+        "l": "If the receivers already have enough money, they pass the extra on by spending or buying assets, and it keeps moving.",
+        "b": "People and firms with no debts to repay may end up holding more money than they want. They get rid of the excess by buying goods or higher-yielding assets. The next holder may do the same, and so on.",
+        "q": "This process, sometimes referred to as the 'hot potato' effect, can lead, other things equal, to increased inflationary pressure on the economy.",
+        "p": 20
+       },
+       {
+        "t": "Where new money lands shapes inflation",
+        "l": "The same loan can have no lasting effect or can fuel spending and rising prices, depending on who ends up holding the money.",
+        "b": "Reflux shows money can be destroyed as fast as it is made, and the hot potato shows it can multiply spending instead. Since people's debts and savings vary a lot, both happen. That is why the amount of money matters for inflation, and why the central bank cares about it.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Every limit runs through the price of credit",
+      "l": "Profit, risk, regulation and people's reactions all depend on interest rates, which is where the central bank gets its grip.",
+      "b": "Loan and deposit rates set the profitable spread. The cost of stable funding and of risky lending are interest rates. How much households want to borrow, and whether they repay or spend, also responds to rates. Each brake on banks turns out to be a lever the central bank can reach by moving its own rate.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "QE creates broad money directly",
+    "l": "When interest rates can't go lower, the central bank can create money itself by buying assets, and this works around banks rather than through them.",
+    "b": "**Quantitative easing (QE)** shifts the focus of policy from the price of money to its quantity. The central bank buys assets, mostly government bonds, and pays with newly created money.",
+    "c": [
+     {
+      "t": "At the floor, rate cuts run out",
+      "l": "Once the policy rate reaches its lowest workable level, cutting it further can't boost the economy.",
+      "b": "After the financial crisis the Bank of England cut Bank Rate to 0.5%, its **effective lower bound**. Banks might still create too little money to keep inflation on target.\n\nPushing rates far below zero wouldn't help. Banks would swap their reserves for cash, which pays zero, so demand for reserves would vanish and the central bank would lose its lever."
+     },
+     {
+      "t": "The Bank buys bonds from pension funds",
+      "l": "The central bank buys government bonds mostly from investors like pension funds, who get new bank deposits in return.",
+      "b": "Printing a billion pounds in notes would be impractical, so it's done electronically. A pension fund can't hold a reserve account, so its commercial bank acts as go-between. The bank credits the fund with new deposits for the bonds, and the Bank of England credits the bank with new reserves.\n\nBroad money (the fund's deposit) and base money (the bank's reserves) both rise.",
+      "e": "The Bank buys £1 billion of bonds from a pension fund. The fund now has £1 billion more in its bank account, and its bank has £1 billion more in reserves."
+     },
+     {
+      "t": "Sellers rebalance into riskier assets",
+      "l": "Investors left with more cash than they want buy higher-yielding bonds and shares, lifting their prices and encouraging spending.",
+      "b": "This is the hot potato effect again, started on purpose. As sellers swap deposits for company bonds and shares, those assets get pricier, which lowers the cost for companies of raising money and should lead, after a delay, to more spending. Watching broad money has been a key way to judge whether QE is working."
+     },
+     {
+      "t": "Extra reserves are not free money",
+      "l": "The reserves banks gain from QE come with an equal new debt to depositors, so banks aren't handed a gift.",
+      "b": "Banks earn interest on the new reserves, which is why some call them free money. But every new reserve is matched by the pension fund's new deposit, on which the bank usually pays interest. Both rates follow Bank Rate.",
+      "q": "QE leaves banks with both a new IOU from the central bank but also a new, equally sized IOU to consumers",
+      "p": 24
+     },
+     {
+      "t": "Extra reserves don't become loans",
+      "l": "QE isn't meant to boost bank lending through reserves, because reserves can't be lent to the public and don't change banks' reasons to lend.",
+      "b": "Under QE the central bank really does set the quantity of reserves, but the second step of the multiplier story still fails. The new reserves don't by themselves make lending more attractive.\n\nQE might nudge lending up indirectly, for instance by lowering banks' funding costs. It might also push lending down, if companies issue bonds and use the proceeds to repay bank loans. Neither was expected to matter much."
+     },
+     {
+      "t": "QE works around the banks, not through them",
+      "l": "QE puts new money straight into investors' hands to raise asset prices and spending, with bank reserves a mere by-product.",
+      "b": "The floor on rates explains why QE is needed. The bond purchase creates broad money directly. Portfolio rebalancing turns that money into higher asset prices and spending. The free money and multiplier myths both fall away because reserves play no central role.",
+      "q": "QE works by circumventing the banking sector, aiming to increase private sector spending directly.",
+      "p": 25,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Monetary policy is the ultimate limit on money",
+    "l": "By setting the interest rate on reserves, the central bank shapes every other rate and so how much money banks create, keeping it in line with low, stable inflation.",
+    "b": "Lending creates money, the textbook order is reversed, every limit on banks runs through interest rates, and QE steps in when rates hit bottom. Together these point to one conclusion: the central bank doesn't control the amount of money directly, but it does decide it in the end, through price.",
+    "q": "Monetary policy acts as the ultimate limit on money creation.",
+    "p": 14,
+    "k": "join",
+    "c": [
+     {
+      "t": "The Bank sets the rate it pays on reserves",
+      "l": "Because the central bank is the only source of the money banks use to settle with each other, the rate it pays on that money matters to everyone.",
+      "b": "The Monetary Policy Committee sets short-term rates by fixing the interest paid on reserves that commercial banks hold at the Bank of England. This only works because banks need central bank money to settle payments, and the Bank is the only one that can supply it.",
+      "q": "it is because there is demand for central bank money, the ultimate means of settlement for banks, the creators of broad money, that the price of reserves has a meaningful impact on other interest rates in the economy.",
+      "p": 21
+     },
+     {
+      "t": "Rates ripple out to every loan and saving",
+      "l": "The reserve rate shapes what banks charge each other, which then flows into the rates on mortgages, business loans and savings accounts.",
+      "b": "What banks can earn at the central bank sets the rate they'll accept lending to each other in **money markets**. That feeds into rates across the economy and at different time horizons, including what borrowers pay and savers get.\n\nPolicy reaches money creation two ways: directly, through the price of loans, and indirectly, through its effect on the whole economy's activity.",
+      "e": "When Bank Rate rises, new mortgage offers get more expensive, fewer people borrow, and less new money is created."
+     },
+     {
+      "t": "The target is inflation, not a money total",
+      "l": "The central bank aims at 2% inflation, and setting rates for that goal should keep money growth steady too.",
+      "b": "The Bank's main job is to keep consumer price inflation near the government's 2% target. Over long periods money has grown roughly in step with **nominal spending**, total spending in today's prices, which drives inflation in the medium run. So getting rates right for inflation should also deliver a stable pace of credit and money creation, without targeting the amount of money itself."
+     },
+     {
+      "t": "Money data are a signal, not a dial",
+      "l": "Since the Bank doesn't control money directly, it watches money statistics for clues about spending and inflation.",
+      "b": "Money is needed to buy things, so its growth can confirm what spending is doing now and hint at what it will do next. It also helps show how QE is working. The hard part is choosing which measure to watch.",
+      "q": "inflation is always and everywhere a monetary phenomenon",
+      "p": 22,
+      "c": [
+       {
+        "t": "Narrow money tracks today's spending",
+        "l": "Cash and instant-access accounts are what people use to pay for things, so they show current spending best.",
+        "b": "Notes and coins plus **sight deposits** (accounts you can withdraw from instantly without penalty) together are sometimes called MZM, zero maturity money.\n\nNarrow measures can mislead. When rates fell near zero in the crisis, non-interest-bearing accounts suddenly grew because they cost little to hold, falsely signalling a spending boom."
+       },
+       {
+        "t": "Broad money hints at tomorrow's spending",
+        "l": "Wider measures that include savings and company deposits give early warning of future spending and reveal how policy is working.",
+        "b": "M2 adds household savings accounts. M4 adds all deposits of companies and financial firms. Studies suggest money held by particular sectors carries extra information, for instance company deposits tend to rise before business investment does."
+       },
+       {
+        "t": "What counts as money keeps shifting",
+        "l": "As finance evolves, new instruments behave like money and some deposits reflect banks' dealings with each other rather than real spending.",
+        "b": "Repos, deals where a company buys a security from a bank and agrees to sell it back, count in M4 as a kind of secured deposit. Deposits of firms that mainly lend between banks say little about spending, so since 2007 the Bank's headline measure, M4ex, leaves them out.\n\nWhen the financial sector grows fast, as in the early 1980s and 2000s, broad money tends to outrun spending. One fix is a **Divisia index**, weighting each kind of money by how much it is used for payments."
+       },
+       {
+        "t": "No single measure tells the whole story",
+        "l": "Each measure answers a different question, so the Bank reads them together rather than trusting one number.",
+        "b": "Narrow money confirms the present, broad money forecasts the future and tracks QE, and financial change keeps redrawing the line around what counts. After 150 years of changing UK monetary arrangements, the Bank builds a range of aggregates and uses each for what it shows best.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Credit demand creates money, price keeps it in line",
+      "l": "Money grows from people's wish to borrow and banks' wish to lend, and the central bank keeps that growth on track by setting the price of credit.",
+      "b": "The Bank sets the reserve rate, the rate spreads to every loan, aiming at inflation keeps money growth steady, and money data report back on whether it's working. Money is neither a fixed pot handed down nor an endless fountain. It is the by-product of credit decisions made in an economy whose interest rate the central bank chooses, with QE as the backup tool when that rate is stuck at its floor.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Bank of England Quarterly Bulletin",
+ "sub": "Everything is political"
+}

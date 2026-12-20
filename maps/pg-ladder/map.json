@@ -1,0 +1,160 @@
+{
+ "slug": "pg-ladder",
+ "title": "After the Ladder",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, August 2005. No page numbers; quotes are cited by paragraph number (para 1 is the opening paragraph).",
+  "url": "https://paulgraham.com/ladder.html"
+ },
+ "tree": {
+  "t": "Startups pay now what the ladder paid later",
+  "l": "Founding a startup looks like a big break from climbing a corporate ladder, but both pay people for their work; the ladder just paid later, in a form no statistic counted.",
+  "b": "Graham notices that his generation builds products in startups and sells them to big companies, instead of building them inside big companies and waiting for promotions. On paper this looks like a jump in inequality, with a few people suddenly getting rich.\n\nHis argument is that a secure place on the old corporate ladder was itself valuable property, a kind of delayed payment. Once you count it, the old and new ways of getting paid are much closer than they look.",
+  "q": "But it is less of a change, financially, than one might think.",
+  "p": "para 12",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2005, as a startup investor looking back at how his father's generation built careers.",
+    "k": "context",
+    "b": "By 2005 Graham was running Y Combinator, which funds young founders. The essay compares their path with the career model of the postwar decades, when people stayed at one big firm for life. His own father worked in an industry, breeder reactors (a type of nuclear power plant), that vanished because of decisions made far above him."
+   },
+   {
+    "t": "A generation that wants pay up front",
+    "l": "Instead of trading work now for job security later, people now build things themselves and sell them for cash or stock.",
+    "b": "The old deal was simple: develop a product for a big company, and in return you could count on a long career there. The new deal skips the waiting. You build the product in your own startup and sell the whole company to the big firm. Even employees who don't found anything want **options**, the right to buy company stock cheaply, so they share in the value right away.",
+    "q": "Our generation wants to get paid up front.",
+    "p": "para 1",
+    "e": "An engineer who once would have built a search feature inside a large firm now builds it at a small startup that the large firm buys."
+   },
+   {
+    "t": "Safe jobs are hidden wealth",
+    "l": "A job you can't lose is worth real money, but economic statistics never count it.",
+    "c": [
+     {
+      "t": "A secure job works like an annuity",
+      "l": "An easy job you can't be fired from pays you steadily for years, just like a guaranteed income you could buy.",
+      "b": "A **sinecure** is a post that pays well and asks little. An **annuity** is a financial product that pays a fixed sum every year. Graham's point is that the two are economically the same: both are a stream of future money you can count on. That is why money and safe jobs are so often swapped in corrupt deals, with a bribe in one direction and a cushy post in the other.",
+      "q": "A sinecure is, in effect, an annuity.",
+      "p": "para 3"
+     },
+     {
+      "t": "Statistics only see the paycheck",
+      "l": "Income figures record salaries and sales, not the value of job security, so they misread how wealth is spread.",
+      "b": "When a founder sells a company for millions, the statistics register a big one-time gain. When a manager quietly holds a protected job for thirty years, they register only his ordinary salary. So a shift from the second pattern to the first looks like inequality rising sharply, even if the real value people receive hasn't changed much.",
+      "q": "Economic statistics are misleading because they ignore the value of safe jobs.",
+      "p": "para 3"
+     },
+     {
+      "t": "Socialist states hide their rich",
+      "l": "Countries that claim equal pay still have a privileged class of bureaucrats whose wealth is their unfireable posts.",
+      "b": "In many socialist countries, powerful officials are paid mostly by seniority and can never be fired. Their salaries may look modest, but their security and power are worth a lot. Counted properly, these countries have real gaps in wealth that the official figures conceal.",
+      "e": "A senior ministry official with a modest salary, a guaranteed post for life and privileges no ordinary worker gets."
+     },
+     {
+      "t": "Some rising inequality is just relabeling",
+      "l": "Part of the apparent jump in inequality is old, invisible wealth being paid out in visible cash.",
+      "k": "join",
+      "b": "Because a secure job is worth money (the annuity point), and statistics ignore it (the paycheck point), any economy can hide wealth in safe positions, as socialist bureaucracies show. When the startup model converts that hidden value into stock and sale prices, the numbers suddenly show wealth that was partly there all along."
+     }
+    ]
+   },
+   {
+    "t": "The ladder was an unpaid debt",
+    "l": "A place on the corporate ladder was a promise of future high-paying jobs, which made it a debt the company owed its people.",
+    "c": [
+     {
+      "t": "A ladder spot was like goodwill",
+      "l": "Because big firms rarely fired people and promoted by seniority, holding a spot meant you could expect good jobs later.",
+      "b": "**Goodwill** is the part of a company's value that comes from things like reputation and loyal customers rather than buildings or cash. It doesn't sit in a vault, but buyers pay real money for it. A rung on the ladder was the employee's version: an intangible asset that reliably turned into future salary."
+     },
+     {
+      "t": "Balance sheets ignored the promise",
+      "l": "Companies never wrote down that they owed loyal employees future executive jobs, so the debt was invisible.",
+      "b": "Employees who did good work early expected to be rewarded with well-paid senior posts when their turn came. That expectation was a real obligation, but no company's accounts listed it. So the company looked worth more to an outsider than it really was once its promises were counted.",
+      "q": "It's not only economic statistics that ignore the value of safe jobs. Corporate balance sheets do too.",
+      "p": "para 6"
+     },
+     {
+      "t": "Gekko's vice presidents were being paid",
+      "l": "A company crowded with comfortable vice presidents may not be corrupt; those jobs may be payment for work done years before.",
+      "b": "In the film *Wall Street*, the raider Gordon Gekko mocks a firm overloaded with VPs. Graham suggests that what looks like waste could be the company settling its old debt, paying people later for effort they gave earlier.",
+      "e": "A VP with an easy schedule who spent fifteen years working nights to build the product line he now oversees."
+     },
+     {
+      "t": "Takeovers cashed in the hidden debt",
+      "l": "1980s raiders profited by breaking up companies and walking away from their unwritten promises, which destroyed the ladder.",
+      "k": "join",
+      "b": "Because a ladder spot was valuable like goodwill, and balance sheets left that promise out, a raider could buy a company, sell it for parts and never pay the people still waiting for their reward, the kind of VPs Gekko sneered at. This is no coincidence: the ladder helped make the raiders rich, and the raiders made the ladder a bad bet. Once rungs could vanish overnight, nobody sensible would spend decades climbing them.",
+      "q": "Why waste your time climbing a ladder that might disappear before you reach the top?",
+      "p": "para 5"
+     }
+    ]
+   },
+   {
+    "t": "The new model is better",
+    "l": "Graham prefers being paid up front, because the old system rewarded the wrong things and bred politics.",
+    "c": [
+     {
+      "t": "Jobs make poor rewards",
+      "l": "Promoting people into management as a prize puts them in jobs they may be bad at.",
+      "b": "If the only way to reward a great engineer is to make her a manager, you can lose a great engineer and gain a weak manager. The reward and the job get tangled together.",
+      "q": "Plenty of good engineers got made into bad managers that way.",
+      "p": "para 9"
+     },
+     {
+      "t": "Ladders breed office politics",
+      "l": "When your past work is stored in your position, you have to fight to protect that position.",
+      "b": "Years of effort invested in a rung could be lost to a reorganization or a rival. So people spent energy on corporate politics, defending their place instead of doing the work."
+     },
+     {
+      "t": "Startups are riskier, but not by much",
+      "l": "A startup can die from random bad luck, yet projects inside big companies were always being cancelled from above too.",
+      "b": "The main drawback of the new system is **risk**: many things outside your control can sink a young company before it finishes. But the old system was not truly safe. A whole career could be wiped out by one arbitrary decision higher up.",
+      "q": "My father's entire industry (breeder reactors) disappeared that way.",
+      "p": "para 10"
+     },
+     {
+      "t": "Pay the work, not the wait",
+      "l": "Paying people directly for what they build removes the bad incentives of the ladder at a modest extra cost in risk.",
+      "k": "join",
+      "b": "Separating pay from promotion avoids turning good engineers into bad managers. Getting paid now means nothing is stored in a position, so there is less to defend with politics. The cost is more risk, but since the old system carried its own hidden risk, the trade comes out in favor of the new model."
+     }
+    ]
+   },
+   {
+    "t": "Our fathers weren't that stupid",
+    "l": "The ladder is gone for good, but the people who climbed it were getting a fair deal; it was the same value, paid slowly.",
+    "k": "join",
+    "b": "Put the parts together. The shift to startups is a shift in *when* people get paid. Safe jobs held hidden wealth, the ladder was a real debt firms owed their people, and takeovers broke that promise. The new model fixes the ladder's flaws. What's left is a quieter conclusion than the headlines about inequality suggest.",
+    "q": "Our fathers weren't that stupid.",
+    "p": "para 12",
+    "c": [
+     {
+      "t": "Same value, different timing",
+      "l": "Climbing the ladder and selling a startup both turn work into money; one pays at the end of a career, the other at the sale.",
+      "b": "Once the value of a secure, rising career is counted, the older generation's total reward looks much closer to what founders get now. The difference is mostly in timing and in how visible the payment is."
+     },
+     {
+      "t": "Liquidity is the real upgrade",
+      "l": "The new model is better mainly because payment comes as cash or stock you can use, not a promise locked inside one firm.",
+      "b": "**Liquid** means easy to turn into money and move elsewhere. A ladder rung could not be sold, carried to another company or protected from a takeover. Stock and sale proceeds can. That makes the new model more efficient, without making it a different kind of deal."
+     },
+     {
+      "t": "The old deal was a rational trade",
+      "l": "Accepting delayed, invisible pay in exchange for security made sense, until takeovers made the promise unreliable.",
+      "k": "join",
+      "b": "If the value was roughly the same, and the new form is just more liquid, then the ladder climbers were not fools for accepting it. They made a sensible bargain in a world where firms kept their promises. What changed was not human nature or greed but the reliability of the promise, and with it, the form pay had to take."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

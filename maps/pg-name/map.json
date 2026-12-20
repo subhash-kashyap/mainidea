@@ -1,0 +1,225 @@
+{
+ "slug": "pg-name",
+ "title": "Change Your Name",
+ "author": "Paul Graham",
+ "year": "2015",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Paul Graham essay, August 2015 (paulgraham.com). No page numbers; cited by paragraph of the main text, or by endnote number.",
+  "url": "https://paulgraham.com/name.html"
+ },
+ "tree": {
+  "t": "No .com of your name? Change the name",
+  "l": "If a US startup called X doesn't own x.com, it should usually pick a new name it can get the .com for.",
+  "b": "Paul Graham argues that missing the matching .com quietly tells the world your company is small and weak. Founders resist changing the name because of two forces: they identify with the name, and they can't imagine any other.\n\nBoth forces can be beaten, and finding a new name with an available domain is far easier than founders think. So this is one of the cheapest startup mistakes to fix.",
+  "q": "If you have a US startup called X and you don't have x.com, you should probably change your name.",
+  "p": "para 1",
+  "c": [
+   {
+    "t": "A marginal domain signals a marginal company",
+    "l": "The real cost of lacking your .com isn't lost traffic, it's that it makes you look weak.",
+    "q": "The problem with not having the .com of your name is that it signals weakness.",
+    "p": "para 2",
+    "c": [
+     {
+      "t": "Findability matters less than it used to",
+      "l": "People can't type your domain to find you, but that is no longer the main way companies get users.",
+      "b": "Especially for companies with mobile apps, users arrive through app stores, links and search. So the old reason for wanting a perfect domain, being easy to find, has faded. Graham says the problem lies elsewhere.",
+      "e": "Most people install an app from a store listing without ever visiting the company's website."
+     },
+     {
+      "t": "A second-rate domain reads as a second-rate company",
+      "l": "When your web address is a compromise, people assume your company is a compromise too.",
+      "b": "A domain like getx.com or x-app.io shows that someone else got there first and you couldn't afford or win the real one. Observers take this as a hint about your size and staying power.",
+      "q": "a marginal domain suggests you're a marginal company",
+      "p": "para 2"
+     },
+     {
+      "t": "Owning the .com signals strength, even if unrelated",
+      "l": "Having x.com looks strong even when the word has nothing to do with what you do.",
+      "b": "Graham points to Stripe. The word has no obvious link to payments, but owning stripe.com makes the company look established and serious.",
+      "e": "Stripe sells payment software, and its plain stripe.com address makes it feel like a fixture."
+     },
+     {
+      "t": "Only famous companies can skip this",
+      "l": "The weakness signal disappears only once you are so big that your reputation speaks for you.",
+      "b": "A household name can live at any address because people already know it. A young startup has no such reputation, so its domain is part of the first impression."
+     },
+     {
+      "t": "Your domain is a status signal",
+      "l": "For a startup without a reputation, the .com works as a badge of strength more than as a way to be found.",
+      "b": "Findability has faded as a reason, but the signal has not. A compromised domain whispers weakness, a clean .com projects strength regardless of meaning, and only already-famous companies are exempt. So the question is what your address says about you.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Identity makes founders cling to a name",
+    "l": "Founders defend their current name mostly because it has become part of who they are.",
+    "q": "X is what we are, founders think.",
+    "p": "para 4",
+    "c": [
+     {
+      "t": "Imagine you'd picked another name",
+      "l": "If your company had a different name, you'd love that one just as much and hate the idea of switching to your current one.",
+      "b": "Graham's fix is a thought experiment. Picture the world where you named the company something else. You would feel the same attachment to that name, and your real name would seem repellent. That shows the feeling comes from history, not from the name.",
+      "p": "para 5"
+     },
+     {
+      "t": "The attachment comes from you, not the name",
+      "l": "There is nothing special about your current name, you just like it because it's yours.",
+      "q": "Nearly all your attachment to it comes from it being attached to you.",
+      "p": "para 6"
+     },
+     {
+      "t": "Attachment disguises itself as reasons",
+      "l": "You don't feel 'I like it because it's mine', you feel a list of supposed qualities that make the name great.",
+      "b": "Graham notes that if the liking showed up openly, it would be easy to discount. Instead it shows up as **specious** beliefs, meaning beliefs that sound right but aren't, about the name's built-in virtues: how catchy, meaningful or unique it is.",
+      "p": "Note 2",
+      "e": "A founder insists their name is 'perfectly memorable', when really they've just said it a thousand times."
+     },
+     {
+      "t": "The same trap works for nationality and religion",
+      "l": "Graham notes the same thought experiment and disguised attachment apply to your country and your faith.",
+      "b": "If you'd been born elsewhere you would probably feel the same loyalty to a different nation or religion, and you'd likely defend it with reasons about its intrinsic qualities too.",
+      "p": "Notes 1 and 2"
+     },
+     {
+      "t": "Step back and see the bias",
+      "l": "Once you see your love for the name as an effect of ownership, it stops being a reason to keep it.",
+      "b": "The thought experiment shows the attachment is arbitrary. Seeing that it comes from you exposes the cause. Seeing that it disguises itself as reasons warns you not to trust your arguments, and the parallel with nationality and religion shows how deep and common the pattern is.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Bad imagination makes founders think no name is better",
+    "l": "Founders believe there's no better name only because they personally are bad at thinking of names.",
+    "c": [
+     {
+      "t": "Naming is a separate skill",
+      "l": "Being good at naming has nothing to do with being good at running a startup.",
+      "q": "Naming is a completely separate skill from those you need to be a good founder.",
+      "p": "para 7"
+     },
+     {
+      "t": "Great founders can be hopeless namers",
+      "l": "You can build a brilliant company and still be unable to come up with a decent name.",
+      "b": "Because the skills are **orthogonal**, meaning independent of each other, success at one tells you nothing about the other. Graham's evidence is himself: he happens to be good at naming, and back at YC office hours he and founders found at least one good name 80% of the time within 20 minutes.",
+      "p": "para 10"
+     },
+     {
+      "t": "Admitting it opens up the options",
+      "l": "Once you accept you're bad at naming, you stop believing nothing else could work.",
+      "b": "The feeling 'there is no other name as good' is really 'I can't think of another name'. Those are different claims. Many names are as good or better, you just haven't seen them.",
+      "p": "para 8"
+     },
+     {
+      "t": "Your blank mind isn't evidence",
+      "l": "Not being able to think of a better name says something about your skill, not about the names that exist.",
+      "b": "Separating the skills explains why a strong founder can draw a blank. Graham's own easy success shows good names are out there for someone who knows how to look. So the absence of alternatives in your head is no reason to keep the current name.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Good available names are plentiful",
+    "l": "Finding a new name with its .com is easy because almost any decent word works and many are cheap.",
+    "c": [
+     {
+      "t": "Get someone who's good at it",
+      "l": "Like any problem you're bad at, you can hand naming to someone who has the knack.",
+      "p": "para 9"
+     },
+     {
+      "t": "Almost any non-bad name is good enough",
+      "l": "You don't need a perfect name, just a word or two that isn't obviously bad.",
+      "q": "almost any word or word pair that is not an obviously bad name is a sufficiently good one",
+      "p": "para 9"
+     },
+     {
+      "t": "The supply of such domains is huge",
+      "l": "There are so many acceptable words and word pairs that plenty of their .coms are cheap or even untaken.",
+      "p": "para 9"
+     },
+     {
+      "t": "Make a list and try to buy",
+      "l": "Write down candidate names and check which domains you can actually get.",
+      "b": "That is what Stripe did. Their search also turned up parse.com, which their friends at the startup Parse then took.",
+      "e": "Stripe found stripe.com this way, and the same search handed Parse its name.",
+      "p": "para 9"
+     },
+     {
+      "t": "The search is a numbers game",
+      "l": "Because the bar is low and the supply is big, a short, methodical search reliably finds a name you can own.",
+      "b": "You can borrow someone else's talent, or you can just lower the bar to 'not obviously bad' and use the huge number of options. Either way, listing and buying turns a creative problem you're bad at into a simple search.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "This mistake is unusually hard to excuse",
+    "l": "Some startups succeed without their .com, but the evidence says it hurts, and it's easy to fix.",
+    "c": [
+     {
+      "t": "Survivors succeeded despite it",
+      "l": "Startups that did fine without their .com prove only that you can survive a mistake, not that it isn't one.",
+      "b": "Startups succeed despite all sorts of errors. Pointing to one that won without its domain is like pointing to one that won with a bad pitch deck.",
+      "p": "para 12"
+     },
+     {
+      "t": "The top companies all have it",
+      "l": "Among YC's most valuable companies, almost all own the .com of their name, far more than in a typical new batch.",
+      "b": "Graham's numbers:\n\n- 100% of the top 20 YC companies by valuation have their .com\n- 94% of the top 50 do\n- only 66% of the current batch do\n\nHe reads the gap as lessons still ahead for the rest, one way or another.",
+      "p": "para 13"
+     },
+     {
+      "t": "Don't count on buying it later",
+      "l": "Founders often admit the problem but wrongly assume they'll buy their .com someday, with no sign it's for sale.",
+      "b": "This is delusion striking one step later. The owner may never sell, or may want an impossible price.",
+      "q": "Don't believe a domain is for sale unless the owner has already told you an asking price.",
+      "p": "Note 3"
+     },
+     {
+      "t": "A real cost with no real excuse",
+      "l": "The domain gap tracks weaker outcomes, and hoping it resolves itself is not a plan.",
+      "b": "Survivors don't disprove the cost, the valuation data suggests it's real, and the 'we'll buy it later' hope usually has no basis. Together these leave no good reason to keep a name whose .com you don't own.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Only discipline stands in the way",
+    "l": "The fix needs no talent or luck, just the discipline to admit the problem and act on it quickly.",
+    "b": "The weakness signal gives a reason to change. Seeing through identity and admitting poor imagination remove the mental blocks. The abundance of names removes the practical block. The evidence removes the excuses. What remains is whether founders will actually do it.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Most founders won't listen",
+      "l": "Graham tells founders when they need a new name, but he expects most to ignore him.",
+      "b": "He now spends office hours on bigger questions, like what the company actually does, and simply flags the name problem. He knows how strongly identity and lack of imagination grip people, so he expects resistance.",
+      "p": "para 11"
+     },
+     {
+      "t": "The fix takes days, not months",
+      "l": "Once admitted, a name change can be done in a couple of days.",
+      "q": "It's something that can be fixed in a couple days if you have sufficient discipline to acknowledge the problem.",
+      "p": "para 12"
+     },
+     {
+      "t": "Admit it, then move fast",
+      "l": "The hard part is the honest admission, and after that the cheapest fix in a startup is waiting.",
+      "b": "Because most founders resist out of psychology rather than reason, the founder who simply admits the problem gets a fast, nearly free upgrade that others leave on the table.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

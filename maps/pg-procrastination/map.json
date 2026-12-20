@@ -1,0 +1,277 @@
+{
+ "slug": "pg-procrastination",
+ "title": "Good and Bad Procrastination",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Online essay, December 2005. It has no page numbers, so p gives the paragraph number counted from the top of the essay.",
+  "url": "https://paulgraham.com/procrastination.html"
+ },
+ "tree": {
+  "t": "Procrastinate well: skip errands for real work",
+  "l": "You will always be putting something off, so the trick is to put off small chores in order to do your most important work.",
+  "b": "Graham starts from a puzzle. The most impressive people he knows are all terrible procrastinators. His answer is that procrastination comes in kinds, and one kind is good.\n\nThe good kind means neglecting **errands**, the small tasks that will never matter in the long run, so you can work on something big. The bad kind means filling your day with busywork so you never face the big thing.",
+  "q": "Good procrastination is avoiding errands to do real work.",
+  "p": "para. 7",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham noticed that the most impressive people he knew all procrastinated, and he wondered whether that could be a good thing.",
+    "k": "context",
+    "b": "He wrote the essay as someone who has spent about 20 years learning tricks to make himself work, and who admits he still loses to errands on some days. It also draws on his view of startups and on Richard Hamming's talk *You and Your Research*.",
+    "q": "The most impressive people I know are all terrible procrastinators.",
+    "p": "para. 1"
+   },
+   {
+    "t": "You can't cure procrastination, only aim it",
+    "l": "Whatever you do, you aren't doing everything else, so the real choice is what you put off.",
+    "q": "So the question is not how to avoid procrastination, but how to procrastinate well.",
+    "p": "para. 2",
+    "c": [
+     {
+      "t": "Doing one thing means neglecting countless others",
+      "l": "There are endless things you could be doing, so any task you pick leaves all the rest undone.",
+      "b": "This is why advice that promises to cure procrastination is, strictly speaking, impossible to follow. You are always procrastinating on something."
+     },
+     {
+      "t": "Three types: nothing, less, or more important",
+      "l": "Instead of the task at hand you can do nothing (type A), something less important (type B), or something more important (type C).",
+      "e": "Skipping a report to watch TV is type A, skipping it to tidy your inbox is type B, and skipping it to finish your best idea is type C."
+     },
+     {
+      "t": "What you put off is the real choice",
+      "l": "Since some neglect is unavoidable, what matters is choosing the type C kind, where the thing you put off is smaller than the thing you do.",
+      "k": "join",
+      "b": "Because you can't avoid neglecting things, the question becomes which way you procrastinate. Of the three types, only one leaves you better off."
+     }
+    ]
+   },
+   {
+    "t": "Errands are the right things to neglect",
+    "l": "Good procrastinators skip small chores to work on big things, even when that costs them something.",
+    "c": [
+     {
+      "t": "Small stuff won't be in your obituary",
+      "l": "An errand is any task with no chance of being remembered as part of your life's work.",
+      "b": "You can't always know in advance which project will turn out to be your best. But a whole class of tasks can be ruled out: shaving, laundry, cleaning, thank-you notes, anything you'd call an errand.",
+      "q": "Roughly, work that has zero chance of being mentioned in your obituary.",
+      "p": "para. 6"
+     },
+     {
+      "t": "The absent-minded professor is type C",
+      "l": "The person who forgets to eat or shave while thinking hard is neglecting small things because his mind is busy with a big one.",
+      "q": "His mind is absent from the everyday world because it's hard at work in another.",
+      "p": "para. 4"
+     },
+     {
+      "t": "Real work takes some ruthlessness",
+      "l": "The people who wanted the errands done will be annoyed, and you probably have to accept that.",
+      "b": "Some errands, like answering letters, go away if ignored, though they may cost you friends. Others, like taxes or mowing the lawn, only get worse. Even so, people who do real work refuse a lot of them.",
+      "q": "The mildest seeming people, if they want to do real work, all have a certain degree of ruthlessness when it comes to avoiding errands.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Even growing errands can be worth delaying",
+      "l": "Skipping errands is a good trade when a few inspired days produce more than the extra cost of catching up later.",
+      "k": "join",
+      "b": "Errands are small by definition, the professor shows what a mind doing big work looks like, and ruthlessness is the price. Put together: blowing off chores for days to ride a burst of inspiration can leave you more productive overall, even if those chores take longer when you finally get to them."
+     }
+    ]
+   },
+   {
+    "t": "Real work needs long, unbroken time",
+    "l": "Big work needs large blocks of time and the right mood, which errands don't need and interruptions destroy.",
+    "q": "real work needs two things errands don't: big chunks of time, and the right mood.",
+    "p": "para. 10",
+    "c": [
+     {
+      "t": "A difference in kind, not degree",
+      "l": "Some work can only be done in long, inspired stretches and can't be done at all in small scheduled slices.",
+      "b": "Graham notes that when he pictures people who did great things, he doesn't picture them ticking off to-do lists. He pictures them sneaking off to work on a new idea."
+     },
+     {
+      "t": "An interruption breaks time in half",
+      "l": "An interruption costs more than its own length because it cuts the time before and after it into pieces too short for hard problems.",
+      "b": "Interrupt someone just a couple of times a day and they may lose the ability to work on hard problems at all.",
+      "q": "The cost of an interruption is not just the time it takes, but that it breaks the time on either side in half.",
+      "p": "para. 12",
+      "e": "A single 2pm meeting can turn a whole open afternoon into two useless fragments."
+     },
+     {
+      "t": "Startups shine before anyone interrupts them",
+      "l": "Young startups may be most productive simply because there is nobody around yet to interrupt the founders.",
+      "b": "Hiring ordinary office workers, who are type B procrastinators, makes the company interrupt-driven, and soon the founders are too.",
+      "q": "But it may be better to be overworked than interrupted.",
+      "p": "para. 13"
+     },
+     {
+      "t": "Protect the stretch, not the schedule",
+      "l": "Big work depends on guarding long, uninterrupted spans, so anything that chops up your time is a serious cost.",
+      "k": "join",
+      "b": "Some work only happens in long stretches, interruptions shatter those stretches, and startups show the effect at the scale of a company. So the unbroken block of time is the thing to defend, even at the expense of a tidy schedule."
+     }
+    ]
+   },
+   {
+    "t": "Bad procrastination looks like being busy",
+    "l": "The dangerous kind is filling your day with small tasks that feel productive but keep you away from what matters.",
+    "c": [
+     {
+      "t": "Errands are used to kill great projects",
+      "l": "People who fail at big projects usually fail by staying busy with chores, not by staring at a blank page.",
+      "b": "The would-be novelist suddenly notices the house needs cleaning, then feeds the cat, buys something, meets a friend, checks email. A related excuse is having no proper place to work. Graham's cure for that one is to look at how unsuitable the places were where famous people worked.",
+      "q": "\"I don't have time to work,\" they say. And they don't; they've made sure of that.",
+      "p": "para. 14"
+     },
+     {
+      "t": "Unacknowledged type B is the most dangerous",
+      "l": "Busywork is risky because it doesn't feel like procrastination at all.",
+      "b": "Graham admits he still lets errands eat whole days, usually to avoid facing a hard problem.",
+      "q": "You're \"getting things done.\" Just the wrong things.",
+      "p": "para. 17"
+     },
+     {
+      "t": "The to-do list is usually type B",
+      "l": "Advice about crossing items off your list misleads you if the list itself is the procrastination, and for nearly everyone it is.",
+      "q": "Unless you're working on the biggest things you could be working on, you're type-B procrastinating, no matter how much you're getting done.",
+      "p": "para. 18"
+     },
+     {
+      "t": "Productivity isn't the measure, importance is",
+      "l": "How much you get done means little unless you are working on the most important thing you could be.",
+      "k": "join",
+      "b": "Errands are a convenient way to avoid big work, they don't feel like avoidance, and to-do lists dress them up as progress. So the test of a day can't be how many items you finished. It has to be whether you were working on the biggest thing you could."
+     }
+    ]
+   },
+   {
+    "t": "Ask what the best thing to work on is",
+    "l": "Ambitious people should keep asking what the best thing they could be working on is, and why they aren't.",
+    "c": [
+     {
+      "t": "Hamming's three questions",
+      "l": "Richard Hamming asked colleagues: what are the most important problems in your field, are you working on one, and why not?",
+      "b": "Hamming asked these at Bell Labs, where in principle anyone could have worked on the biggest problems in their field. The questions come from his essay *You and Your Research*, which Graham recommends to anyone ambitious."
+     },
+     {
+      "t": "Generalized for anyone's abilities",
+      "l": "Not everyone can make the same mark on the world, but everyone has projects that stretch them.",
+      "q": "What's the best thing you could be working on, and why aren't you?",
+      "p": "para. 24"
+     },
+     {
+      "t": "Everyone flinches from the question",
+      "l": "The question is uncomfortable enough that most people, Graham included, avoid looking at it.",
+      "b": "Hamming really did go around asking people this, and it didn't make him popular.",
+      "q": "I see it there on the page and quickly move on to the next sentence.",
+      "p": "para. 25"
+     },
+     {
+      "t": "Finding the big project is only half the job",
+      "l": "Once the question points you to a big project, the hard part is getting yourself to actually work on it.",
+      "k": "join",
+      "b": "Hamming's questions and their general form both point you toward ambitious work, and the flinch shows how much that work resists you. Finding a good project leads straight into the next problem: starting it.",
+      "q": "The bigger the problem, the harder it is to get yourself to work on it.",
+      "p": "para. 26"
+     }
+    ]
+   },
+   {
+    "t": "Big problems repel you, so trick yourself",
+    "l": "Big problems are hard to start for several reasons, so you have to approach them indirectly.",
+    "c": [
+     {
+      "t": "Why big problems are hard to start",
+      "l": "Big problems push you away because you may not enjoy them, their rewards are far off, failure seems wasteful, and facing them is frightening.",
+      "c": [
+       {
+        "t": "You may not actually enjoy it",
+        "l": "The main reason a problem is hard to work on is that you don't like it, often because it looked impressive or was assigned.",
+        "b": "Graham says most grad students are stuck on big problems they don't really like, which makes grad school synonymous with procrastination."
+       },
+       {
+        "t": "The reward feels unreal",
+        "l": "A task you can finish in a day gives quick satisfaction, while a reward far in the future feels less real.",
+        "e": "Fixing a small bug feels good tonight. Building a new product might not pay off for a year."
+       },
+       {
+        "t": "Fear of wasting time",
+        "l": "People avoid big projects in case they fail and the effort is lost, though work on hard problems almost always leads somewhere."
+       },
+       {
+        "t": "Big problems are terrifying",
+        "l": "Facing a big problem is almost physically painful, because your first ideas run out and the emptiness keeps pulling.",
+        "q": "It's like having a vacuum cleaner hooked up to your imagination.",
+        "p": "para. 30"
+       },
+       {
+        "t": "Fear, not just cost, is the barrier",
+        "l": "Delay and risk alone would make big problems no worse than a dull visit to the in-laws; the terror is what makes them so hard to face.",
+        "k": "join",
+        "b": "Dislike, distant reward and fear of waste all add friction. But only the terror explains why people avoid big problems so strongly, and terror is what any method of starting has to work around."
+       }
+      ]
+     },
+     {
+      "t": "Approach at an angle, like a sailboat",
+      "l": "Face the big problem enough to feel its excitement but not so directly that it freezes you, then tighten the angle as you go.",
+      "q": "You can tighten the angle once you get going, just as a sailboat can sail closer to the wind once it gets underway.",
+      "p": "para. 31"
+     },
+     {
+      "t": "Three tricks for getting started",
+      "l": "Work on small things that could grow big, take on gradually larger things, or share the weight with collaborators.",
+      "b": "- **Small things that could grow**: start something modest that has room to become large.\n- **Successively larger things**: build up step by step.\n- **Split the moral load**: collaborators carry part of the fear and the pressure."
+     },
+     {
+      "t": "Tricking yourself is how great work gets done",
+      "l": "Relying on these tricks isn't weakness, because the best work has been done exactly this way.",
+      "k": "join",
+      "b": "The barriers are mostly fear, the angled approach keeps fear manageable, and the tricks are practical ways to hold that angle. Together they show that indirect self-management is the normal route to big work, not a shameful workaround.",
+      "q": "It's not a sign of weakness to depend on such tricks. The very best work has been done this way.",
+      "p": "para. 32"
+     }
+    ]
+   },
+   {
+    "t": "Let delight pull you, not a to-do list",
+    "l": "The real fix for procrastination is to work on an ambitious project you love, so that enjoyment drives you and the right things get left undone.",
+    "k": "join",
+    "b": "Each part feeds this conclusion. Since some neglect is unavoidable, aim it at errands. Since real work needs long stretches, protect them. Since busyness disguises avoidance, judge by importance, not output. Since big problems scare you, approach them at an angle. Enjoyment ties it together: it pulls you toward the big work, where a to-do list pushes you toward the small.",
+    "q": "I think the way to \"solve\" the problem of procrastination is to let delight pull you instead of making a to-do list push you.",
+    "p": "para. 34",
+    "c": [
+     {
+      "t": "Guilt over undone errands is misplaced",
+      "l": "People who do big work all skip errands and feel guilty about it, but they shouldn't, because nobody can do everything.",
+      "q": "There's more to do than anyone could.",
+      "p": "para. 33"
+     },
+     {
+      "t": "Choose ambitious work you truly enjoy",
+      "l": "Enjoyment is what makes a big project pull you in, instead of something you have to force yourself toward.",
+      "b": "This answers the main barrier from earlier. The chief reason people struggle with a problem is that they don't enjoy it, so picking work you love removes much of the resistance."
+     },
+     {
+      "t": "Sail as close to the wind as you can",
+      "l": "Keep pointing yourself as directly at the big problem as you can bear without stalling.",
+      "b": "This brings back the sailboat image: aim as near to the hardest, most important version of the work as you can while still moving."
+     },
+     {
+      "t": "You'll leave the right things undone",
+      "l": "If you follow ambitious work you love, the things you neglect will naturally be the errands, which is exactly what good procrastination means.",
+      "k": "join",
+      "b": "Dropping the guilt frees you to neglect errands, enjoyment pulls you toward the big work, and sailing close to the wind keeps you on its hardest part. The result is the root claim lived out: procrastination aimed in the right direction."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

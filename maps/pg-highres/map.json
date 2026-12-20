@@ -1,0 +1,219 @@
+{
+ "slug": "pg-highres",
+ "title": "The High-Res Society",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Paul Graham essay, December 2008. There are no page numbers, so p gives the paragraph number in the essay (para. 1 to 23) or the endnote number.",
+  "url": "https://paulgraham.com/highres.html"
+ },
+ "tree": {
+  "t": "Small, fast groups now beat big organizations",
+  "l": "For thousands of years the biggest organizations won, but now fast-changing technology lets networks of small independent groups win instead.",
+  "b": "Graham argues that a rule as old as civilization has flipped. Size used to be the surest path to success. Now, at least where technology moves fast, speed matters more than size, and small groups are faster.\n\nThe essay follows that flip in four steps: why bigness won, what broke it, where the new pattern is spreading from, and why one small slice of the economy can reshape the rest. It ends with who will gain from the flip: the people and the societies that put up the least resistance to it.",
+  "q": "Instead of being dominated by a few, giant tree-structured organizations, it's now looking like the economy of the future will be a fluid network of smaller, independent units.",
+  "p": "para. 5",
+  "c": [
+   {
+    "t": "A rule that held for millennia",
+    "l": "Graham is surprised that something true for thousands of years could suddenly reverse.",
+    "k": "context",
+    "b": "Graham grew up in the 1970s, when the corporate ladder was still the standard plan for an ambitious person. He wrote this in 2008, after decades of watching small technology companies outrun big ones. What strikes him is how rare that kind of reversal is.",
+    "q": "How often does it happen that a rule works for thousands of years, then switches polarity?",
+    "p": "para. 9"
+   },
+   {
+    "t": "For most of history, bigger won",
+    "l": "Societies succeeded by building huge, disciplined organizations, so the largest were usually the best.",
+    "c": [
+     {
+      "t": "Economies of scale decided winners",
+      "l": "Whoever could organize the most people and resources in a disciplined way usually came out on top.",
+      "b": "*Economies of scale* means things get cheaper and more powerful per unit as you get bigger. An army of 50,000 beats one of 5,000. A factory making a million cars makes each one more cheaply. For most of history, betting on this was the safe bet.",
+      "e": "The Roman army and the British East India Company won because of their sheer size and discipline."
+     },
+     {
+      "t": "Big once meant modern and exciting",
+      "l": "In 1960, an ambitious graduate wanted to join Ford, General Electric or NASA, because small businesses seemed second-rate.",
+      "b": "Today this is hard to imagine, but a few decades ago the giant organizations were the forward-looking ones. A small business was not a clever startup. It was a modest family shop.",
+      "q": "Small in 1960 didn't mean a cool little startup. It meant uncle Sid's shoe store.",
+      "p": "para. 2"
+     },
+     {
+      "t": "Ambition meant climbing the ladder",
+      "l": "The standard career was a good college, a big organization, and a slow rise through ranks of responsibility.",
+      "b": "Even the most driven people did not question the ladder. They only hoped to climb it faster. One odd result was that the normal way to earn more was to become a manager, whether or not you wanted to manage. Graham notes that startups fix this.",
+      "q": "The more ambitious merely hoped to climb the same ladder faster.",
+      "p": "para. 3"
+     },
+     {
+      "t": "The tree-shaped organization as the default",
+      "l": "Because size won, society treated a giant hierarchy with ranks and orders as the natural shape for serious work.",
+      "k": "join",
+      "b": "Economies of scale made big organizations win. Winning made them prestigious, so they drew the best graduates. The ladder gave each person a place in them. Together these made the large, tree-shaped hierarchy feel like the permanent order of things, which is why its reversal is so surprising."
+     }
+    ]
+   },
+   {
+    "t": "Speed broke the rule",
+    "l": "Once technology began changing fast, the quickness of small groups started to matter more than the strength of size.",
+    "c": [
+     {
+      "t": "Small groups move faster",
+      "l": "In technology especially, the speed a small team gains started to outweigh what a large one gains from size.",
+      "b": "Economies of scale never stopped working. Another force simply grew strong enough to beat them. A small team can decide, build and change direction far faster than a large one.",
+      "e": "A five-person team can ship a new product in a month, while a giant firm is still holding planning meetings."
+     },
+     {
+      "t": "Big won only at slow games",
+      "l": "Large organizations always had politics and red tape, but rivals used to be unable to change the rules quickly.",
+      "b": "Graham doubts that Rome or the East India Company had less bureaucracy than large organizations today. Their advantage was that nobody could suddenly rewrite the game with new technology. Now that someone can, the old rule needs a footnote. Nobody could have noticed this until change got fast enough.",
+      "q": "Now it turns out the rule \"large and disciplined organizations win\" needs to have a qualification appended: \"at games that change slowly.\"",
+      "p": "para. 6"
+     },
+     {
+      "t": "The best people stopped joining",
+      "l": "Ambitious graduates now want to join or found a fast-growing startup, so big companies lose their pick of talent.",
+      "b": "This is a new kind of weakness. Big organizations will do worse because the most driven people are going elsewhere. Graham sees this as partly hopeful: one reason American car companies fell behind Japanese ones may be that American graduates simply have more options.",
+      "q": "because for the first time in history they're no longer getting the best people.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Big companies stay, but stop leading",
+      "l": "Large companies won't vanish, since winning startups become or get bought by them, but they won't set the pace again.",
+      "k": "join",
+      "b": "Small groups are faster, the game now changes fast, and talent follows the fast players. Together that takes big organizations out of the lead, though not out of existence. Successful startups grow into big companies or are acquired by them. Graham adds that companies may someday grow big in revenue without growing big in staff, but that trend has barely started.",
+      "q": "large organizations will probably never again play the leading role they did up till the last quarter of the twentieth century.",
+      "p": "para. 8"
+     }
+    ]
+   },
+   {
+    "t": "Startups are where smallness spreads from",
+    "l": "Starting your own company went from a path for outsiders to a normal option for educated, ambitious people.",
+    "c": [
+     {
+      "t": "Founding used to be for outsiders",
+      "l": "Before tech startups, building your own business was something educated people avoided if they could.",
+      "b": "There were always a few people, especially in the US, who built their own ladder instead of climbing someone else's. But they were mostly outsiders. The great nineteenth-century industrialists had little formal education and started as mechanics and shopkeepers, a social step down that college graduates would not take.",
+      "q": "ambitious people who grew the ladder under them instead of climbing it.",
+      "p": "para. 12"
+     },
+     {
+      "t": "Even Fairchild backed into it",
+      "l": "The founders of the first Silicon Valley startup only wanted a company that would hire them as a group.",
+      "b": "Eight engineers left Shockley Semiconductor looking for a new employer. A parent introduced them to a small investment bank, which offered to fund a company of their own. They said yes, but the idea of founding a company was strange to them.",
+      "q": "starting a company was an alien idea to them; it was something they backed into.",
+      "p": "para. 13"
+     },
+     {
+      "t": "Now every student programmer considers it",
+      "l": "Nearly every Stanford or Berkeley student who can code has thought about starting a startup, and other universities are following.",
+      "b": "East Coast universities are close behind, and British ones a little behind them. Because the attitude is spreading outward from one place, Graham reads it as a sign of where everyone is heading, not a local quirk.",
+      "q": "attitudes at Stanford and Berkeley are not an anomaly, but a leading indicator.",
+      "p": "para. 14"
+     },
+     {
+      "t": "Founding became a mainstream ambition",
+      "l": "What began as an odd route for outsiders is now the first choice of the most ambitious young people.",
+      "k": "join",
+      "b": "Founding once meant losing social standing. At Fairchild, founders still stumbled into it by accident. Now students plan for it. That shift in what ambitious people want is the engine that spreads small organizations from Silicon Valley outward."
+     }
+    ]
+   },
+   {
+    "t": "A small slice can reshape everything",
+    "l": "Internet startups are a small part of the economy, but the most dynamic part grows and sets the rules for the rest.",
+    "c": [
+     {
+      "t": "Wealth grows fractally",
+      "l": "A tiny sector can keep spawning new work until it is bigger than the whole economy it started in.",
+      "b": "*Fractally* here means each piece of progress opens up more pieces, with no obvious limit, the way science keeps branching. Steam power was a sliver of the British economy when James Watt began working on it, and it eventually outgrew the whole economy of that time. If ambitious people pour into Internet startups, that sector can balloon the same way.",
+      "q": "Like science, wealth seems to expand fractally.",
+      "p": "para. 16"
+     },
+     {
+      "t": "The most dynamic part sets the tone",
+      "l": "Even if it stays a tenth of the economy, the fastest-moving sector shapes everything from salaries to dress codes.",
+      "b": "This is partly prestige: others copy whoever looks most exciting. But Graham thinks the deeper reason is that the dynamic sector got that way by finding methods that actually work, so others adopting them is sensible, not just fashion.",
+      "q": "the principles underlying the most dynamic part of the economy tend to be ones that work.",
+      "p": "para. 18"
+     },
+     {
+      "t": "Bet on networks of small, measured groups",
+      "l": "The future belongs to small, independent teams whose results can be seen on their own instead of lost inside a giant whole.",
+      "k": "join",
+      "b": "Because the startup sector can grow without limit, and because whatever is most dynamic teaches the rest, its way of working will spread. That way is small autonomous groups, each judged by its own results. This is the *high-res* idea in the title: performance seen in fine detail, unit by unit, not blurred together across a huge organization.",
+      "q": "the trend to bet on seems to be networks of small, autonomous groups whose performance is measured individually.",
+      "p": "para. 19"
+     }
+    ]
+   },
+   {
+    "t": "Winners shed bigger-is-better habits",
+    "l": "The people and societies who let go of outdated big-organization customs fastest will gain the most.",
+    "k": "join",
+    "b": "The earlier parts combine here. Bigness ruled long enough to leave deep habits behind. Speed has made those habits obsolete. Startups show which habits to drop, and their way of working will set the tone for everyone. So the gains go to whoever adapts with the least friction, first as individuals and then as whole societies.",
+    "c": [
+     {
+      "t": "Obsolete traditions are an opportunity",
+      "l": "Because old big-is-better customs are still deeply rooted, people who see past them can profit from the gap.",
+      "b": "*Arbitrage* means profiting from a mismatch between how things are valued and what they are really worth. Thousands of years of bigness left traditions that no longer fit but are still widely followed, like the career ladder or managing as the only way to a raise. Knowing exactly which ideas to keep and which to drop is valuable, and startups are the place to learn it.",
+      "q": "Which means the ambitious can now do arbitrage on them.",
+      "p": "para. 10"
+     },
+     {
+      "t": "Societies differ in readiness",
+      "l": "Like the Industrial Revolution, this shift will take hold only in societies prepared for it, and fewer seem ready.",
+      "c": [
+       {
+        "t": "Industry needed a middle class",
+        "l": "The Industrial Revolution spread within a generation to Europe and North America, but only where a strong middle class already existed.",
+        "b": "New ways of working cannot take root just anywhere. Industrialization also could not thrive where rulers stole at will from merchants. A handful of countries had already moved past that stage, so it had somewhere to go.",
+        "q": "It could only spread to places that already had a vigorous middle class.",
+        "p": "para. 20"
+       },
+       {
+        "t": "Chips spread, startups didn't",
+        "l": "Silicon Valley invented both chipmaking and a new kind of fast-growing company, and only the chips went global.",
+        "b": "Two sets of techniques came out of Silicon Valley in the 1960s: how to build integrated circuits, and how to build a company designed to grow fast by creating new technology. Fifty years later, chip factories are everywhere, but startups are common only in Silicon Valley and a few other US cities. That gap shows the startup technique depends on social conditions that technology alone does not bring.",
+        "q": "The techniques for building integrated circuits spread rapidly to other countries. But the techniques for building startups didn't.",
+        "p": "para. 21"
+       },
+       {
+        "t": "Startups go against hierarchy",
+        "l": "Industry fit neatly with military-style command, but startups clash with societies that prize rank and stability.",
+        "b": "The new factories copied the habits of the army and the civil service, and the mix worked well. Bigness and industry reinforced each other. Startups do the opposite. They reward small, self-directed teams and upset established order, which Graham thinks may be the main reason they have spread so slowly.",
+        "q": "\"Captains of industry\" issued orders to \"armies of workers,\" and everyone knew what they were supposed to do.",
+        "p": "para. 22"
+       },
+       {
+        "t": "Few countries are ready this time",
+        "l": "Unlike industry, which found several prepared nations, the startup way of working finds few societies loose enough to welcome it.",
+        "k": "join",
+        "b": "Industry needed a precondition and found several countries that met it. Startups need a harder one: comfort with disrupting hierarchy, and chipmaking shows that technology can spread without that comfort coming along. Put together, the new revolution has fewer places to land than the last one did.",
+        "q": "There do not seem to be that many ready this time.",
+        "p": "para. 23"
+       }
+      ]
+     },
+     {
+      "t": "The least impedance wins",
+      "l": "Whoever offers the least resistance to small, independent, individually measured groups will win the next era.",
+      "k": "join",
+      "b": "*Impedance* is an engineering word for resistance to a flow. Individuals reduce it by spotting and dropping obsolete traditions. Societies reduce it by tolerating the disruption startups bring to rank and stability. Both lead to the same result: a high-resolution society, where small units are free to form, move and be judged on their own results, will outrun one still built for bigness.",
+      "q": "And the societies that win will be the ones with the least impedance.",
+      "p": "para. 19"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

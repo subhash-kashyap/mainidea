@@ -1,0 +1,315 @@
+{
+ "slug": "pg-startupfunding",
+ "title": "How to Fund a Startup",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, November 2005. It has no page numbers, so citations name the essay's section headings or its endnotes.",
+  "url": "https://paulgraham.com/startupfunding.html"
+ },
+ "tree": {
+  "t": "Raise just enough, and manage your investors",
+  "l": "Startup money comes in rounds, like gears in a car, and the biggest danger along the way is not your competitors but the people who give you the money.",
+  "b": "Graham compares funding to shifting gears. Each round should give you just enough speed to reach the next one. Too little and you stall. Too much is like starting in third gear.\n\nHe walks through the five places money comes from and then follows one imaginary startup through its rounds. The lesson that keeps coming back is about power. Whoever supplies the money can hurt you most when you are weakest, so founders have to learn to deal with investors as carefully as they build the product.",
+  "q": "at each round you want to take just enough money to reach the speed where you can shift into the next gear.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this after realizing that his own startup's worst troubles came from its investors, and he wanted to share what Y Combinator tells its founders.",
+    "k": "context",
+    "b": "Graham co-founded Viaweb, an early web store builder that Yahoo bought. Later he started Y Combinator, a firm that funds very young startups. The essay is, in his words, an open-sourcing of the core funding advice YC gives founders.\n\nHe admits the Viaweb investors also helped, for example in negotiating deals. His point is that fights with investors are especially nasty because they control your survival.",
+    "q": "I was surprised recently when I realized that all the worst problems we faced in our startup were due not to competitors, but investors.",
+    "p": "Introduction"
+   },
+   {
+    "t": "Each source of money trades something different",
+    "l": "Friends and family, consulting, angels, seed firms and venture capital each give money with their own catch attached.",
+    "b": "Graham names five sources. They differ in how easy they are to reach, how much they give, what they demand back, and what else they bring, such as advice and connections.\n\nHe skips government grants on purpose. He thinks the forms and restrictions make them more trouble than a job.",
+    "c": [
+     {
+      "t": "Friends and family are easy but limited",
+      "l": "People you already know are the easiest money to find, but they mix business with your personal life and rarely bring useful connections.",
+      "b": "There are three downsides. Your business and personal life get tangled. Relatives usually aren't as well connected as professional investors. And they may not be **accredited investors**, the US term for people rich enough that the law lets them invest with fewer protections.\n\nHaving non-accredited shareholders can cause legal trouble years later. If the company ever goes public, regulators check every past sale of stock, and fixing old mistakes can delay or even kill the listing. That outcome is unlikely, but much of a startup's value is exactly that small chance of a huge result.\n\nGraham's own reason for not asking his parents was simpler.",
+      "q": "The reason I didn't take money from my parents was that I didn't want them to lose it.",
+      "p": "Friends and Family",
+      "e": "The founders of Excite borrowed $15,000 from their parents and, with part-time jobs, made it last 18 months."
+     },
+     {
+      "t": "Consulting cuts risk but can trap you",
+      "l": "You can pay for your product by doing paid client work, but that safety tends to stop you from ever becoming a real startup.",
+      "b": "The idea is to take a consulting job where you build the software you hoped to sell, then slowly turn into a product company while clients cover your costs. It suits someone with kids, because there is never a month with no income.\n\nRisk and reward usually move together, though. Cutting the money risk raises the risk that the company never becomes a startup at all.",
+      "c": [
+       {
+        "t": "A startup sells one thing to many",
+        "l": "A startup has to be a product business that sells the same thing to many people, not a service doing custom work for each client.",
+        "b": "Being small and new doesn't make a company a startup. America has millions of small businesses and only a few thousand startups. The product doesn't have to be physical, but it has to be one thing sold many times, because custom work doesn't scale.",
+        "q": "To be a startup you need to be the band that sells a million copies of a song, not the band that makes money by playing at individual weddings and bar mitzvahs.",
+        "p": "Consulting"
+       },
+       {
+        "t": "Clients pull you away from the product",
+        "l": "Clients keep calling, and that distraction can sink a startup that is already close to failing.",
+        "b": "Most startups run near the edge, and rivals who work full time on the product will pull ahead. Easy, low-profit client money can also become a habit. Graham calls a company that ends up depending on it a \"weed tree\". It takes strong discipline to keep consulting from swallowing the startup.",
+        "q": "Consulting is where product companies go to die.",
+        "p": "Note 2",
+        "e": "Graham points to IBM as the most famous product company that ended up as a consulting business."
+       },
+       {
+        "t": "A public bet turns fear into fuel",
+        "l": "Telling everyone you are starting a startup makes fear of failure push you forward, and consulting gives you an excuse that kills that push.",
+        "b": "Once you announce a startup, you are on a \"get rich or bust\" path, and the expectations of family and friends drive you hard. Graham calls this a clever bit of jiujitsu: using a strong fear to help you reach a hard goal. If your stated plan is only to run a consulting firm that might someday become a startup, that pressure never switches on.",
+        "q": "Usually it prevents people from starting things, but once you publish some definite ambition, it switches directions and starts working in your favor.",
+        "p": "Consulting"
+       },
+       {
+        "t": "Safety now costs the big outcome later",
+        "l": "Consulting swaps money risk for a larger risk of never becoming a startup, and real founders shouldn't need that crutch.",
+        "k": "join",
+        "b": "The three parts add up. A startup has to sell one product to many people, client work drags you away from that product, and the safety of steady income removes the fear that would push you to build it. Consulting's one real advantage is proof that at least one customer wants what you make, but Graham thinks someone with a founder's vision shouldn't need that proof."
+       }
+      ]
+     },
+     {
+      "t": "Angels bring contacts with fewer rules",
+      "l": "Angels are rich individuals whose advice and connections often matter more than their money, but they follow fewer rules and protect less reputation.",
+      "b": "The best angels made their money in technology, so they understand your situation and can introduce you to people. With angels you enter real venture funding, and that brings two new ideas, exits and valuation.",
+      "c": [
+       {
+        "t": "Investors need an exit, and so do employees",
+        "l": "Investors expect you to sell the company or go public someday, because that is the only way anyone gets their money back.",
+        "b": "Young founders are often surprised by this. But employees are investors too, of their time, and they want stock options that could make them rich. A company that plans to stay private loses the best people to rivals who offer that chance. So an exit is part of what being a startup means, not just a demand from investors.",
+        "q": "the principle of an \"exit\" is not just something forced on startups by investors, but part of what it means to be a startup.",
+        "p": "Angel Investors"
+       },
+       {
+        "t": "Early valuations are voodoo",
+        "l": "The price an early investor pays sets a value for the company on paper, but at the start that number reflects deal-making more than real worth.",
+        "b": "If someone pays $20,000 for 10%, the company is worth $200,000 in theory. Early on, that figure just reflects what each side brings. Startups often reward helpful investors with a low price. Since valuations are supposed to rise over time, the moment to sell cheap stock to famous angels is early, while a low valuation still looks normal.",
+        "q": "in early stage investing, valuations are voodoo.",
+        "p": "Angel Investors",
+        "e": "Graham says he would sell stock to Steve Jobs for $10 just to brag that Jobs had invested."
+       },
+       {
+        "t": "Amateur angels bring random terms and cold feet",
+        "l": "Angels who rarely invest often hand over whatever contract their lawyer finds lying around, and then hesitate to actually pay.",
+        "b": "Angel deal terms have no standard. An occasional angel may not know what protections he wants, so the lawyer reuses old paperwork, and those documents keep growing. Graham suggests the startup's lawyer write the agreement instead.\n\nWhen it is time to write the check, nervous angels stall. Waiting gives them more information, but the low share price already pays them for the risk, so the delay is unfair.",
+        "q": "I know of one startup that got from an angel investor what amounted to a five hundred pound handshake",
+        "p": "Angel Investors",
+        "e": "That angel produced a 70-page agreement the startup couldn't afford to have a lawyer read, so the deal died."
+       },
+       {
+        "t": "Freedom from rules cuts both ways",
+        "l": "Because angels aren't bound like firms, they can squeeze you when you're desperate, but they can also do generous things a firm won't.",
+        "k": "join",
+        "b": "Exits explain why angels invest, valuation sets what they pay, and amateur paperwork shows how loose the process can be. Put together, an angel is a person acting on his own judgment. With no firm's reputation at stake, the angels who squeezed Viaweb when it was out of money also let the founders sell some stock early for cash. Graham ends up grateful rather than angry.",
+        "q": "As in families, relations between founders and investors can be complicated.",
+        "p": "Angel Investors"
+       }
+      ]
+     },
+     {
+      "t": "Seed firms bet on people, not ideas",
+      "l": "Seed firms invest small amounts at the very start as a business, and they care more about the founders than the idea, which will probably change.",
+      "b": "Seed firms invest small sums like angels but run it as a business like venture firms. That makes them easy to reach (just email) and their terms standard. Standard doesn't mean generous, but if other startups signed the same terms and did well, that's a good sign.\n\nIn the first months a startup may change its whole idea, so the bet is on the people. Advice also changes by stage. A seed firm should help with technical problems and with how to approach bigger investors.\n\nMost seed-funded startups move on to venture firms, but Graham expects more of them to be bought outright by companies like Google and Yahoo, which can judge technology better than venture firms can.",
+      "q": "So seed investors usually care less about the idea than the people.",
+      "p": "Seed Funding Firms",
+      "e": "Y Combinator gets called an incubator, but it wants founders working in their own space, so Graham jokes it is an \"excubator\"."
+     },
+     {
+      "t": "VCs bring millions and tougher terms",
+      "l": "Venture capital firms invest other people's money in large amounts, so they come later, are harder to get, and ask for more.",
+      "b": "A VC firm runs a **fund**. Its managers, the \"general partners\", take about 2% a year plus about 20% of the gains. Investments average several million dollars.",
+      "c": [
+       {
+        "t": "VC success feeds itself",
+        "l": "Winning VC firms get the best deals because founders want their name, so a few firms win again and again while the rest keep losing.",
+        "b": "A big hit brings publicity, founders flock to famous firms, and weaker firms get only the deals the big ones turned down. Of about a thousand US funds, Graham thinks only about 50 are likely to make money, and new funds can hardly break in.",
+        "q": "in the VC business both success and failure are self-perpetuating.",
+        "p": "Venture Capital Funds",
+        "e": "Google's success made Kleiner and Sequoia even more sought after."
+       },
+       {
+        "t": "Lower-tier firms are hungrier and trickier",
+        "l": "Lesser-known VC firms will give better terms because they need deals, but they are more likely to play tricks.",
+        "b": "Hungry firms may take less of your company and let founders stay on as CEO, harder to fire. Graham predicts they will also let founders sell some stock early.\n\nThe risk is that they protect less reputation. Some offer a **term sheet**, a summary of the deal that makes you turn away other investors for a while, only to lock you up while they decide. Walking back an accepted deal makes you look like damaged goods. Graham's fix: ask how many of their last ten term sheets became deals, which forces an outright lie if they want to mislead you.\n\nAlso check who called you. Junior associates sound excited because finding a hit would make their name, but partners make the decision.",
+        "q": "The second or third tier firms have a much higher break rate, it could be as high as 50%.",
+        "p": "Venture Capital Funds"
+       },
+       {
+        "t": "Get introduced, and pitch only once",
+        "l": "VCs fund people they're introduced to, and since they compare notes, you get one chance with them, so go only when you can convince them.",
+        "b": "Mailing a business plan to VCs almost never works, and they read it as laziness. VCs ask who else you've pitched and talk to each other, so an old rejection makes you look stale.\n\nThe right time depends on you. Founders with impressive résumés and an easy idea can go early. Unknown founders with a strange idea may need to launch and show that users love it first.",
+        "q": "If you can't find some way to reach me, how are you going to create a successful company?",
+        "p": "Venture Capital Funds"
+       },
+       {
+        "t": "Confidence makes the brand matter less",
+        "l": "A famous VC's name helps only until you have results, so confident founders can take money from whoever offers the best deal.",
+        "k": "join",
+        "b": "The status ladder decides which firms see good deals, lesser firms trade better terms for more risk, and introductions decide who you meet at all. The way out of that game is performance. People may assume a lesser firm means the big ones said no, but once your results show, nobody asks. Viaweb raised only angel money and never felt it needed a big name.",
+        "q": "the name of your VC stops mattering once you have some performance to measure.",
+        "p": "Venture Capital Funds"
+       }
+      ]
+     },
+     {
+      "t": "Pick sources for what comes with the money",
+      "l": "Most successful startups use several sources, and the advice, contacts and control that come with each matter as much as the cash.",
+      "k": "join",
+      "b": "Family gives easy trust, consulting gives safety, angels give connections, seed firms give early advice, and VCs give scale. Each also takes something: privacy, focus, reputation protection or control. A founder mixes them, knowing that the people behind the money will shape the company.",
+      "q": "The contacts and advice can be more important than the money.",
+      "p": "Angel Investors",
+      "e": "Tim O'Reilly put only a small amount into del.icio.us, but having him on their side was worth far more."
+     }
+    ]
+   },
+   {
+    "t": "Shift gears round by round",
+    "l": "A lucky startup moves from seed money to an angel round to venture capital, each round paying for the next stretch.",
+    "b": "Graham follows three imaginary friends through every stage, with the numbers. He calls it the \"Bambi version\", because everyone in it is nicer than in real life.",
+    "c": [
+     {
+      "t": "Seed money buys months and a demo",
+      "l": "The first small sum pays a few months of living costs while the founders build a prototype and immediately start looking for the next round.",
+      "b": "The friends get $15,000 from a rich uncle for 5%, keep 20% aside for future employees, and split the rest. With five months of money left, they start looking for angels right away, because finding investors and closing deals always takes longer than expected.\n\nThey build a prototype and a rough business plan that answers five questions: what they'll do, why users need it, how big the market is, how they'll make money, and why they'll beat specific competitors.",
+      "q": "If you have to choose between spending time on the demo or the business plan, spend most on the demo.",
+      "p": "Stage 1: Seed Round"
+     },
+     {
+      "t": "The angel round buys a golden year",
+      "l": "An angel's $200,000 shrinks everyone's share but buys a year of the happiest, most productive work the founders will ever have.",
+      "b": "The angel invests at a **pre-money valuation** (the company's value before the new money) of $1 million, so he ends up with a sixth and everyone else is **diluted**, meaning their share shrinks, by a sixth. In practice he might use a **convertible loan**, which turns into stock later and protects him in future rounds. He may want a board seat and **preferred stock**, a special class with extra rights like vetoes and getting paid first in a sale.\n\nWith money in the bank and no bureaucrats yet, the founders build, launch, and gather users. Early employees get much more stock than later ones. You get rich as a power of how early you join.",
+      "q": "Enjoy it while it lasts, and get as much done as you can, because you will never again be so productive.",
+      "p": "Stage 2: Angel Round"
+     },
+     {
+      "t": "Series A trades control for millions",
+      "l": "The first big VC round brings millions in exchange for a third of the company, founders earning their stock back over time, and a board the founders don't control.",
+      "b": "A VC offers a term sheet and then does **due diligence**, a corporate background check for hidden problems like lawsuits. Graham notes the technical side of that check is usually a joke. The deal is $2 million at a $4 million pre-money valuation, so the VCs own a third.\n\nThe founders must accept **vesting**: they give up their stock and earn it back over four years. The board becomes two VCs, two founders and one outsider both sides accept. Real VCs would probably also squeeze out the angel.",
+      "q": "VCs regard angels the way a jealous husband feels about his wife's previous boyfriends.",
+      "p": "Step 3: Series A Round"
+     },
+     {
+      "t": "Each round buys the proof for the next",
+      "l": "Seed money buys a demo that convinces angels, and angel money buys real users that convince VCs.",
+      "k": "join",
+      "b": "Each stage turns money into evidence. A prototype wins the angel. A launched product with devoted users wins the VCs. That is the gear metaphor made concrete: take enough to reach the next proof point, no more. The angel stage isn't required. Some startups go straight from seed money to VCs once they can convince them.",
+      "q": "So when do you approach VCs? When you can convince them.",
+      "p": "Venture Capital Funds"
+     }
+    ]
+   },
+   {
+    "t": "Investors, not competitors, are the real threat",
+    "l": "Once investors own part of you, they can hurt you far worse than any rival, especially when things go badly.",
+    "b": "Graham's own startup found competitors easy to handle by comparison. The danger is built into the relationship: investors hold the money you need to survive.",
+    "q": "Competitors punch you in the jaw, but investors have you by the balls.",
+    "p": "Introduction",
+    "c": [
+     {
+      "t": "Running out of money puts you at their mercy",
+      "l": "When you're broke and only your current investors can fund you, they can take advantage, and individuals with no reputation at stake are more likely to.",
+      "b": "A famous VC firm won't cheat founders too outrageously, because word would spread and other founders would avoid it. Individual angels and lesser firms have less to lose. Viaweb hit exactly this spot, and its angels used it in a way a big-name VC probably wouldn't have.",
+      "q": "there comes a point when you're at the investors' mercy",
+      "p": "Angel Investors"
+     },
+     {
+      "t": "Fine print bites only in bad times",
+      "l": "Many VC terms do nothing while things go well and then wipe out founders when the company stumbles.",
+      "b": "VCs usually get their money back first in any sale, so a cheap sale can leave founders with nothing. Some demand four times their money first, an abuse Graham says to resist. Vesting can be used to fire a founder and take his unearned stock.\n\nWorst are terms for a **down round**, a new round at a lower value than the last. \"Full ratchet anti-dilution\" makes the investors whole at the founders' expense. Founders assume they'll either boom or bust, but VCs know most successes pass through rough patches, so these clauses are worth fighting over.",
+      "q": "Founders are tempted to ignore these clauses, because they think the company will either be a big success or a complete bust.",
+      "p": "Note 10"
+     },
+     {
+      "t": "The board means convincing, not commanding",
+      "l": "After serious funding, the board holds ultimate power, so founders have to persuade rather than give orders.",
+      "b": "In the seed stage the board is a formality. With VC money it becomes real. Founders can increasingly stay on as CEO, since the dot-com bust showed that hired business executives weren't great CEOs. Boards mostly leave you alone while things go smoothly. The danger is a bump in the road.",
+      "q": "The board will have ultimate power, which means the founders now have to convince instead of commanding.",
+      "p": "Venture Capital Funds",
+      "e": "Bill Gates lacks majority control of Microsoft yet still commands it, while Steve Jobs was pushed out of Apple during a rough patch."
+     },
+     {
+      "t": "Standard terms are not a law of nature",
+      "l": "When VCs call a harsh term \"standard\", remember the industry is young, you're probably smarter than they are, and every big deal is negotiable.",
+      "b": "VCs have done many more deals than you, but the average founder is smarter than the average VC. Treat it like any complex, unfamiliar situation: go slowly and question anything odd. Identical terms make sense for tiny seed deals, where negotiating each one isn't worth it, but not at the VC scale.",
+      "q": "Standard, schmandard; the whole industry is only a few decades old, and rapidly evolving.",
+      "p": "Venture Capital Funds"
+     },
+     {
+      "t": "Managing investors is a core founder skill",
+      "l": "Since investors can do the most damage, handling them well is one of the most important things a founder learns.",
+      "k": "join",
+      "b": "Desperation gives investors leverage, fine print decides who gets hurt in bad times, the board shifts power, and \"standard\" terms are just a way to stop you from pushing back. Together they make dealing with investors a skill as central as building the product: read every clause, keep some power in reserve, and never assume things will go smoothly.",
+      "q": "if trouble with investors is one of the biggest threats to a startup, managing them is one of the most important skills founders need to learn.",
+      "p": "Introduction"
+     }
+    ]
+   },
+   {
+    "t": "Keep options open, and you keep control",
+    "l": "A founder who spends little and always has other paths stays free, while everyone else is scared off by the uncertainty.",
+    "k": "join",
+    "b": "This is what the sources, the stages and the investor dangers add up to. Every source has a catch, every round brings you closer to the investors' terms, and investors hurt you most when you have no choices. So the founder's real job is to keep choices: low costs, other investors in play, and the expectation that deals will collapse.",
+    "c": [
+     {
+      "t": "Cheapness is power",
+      "l": "The less a startup spends, the more options it has, because it is never forced by a deadline into a bad deal.",
+      "b": "A high **burn rate**, the speed at which you spend cash, puts you under constant time pressure. Then your ideas have no time to evolve, and you have to accept deals you don't like. Being slightly underfunded early teaches this lesson. Graham's rule for every startup: spend little, and work fast.",
+      "q": "For a startup, cheapness is power.",
+      "p": "Stage 1: Seed Round"
+     },
+     {
+      "t": "Competition is your only leverage",
+      "l": "With investors and buyers alike, the only thing that makes them act is knowing someone else wants you too.",
+      "c": [
+       {
+        "t": "Never stop pursuing alternatives",
+        "l": "Even after an investor says yes, keep looking for others, because a yes means nothing until the check arrives.",
+        "b": "Investors delay if you let them, even VCs, and the delays distract founders from building. The urge after a yes is to relax and go back to coding. Instead, keep meeting other investors, if only to push this one to close.",
+        "q": "The key to closing deals is never to stop pursuing alternatives.",
+        "p": "Angel Investors"
+       },
+       {
+        "t": "Investors herd for good reasons",
+        "l": "Investors follow each other like sheep, but that is a sensible way to act when everything is uncertain.",
+        "b": "If all the other sheep head to a field, the grass is probably good. And when a wolf shows up, the sheep at the edge of the flock get eaten first. Each VC's interest depends on how much interest other VCs show, which is why they all ask who else you've pitched.",
+        "q": "Investors are often compared to sheep. And they are like sheep, but that's a rational response to their situation.",
+        "p": "Note 4"
+       },
+       {
+        "t": "Interest breeds interest",
+        "l": "Because investors and buyers follow each other, keeping several in play makes each one more eager.",
+        "k": "join",
+        "b": "Herding explains why alternatives work. Another investor's interest is both a threat of losing the deal and a sign that you're worth backing. So a founder who keeps pursuing options isn't just hedging. He is creating the signal that makes deals close.",
+        "q": "No one wants to buy you till someone else wants to buy you, and then everyone wants to buy you.",
+        "p": "Angel Investors"
+       }
+      ]
+     },
+     {
+      "t": "Deals fall through",
+      "l": "Most startup deals collapse before closing, because buyers panic over the risk and founders fool themselves that it will happen.",
+      "b": "The neat story Graham told leaves out the disasters. Many startups, even successful ones, nearly run out of money, and they are built for growth, not hardship.\n\nPart of the problem is self-deception: you want the deal, so you believe in it. But startup deals also fail far more often than, say, house purchases, because buyers only feel the risk near the end and then panic. Big companies do it too, not just nervous angels.",
+      "q": "Birds fly; fish swim; deals fall through.",
+      "p": "Deals Fall Through"
+     },
+     {
+      "t": "Uncertainty scares off most rivals",
+      "l": "Because startups look so risky, almost nobody tries, so just deciding to do one gets you halfway there.",
+      "k": "join",
+      "b": "Cheapness gives you time, alternatives give you leverage, and expecting deals to fail keeps you from being caught off guard. The same chaos that makes startups frightening also clears the field. People overvalue stability, especially the young, who need it least. A founder ready to live with the uncertainty has already beaten most of the competition.",
+      "q": "On the day of the race, most of the other runners won't show up.",
+      "p": "Deals Fall Through"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

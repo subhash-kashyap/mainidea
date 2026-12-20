@@ -1,0 +1,239 @@
+{
+ "slug": "pg-revolution",
+ "title": "A Local Revolution?",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Online essay, April 2009. No page numbers: citations give the paragraph of the main text (para. 1 to 16) or the endnote number.",
+  "url": "https://paulgraham.com/revolution.html"
+ },
+ "tree": {
+  "t": "The startup revolution may stay local",
+  "l": "If startups are a new economic era but only thrive in a few special places, this will be the first big revolution that doesn't spread.",
+  "b": "Graham combines two ideas he had held separately. The first is that startups might be an economic shift as big as the Industrial Revolution. The second is that startups grow best in a few cities that specialize in them.\n\nIf both are true, the result is something new in history. Farming, cities and factories all spread across the world. Startups might instead end up like the film business: a handful of centers, with one that dominates.",
+  "q": "Result: this revolution, if it is one, will be unusually localized.",
+  "p": "para. 16",
+  "c": [
+   {
+    "t": "Two ideas that explode when combined",
+    "l": "The essay began when Graham noticed that two beliefs he held separately led somewhere surprising once he put them together.",
+    "b": "He wrote it in April 2009, shortly after another essay where he half-seriously proposed paying startups to move to a new location. This essay asks the bigger question behind that proposal: will startup culture spread around the world at all?",
+    "q": "Recently I realized I'd been holding two ideas in my head that would explode if combined.",
+    "p": "para. 1",
+    "k": "context"
+   },
+   {
+    "t": "Startups may be a new economic phase",
+    "l": "Working in a startup may make people so much more productive that it changes the economy the way industry once did.",
+    "c": [
+     {
+      "t": "Founders get far more done",
+      "l": "People achieve dramatically more as founders or early employees than they would inside a big company.",
+      "q": "imagine how much less Larry and Sergey would have achieved if they'd gone to work for a big company",
+      "p": "para. 2",
+      "e": "Google's founders built a search giant. As junior engineers at an established firm, they would probably have shipped small features."
+     },
+     {
+      "t": "Big productivity jumps reshape society",
+      "l": "When a way of working makes people that much more productive, social customs start to change around it.",
+      "b": "Graham's reasoning is that a jump this large doesn't stay inside companies. It changes what careers look like, where ambitious people go, and what counts as a normal path in life."
+     },
+     {
+      "t": "Possibly a shift on the scale of industry",
+      "l": "Put together, these suggest startups could be an economic turning point as big as the Industrial Revolution, though Graham isn't sure.",
+      "b": "Both parts are needed. A huge productivity gain only becomes an *economic phase* if it is big enough to change how society organizes work. Graham presents this as a decent chance, not a certainty.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Startups thrive in specialist places",
+    "l": "Startups are a kind of business that flourishes in a few cities that specialize in it, the way certain cities specialize in films or finance.",
+    "c": [
+     {
+      "t": "Hubs work like movie towns",
+      "l": "Silicon Valley is to startups what Los Angeles is to movies and New York is to finance.",
+      "q": "Silicon Valley specializes in startups in the same way Los Angeles specializes in movies, or New York in finance.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Only organic startups are the point",
+      "l": "Graham means startups that grow up naturally, not ones set up to sell a lab's scientific discovery.",
+      "b": "He separates two kinds. **Type I** startups evolve naturally; most software startups are like this. **Type II** startups are created to *commercialize* a scientific discovery; most drug startups are like this.",
+      "c": [
+       {
+        "t": "Lab spinoffs spread easily",
+        "l": "To get type II startups, you only need to fund research labs. Turning their discoveries into companies is routine.",
+        "b": "Graham compares it to building a new airport: straightforward once the money is there."
+       },
+       {
+        "t": "Spinoffs don't create startup culture",
+        "l": "Having many lab-based startups won't give you the organic kind, because they neither need nor produce startup culture.",
+        "q": "Type II startups neither require nor produce startup culture.",
+        "p": "Note 1",
+        "e": "Philadelphia has lots of type II startups but hardly any type I."
+       },
+       {
+        "t": "Google was organic, not a spinoff",
+        "l": "Google looks like a commercialized algorithm, but what made it was caring about search at a key moment for the web.",
+        "q": "Google is not pagerank commercialized.",
+        "p": "Note 1",
+        "b": "They could have used a different algorithm and things would have turned out the same. The founders' drive and timing mattered more than the invention."
+       },
+       {
+        "t": "The hard kind is the kind that matters",
+        "l": "The startups worth worrying about are exactly the ones money and labs can't simply produce.",
+        "b": "Spinoffs spread easily because they depend on funding. Organic startups depend on culture, and Google shows they can matter enormously. So the question of whether startups spread is really a question about culture.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "A specialty, not something every region gets",
+      "l": "Startups behave like a local craft industry, rooted in particular places, not like a technology every town picks up.",
+      "b": "The film comparison sets up the claim, and the type I distinction narrows it to the kind of startup that really depends on a local culture.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Startups spread worse than industry did",
+    "l": "The forces that carried the Industrial Revolution everywhere are missing for startups.",
+    "c": [
+     {
+      "t": "Every earlier revolution spread",
+      "l": "Agriculture, cities and industry all spread widely, but startups seem to be spreading more slowly, even with today's fast communication.",
+      "q": "All previous revolutions have spread. Agriculture, cities, and industrialization all spread widely.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Steam spread through owners and local makers",
+      "l": "Wherever people could keep their profits, any factory owner could buy a steam engine and soon find a local maker for one.",
+      "b": "Within a few decades of Boulton & Watt, steam engines appeared across northern Europe and North America. They only took root where there was a strong middle class, meaning a private citizen could get rich without the wealth being confiscated. Otherwise factories weren't worth building.\n\n(Graham adds that Watt didn't invent the steam engine. His separate condenser made it far more efficient, and his energy transformed the field. In effect he reinvented it.)",
+      "q": "It only spread to places where there was a strong middle class",
+      "p": "para. 7"
+     },
+     {
+      "t": "Factories followed rivers and raw materials",
+      "l": "Mines and factories went wherever geography put them, so industry was forced to spread to many places.",
+      "e": "A mill went where the river was, and a mine went where the coal was, wherever that happened to be."
+     },
+     {
+      "t": "Startups need a community, not a technique",
+      "l": "A startup isn't a machine you can import; it depends on a local community of experienced people, like filmmaking does.",
+      "q": "you need a community of expertise, as you do in the movie business.",
+      "p": "para. 8",
+      "b": "A European manufacturer could copy industrial methods and they would work fine. Copying startups doesn't work that way, because the know-how lives in people and their connections.\n\nThe main exception is when an idea would be shut down in the US. Then being elsewhere is an advantage, which is how Kazaa replaced Napster abroad, and how the experience and contacts from Kazaa helped Skype succeed."
+     },
+     {
+      "t": "Nothing forces a region to have startups",
+      "l": "Every region needed railroads and electricity, but no country needs its own Google.",
+      "q": "There's no need for a Microsoft of France or Google of Germany.",
+      "p": "para. 8",
+      "b": "A region without railroads was a rich market waiting to be served. A region without a local search engine just uses the existing one."
+     },
+     {
+      "t": "No means and no motive to spread",
+      "l": "Industry spread because it was easy to copy and every place needed it. Startups are hard to copy and no place needs its own.",
+      "b": "Earlier revolutions spread through a strong middle class, simple technology and geography. Startups depend on a social community and aren't tied to any location, and there is no market pressure to fill in. Both the mechanism and the motive are gone.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Today's hubs began by accident",
+    "l": "Existing startup hubs mostly exist because of chance decisions by a few people, not because of a plan.",
+    "c": [
+     {
+      "t": "Founders wanted to go home",
+      "l": "Silicon Valley exists because Shockley moved back to Palo Alto, and Seattle because Gates and Allen moved home.",
+      "q": "Silicon Valley is where it is because William Shockley wanted to move back to Palo Alto, where he grew up",
+      "p": "para. 11",
+      "b": "The experts Shockley brought west liked it so much they stayed. Without Gates and Allen's move, Albuquerque might hold Seattle's place."
+     },
+     {
+      "t": "Boston nearly got Facebook",
+      "l": "Boston is a tech center because it is an intellectual capital, and it would be bigger if one investor hadn't turned Facebook down.",
+      "b": "Battery Ventures passed on Facebook. One different decision and Boston would loom much larger among startup hubs."
+     },
+     {
+      "t": "Bolder investors aren't an accident",
+      "l": "Facebook was funded in the Valley rather than Boston because the Valley had more, and bolder, investors.",
+      "q": "There are more and bolder investors in Silicon Valley than in Boston, and even undergrads know it.",
+      "p": "para. 12"
+     },
+     {
+      "t": "Luck plants a hub, then it pulls",
+      "l": "Chance decides where a hub starts, but once it has investors and talent, it attracts more on its own.",
+      "b": "Personal choices like Shockley's started things. After that, money and people gathered, and that gathering made the next big company more likely to land there too.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "An unusually localized revolution",
+    "l": "Graham predicts startups will spread only slowly and by chance, while the existing hubs pull ever harder.",
+    "b": "This is where the parts meet. Startups may be a new economic era, they need specialist places, they lack the forces that spread industry, and hubs form by luck and then attract more. His three-part forecast follows from that.",
+    "q": "startups will spread, but very slowly",
+    "p": "para. 10",
+    "k": "join",
+    "c": [
+     {
+      "t": "No government will build a hub",
+      "l": "Graham expects every government attempt to create a new startup hub to fail.",
+      "c": [
+       {
+        "t": "Policy can't replace real need",
+        "l": "Governments can encourage startups, but policy can't create them the way genuine market demand created railroads.",
+        "q": "government policy can't call them into being the way a genuine need could.",
+        "p": "para. 9"
+       },
+       {
+        "t": "The old recipe comes too late",
+        "l": "A great university in a town nice enough for rich people once made Silicon Valley, but a new one would lose its best startups to existing hubs.",
+        "q": "But Silicon Valley didn't have Silicon Valley to compete with.",
+        "p": "para. 13",
+        "b": "The recipe works because it brings together both groups a hub needs: founders from the university and investors who want to live somewhere pleasant."
+       },
+       {
+        "t": "Paying startups to move",
+        "l": "The one shortcut Graham sees is to pay enough good startups to relocate that the place becomes self-sustaining.",
+        "q": "Once you had enough good startups in one place, it would create a self-sustaining chain reaction.",
+        "p": "para. 14",
+        "b": "Founders would follow their peers, and investors would follow the deals. He meant this as a thought experiment about the minimum it would take, and doubts any government would have the nerve or skill to do it right."
+       },
+       {
+        "t": "Building a hub on purpose is nearly impossible",
+        "l": "With policy too weak, the old recipe outcompeted, and the only shortcut too bold for governments, no deliberate hub is likely.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Chance will keep spreading it slowly",
+      "l": "Startup culture will keep spreading only through the same random events that spread it so far, like a founder moving home.",
+      "e": "A future hub might appear because one successful founder happens to love their hometown."
+     },
+     {
+      "t": "Existing hubs pull ever harder",
+      "l": "Over time, the attraction of established hubs will increasingly outweigh those random events.",
+      "b": "Each lucky new seed has to compete with places that already have the investors and peers founders want."
+     },
+     {
+      "t": "A revolution with a few capitals",
+      "l": "The likely result is a world where startups cluster in a handful of centers with one dominant one, which history has never seen.",
+      "b": "Without government help, random seeds keep losing to established hubs, so the revolution concentrates instead of spreading. That is the new thing: every earlier revolution reached most places, and this one might not.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

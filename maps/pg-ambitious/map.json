@@ -1,0 +1,267 @@
+{
+ "slug": "pg-ambitious",
+ "title": "Frighteningly Ambitious Startup Ideas",
+ "author": "Paul Graham",
+ "year": "2012",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2012. No page numbers; citations name the essay's section (Intro, numbered idea, Tactics, or Note).",
+  "url": "https://paulgraham.com/ambitious.html"
+ },
+ "tree": {
+  "t": "The biggest startup ideas repel you",
+  "l": "The ideas that could make you a billionaire feel frightening rather than attractive, so you have to approach them sideways, starting small and heading in a rough direction.",
+  "b": "Graham's surprise from years of running Y Combinator is that the most ambitious ideas don't pull founders in. They push them away.\n\nThe essay shows this with seven huge ideas, then gives the tactic for living with the fear: don't charge straight at the giant goal. Start with something deceptively small that works, and grow toward the big thing without pretending you can see it clearly.",
+  "q": "The biggest startup ideas are terrifying.",
+  "p": "Intro",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2012 as the head of Y Combinator, after watching many founders hunt for ideas and shy away from the biggest ones.",
+    "k": "context",
+    "b": "Y Combinator is a startup school and investor that funds small teams twice a year. From that seat Graham saw thousands of idea pitches.\n\nThe moment matters too. Steve Jobs had just died, Google was changing its search, and cloud services were spreading. Several of the seven ideas come straight out of that year."
+   },
+   {
+    "t": "Big ideas frighten instead of attract",
+    "l": "You'd expect huge ideas to be tempting, but they make most people shrink back.",
+    "c": [
+     {
+      "t": "They threaten who you think you are",
+      "l": "The fear isn't only about hard work, it's about doubting you have the ambition to see something so large through.",
+      "b": "Graham borrows a scene from *Being John Malkovich*, where a sophisticated woman tells the nerdy hero that if he ever got her, he wouldn't know what to do with her. Giant ideas say the same thing to would-be founders.",
+      "q": "The biggest ideas seem to threaten your identity: you wonder if you'd have enough ambition to carry them through.",
+      "p": "Intro"
+     },
+     {
+      "t": "Shrinking away is a sign of sanity",
+      "l": "Feeling scared of a billion-dollar idea is not weakness, it's a reasonable read of how hard it is.",
+      "b": "Graham reassures the reader up front. The flinch is normal and even healthy. The point is to notice it, not to be ashamed of it."
+     },
+     {
+      "t": "Your mind filters them out",
+      "l": "Because these ideas repel us, most people searching for startup ideas never even notice them.",
+      "q": "It means these ideas are invisible to most people who try to think of startup ideas, because their subconscious filters them out.",
+      "p": "Intro",
+      "e": "Someone brainstorming apps lists a better recipe site and a gym tracker, and never writes down \"replace email\" because it feels absurd."
+     },
+     {
+      "t": "The best ideas hide behind your fear",
+      "l": "Since fear quietly removes the biggest ideas from view, the ones that scare you are worth a second look, and are best reached indirectly.",
+      "k": "join",
+      "b": "The identity threat explains the fear, calling it sanity keeps you from dismissing yourself, and the subconscious filter explains why the field stays empty. Together they say the biggest opportunities are less crowded exactly because they are scary, and that even ambitious people do better coming at them obliquely."
+     }
+    ]
+   },
+   {
+    "t": "Seven huge problems are open right now",
+    "l": "Graham describes seven giant ideas, from a new search engine to constant medical checks, that look impossible but may not be.",
+    "c": [
+     {
+      "t": "Giants that lose their way leave openings",
+      "l": "When a dominant company drifts from what made it great, a founder who builds what they personally want can take its place.",
+      "c": [
+       {
+        "t": "Build the search engine hackers use",
+        "l": "Google's results have grown cluttered and less exact, so a search engine loved by the top programmers could start to take over.",
+        "b": "Graham sees cracks. Microsoft lost its way when fear of Google made it chase search, and he suggests Google now does the same with Facebook. Google results used to be a clean page of right answers. Now they feel cluttered and fuzzy.\n\nThe route is simple: make the search engine you want, even an *excessively hackerish* one, great at searching code. Ten thousand of the best hackers as users is a powerful start, just as it was for early Google, or for Facebook with Harvard students.",
+        "q": "The way to win here is to build the search engine all the hackers use.",
+        "p": "1. A New Search Engine"
+       },
+       {
+        "t": "The next Apple will be a startup",
+        "l": "With Steve Jobs gone, no big company is run by a product visionary, so the next wave of hardware will likely come from a new founder.",
+        "b": "Someone who knew Apple told Graham flatly that the new leaders wouldn't keep inventing. Revenue may keep rising, but in tech revenue lags behind real decline.\n\nYou can't hire a visionary. They found the company. Jobs also helps successors in two ways: like Roger Bannister's four-minute mile, he showed what was possible, and he taught users to expect one person to unroll the future for them. A successor only has to beat Samsung, HP and Nokia, not Jobs himself.",
+        "q": "Empirically the way you get a product visionary as CEO is for him to found the company and not get fired.",
+        "p": "5. The Next Steve Jobs"
+       },
+       {
+        "t": "A slipping giant is beatable by a founder-user",
+        "l": "Both openings exist because an incumbent stopped being true to itself, and both are filled by someone building what they themselves want.",
+        "k": "join",
+        "b": "Search shows how a giant's drift creates room. Apple shows that only a founder, not a hired manager, can fill that room with vision. Together: watch for leaders losing their way, then build what you and your friends genuinely prefer."
+       }
+      ]
+     },
+     {
+      "t": "Old tools are stuck doing new jobs",
+      "l": "Some basic tools everyone uses were built for one purpose and now strain under another, which leaves room to rebuild the layer underneath.",
+      "c": [
+       {
+        "t": "Replace email with a todo protocol",
+        "l": "Your inbox is really a to-do list that anyone can write on, so email should be replaced by a protocol built for tasks.",
+        "b": "A *protocol* is the shared set of rules that lets different programs talk, like email itself. Graham wants a new one that gives the receiver more power: limits on who can add tasks, and clear answers about what's wanted, how important it is, and when it's due.\n\nOld protocols are nearly impossible to replace, yet it's hard to believe people in 100 years will live in the same email hell. Powerful people suffer most from email, so they might switch first. Speed alone could pull users from slow Gmail, and heavy users would gladly pay.",
+        "q": "Email is not a messaging protocol. It's a todo list.",
+        "p": "2. Replace Email"
+       },
+       {
+        "t": "Bring back the old Moore's Law",
+        "l": "Chips stopped getting faster and only got more numerous, so software that makes many processors feel like one fast one would be hugely valuable.",
+        "b": "Moore's Law says the number of circuits on a chip doubles about every 18 months. Until around 2002 that also meant faster chips, so slow software got fixed by waiting. Now programmers must rewrite code to run many things at once, in *parallel*, which is far more work.",
+        "q": "Intel can no longer give us faster CPUs, just more of them.",
+        "p": "6. Bring Back Moore's Law",
+        "c": [
+         {
+          "t": "Try the sufficiently smart compiler",
+          "l": "The boldest approach is a program that automatically splits code across many processors, something programmers joke is impossible.",
+          "b": "A *compiler* turns code into instructions a computer runs. The \"sufficiently smart compiler\" is a running joke for a fantasy. Graham asks whether it is truly impossible, and notes that even a small chance of success has a high expected payoff.\n\nThe payoff is high because of web services. Sold online, such software would be indistinguishable from owning a chip maker that still delivered speed, and would win almost every server customer.",
+          "q": "There's a name for this compiler, the sufficiently smart compiler, and it is a byword for impossibility.",
+          "p": "6. Bring Back Moore's Law"
+         },
+         {
+          "t": "Put humans in the loop",
+          "l": "A middle path looks like the magic compiler from outside, but inside, people with good tools hunt down the slow parts of your program.",
+          "b": "The least ambitious path just offers parallel building blocks like Hadoop and MapReduce, leaving the hard work to programmers. The middle path hides human experts behind an automatic face.\n\nMake it a marketplace for optimization and participants will start writing bots. Eventually the bots could do everything, and the smart compiler would exist in pieces, with no one holding a complete copy."
+         },
+         {
+          "t": "The more wrong it sounds, the better",
+          "l": "Graham likes this idea precisely because every expert instinct objects to it.",
+          "k": "join",
+          "b": "The pure compiler sets a near-impossible target. The human-in-the-loop version gives a workable way to creep toward it. Together they show why it is a great startup idea: it runs against decades of software trends, against the rule that compilers come from open source, and against programmers who enjoy the complexity. Even the critic in his head can't find where to start objecting.",
+          "q": "what I like about this idea is all the different ways in which it's wrong.",
+          "p": "6. Bring Back Moore's Law"
+         }
+        ]
+       },
+       {
+        "t": "Rebuild the layer everyone stands on",
+        "l": "When a foundational tool no longer fits its real use, whoever rebuilds it for that use can win almost every user at once.",
+        "k": "join",
+        "b": "Email is a to-do list wearing a messaging costume. Moore's Law kept its letter but lost its spirit. In both cases the fix isn't a tweak on top but a new foundation, and because everyone depends on that layer, the prize is everyone."
+       }
+      ]
+     },
+     {
+      "t": "Old channels are losing their monopolies",
+      "l": "Universities and TV once controlled how we learn and watch, and both grips are loosening.",
+      "c": [
+       {
+        "t": "Universities will lose their monopoly",
+        "l": "Colleges won't vanish, but many new and cheaper ways to learn specific things will grow alongside them.",
+        "b": "Graham thinks US universities took a wrong path in recent decades and that one could do much better for much less. Y Combinator itself is arguably one of the new ways to learn.\n\nBreaking up learning causes ripple effects. A school's name works as a credential, so credentials may split off from learning, and even campus social life may need replacing. High schools are possible too, but bureaucracy would slow a startup there.",
+        "q": "They'll just lose the de facto monopoly on certain types of learning that they once had.",
+        "p": "3. Replace Universities"
+       },
+       {
+        "t": "Drama will move to the Internet",
+        "l": "The Internet has beaten cable as the way to deliver shows, so someone needs to make proper series and movies for it.",
+        "b": "TVs have awful interfaces. Graham's family replaced theirs with an iMac bolted to the wall. Social apps and games steal some viewing time, but people will still want to sit back and watch a plot unfold, in series with familiar characters or longer films with known premises, not YouTube clips.\n\nEither a Netflix or Apple becomes the app store for entertainment, or those stores overreach and new companies supply payment and streaming directly to producers.",
+        "q": "we can now call a winner in the race between delivery mechanisms, and it is the Internet, not cable.",
+        "p": "4. Internet Drama"
+       },
+       {
+        "t": "Unbundling creates new plumbing to build",
+        "l": "When an old channel breaks into pieces, the pieces need new infrastructure, which is itself a business.",
+        "k": "join",
+        "b": "Universities breaking up need new ways to give credentials and social life. Drama leaving cable needs new ways to stream and get paid. In both, the opening is not only the content but the services that hold the scattered pieces together."
+       }
+      ]
+     },
+     {
+      "t": "Future generations will find our medicine barbaric",
+      "l": "Waiting for symptoms before checking for heart disease or cancer will look as primitive to our descendants as surgery without anaesthesia looks to us.",
+      "b": "One of Graham's tricks for finding ideas is to ask how we'll seem backward to people 50 or 100 years from now. Ongoing, automatic diagnosis is his answer here, and it may meet even more resistance than the compiler.",
+      "q": "it will seem barbaric that people in our era waited till they had symptoms to be diagnosed with conditions like heart disease and cancer.",
+      "p": "7. Ongoing Diagnosis",
+      "c": [
+       {
+        "t": "Even the best care waits for symptoms",
+        "l": "Bill Clinton, with the best doctors available, only learned his arteries were over 90% blocked after he felt short of breath.",
+        "b": "Three days later he had a quadruple bypass. Graham expects we'll one day know numbers like artery blockage the way we know our weight, and cancer will show up on a kind of radar screen right away, though what shows up may be many tiny \"microcancers\" that never amount to anything."
+       },
+       {
+        "t": "Doctors fear a flood of false alarms",
+        "l": "Medicine works by solving problems patients bring in, and many doctors dislike scanning healthy people because it finds scary things that turn out harmless.",
+        "b": "Doctors call these surprise findings *incidentalomas*. Graham's friend had her brain scanned for a study, was told she had a large tumor, and spent days in terror before it proved a harmless cyst. Doctors worry this would happen at huge scale, with costly and risky follow-up tests."
+       },
+       {
+        "t": "Constant scanning turns alarms into birthmarks",
+        "l": "If people were scanned all the time and we got better at judging findings, a harmless cyst would be known and ignored like a birthmark.",
+        "k": "join",
+        "b": "The Clinton story shows the cost of waiting. The cyst story shows the cost of looking once. Graham's answer joins them: false alarms are an artifact of rare, one-off scans. Look continuously and you learn what's normal for each person. Startups face technical, bureaucratic and thousands of years of tradition as obstacles, but he expects it to happen and to be a great thing."
+       }
+      ]
+     },
+     {
+      "t": "Each is just right of impossible",
+      "l": "What the seven share is that they look impossible at first glance yet show real signs of being doable.",
+      "k": "join",
+      "b": "Giants slipping, tools misfit to their jobs, monopolies cracking and medicine that will look barbaric are four different sources of opening. In every case the idea sits right at the edge of the impossible, which is exactly why it frightens people and exactly why it is worth billions.",
+      "q": "The best ideas are just on the right side of impossible.",
+      "p": "1. A New Search Engine"
+     }
+    ]
+   },
+   {
+    "t": "Attack big problems from the side",
+    "l": "Don't make a frontal attack on a giant problem; start with something small and harmless-looking that quietly grows into it.",
+    "c": [
+     {
+      "t": "Don't announce the giant goal",
+      "l": "Saying you'll replace email raises expectations and attracts haters, so describe something modest instead.",
+      "b": "If you declare the huge aim, employees and investors keep asking \"are we there yet?\" and critics line up to watch you fail. Saying you're making to-do list software draws no fire.",
+      "q": "Just say you're building todo-list software. That sounds harmless.",
+      "p": "Tactics"
+     },
+     {
+      "t": "Huge companies started as toys",
+      "l": "The biggest companies began with projects so small they looked unimportant.",
+      "q": "Empirically, the way to do really big things seems to be to start with deceptively small things.",
+      "p": "Tactics",
+      "e": "Microsoft began with a Basic interpreter for a computer with a few thousand users; Facebook began as a site for Harvard students to look each other up."
+     },
+     {
+      "t": "All you need is a bridgehead",
+      "l": "Your first product only has to give you a foothold, even if it seems unrelated to the big goal.",
+      "b": "A *bridgehead* is a small piece of ground an army holds on the far side of a river so it can bring more over. To be the next Apple, you might not start with consumer gadgets at all, but with something hackers use, or something popular but minor like a headset or router.",
+      "q": "All you need is a bridgehead.",
+      "p": "Note 4"
+     },
+     {
+      "t": "Let the big goal arrive as a done deal",
+      "l": "Grow quietly from a foothold so people only notice you've replaced the giant thing after it has already happened.",
+      "k": "join",
+      "b": "Keeping the goal unannounced protects you from pressure, starting with a toy gives you something that works, and a bridgehead gives you a place to expand from. Combined, the big change shows up as a *fait accompli*, a finished fact nobody had time to fight."
+     }
+    ]
+   },
+   {
+    "t": "Head west with a blurry vision",
+    "l": "Use big ideas as a direction, not a destination: start with what works and keep expanding the same way, like Columbus sailing west.",
+    "k": "join",
+    "b": "This is where the essay's threads meet. Big ideas scare us and hide; seven of them are open; the way in is sideways and small. The final step is how to steer once you've started: don't pick an exact point in the future and plan a route to it, the way the popular image of a visionary does. Pick a general heading instead.",
+    "q": "You'll be better off if you operate like Columbus and just head in a general westerly direction.",
+    "p": "Tactics",
+    "c": [
+     {
+      "t": "Far forecasts go wrong",
+      "l": "The bigger your ambition, the further ahead you must predict, and the more likely the prediction is wrong.",
+      "b": "Starting small isn't only for show. Neither Bill Gates nor Mark Zuckerberg knew how big their companies would get; they just knew they were onto something. Trying to build the future like a building fails because today's blueprint is almost certainly mistaken.",
+      "q": "the bigger your ambition, the longer it's going to take, and the further you project into the future, the more likely you'll get it wrong.",
+      "p": "Tactics"
+     },
+     {
+      "t": "Big wins drift furthest from the plan",
+      "l": "In the most successful startups, the first plan has the least to do with what the company becomes.",
+      "b": "Graham notes that most venture investors expect founders to arrive with a clear plan and judge them on it. Few realize that the biggest successes are the ones that strayed most from their starting point.",
+      "q": "in the biggest successes there is the least correlation between the initial plan and what the startup eventually becomes.",
+      "p": "Note 1"
+     },
+     {
+      "t": "A blurry view beats a clear one",
+      "l": "The best visionary may be the one who sees the future only roughly, starts with something that works, and expands in that direction.",
+      "k": "join",
+      "b": "Because far forecasts fail and the biggest wins wander from their plans, a sharp picture of the future is a liability. What works is a firm starting point plus a rough heading: start with something you know works, and when you expand, expand westward. This also closes the loop on fear. You don't need to be sure you can handle the whole giant idea, only that you're facing the right way.",
+      "q": "The popular image of the visionary is someone with a clear view of the future, but empirically it may be better to have a blurry one.",
+      "p": "Tactics"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

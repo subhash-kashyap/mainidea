@@ -1,0 +1,271 @@
+{
+ "slug": "pg-when",
+ "title": "When to Do What You Love",
+ "author": "Paul Graham",
+ "year": "2024",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, September 2024. No page numbers; citations give the paragraph number in the main text or the endnote number.",
+  "url": "https://paulgraham.com/when.html"
+ },
+ "tree": {
+  "t": "Whether to follow your passion depends on your goal",
+  "l": "There's no simple yes or no to \"follow your passion\": the answer shifts with what you're aiming for, and if you want to do great work it's a clear yes.",
+  "b": "Graham says the question can't be settled with one rule. The line between \"you should\" and \"you shouldn't\" is tangled, so the only honest way to answer is to trace that line case by case.\n\nHe traces it through four situations: wanting ordinary money, wanting enormous money, not knowing what you want, and wanting to do great work.",
+  "q": "Sometimes you should and sometimes you shouldn't, but the border between should and shouldn't is very complicated.",
+  "p": "para. 1",
+  "c": [
+   {
+    "t": "Money and interest usually pull apart",
+    "l": "If making money is your main goal, you usually can't afford to work on what interests you most, because people pay for what they want, not what you want.",
+    "b": "Most of the time there's a trade-off. Asking the question at all assumes you have to pick between your interests and something else, usually pay. The exceptions show exactly when the trade-off goes away.",
+    "c": [
+     {
+      "t": "The question always hides an \"instead of\"",
+      "l": "Nobody would hesitate to do what they love if nothing else were at stake, so the question only comes up when love competes with something like pay.",
+      "b": "If all else were equal, you'd obviously pick the most interesting work. The debate exists because all else isn't equal: you're weighing interest against some other prize.",
+      "q": "All other things being equal, why wouldn't you work on what interests you the most?",
+      "p": "para. 2"
+     },
+     {
+      "t": "People pay for their wants, not yours",
+      "l": "Income comes from doing what other people value, so your own interests only pay when they happen to match theirs.",
+      "q": "People pay you for doing what they want, not what you want.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Popular passions are crowded",
+      "l": "When lots of people love the same well-paid thing, like football, the odds of getting paid for it are poor, though ability and hard work can still beat them.",
+      "b": "Loving football and being good enough can earn you a fortune. But so many others share that love that few make it. Graham doesn't say don't try. It depends on how talented you are and how hard you'll work.",
+      "e": "Thousands of teenagers dream of playing professional football; only a handful get contracts."
+     },
+     {
+      "t": "Strange tastes can pay very well",
+      "l": "The best odds come from loving something that pays well and that few other people love.",
+      "b": "Graham's example is Bill Gates. Plenty of people enjoy programming. Far fewer enjoy the specific, odd thing Gates loved: building software that customers would buy, and running the company that does it.",
+      "q": "He didn't just love programming, which a lot of people do. He loved writing software for customers.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Some people find money itself a puzzle",
+      "l": "A few people are genuinely curious about making money, not greedy, but drawn to fix things that are priced wrong the way others are drawn to crosswords.",
+      "q": "They just can't help noticing when something is mispriced, and can't help doing something about it.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Different tastes make unequal incomes natural",
+      "l": "Since people love different things and some things pay far more than others, it's expected that some people end up much richer.",
+      "b": "In a side note Graham argues that inequality isn't automatically a sign that something is broken or unfair. It can simply reflect that people chose to follow very different interests.",
+      "q": "In a world where some people like to write enterprise software and others like to make studio pottery, economic inequality is the natural outcome.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Interest pays when the market shares your rare taste",
+      "l": "Following your interest makes money exactly when what you love is something others will pay for and few others love.",
+      "k": "join",
+      "b": "Put the parts together and the ordinary-money case becomes clear:\n\n- The hidden \"instead of\" shows there's normally a trade-off.\n- Pay follows other people's wants, which is why the trade-off exists.\n- Crowded passions like football show that matching wants isn't enough if everyone shares them.\n- Strange tastes and the puzzle of pricing show the sweet spot: valuable and rare.\n- Unequal incomes are just what this sweet spot produces across many people."
+     }
+    ]
+   },
+   {
+    "t": "For huge wealth, interest wins again",
+    "l": "If you want hundreds of millions or billions, working on what fascinates you becomes a smart move again.",
+    "b": "Graham calls this an edge case so striking it flips the earlier advice. The link isn't motivation. It's that following curiosity is how the biggest money-making ideas get found.",
+    "c": [
+     {
+      "t": "Huge fortunes come from startups",
+      "l": "The way to get enormously rich is to start a startup, and the hard part of a startup is finding the idea.",
+      "q": "The reason is not the extra motivation you get from doing this, but that the way to make a really large amount of money is to start a startup",
+      "p": "para. 7"
+     },
+     {
+      "t": "Big startups began as fun projects",
+      "l": "Apple, Google and Facebook all started as things their founders were doing because they enjoyed them.",
+      "q": "Many if not most of the biggest startups began as projects the founders were doing for fun.",
+      "p": "para. 8"
+     },
+     {
+      "t": "The best ideas are outliers that money-hunting misses",
+      "l": "Great startup ideas are so unusual that if you go looking for ways to make money, you'd walk right past them.",
+      "q": "the best ideas tend to be such outliers that you'd overlook them if you were consciously looking for ways to make money.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Young technologists' instincts point at what's needed",
+      "l": "If you're young and good at technology, what you find interesting tends to match what the world is about to need.",
+      "b": "These instincts work below conscious calculation. You build what seems cool, and it turns out to be what people want next.",
+      "q": "your unconscious instincts about what would be interesting to work on are very well aligned with what needs to be built.",
+      "p": "para. 8",
+      "e": "A student building a site for classmates out of curiosity, years before anyone thought of it as a business."
+     },
+     {
+      "t": "The midwit peak: a U-shaped curve",
+      "l": "Need little money, follow your interest; want moderate wealth, you usually can't; want vast wealth while young and technical, follow your interest again.",
+      "k": "join",
+      "b": "Startups as the route to huge wealth, fun projects as their origin, outlier ideas that money-hunting misses, and well-aimed young instincts together produce a curve. The middle of the money ladder is the only place where chasing pay beats chasing interest. Graham borrows the internet joke of the \"midwit\" who overthinks what people at both ends get right.",
+      "q": "So there's something like a midwit peak for making money.",
+      "p": "para. 9"
+     }
+    ]
+   },
+   {
+    "t": "Indecision is ignorance, not balance",
+    "l": "When you can't choose between your interests and money, it's almost never because the options are evenly matched but because you don't know enough yet.",
+    "c": [
+     {
+      "t": "Ties are only apparent",
+      "l": "A real tie would need full knowledge of yourself and the options, and nobody stuck on this choice has that.",
+      "q": "When you can't decide which path to take, it's almost always due to ignorance.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Three things you don't know",
+      "l": "You usually don't know what makes you happy, what different jobs are really like, or how good you'd be at them.",
+      "b": "These three gaps tend to come together:\n\n- **About yourself:** what actually makes you happy.\n- **About the work:** what each kind of work is like day to day, not from outside.\n- **About the fit:** how well you could do it.",
+      "q": "you don't know what makes you happy, what the various kinds of work are really like, or how well you could do them.",
+      "p": "para. 11"
+     },
+     {
+      "t": "No one tells you to figure this out",
+      "l": "This ignorance is forgivable, because ambitious students are told to go to college and the advice stops there.",
+      "q": "No one tells you how to figure out what to work on, or how hard this can be.",
+      "p": "para. 12"
+     },
+     {
+      "t": "Choosing between interests is truly hard",
+      "l": "Picking between two things you're both interested in is a different problem, and that one can be hard even with full knowledge.",
+      "q": "That's not always due to ignorance. It's often intrinsically difficult. I still have trouble doing it.",
+      "p": "Note 2"
+     },
+     {
+      "t": "Uncertainty is a problem you can work on",
+      "l": "Since the trouble is ignorance, you can either learn more or make choices that hold up even while you're unsure.",
+      "k": "join",
+      "b": "Seeing ties as only apparent, naming the three gaps, and knowing no one warned you all point the same way: indecision isn't fate, it's missing information. The note about choosing between interests marks the limit, the one case where learning more won't make the choice easy.",
+      "q": "What do you do in the face of uncertainty? Get more certainty.",
+      "p": "para. 13",
+      "c": [
+       {
+        "t": "Get certainty by trying the work",
+        "l": "The best way to learn what suits you is to actually work on the things that interest you.",
+        "c": [
+         {
+          "t": "Trying reveals interest, skill and scope",
+          "l": "Doing the work tells you how much you like it, how good you are, and how far ambition can go in it.",
+          "q": "That will get you more information about how interested you are in them, how good you are at them, and how much scope they offer for ambition.",
+          "p": "para. 13"
+         },
+         {
+          "t": "You don't need permission to start",
+          "l": "Don't wait for graduation or an internship; you can usually start doing the thing yourself in some form.",
+          "q": "You don't necessarily need a job doing x in order to work on x; often you can just start doing it in some form yourself.",
+          "p": "para. 14",
+          "e": "Someone curious about journalism can start a blog or school newsletter instead of waiting for a newspaper job."
+         },
+         {
+          "t": "Start early, because this takes years",
+          "l": "Figuring out what to work on can take years, so every year you start sooner is a year gained.",
+          "k": "join",
+          "b": "Trying gives the information, and starting on your own removes the wait for someone to let you. Since the search is long, the two add up to one rule: begin now.",
+          "q": "since figuring out what to work on is a problem that could take years to solve, the sooner you start, the better.",
+          "p": "para. 14"
+         }
+        ]
+       },
+       {
+        "t": "Judge work by its people",
+        "l": "A good test for any kind of work is to look at who your colleagues would be.",
+        "q": "One useful trick for judging different kinds of work is to look at who your colleagues will be.",
+        "p": "para. 15",
+        "c": [
+         {
+          "t": "You become like your colleagues",
+          "l": "Whoever you work beside shapes who you turn into, so ask whether you want to become like them.",
+          "q": "You'll become like whoever you work with.",
+          "p": "para. 15"
+         },
+         {
+          "t": "Fields gather people with the same motive",
+          "l": "Pick a job mainly for pay and you'll be surrounded by others who did the same, which makes it more draining than it looks from outside.",
+          "b": "Everyone else faces the same choice, so each field fills up with people who chose it for similar reasons. That magnifies its character, for better or worse.",
+          "q": "If you choose a kind of work mainly for how well it pays, you'll be surrounded by other people who chose it for the same reason",
+          "p": "para. 16"
+         },
+         {
+          "t": "Ask who would do it unpaid",
+          "l": "People claim more interest than they feel, so test it: would they keep doing this work in their spare time if it didn't pay?",
+          "b": "Working on what you love carries more prestige than working for money, so money-driven people often overstate their interest. Graham's thought experiment: if the work paid badly, would they take a day job just to keep doing it? Many mathematicians, scientists and engineers would, and historically many did. He doubts as many investment bankers would. The same test helps tell university departments apart.",
+          "q": "if their work didn't pay well, would they take day jobs doing something else in order to do it in their spare time?",
+          "p": "Note 3"
+         },
+         {
+          "t": "Pick fields full of the genuinely interested",
+          "l": "Choose work people do out of real interest, and the people around you will make it extra inspiring.",
+          "k": "join",
+          "b": "You absorb your colleagues, fields gather people by motive, and the unpaid test reveals the real motive. Together they say: choose the field where people would do the work anyway, because you'll become one of them.",
+          "q": "Whereas if you choose work you're genuinely interested in, you'll be surrounded mostly by other people who are genuinely interested in it, and that will make it extra inspiring.",
+          "p": "para. 16"
+         }
+        ]
+       },
+       {
+        "t": "Stay upwind",
+        "l": "The less sure you are, the more you should pick options that leave you more options later.",
+        "b": "Graham calls this \"staying upwind\". Some choices make it easy to switch later and others lock you in. When unsure, pick the one that's easier to move on from.",
+        "q": "The less sure you are about what to do, the more important it is to choose options that give you more options in the future.",
+        "p": "para. 17",
+        "e": "Torn between majoring in math or economics? Choose math, since moving from math to economics later is far easier than the reverse."
+       },
+       {
+        "t": "Learn by doing, among good people, from upwind",
+        "l": "Try real work early, choose it partly by the company you'd keep, and while you're still unsure, keep the most doors open.",
+        "k": "join",
+        "b": "Trying the work shrinks your ignorance about yourself and the job. Judging by colleagues shows what the work will turn you into. Staying upwind protects you from whatever ignorance remains. The first two reduce uncertainty, and the third makes the rest harmless."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "For great work, the answer is simply yes",
+    "l": "If you want to do great work, the tangled question becomes simple: work on what interests you most, because nothing else can supply what great work needs.",
+    "k": "join",
+    "b": "This is where the traced border ends up. The money cases showed the answer swinging back and forth with your goal: no for moderate wealth, yes for little need and for vast wealth. The ignorance branch showed that most hesitation is missing knowledge, which trying things fixes. Against that shifting backdrop, great work is the one goal where the answer never flips.",
+    "c": [
+     {
+      "t": "Interest is necessary, not sufficient",
+      "l": "Working on what fascinates you won't guarantee great work, but you can't do great work without it.",
+      "q": "This is not a sufficient condition for doing great work, but it is a necessary one.",
+      "p": "para. 18"
+     },
+     {
+      "t": "Passion advice suffers from selection bias",
+      "l": "Most \"follow your passion\" advice comes from famously successful people, and for their kind of work it really is true.",
+      "b": "Selection bias means drawing conclusions from a group that was picked in a skewed way. We hear career advice mostly from the famously successful, so we hear the rule that fits great work and assume it fits everyone.",
+      "q": "Most such advice comes from people who are famously successful",
+      "p": "para. 19"
+     },
+     {
+      "t": "Not everyone can or wants to do great work",
+      "l": "The advice isn't right for everyone, because many people can't do great work or simply don't want to.",
+      "q": "Not everyone can do great work, or wants to.",
+      "p": "para. 20"
+     },
+     {
+      "t": "Ambitious curiosity can't be faked",
+      "l": "Great work grows from a curiosity driven by ambition, and you can't produce that on demand for something you don't care about.",
+      "k": "join",
+      "b": "Interest is necessary. Selection bias explains why famous people all say so. Not everyone is aiming for great work, so the rule has a limit. What ties them together is the root cause: great work comes from wanting to know and wanting to achieve at once, and you can't make yourself feel that about work chosen for other reasons. That is why, for this goal, the answer is yes.",
+      "q": "The root of great work is a sort of ambitious curiosity, and you can't manufacture that.",
+      "p": "para. 20"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

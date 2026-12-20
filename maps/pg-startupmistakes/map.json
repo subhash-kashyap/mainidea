@@ -1,0 +1,268 @@
+{
+ "slug": "pg-startupmistakes",
+ "title": "The 18 Mistakes That Kill Startups",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "paulgraham.com essay, October 2006. No page numbers; quotes are cited by the essay's numbered mistake, introduction or endnote.",
+  "url": "https://paulgraham.com/startupmistakes.html"
+ },
+ "tree": {
+  "t": "Startups die from not making what users want",
+  "l": "Almost every way a startup fails is really just a different route to the same failure: building something people don't want.",
+  "b": "Graham lists eighteen mistakes, but he says they all funnel into one. If you make something users want, you will probably survive whatever else goes wrong. If you don't, nothing else will save you.\n\nSo each mistake on the list is best read as a reason a startup ends up not making something users want. That makes the list a recipe in reverse: avoid the ways of missing the target, and you hit it.",
+  "q": "In a sense there's just one mistake that kills startups: not making something users want.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "A trick question turned into a checklist",
+    "l": "After a talk someone asked why startups fail, and Graham realised that answering it fully means answering how to succeed.",
+    "b": "Asking what makes startups fail is the same as asking how to make them succeed, because if you avoid every cause of failure you succeed. That was too big to answer on the spot.\n\nAfterwards he saw a practical upside in the reversed form. A list of things not to do is easier to use day to day than a list of things to do. The list covers only causes you can control. Ineptitude and bad luck also kill startups, but advice can't fix them.",
+    "q": "It's easier to catch yourself doing something you shouldn't than always to remember to do something you should.",
+    "p": "Introduction",
+    "k": "context"
+   },
+   {
+    "t": "Who you build with decides almost everything",
+    "l": "The founders, the programmers and the city around them shape whether a startup can make anything good at all.",
+    "c": [
+     {
+      "t": "One founder is too few",
+      "l": "Very few successful startups had a single founder, because the work and the low points are too much for one person.",
+      "b": "Having one founder is first a warning sign. It often means none of the founder's friends, the people who know him best, would join him.\n\nEven when the idea is good, one person lacks colleagues to brainstorm with, to talk him out of bad decisions and to cheer him up. That last one may matter most. The low points are so low that few can bear them alone. With several founders, each thinks \"I can't let my friends down\", one of the strongest forces in human nature.",
+      "q": "Starting a startup is too hard for one person.",
+      "p": "1. Single Founder",
+      "e": "Even Oracle, often thought of as one man's company, turns out to have had more than one founder."
+     },
+     {
+      "t": "Pick cofounders carefully, before you start",
+      "l": "Founder fights are common and usually come from the wrong people, so trust your doubts before the company exists.",
+      "b": "About 20% of the startups Y Combinator funded lost a founder. Graham now advises founders to use vesting, which means earning your shares over time, so a person can leave in an orderly way.\n\nA departure is usually survivable, since it's often the least committed founder who goes. Blogger shrank to one person and recovered. But most disputes come from the people, not the situation, so they could have been avoided. Don't add your housemate so he won't feel left out, and don't partner with someone you dislike just for a skill.",
+      "q": "Don't suppress misgivings. It's much easier to fix problems before the company is started than after.",
+      "p": "17. Fights Between Founders"
+     },
+     {
+      "t": "Software startups need real technical judgment",
+      "l": "If no founder can tell good programming from bad, the startup will hire badly and build on the wrong foundations.",
+      "c": [
+       {
+        "t": "Business founders can't spot good programmers",
+        "l": "Founders who aren't programmers can't recognise good ones, and the best ones won't work for them anyway.",
+        "b": "Many 1990s e-commerce startups were started by business people who thought you have a clever idea and then hire programmers to build it. That is almost impossibly hard. They can't judge who is good, so they hire people with impressive resumes who aren't.\n\nThe best programmers don't want a job carrying out someone else's vision. Graham admits he has no answer for how a non-programmer should hire. Founders who code can fix a bad hire themselves.",
+        "q": "Then they're mystified to find that their startup lumbers along like a World War II bomber while their competitors scream past like jet fighters.",
+        "p": "6. Hiring Bad Programmers"
+       },
+       {
+        "t": "The wrong platform quietly kills you",
+        "l": "The base technology you build on can look like a safe, sensible choice and still destroy your company.",
+        "b": "A platform is the foundation you build on: an operating system, a programming language or a framework. It both supports you and limits you, like the foundation of a house. Bad platform choices usually come from bad programmers.\n\nMany startups in the dot-com Bubble built servers on Windows and drowned under the load. PayPal's software scaled only 1% as well on Windows as on Unix, and the company escaped only by replacing the CEO who wanted to switch. Java applets probably killed nearly every startup that bet on them. A tip for non-programmers: see what top computer science departments use in their research.",
+        "q": "there are always some that seem to outsiders to be fine, responsible choices and yet, like Windows in the 90s, will destroy you if you choose them.",
+        "p": "7. Choosing the Wrong Platform",
+        "e": "Hotmail kept running on FreeBSD for years after Microsoft bought it, presumably because Windows couldn't handle the traffic."
+       },
+       {
+        "t": "Someone technical must be a founder",
+        "l": "Good hiring and good platform choices both depend on having strong programmers inside the founding team.",
+        "b": "The two mistakes have one root. Hiring well needs someone who can judge programmers. Choosing a platform well usually means letting good programmers decide. A team without that judgment ends up like a big, slow company without a big company's advantages.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Build where the experts are",
+      "l": "Startups thrive in a few hubs like Silicon Valley and barely exist elsewhere, because that's where the expertise is.",
+      "b": "Silicon Valley leads, then Boston, then Seattle, Austin, Denver and New York, and then there is little else. New York probably has a twentieth of Silicon Valley's startups per person. In Houston, Chicago and Detroit the number is too small to measure.\n\nThe drop is steep for the same reason it is in fashion, oil or publishing. A hub has higher standards, people who understand what you are doing, the people you want to hire, supporting businesses, and chance meetings with people in your field."
+     },
+     {
+      "t": "People are the most important ingredient",
+      "l": "Get the founders and their surroundings right, and the startup has the minds it needs to find what users want.",
+      "b": "Each part feeds the same point. Several founders give you the strength to survive the lows. Careful choice of cofounders keeps that team from splitting. Technical judgment inside the team lets it hire well and build on solid ground. A good location surrounds the team with experts. Together they decide whether the company can make anything users want.",
+      "q": "The people are the most important ingredient in a startup, so don't compromise there.",
+      "p": "17. Fights Between Founders",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Start from a real problem you understand",
+    "l": "Good startup ideas come from big, specific problems that real people have, ideally the founders themselves.",
+    "c": [
+     {
+      "t": "Small niches dodge good ideas too",
+      "l": "Choosing an obscure niche to avoid competition also means avoiding anything worth doing.",
+      "b": "Graham compares it to little kids who flinch from the ball. As an eight-year-old outfielder he closed his eyes and held up his glove for protection, not to catch.\n\nIf you make anything good you will have competitors, so you might as well face it. The flinch is mostly unconscious: your mind won't even let you think of grand ideas. His fix is to ask what would be a great startup idea for someone else to do.",
+      "q": "You can only avoid competition by avoiding good ideas.",
+      "p": "3. Marginal Niche"
+     },
+     {
+      "t": "Copying a company beats nothing, barely",
+      "l": "Few successful startups imitated another startup; most began with a specific unsolved problem the founders noticed.",
+      "b": "Many applicants pitch a variation on an existing company, often one the original rightly ignored. The successful ones usually started from a problem that affected them personally.\n\nGraham's own startup, Viaweb, made software for building online stores at a time when stores were hand-made at great cost by consultants. If online shopping took off, the sites would have to be made by software, so they wrote it. Ask what people complain about, and what you wish existed.",
+      "q": "Instead of starting from companies and working back to the problems they solved, look for problems and imagine the company that might solve them.",
+      "p": "4. Derivative Idea",
+      "e": "Apple began because Steve Wozniak wanted a computer, Google because Larry and Sergey couldn't find things online, Hotmail because its founders couldn't email each other from work."
+     },
+     {
+      "t": "Name your user, then go measure them",
+      "l": "If you build for people unlike yourself, you must find specific ones and check that they actually use it.",
+      "b": "Many founders assume someone will want their product without knowing who: teenagers, people interested in local events, or vague \"business\" users. Which businesses? Gas stations? Movie studios?\n\nBuilding for others is possible, but Graham calls it flying on instruments. Your gut no longer works, so you consciously switch modes and watch the instruments, which here are the users. If you can't talk specific people into using what you make, you are on the wrong track.",
+      "q": "When designing for other people you have to be empirical.",
+      "p": "10. Having No Specific User in Mind"
+     },
+     {
+      "t": "Value tracks how well you understand the problem",
+      "l": "You create wealth roughly in proportion to how deeply you grasp the problem, and you grasp your own problems best.",
+      "b": "This is Graham's tentative theory. Brave ideas keep the problem big enough to matter. Starting from problems instead of companies keeps it real. Knowing exactly who the user is keeps it understood. All three point to solving a problem you know from the inside.\n\nThe opposite is not a theory but a fact: if you try to solve problems you don't understand, you fail. Founders also tend to work at the leading edge of technology, so the problems they hit are often especially valuable.",
+      "q": "perhaps you create wealth in proportion to how well you understand the problem you're solving, and the problems you understand best are your own.",
+      "p": "10. Having No Specific User in Mind",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Let users steer the product",
+    "l": "Startups find the right product by releasing early and changing course based on real users, not by following a fixed plan.",
+    "c": [
+     {
+      "t": "Be flexible, but in a converging way",
+      "l": "Your first plan is probably wrong, so be ready to change it, but not so often that you never build anything.",
+      "b": "Sticking to a vision works for clear goals like an Olympic gold medal. Startups are more like research. Most successful ones end up doing something very different from what they first planned, and the hardest part is often dropping the old idea.\n\nChanging ideas every week is just as fatal. One test: if each new idea reuses most of what you built for the last, you are converging. If you keep starting from scratch, that's a bad sign. The best advisers are your users. If they get excited about a new direction, it's probably a good bet.",
+      "q": "Startups are more like science, where you need to follow the trail wherever it leads.",
+      "p": "5. Obstinacy"
+     },
+     {
+      "t": "Launch soon, but launch something real",
+      "l": "Getting something into users' hands quickly is vital, as long as it works well enough to bring them back.",
+      "c": [
+       {
+        "t": "Delay kills far more than haste",
+        "l": "Software never feels finished, so startups find endless excuses not to launch, and many die waiting.",
+        "b": "Launching forces you to actually finish a chunk of work. Nothing is done until it is released, as the last-minute rush before any release shows. And only by testing an idea on users do you fully understand it.\n\nMost launch excuses are ordinary procrastination. If the product were ready at the push of a button, would they still wait? Behind the delay lie working too slowly, not understanding the problem, fear of users, fear of being judged, doing too many things and perfectionism. Forcing yourself to launch fixes all of them.",
+        "q": "software is always 85% done.",
+        "p": "8. Slowness in Launching",
+        "e": "Steve Jobs told his team \"Real artists ship\". Graham notes many great artworks are unfinished, but the push to release still matters."
+       },
+       {
+        "t": "Launching junk spoils your reputation",
+        "l": "If early users try something that's no good, they may never come back.",
+        "b": "Launching too slowly has probably killed a hundred times more startups than launching too fast, but haste has a real cost. Early adopters are your first audience, and a bad first impression can lose them for good.\n\nThe good news is that early adopters are forgiving. They don't expect a new product to do everything.",
+        "q": "it just has to do something",
+        "p": "9. Launching Too Early"
+       },
+       {
+        "t": "Ship a useful core that can grow",
+        "l": "Release the smallest version that is useful on its own and can be built out into the whole plan.",
+        "b": "This resolves the tension between the two risks. Launching soon avoids death by delay. Making the core actually useful avoids burning your reputation.\n\nIt's how good programmers write software: build the smallest piece that does something useful. You need that piece anyway, so it's never wasted, and having something that works lifts morale and shows what the rest should be.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Build in small loops guided by users",
+      "l": "A startup learns what to make by releasing a working core, watching users, and adjusting step by step.",
+      "b": "Flexibility without users is guessing, and a launch without the willingness to change is wasted feedback. Converging changes give the direction. A small, real launch gives users something to react to. Together they turn product-building into an experiment users help steer.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Money buys time, not progress",
+    "l": "Funding is runway to reach the next milestone, and both too little and too much can kill a startup.",
+    "c": [
+     {
+      "t": "Raise enough to reach the next step",
+      "l": "Funding is measured in time left before the money runs out, and you need enough to reach a visibly higher level.",
+      "b": "This time is called runway. When it runs out you're either airborne or dead. Being airborne means moving up a level that investors can see: from idea to prototype, from prototype to launch, from launch to real growth.\n\nYou control both your spending and what your next step is, so set both low at first. Spend almost nothing and aim simply for a solid prototype. If you do raise, take 50% to 100% more than you expect to need, because software and deals always take longer than planned.",
+      "q": "when the money runs out you're going to be airborne or dead.",
+      "p": "11. Raising Too Little Money"
+     },
+     {
+      "t": "Hiring is how cash gets burned",
+      "l": "Hiring lots of people raises costs and also slows you down, so the money has to last longer while running out faster.",
+      "b": "Spending too much and raising too little are hard to tell apart. You judge by comparison: if you raised five million and ran out, you spent too much. Fred Brooks explained in The Mythical Man-Month why adding people slows a project down.\n\nGraham's three hiring rules:\n- don't hire if you can avoid it\n- pay in equity (shares), which also attracts the committed\n- hire only people who write code or go out and get users",
+      "q": "This bites you twice: in addition to increasing your costs, it slows you down",
+      "p": "12. Spending Too Much"
+     },
+     {
+      "t": "Big money brings big baggage",
+      "l": "Raising millions forces fast growth, makes it harder to change direction, and eats huge amounts of founders' time.",
+      "b": "The trouble isn't the money but what comes with it. Venture capitalists (VCs) want their money put to work, so you get offices and employees. Employees are less committed than founders, need to be told what to do, and start office politics.\n\nWith a big sales team aimed at businesses, you won't even notice if you should be selling to consumers. Large rounds also take ages, since VCs never quite say yes or no. Graham's advice: take the first reasonable offer from a reputable firm. Startups are all-or-nothing, so haggling for a 30% better deal wastes time.",
+      "q": "When you raise a lot of money, your company moves to the suburbs and has kids.",
+      "p": "13. Raising Too Much Money"
+     },
+     {
+      "t": "Manage investors without obeying them",
+      "l": "Listen to investors, but never let them run the company, because caving in is worse than annoying them.",
+      "b": "Graham's own startup leaned toward ignoring its investors. The fights drained energy from the product, but giving in would probably have destroyed the company. Founders who know what they're doing, half focused on the product, beat investors who don't.\n\nThe more money you take, the more control investors gain, sometimes a board majority. When things go well they leave you alone. When they don't, investors can blunder badly, as when Apple's board fired Steve Jobs.",
+      "q": "If investors had sufficient vision to run the companies they fund, why didn't they start them?",
+      "p": "14. Poor Investor Management"
+     },
+     {
+      "t": "Solve the product before the business model",
+      "l": "Making something people want is much harder than making money from it, so the money question can wait for version 2.",
+      "b": "Graham defines wealth as how much people want something times how many want it. The core problem is creating that wealth, not turning it into money. Google made search work first and worked out how to profit later.\n\nHe isn't saying money doesn't matter. Founders who obsess over the business model early are often pushed by investors from slower-changing industries.",
+      "q": "It is irresponsible not to think about business models. It's just ten times more irresponsible not to think about the product.",
+      "p": "15. Sacrificing Users to (Supposed) Profit"
+     },
+     {
+      "t": "Money must serve the product, never steer it",
+      "l": "Raise, spend and answer to investors only in ways that buy time to make something users want.",
+      "b": "Each money mistake pulls attention away from users. Too little runway stops you before you get airborne. Too much hiring burns time. Too much money locks your direction and absorbs your time. Caving to investors hands the steering wheel to people who don't know the product. Chasing profit first trades the hard problem for the easy one. Used well, money simply extends the experiment.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The deepest mistake is not trying hard enough",
+    "l": "Most startups that miss what users want do so because the founders never fully commit.",
+    "b": "This is where the list ends up. Good people, a real problem, a user-guided process and careful money all need full effort behind them to work. Without it, none of the other advice gets the chance to matter.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Most failures are quiet side projects",
+      "l": "The typical failed startup isn't a dramatic crash but a part-time project that slowly fades away.",
+      "b": "The spectacular flameouts we hear about are the elite of failure. The common case is a couple of people working on the side of their day jobs, getting nowhere, and gradually giving up.\n\nStatistically, founders of failed startups mostly keep their day jobs and founders of successful ones mostly quit.",
+      "q": "If startup failure were a disease, the CDC would be issuing bulletins warning people to avoid day jobs.",
+      "p": "18. A Half-Hearted Effort"
+     },
+     {
+      "t": "Many sense they lack the determination",
+      "l": "Some part-time founders don't commit more because, deep down, they know they don't have the drive for it.",
+      "b": "Graham guesses that many would-be founders hold back because they suspect the startup is a bad investment of their time, given their own level of determination. He isn't criticising them. He twice came close to starting another startup after Viaweb and backed out both times.",
+      "q": "without the spur of poverty I just wasn't willing to endure the stress of a startup.",
+      "p": "Note 12"
+     },
+     {
+      "t": "Far more could succeed than do",
+      "l": "There's likely a large group who would have made it if they'd gone full-time, maybe ten times more than actually succeed.",
+      "b": "If people range from winners to borderline to hopeless in the usual way, the borderline group who could have succeeded by quitting their jobs is probably an order of magnitude bigger than the group who succeed.\n\nIt's hard to tell which group you're in, so outside advice helps. Graham realises that is exactly what Y Combinator does, and it bets real money on its judgments.",
+      "q": "Y Combinator is a service for advising people whether or not to quit their day job.",
+      "p": "Note 13"
+     },
+     {
+      "t": "You can't just hack",
+      "l": "Someone on the team has to leave the keyboard and do the unpleasant work of finding users and making deals.",
+      "b": "Most programmers would rather write code and let someone else make money from it. Larry and Sergey first tried to sell their search algorithm to another company. But there's little market for ideas alone. Buyers trust users, and it's easier for them to justify paying millions for users than for cleverness.\n\nIn Y Combinator's first batch in 2005, one founder spent half his time talking to cell phone executives. His startup did about ten times better than the rest.",
+      "q": "No one trusts an idea till you embody it in a product and use that to grow a user base.",
+      "p": "16. Not Wanting to Get Your Hands Dirty",
+      "e": "Google would have laughed at YouTube's founders asking $10 million to explain Google Video's mistakes, yet 18 months later paid $1.6 billion for YouTube and its users."
+     },
+     {
+      "t": "The secret is not denying the effort it takes",
+      "l": "Startups are like everything else: the biggest mistake is not trying hard enough, and success starts by admitting that.",
+      "b": "The quiet side projects show that half-effort is the commonest way to fail. Missing determination explains why people hold back. The large borderline group shows how much potential that holding back wastes. The need to get your hands dirty shows that full effort includes the parts you'd rather avoid. Together they bring the essay back to its start: most startups fail by not making what people want, and most fail at that by not trying hard enough.",
+      "q": "The biggest mistake you can make is not to try hard enough. To the extent there's a secret to success, it's not to be in denial about that.",
+      "p": "18. A Half-Hearted Effort",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

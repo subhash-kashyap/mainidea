@@ -1,0 +1,285 @@
+{
+ "slug": "pg-really",
+ "title": "What Startups Are Really Like",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2009. It has no page numbers, so citations point to the essay's numbered sections (for example §6) or to its closing section, The Super-Pattern.",
+  "url": "https://paulgraham.com/really.html"
+ },
+ "tree": {
+  "t": "Startups surprise us because we picture a job",
+  "l": "Founders are shocked by things they were warned about, because everyone secretly imagines a startup as a job, and a startup is that same thing turned up to the extreme.",
+  "b": "Graham asked the founders Y Combinator had funded what surprised them. He got over 100 answers, and they fell into about 19 clear patterns.\n\nHis twist is that none of these surprises were new. They were all things he had already told people. The founders had heard the warnings and still been caught off guard, because they were measuring a startup against the only model of work they knew: a regular job.",
+  "q": "starting a startup was like I said, but way more so.",
+  "p": "The Super-Pattern",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay grew out of a 2009 Startup School talk, built from founders' answers to one email: what surprised you?",
+    "k": "context",
+    "b": "Graham could test his startup essays in a way he couldn't test his other writing, because about 70 founders went through Y Combinator every six months. Asking what surprised them was really asking what he had gotten wrong.\n\nOne founder said everything had been fairly predictable. Over 100 others sent lists of surprises, and many people had been surprised by exactly the same things."
+   },
+   {
+    "t": "Everything is more intense than a job",
+    "l": "The relationships, the hours and the feelings in a startup run far hotter than anything at a normal workplace.",
+    "c": [
+     {
+      "t": "Cofounders matter more than any coworker",
+      "l": "The founder relationship carries the whole company, so it has to be chosen and maintained with great care.",
+      "q": "So this relationship has to be built of top quality materials and carefully maintained. It's the basis of everything.",
+      "p": "§1",
+      "c": [
+       {
+        "t": "Pick cofounders for character, not ability",
+        "l": "What founders wished they had checked was whether a partner would stay committed, not how talented they were.",
+        "b": "This lesson came up most often in startups that failed. Character is tested far harder in a startup than in ordinary life, so flaws you would never see at an office come out.\n\nOne founder said he would rather start a company with a friend than with a more productive stranger, because the emotional support is worth more than the lost output. YC's own application asks more about founders' commitment and relationship than about their skills.",
+        "q": "You haven't seen someone's true colors unless you've worked with them on a startup.",
+        "p": "§1",
+        "e": "A brilliant programmer who quits after three hard months can do more damage than an average one who sticks it out for three years."
+       },
+       {
+        "t": "The partnership turns into a marriage",
+        "l": "Founders of successful startups talked about how hard they worked to keep their relationship healthy, which many compared to being married.",
+        "b": "Two friends end up seeing each other constantly, worrying together about money, cleaning up messes, and treating the company as their shared baby. The stress is greater than between coworkers, and at the start the founders are the entire company."
+       },
+       {
+        "t": "A partnership built to take the strain",
+        "l": "Choosing for commitment and then tending the bond gives the company a foundation strong enough for the pressure ahead.",
+        "k": "join",
+        "b": "Careful choosing gives you a partner who won't flake. Constant upkeep keeps that partner close when things get hard. You need both, because the company stands on nothing else at first."
+       }
+      ]
+     },
+     {
+      "t": "The startup takes over your life",
+      "l": "Unlike a job or a school term, a startup never stops, so it fills almost every waking moment.",
+      "b": "Founders said they were either working on the company or thinking about it nearly all the time. The fast pace even changes how time feels: a single month starts to seem like a huge stretch.\n\nAt its best this total immersion is thrilling and doesn't feel like work. Graham notes dryly that the founder who said so had only just started.",
+      "q": "Running a startup is not like having a job or being a student, because it never stops.",
+      "p": "§2",
+      "e": "A grad student who always feels they should be working on the thesis gets a small taste of it."
+     },
+     {
+      "t": "The lows are very low",
+      "l": "Moods swing from dreams of being the next Google to planning how to admit failure, sometimes within hours.",
+      "b": "The hard part is the bottom of each swing. Keeping a team motivated through bad weeks is draining, and without real success to lift you, the energy to keep going comes straight out of the founders themselves.\n\nThere is a limit to what a person can take. Graham reminds founders that hitting it isn't the end of the world, since plenty of famous founders failed along the way.",
+      "q": "In a startup, things seem great one moment and hopeless the next. And by next, I mean a couple hours later.",
+      "p": "§3"
+     },
+     {
+      "t": "The highs are very high, if it suits you",
+      "l": "Many founders found it far more fulfilling than any job, mostly because of the freedom, but it would be miserable for most people.",
+      "b": "Working on something creative that you believe in felt much better than doing hired work, even for people who expected it to feel better.\n\nGraham would still rather founders expect it to be grim than show up expecting fun. YC tries to screen out people who wouldn't enjoy it, for their sake and its own.",
+      "q": "starting a startup is fun the way a survivalist training course would be fun, if you're into that sort of thing.",
+      "p": "§4"
+     },
+     {
+      "t": "No cushion between you and the outcome",
+      "l": "Cofounders, hours and moods all run to extremes because a startup has none of the damping a job provides.",
+      "k": "join",
+      "b": "A job spreads the stakes across many people, and it has a fixed shape and steady pay. A startup removes all of that. Your partner becomes like a spouse, the work never pauses, and every bit of news hits you directly, both the good and the bad."
+     }
+    ]
+   },
+   {
+    "t": "Progress is slow and comes from many small tries",
+    "l": "Startups succeed by long, patient, flexible effort, not by one brilliant idea or one fast win.",
+    "c": [
+     {
+      "t": "Persistence beats raw intelligence",
+      "l": "Founders found that the determination needed was even greater than people warned, and that sticking with things dissolved problems that seemed impossible.",
+      "b": "Even issues outside a founder's control, like immigration, tended to work themselves out for people who kept pushing. The point applies to ability in general, which is why founders said character matters more than talent when choosing a partner.",
+      "q": "I've been surprised again and again by just how much more important persistence is than raw intelligence.",
+      "p": "§5"
+     },
+     {
+      "t": "Everything takes two to three times longer",
+      "l": "Success usually takes three to five years or more, and expecting that makes the work calmer and better.",
+      "b": "There are two reasons for the surprise. Founders work fast and expect others to do the same, so there is friction wherever a startup has to deal with a slow organization like a big company or a VC fund. The bigger reason is overconfidence: everyone thinks they will be the rare instant hit.\n\nThinking long-term has an upside. Without desperate nervous energy, founders relax and make better decisions. That is why reaching **ramen profitability**, earning just enough to cover the founders' basic living costs, changes how a company works.\n\nGraham's tip is to keep slow outside deals off your critical path, so you never depend on one closing before you can move forward.",
+      "q": "everything from development to dealmaking (especially dealmaking) seems to take 2-3x longer than I always imagine.",
+      "p": "§6"
+     },
+     {
+      "t": "There is no single killer feature",
+      "l": "Success comes from doing many small, unglamorous things, and even a winning feature can't be spotted in advance.",
+      "b": "Founders found the work was mostly grind: chasing odd bugs and fixing spreadsheets the night before a board meeting, not flashes of strategy. Hacker-founders who want to spend all their time programming won't get to, unless they fail.\n\nSo spread your bets. The usual reason not to put all your eggs in one basket applies even when you know which basket is best. In a startup you don't even know that.",
+      "q": "If you spend all your time programming, you will fail.",
+      "p": "§7"
+     },
+     {
+      "t": "Launch the smallest complete thing",
+      "l": "Ship the simplest version that counts as a working product, and get past the pride that wants it polished first.",
+      "b": "People delay launch because they hate releasing something that could be better and they worry what others will say. Simple doesn't mean worthless.\n\nOne founder applied the same rule to all code: write it so people would be amazed at how little there is. Graham says over-engineering is like telling a lie you then have to keep remembering.",
+      "q": "If your first version is so impressive that trolls don't make fun of it, you waited too long to launch.",
+      "p": "§8",
+      "e": "A first version that does one job with three buttons beats a planned version with thirty that never ships."
+     },
+     {
+      "t": "Launching starts the conversation with users",
+      "l": "Your first version is really a trick to get users talking, and what they say will surprise you.",
+      "b": "Product development is a conversation that only begins at launch. Users usually won't like what you built, but they will reveal other things they want, often easy to make, and what they would pay for. They can only say this, or even realize it, once they react to something real.",
+      "q": "Before you launch, you're like a police artist before he's shown the first version of his sketch to the witness.",
+      "p": "§9"
+     },
+     {
+      "t": "Treat the idea as a hypothesis",
+      "l": "Be ready to change what you're building, because founders are bad at judging ideas, including their own.",
+      "b": "Instead of working harder on a hard problem, look for a problem that is easy for you to solve. Big gains come from moving around in **problem-space** (which problem you tackle), not only from optimizing in **solution-space** (how you tackle it).\n\nA **greedy algorithm** always takes the step that looks best right now and can get stuck on a small hill. Experienced founders stop laughing at ideas because they have learned how bad they are at predicting what will work. Graham treats YC itself as a hypothesis.",
+      "q": "mere determination, without flexibility, is a greedy algorithm that may get you nothing more than a mediocre local maximum",
+      "p": "§10"
+     },
+     {
+      "t": "Push forward while twisting toward better paths",
+      "l": "The winning approach combines stubborn persistence with constant small experiments and a willingness to change direction.",
+      "k": "join",
+      "b": "Persistence and patience keep you in the game long enough. Many small bets, a minimal launch and real user feedback show you where to go. Treating the idea as a hypothesis lets you actually turn. Persistence without flexibility leads down long dead ends, and flexibility without persistence never gets anywhere. One founder put it in four words: fast iteration is the key to success."
+     }
+    ]
+   },
+   {
+    "t": "The outside world is fickle and random",
+    "l": "Competitors, users, dealmakers, investors and luck behave in ways founders don't expect and can't control.",
+    "c": [
+     {
+      "t": "Competitors are mostly false alarms",
+      "l": "Rivals who look like threats usually have different goals, and what wins is your own product, not who had the idea first.",
+      "b": "Having a great idea feels like having a guilty conscience: any odd look makes you think someone knows. People overreact because they overvalue ideas. Execution is what matters, and competitors riding on blogger buzz can vanish quickly, because you need actual users.",
+      "q": "Hype doesn't make satisfied users, at least not for something as complicated as technology.",
+      "p": "§11"
+     },
+     {
+      "t": "Users are hard to win",
+      "l": "Getting people to try a new product takes far more effort than founders expect, even when the product is good.",
+      "b": "When users don't come, it is hard to tell whether the product is bad or just not seen. Switching and integration costs block even good products, above all services that make other companies' developers do work. Graham says to ask not whether your product is good, but whether it is good enough to overcome that **activation energy**, the push needed to get someone to switch.\n\nOne founder criticized YC for treating growth as pure engineering and ignoring the cost of getting customers. Graham concedes this may be right for some products. Technical products can spread by word of mouth the way Google did, while others win more through deals and marketing.",
+      "q": "I had no idea how much time and effort needed to go into attaining users.",
+      "p": "§12"
+     },
+     {
+      "t": "Deals fall through, so assume no money",
+      "l": "Startups are powerless and their ideas look wrong, so plan as if no more funding will come, and take money when it's offered.",
+      "b": "Everyone is nervous about closing with a startup, and the startup has no way to force them. Founders wished they had assumed there would be no more investment, which would have pushed them to find revenue early. Others regretted turning down money they could have raised.",
+      "q": "Assume you won't get money, and if someone does offer you any, assume you'll never get any more.",
+      "p": "§13"
+     },
+     {
+      "t": "Investors reward seeming confident",
+      "l": "Investors understand far less than they appear to, so founders end up selling themselves as much as their company.",
+      "c": [
+       {
+        "t": "Investors are less expert than they seem",
+        "l": "Many VCs barely understood their own investments, though angels, who have often built startups, were better.",
+        "b": "One founder met investors who couldn't switch on the hardware device they had funded. Another said 95% of the investors they dealt with lacked business skill or vision.\n\nVCs look formidable because looking formidable is their job. They win their funds by convincing asset managers that they are confident and understand technology. Some really do, but Graham calls that overkill.",
+        "q": "The reason VCs seem formidable is that it's their profession to.",
+        "p": "§14"
+       },
+       {
+        "t": "Feigned certainty sells",
+        "l": "Because investors judge poorly, posturing and confidence work, and alumni advice on fundraising was almost all about investor psychology.",
+        "b": "Graham thought he was cynical about VCs, but the founders were more cynical still. VCs don't realize that the startups they like are often just the ones best at selling to VCs. It is the same effect seen with defense contractors and fashion brands: the worse customers are at judging, the more effort goes into selling instead of making.",
+        "q": "A lot of what startup founders do is just posturing. It works.",
+        "p": "§15"
+       },
+       {
+        "t": "A chain of confidence selling",
+        "l": "Founders seem confident to VCs, who seem confident to the people whose money they manage, so the money follows appearances.",
+        "k": "join",
+        "b": "Investor cluelessness explains why the games work. Both links in the chain from startup to money run on looking sure rather than being right, which adds a large dose of randomness to who gets funded."
+       }
+      ]
+     },
+     {
+      "t": "Luck multiplies everything",
+      "l": "Outcome is roughly skill times determination times luck, so zero luck means zero, however good you are.",
+      "b": "Hackers come from a world where skill wins and you get what you deserve, so luck surprises them. Yet famous examples show its weight: where would Microsoft be if IBM had demanded an exclusive license for DOS?\n\nWho notices luck depends on how things went. Founders who fail fast blame themselves, founders who win fast don't see how lucky they were, and the ones in the middle see it most clearly.",
+      "q": "No matter how much skill and determination you have, if you roll a zero for luck, the outcome is zero.",
+      "p": "§16"
+     },
+     {
+      "t": "Be optimistic only about what you control",
+      "l": "Stay hopeful about building something great, but stay pessimistic about investors, big companies, deals and luck.",
+      "k": "join",
+      "b": "Competitors matter less than you fear. Users, deals, investors and luck matter more and are less reliable than you hope. Founders are optimists by nature, and their mistake is pointing that optimism at the parts of the world they can't steer. Graham's fix is to keep the hope for your own work and plan for the worst everywhere else.",
+      "q": "The mistake is to be optimistic about things you can't control.",
+      "p": "§13"
+     }
+    ]
+   },
+   {
+    "t": "The people around you aren't coworkers",
+    "l": "Fellow founders help freely, outsiders shrug, and as the company grows your own role turns into managing people.",
+    "c": [
+     {
+      "t": "The startup community is generous",
+      "l": "Peers, strangers and even important people go out of their way to help, often with nothing to gain.",
+      "b": "Founders valued their YC peer group, who faced the same obstacles at the same time, and the wider Silicon Valley scene, where useful people and news are everywhere. Most of all they were surprised by the general goodwill, and by how easy it was to reach people at the top.",
+      "q": "Creating wealth is not a zero-sum game, so you don't have to stab people in the back to win.",
+      "p": "§17"
+     },
+     {
+      "t": "Outsiders give you no respect",
+      "l": "Outside the startup world, saying you work at a tiny unknown company earns less respect than a big-company job, even when dating.",
+      "b": "Part of this is that most people don't understand startups. Part is that good startup ideas usually sound bad, so strangers quietly assume you are wasting your time.",
+      "q": "If you pitch your idea to a random person, 95% of the time you'll find the person instinctively thinks the idea will be a flop",
+      "p": "§18",
+      "e": "\"I worked on Microsoft Office\" impresses people at a party more than \"I work at a small startup you've never heard of.\""
+     },
+     {
+      "t": "Your job keeps rewriting itself",
+      "l": "As the company grows you code less, manage more, deal with employees whose motives differ from yours, and often feel much less stress.",
+      "b": "Technical founders found their role changed every six to twelve months: hiring, planning, cleaning up messes. Employees want different things than founders, which takes time to learn. One founder said 75% of the stress was gone once the company reached cruising altitude, though Graham thinks that figure is on the high side for most.",
+      "q": "Your job description as technical founder/CEO is completely rewritten every 6-12 months.",
+      "p": "§19"
+     },
+     {
+      "t": "Your real support comes from other builders",
+      "l": "Since outsiders don't get it and your role keeps shifting, the people who understand and help you are others making things.",
+      "k": "join",
+      "b": "Outsiders judge you by job-world status and see a doubtful idea. Inside the startup world, people see wealth creation as positive-sum and help freely. As the company grows and you start leading people with other motives, that community of fellow founders is what keeps you grounded."
+     }
+    ]
+   },
+   {
+    "t": "Know that your model of work is a job",
+    "l": "You can't shake the job picture you grew up with, but you can notice when it makes you doubt the warnings.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Every surprise was something he'd said",
+      "l": "Graham and a founder both saw at once that the list of surprises was simply a list of his usual advice.",
+      "b": "If he had written an essay with this outline without the founder quotes, readers would have said he had run out of ideas and was repeating himself. So the founders had not lacked information. They had failed to believe it.",
+      "q": "What do they all have in common? They're all things I tell people.",
+      "p": "The Super-Pattern"
+     },
+     {
+      "t": "Everyone's model of work is a job",
+      "l": "The picture of work as a job is everywhere: even people who never had one grew up around parents and adults who did.",
+      "b": "When founders say a startup is more different than they expected, the useful question is: different from what? The answer is a job, because that is the only template most people carry.",
+      "q": "Everyone's model of work is a job. It's completely pervasive.",
+      "p": "The Super-Pattern"
+     },
+     {
+      "t": "The job model explains the list",
+      "l": "Almost every surprise is a measure of how far a startup is from a job, in the bad direction and the good.",
+      "b": "You don't have to choose coworkers as carefully as a cofounder, or work at keeping the relationship alive. A job smooths out the ups and downs. And most people with jobs can't imagine the freedom a startup gives, which is why the good times are surprisingly good too.",
+      "q": "Unconsciously, everyone expects a startup to be like a job, and that explains most of the surprises.",
+      "p": "The Super-Pattern"
+     },
+     {
+      "t": "Catch the thought \"it can't be that bad\"",
+      "l": "When you hear startups are extreme and think it won't be that bad, remind yourself the doubt comes from your job model.",
+      "k": "join",
+      "b": "The warnings were accurate. The founders already had the facts, and the job model is too deep to remove. So the cure is awareness, run as three thoughts in a row:\n\n- \"Everyone says it's really extreme.\"\n- \"But I can't believe it will be that bad.\"\n- \"And the reason I can't believe it is that my model of work is a job.\"",
+      "q": "and the reason I can't believe it will be that bad is that my model of work is a job.",
+      "p": "The Super-Pattern"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

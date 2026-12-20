@@ -1,0 +1,258 @@
+{
+ "slug": "pg-convince",
+ "title": "How to Convince Investors",
+ "author": "Paul Graham",
+ "year": "2013",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Love, desire and persuasion"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, August 2013. No page numbers; citations name the essay's section headings (Intro, Formidable, Truth, Market, Rejection, Different) or its numbered endnotes.",
+  "url": "https://paulgraham.com/convince.html"
+ },
+ "tree": {
+  "t": "Let the startup, not the pitch, convince",
+  "l": "Founders persuade investors best when they first make sure their startup really is worth backing, and then simply explain why.",
+  "b": "Graham opens with a lifting analogy. People who hurt themselves lifting heavy things usually lift with their back. Founders make the same mistake when they try to win investors with a clever **pitch**, the polished presentation.\n\nThe better way is to let the startup carry the weight. Understand why it is worth investing in, then explain that plainly. The rest of the essay shows why this works: investors are judging a bet, confidence follows truth, and plain truth holds up under pressure where sales talk falls apart.",
+  "q": "The right way to lift heavy things is to let your legs do the work.",
+  "p": "Intro",
+  "e": "A founder who can calmly explain the real numbers behind her product wins over a room that a slick slideshow full of hype would have lost.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2013 as cofounder of Y Combinator, after watching hundreds of young founders pitch at Demo Day.",
+    "k": "context",
+    "b": "Y Combinator (YC) is a startup accelerator. It funds small batches of young companies, and each batch ends with **Demo Day**, when the founders pitch to a room of investors.\n\nGraham saw many inexperienced founders struggle there. They were good at building things but not at seeming impressive. The essay is advice for them in particular, the ones who are not already natural performers."
+   },
+   {
+    "t": "Investors are betting on rare giants",
+    "l": "Startup investors are hunting for the handful of huge winners each year, and they know every investment is a long-odds bet.",
+    "q": "Startup investors know that every investment is a bet, and against pretty long odds.",
+    "p": "Market",
+    "c": [
+     {
+      "t": "Big successes dwarf all the rest",
+      "l": "Startup outcomes follow a very steep power law, so investors treat \"big success\" as a yes or no question.",
+      "b": "A **power law** means a few results are enormously bigger than all the others combined. In startups the curve is so steep that the conventional wisdom counts only about 15 truly big successes a year.\n\nSo most investors don't care whether you will do moderately well. They want to know whether you have any chance, however small, of being one of the giants. If not, they lose interest.",
+      "e": "One fund's single breakout company can return more money than its other forty investments put together."
+     },
+     {
+      "t": "Nobody can know who will win",
+      "l": "No one can tell in advance whether a startup will succeed, and that uncertainty is exactly what lets investors make money.",
+      "b": "If success were predictable, the company's price would already equal its future value and there would be nothing left to gain by investing early. Investors live off uncertainty. So they aren't asking you for proof of success, only for evidence that you are a good bet.",
+      "e": "If everyone knew a lottery ticket would win, it would cost as much as the prize."
+     },
+     {
+      "t": "Three ingredients make a startup look big",
+      "l": "To seem like a future giant you need formidable founders, a promising market, and usually some evidence of success so far.",
+      "b": "These three are the essay's checklist. The founders matter most, because they color how everything else is judged. The market sets how large the company could ever grow. Early evidence, such as a growth chart, shows the founders can actually get things done."
+     },
+     {
+      "t": "You only need to be a good bet",
+      "l": "Since investors are placing bets, a founder doesn't have to prove the company will win, only that it is a sufficiently good wager.",
+      "k": "join",
+      "b": "The power law tells you what investors want: a shot at being a giant. The fact that nobody can know the outcome lowers the bar from \"prove you will win\" to \"show you are a good bet.\" The three ingredients spell out what a good bet looks like.\n\nThis changes the whole task. Proving something uncertain takes salesmanship. Showing that the parts of a good bet are present is something a founder can actually check, and be honest about."
+     }
+    ]
+   },
+   {
+    "t": "Seeming formidable is the foundation",
+    "l": "The most important thing investors judge is whether the founders seem like people who will get what they want.",
+    "c": [
+     {
+      "t": "Investors decide in the first minutes",
+      "l": "Most investors decide almost immediately whether you look like a winner, and that first impression then shapes how they read every fact.",
+      "b": "Every startup has reasons to invest and reasons not to. If investors like you, they focus on the good reasons. If they don't, they focus on the bad ones. The same rich market with a slow sales cycle gets described as \"a rich market\" or as \"too slow\" depending on how they feel about the founders.\n\nInvestors aren't lying when they do this. They are often unclear in their own minds why they like a startup, and Graham notes we all share this weakness. Ideas still matter, but they act as fuel for a fire that starts with liking the founders. Once investors like you, they start saying \"yes, and you could also do x.\"",
+      "q": "If you seem like a winner, they'll like your idea more.",
+      "p": "Formidable",
+      "e": "A VC checking messages during your pitch has probably already decided, which explains the common stories about inattentive investors (note 2)."
+     },
+     {
+      "t": "Formidable means justifiably confident",
+      "l": "A formidable person seems sure to get what they want despite obstacles, and unlike mere confidence, that sureness is earned.",
+      "b": "Someone can be confident and simply wrong. Being formidable adds the part that matters: the confidence is backed by reality. A few people are good at seeming formidable, some because they really are and let it show, some because they are more or less con artists.",
+      "q": "Formidable is roughly justifiably confident.",
+      "p": "Formidable"
+     },
+     {
+      "t": "Faked swagger lands in an uncanny valley",
+      "l": "Inexperienced founders who copy the bravado of veterans come across as neither sincere nor convincing.",
+      "b": "Investors may be poor judges of technology, but they are very good judges of confidence. Put-on swagger is easy for them to spot. The **uncanny valley** is the eerie feeling we get from something that is almost, but not quite, real, like a lifelike robot face.",
+      "q": "You'll depart from sincere, but never arrive at convincing.",
+      "p": "Formidable",
+      "e": "A shy engineer imitating a famous CEO's stage voice sounds stranger than if she had just talked normally."
+     },
+     {
+      "t": "Future giants often start with wings folded",
+      "l": "Many founders who later build huge companies don't seem formidable at first, because family, school and jobs trained them to cooperate rather than conquer.",
+      "b": "Graham argues that cooperation is mostly good training, since even conquest is mostly cooperation. The side effect is that young people come out of their upbringing squeezed into a modest shape. Some later find they have wings, but it takes a few years, and at first even they don't know what they can do.",
+      "q": "most people emerge from the tube of their upbringing in their early twenties compressed into the shape of the tube.",
+      "p": "Note 4"
+     },
+     {
+      "t": "Formidability depends on what you're saying",
+      "l": "Since faking it fails, the inexperienced founder's way to seem formidable is to say only things they truly know are true.",
+      "k": "join",
+      "b": "Snap judgments make seeming formidable crucial. The definition says it must be justified. The uncanny valley shuts the door on acting. The folded wings explain why so many good founders can't yet project it naturally.\n\nTogether these point to one way out. How formidable you seem is not fixed. It changes with what you are saying, and anyone sounds formidable when they are stating something they know is true."
+     }
+    ]
+   },
+   {
+    "t": "Convince yourself first",
+    "l": "The secret is to honestly decide your startup is worth investing in before you try to persuade anyone else.",
+    "q": "You don't have to be a smooth presenter if you understand something well and tell the truth about it.",
+    "p": "Truth",
+    "c": [
+     {
+      "t": "Confidence follows truth",
+      "l": "Anyone sounds confident saying \"one plus one is two,\" so the way to sound confident about your startup is to make your claims ones you know are true.",
+      "b": "Even the shyest person would be puzzled if an investor doubted that one plus one is two. Natural performers can bring that same certainty to \"we're going to make a billion dollars a year.\" Ordinary founders can do it too, with fairly impressive claims, as long as they first convince themselves.\n\nGraham is clear that this doesn't mean mind games to pump up confidence. It means honestly judging whether the startup is worth investing in. If it isn't, don't raise money, and in fact rethink why you are working on it at all (note 5)."
+     },
+     {
+      "t": "Only domain experts can judge their own idea",
+      "l": "To honestly judge your startup you must know your market inside out, or your certainty is just overconfidence that investors will spot.",
+      "b": "The **Dunning-Kruger effect** is the tendency of people who know little about a field to overrate their own judgment of it. A non-expert's conviction looks exactly like that, and usually is. Investors test expertise quickly through the quality of your answers to their questions.\n\nWhen you don't know an answer, Graham's advice (note 6) is neither to bluff nor to give up, but to explain how you would find out, working out a rough answer on the spot if you can.",
+      "e": "A founder selling software to dentists should know how many dental practices exist, what they pay now, and why they switch tools."
+     },
+     {
+      "t": "School trained us to talk with nothing to say",
+      "l": "Founders try to sell things they don't believe because school taught them to fill the required space whether or not they had real ideas.",
+      "b": "A ten-page paper must be ten pages long, even if you only have one page of ideas, or none. Many startups treat fundraising the same way. They assume they must present and then spread whatever truth they have across the pitch, however thinly, without ever asking whether it is actually convincing.\n\nGraham's friends still quote a professor who interrupted a grad student at his final slide.",
+      "q": "Which one of these conclusions do you actually believe?",
+      "p": "Truth",
+      "e": "A student padding an essay with filler to hit a word count is practicing the exact habit that sinks a pitch."
+     },
+     {
+      "t": "Raise when you can convince, not when you need to",
+      "l": "The right time to raise money is when your startup is genuinely convincing, not when the bank account runs low or a deadline arrives.",
+      "b": "Unless you are a skilled con artist, you won't convince investors of something you don't believe. They are far better at detecting nonsense than you are at producing it, even when you produce it without realizing. Pitching too early wastes everyone's time.\n\nAt YC, founders are told to ignore investors and focus on the company until about a week before Demo Day, and anyone not ready can defer to a later one (note 7).",
+      "q": "It's when you can convince investors, and not before.",
+      "p": "Truth"
+     },
+     {
+      "t": "Convincing yourself also maps the road",
+      "l": "Working out why your startup deserves investment gives you real confidence and also a rough plan for how to succeed.",
+      "k": "join",
+      "b": "Confidence comes from truth. Expertise makes your own verdict trustworthy. Dropping the ten-page-paper habit lets you stop when you have nothing true to say. Timing your raise lets you wait until you do.\n\nThe result is more than a better pitch. To explain why the startup is worth backing, you have to figure out why, and that reasoning doubles as a provisional roadmap for building the company."
+     }
+    ]
+   },
+   {
+    "t": "Show a plausible path to a big market",
+    "l": "Besides strong founders, a good bet needs a believable route to owning a large share of a large market.",
+    "q": "Founders think of startups as ideas, but investors think of them as markets.",
+    "p": "Market",
+    "c": [
+     {
+      "t": "Investors measure the ceiling",
+      "l": "Investors size a startup by its total addressable market: how many customers would pay how much each year.",
+      "b": "The **total addressable market (TAM)** is the number of possible customers times what each would pay per year. No one expects you to collect all of it. It is simply an upper limit on how big you could ever get, and it must be big, and capturable by you.",
+      "e": "If 2 million small shops would each pay $500 a year, the TAM is $1 billion a year."
+     },
+     {
+      "t": "Start small and hop to big",
+      "l": "The market doesn't have to be big yet, and you needn't be in it yet, as long as there is a believable series of steps into a big one.",
+      "b": "Often it is better to begin in a small market that will grow, or one that lets you jump into a larger one later. What matters is a plausible chain of moves leading to dominance a few years out.",
+      "q": "There just has to be some plausible sequence of hops that leads to dominating a big market a few years down the line.",
+      "p": "Market"
+     },
+     {
+      "t": "Ride a wave, and answer why now",
+      "l": "Every company that grows huge rides some outside trend, so you must name the specific change that makes your idea newly possible.",
+      "b": "Big winners are \"lucky\" in that most of their growth comes from an external wave. A good test is to ask: if this is such a good idea, why hasn't someone done it already? The ideal answer is that it only recently became a good idea, because something changed and others haven't noticed.",
+      "e": "Phone-based taxi apps only made sense once most people carried smartphones with GPS."
+     },
+     {
+      "t": "Microsoft looked only good at first",
+      "l": "Even Microsoft, a few months in, would have looked like a good bet rather than a great one.",
+      "b": "Microsoft would never have grown huge selling Basic interpreters, the programs that let early home computers run code. But starting there put it in place to expand into more software as microcomputers grew more powerful, and microcomputers became a far bigger wave than anyone predicted in 1975.\n\nLooking back, it is tempting to think the win was obvious. It wasn't. Microsoft executed well and got lucky, and plenty of companies look as promising early on.",
+      "q": "No company, however successful, ever looks more than a pretty good bet a few months in.",
+      "p": "Market"
+     },
+     {
+      "t": "The bar rises as the company ages",
+      "l": "A three-month-old startup only needs to be a promising experiment, but a two-year-old must show the experiment worked.",
+      "b": "Founders are often surprised how much harder later rounds are. Graham compares it to being judged as a kid versus an adult. A growth graph at three months mostly shows the founders are effective. At two years it must show a promising market and a company tuned to exploit it (note 8)."
+     },
+     {
+      "t": "Make the case Microsoft could have made",
+      "l": "The realistic goal is to show you are as plausibly on the path to dominating a large market as Microsoft was early on.",
+      "k": "join",
+      "b": "TAM sets the ceiling. Hops show how to get there from a small start. The wave and \"why now\" explain why growth could come. Microsoft's example shows that even giants looked merely good early. The rising bar tells you how much evidence your stage requires.\n\nPut together, a strong market case is modest and checkable. Graham says at least half the startups YC funds could make a case as good as early Microsoft's, and no one can reasonably ask more of a startup than that."
+     }
+    ]
+   },
+   {
+    "t": "Meet rejection head-on",
+    "l": "Even a strong case gets turned down, and the honest way to handle that is to explain openly why the doubters were wrong.",
+    "c": [
+     {
+      "t": "The best ideas look like bad ones",
+      "l": "Great startups often get rejected by most investors, because their best ideas look bad at first and only the sharpest investors see past that.",
+      "b": "Many VCs would have rejected a young Microsoft, and some did reject Google. Fundraising is not like college admissions, where getting into a top school means you'd get into a lesser one. The best investors are much smarter than the rest, so being turned down by everyone but them is common.\n\nDropbox showed at a YC Demo Day in Boston. None of the Boston investors closed the deal, dismissing it as yet another backup tool. A couple of weeks later it raised a series A from Sequoia.",
+      "e": "Dropbox was waved off by Boston investors, then funded by one of Silicon Valley's top firms."
+     },
+     {
+      "t": "\"Who else is investing?\" invites a lie",
+      "l": "Investors' favorite question tempts founders to pretend others are about to commit, but most can't pull that lie off.",
+      "b": "Skilled negotiators often hint that several investors are close to committing. Graham calls this arguably fair, a kind of scamming a scammer, since it is slightly unfair of investors to care more about other investors than about the startup. But it is the single most common lie investors hear, so it takes real skill to tell.\n\nHe adds that the best investors rarely care who else is in, while mediocre ones nearly all do, so the question doubles as a test of investor quality (note 10).",
+      "q": "you have to be really good at lying to tell members of some profession the most common lie they're told.",
+      "p": "Rejection"
+     },
+     {
+      "t": "Name what scared them, and answer it",
+      "l": "Find out why earlier investors said no, then explain candidly why they were mistaken.",
+      "b": "If you know you are on the right track, you also know why the rejecters were wrong. Talking openly about it makes you seem more confident than hiding it, which would quietly agree with their verdict. It also lets you present that weak spot better, and stops the current investor from \"discovering\" it and growing attached to the find.\n\nYou may need to ask rejecters for their reasons. Make clear you aren't disputing the decision, only trying to learn about any real weakness (note 11).",
+      "e": "\"Two firms passed because they think our sales cycle is slow. Here's why that's actually our moat.\""
+     },
+     {
+      "t": "Candor turns rejection into strength",
+      "l": "Openly explaining past rejections works best on the best investors, who can't be bluffed and already distrust the herd.",
+      "k": "join",
+      "b": "Because great ideas look bad, rejection is normal and not damning. Because the usual bluff is hard to carry off and good investors don't care about it anyway, lying is a poor bet. Candor about the objections is left as the strong move.\n\nIt fits the best investors exactly: they are hard to fool and already believe most others are conventional and miss the big outliers. Rejection, told honestly, becomes one more true thing you can say confidently."
+     }
+    ]
+   },
+   {
+    "t": "Make the truth good, then just tell it",
+    "l": "The whole method is to build something worth backing, understand why, and explain that plainly, never drifting into bluff.",
+    "k": "join",
+    "q": "Make the truth good, then just tell it.",
+    "p": "Different",
+    "b": "Each part feeds this. Seeing investing as a bet makes the claim modest enough to check. Seeming formidable requires saying true things. Convincing yourself first supplies those things. The market case and honest handling of rejection give the truth its content.\n\nSo the work shifts from performing to building. If the truth about the startup is good, telling it is enough.",
+    "c": [
+     {
+      "t": "You're proving a bet, not a prophecy",
+      "l": "Fundraising is far less speculative than founders think, since they need only show the parts of a good bet, which they can actually be sure of.",
+      "b": "Founders who don't see investing as betting, and who carry the ten-page-paper mindset, think they must convince people that the startup will be huge. That seems to demand wild salesmanship. In fact they only need to show the company has all the elements of a good bet, which is a qualitatively different and much more honest task: convince yourself, then convince them."
+     },
+     {
+      "t": "Speak plainly and briefly",
+      "l": "Use the same matter-of-fact words with investors that you'd use with your cofounders, and keep it short.",
+      "b": "Grandiose marketing talk doesn't work on investors and actually signals incompetence. Many investors use conciseness as a test, and even those who don't get bored by unclear explanations.\n\nThere is another reason (note 13): the partner you meet has to retell your story to colleagues. YC's last step in shaping a Demo Day pitch is imagining how an investor would sell it to their partners.",
+      "q": "if you can't explain your plans concisely, you don't really understand them.",
+      "p": "Different",
+      "e": "\"We make payroll software for restaurants; 400 are paying and we grow 10% a week\" beats a minute of buzzwords."
+     },
+     {
+      "t": "A three-step recipe",
+      "l": "Make something worth investing in, understand why it's worth investing in, and explain that clearly.",
+      "b": "This is Graham's recipe for founders who aren't natural performers. Note the order. Building comes first, understanding second, and explaining last. Most struggling founders start at step three."
+     },
+     {
+      "t": "Truth is where you're strong",
+      "l": "As long as you only say what you know is true, you'll sound confident, so never let pitching pull you into nonsense.",
+      "k": "join",
+      "b": "The bet framing makes truth enough. Plain speech lets truth come through without noise. The recipe makes sure there is good truth to tell. Together they bring the essay back to its start: confidence that comes from saying true things is the one kind inexperienced founders can't fake and don't need to.",
+      "q": "As long as you stay on the territory of truth, you're strong.",
+      "p": "Different"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

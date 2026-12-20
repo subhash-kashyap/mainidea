@@ -1,0 +1,264 @@
+{
+ "slug": "pg-cities",
+ "title": "Cities and Ambition",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Humans and cultures",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, May 2008. It has no page numbers, so 'Section N' counts the essay's parts in order (split at its divider lines) and 'Note N' is its numbered endnote.",
+  "url": "https://paulgraham.com/cities.html"
+ },
+ "tree": {
+  "t": "Choose your city, because it chooses your ambition",
+  "l": "Every great city quietly pushes you toward one kind of success, that push is stronger than willpower, so you should pick where you live on purpose.",
+  "b": "Graham's claim is that great cities don't just hold ambitious people. Each one broadcasts a message about what is worth wanting: money, brains, power, fame, style.\n\nThe history of great work suggests this message shapes people far more than talent or determination can resist. So the sensible move is not to fight your surroundings but to put yourself among people who admire the thing you want to do.",
+  "q": "In a hundred subtle ways, the city sends you a message: you could do more; you should try harder.",
+  "p": "Section 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this after living for years in New York, Cambridge and Silicon Valley, and trying out Berkeley, Paris and Florence.",
+    "b": "He co-founded Y Combinator, which at the time split its year between Cambridge, Massachusetts and the Bay Area. The essay comes from his personal hunt for the best place to live and work. He says he can only read a city's message clearly after living there for years, which is why he is less sure about LA and DC.",
+    "k": "context"
+   },
+   {
+    "t": "Each great city admires one thing",
+    "l": "Walk around a great city and you can feel which single kind of achievement it respects most.",
+    "c": [
+     {
+      "t": "New York says: be richer",
+      "l": "New York's loudest message is that you should make more money.",
+      "b": "It also tells you to be hipper and better looking, but wealth comes first. New York is impressed by a billion dollars even if you only inherited it.",
+      "e": "An heir with a famous fortune gets respect at a Manhattan dinner party that he would never get in Palo Alto."
+     },
+     {
+      "t": "Silicon Valley says: be more powerful",
+      "l": "The Valley respects people for how much they change the world, not for how rich they are.",
+      "b": "Inherited wealth means nothing there, except to a few real estate agents. People care about Google's founders because they control something that affects nearly everyone, not because of their money.",
+      "q": "What matters in Silicon Valley is how much effect you have on the world.",
+      "p": "Section 1"
+     },
+     {
+      "t": "Cambridge says: be smarter",
+      "l": "Cambridge, Massachusetts tells you to read more and think harder, and it is the world's intellectual capital.",
+      "b": "Graham admits this sounds absurd but says the claim is even more absurd about anywhere else. New York has smart people but they are outnumbered by finance types. The Bay Area's two great universities are far apart. Harvard and MIT sit almost side by side, surrounded by about 20 more colleges, so the town's main industry is ideas.\n\nIn a note he adds that this clustering only happens because American universities aren't placed by government. A government would spread its best schools around for political reasons, but scholars, like everyone else, like to cluster."
+     },
+     {
+      "t": "Berkeley says: live better",
+      "l": "A pleasant place draws people who care most about comfort, so it hums with good living instead of ambition.",
+      "b": "Graham expected Berkeley to be Cambridge with good weather. It wasn't. Cambridge is expensive, grubby and cold, so the people who live there have paid a price to be near the smartest people. Take away the price and you take away the filter.",
+      "q": "Cambridge with good weather, it turns out, is not Cambridge.",
+      "p": "Section 2"
+     },
+     {
+      "t": "Other cities, other messages",
+      "l": "LA prizes fame, DC prizes being an insider, Paris prizes style, and London faintly still prizes aristocracy.",
+      "b": "- **LA:** be on the A List of people most in demand, or be friends with them.\n- **DC:** who you know. It works much like LA, only the A List is picked differently.\n- **San Francisco:** for now the same as Berkeley, live better, though that could change if enough good startups move there.\n- **Paris:** once an intellectual center, now says do things with style. It is the one city where Graham found ordinary people truly caring about art.\n- **London:** a faint leftover signal to be more aristocratic, which would have been loud a century ago.\n\nOxford and Cambridge in England send the intellectual message too, but more weakly.",
+      "e": "Looking through windows at dusk in Paris, you see people who actually care what their paintings look like."
+     },
+     {
+      "t": "A city's message is what its people paid to come for",
+      "l": "Who a place attracts, and what they gave up to get there, decides what the place admires.",
+      "b": "New York, the Valley and Cambridge each pull in a different kind of ambitious person, and those people then set the standard for everyone around them. Berkeley shows the flip side: remove the sacrifice and you get people who came for the easy life. A city's message is just the shared priority of the people it has selected.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Environment beats willpower",
+    "l": "Even very talented, determined people rarely rise above the place they live in.",
+    "c": [
+     {
+      "t": "The missing Milanese Leonardo",
+      "l": "Nearly every famous 15th century Italian painter came from Florence, even though Milan was just as big.",
+      "b": "Milanese people weren't born less talented, so someone in Milan must have had Leonardo's gifts. We never heard of him. More broadly, most people who did great things were clumped in the few places where that work was being done at the time. If place mattered only a couple of percent, talent would be spread out evenly. It isn't.",
+      "q": "If even someone with the same natural ability as Leonardo couldn't beat the force of environment, do you suppose you can?",
+      "p": "Section 2"
+     },
+     {
+      "t": "Discouragement outweighs encouragement",
+      "l": "It's easy to ignore what people around you expect, but very hard to keep going when nobody around you cares about your work.",
+      "b": "Graham compares it to how people treat money: most will work harder to avoid losing a dollar than to gain one. In the same way, the loss of having no one share your interest hurts more than the gain of being cheered on. The danger isn't that a city makes you copy it. It's that it slowly drains you.",
+      "q": "there are few strong enough to keep working on something no one around them cares about.",
+      "p": "Section 4"
+     },
+     {
+      "t": "Use the force instead of fighting it",
+      "l": "Since you can't beat your surroundings, the smart move is to choose surroundings that push you the way you want to go.",
+      "b": "The Leonardo case shows how strong the pull of place is. The loss-aversion point explains why: being among people who don't care wears you down. Put the two together and choosing where to live becomes one of the most important decisions an ambitious person makes.",
+      "q": "I'm fairly stubborn, but I wouldn't try to fight this force. I'd rather use it.",
+      "p": "Section 2",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A city speaks through small accidents",
+    "l": "You pick up a city's message from everyday glimpses, not from anything it tells you directly.",
+    "c": [
+     {
+      "t": "A city is really a group of people",
+      "l": "What matters is the concentration of people, which may be a whole city, part of one, or a region with no city at all.",
+      "b": "For most of history cities were the only big gatherings of people, so the two ideas meant the same thing. Now New York is a classic city, Cambridge is only part of one, and Silicon Valley isn't even that. San Jose is just one end of it."
+     },
+     {
+      "t": "Windows at dusk and overheard talk",
+      "l": "The books you see through windows and the conversations you overhear show you who your neighbors are.",
+      "b": "In Cambridge at dusk you see shelves full of promising books. In Palo Alto you see the blue glow of TVs, even though it once had the feel of a university town. A friend said the worst part of moving to Silicon Valley was the low quality of the eavesdropping. Graham thought she was joking, then understood.",
+      "q": "The conversations you overhear tell you what sort of people you're among.",
+      "p": "Section 3"
+     },
+     {
+      "t": "The internet won't replace this soon",
+      "l": "Online communities might matter more one day, but physical places still carry far more signal.",
+      "b": "Graham doesn't bet on virtual communities making location irrelevant, because so much of a city's message comes in tiny cues you could never get through a screen.",
+      "q": "The physical world is very high bandwidth, and some of the ways cities send you messages are quite subtle.",
+      "p": "Section 3"
+     },
+     {
+      "t": "You can't switch the message off",
+      "l": "Because the message comes from the people around you, mostly by accident, it reaches you whether you want it or not.",
+      "b": "The message lives in the people, it arrives through glimpses and overheard talk, and no remote connection can yet carry all of that. So it keeps working on you all the time. That is exactly why it is so powerful, and why picking the right one matters.",
+      "q": "It's not something you have to seek out, but something you can't turn off.",
+      "p": "Section 3",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Admiration is zero-sum, so cities specialize",
+    "l": "A city can only rank one kind of success at the top, so each settles on a single ambition.",
+    "b": "Ambitions partly clash with one another, and there is only so much admiration to go around. Cambridge is the intellectual capital not just because smart people gather there, but because nothing else outranks being smart.",
+    "q": "Because ambitions are to some extent incompatible and admiration is a zero-sum game, each city tends to focus on one type of ambition.",
+    "p": "Section 4",
+    "c": [
+     {
+      "t": "Professors are second class elsewhere",
+      "l": "In New York and the Bay Area, academics get real status only once they start a hedge fund or a startup.",
+      "b": "The same person who would be admired in Cambridge ranks low where money or power sits at the top."
+     },
+     {
+      "t": "Why New York won't rival the Valley",
+      "l": "A startup founder in New York feels second class, because the city already admires wealth more.",
+      "b": "Founders famously keep living cheaply, wearing jeans and driving old cars as their companies grow. In San Francisco a fancy restaurant is nice to you in a t-shirt, because who knows who you might be. In New York, Graham says, you'd be treated badly.\n\nHe offers a rough test of a city's tech potential: how many restaurants still require jackets. By Zagat's count, zero in San Francisco, LA, Boston and Seattle, 13 in New York, 20 in Paris."
+     },
+     {
+      "t": "New York is losing at its own game",
+      "l": "Even on wealth, New York is falling behind California.",
+      "b": "The power to shape an important new technology eventually turns into money. By caring about money instead of power, New York notices the same thing as the Valley, only later. On the Forbes 400, New York residents outnumbered Californians 81 to 56 in 1982. By 2007 it was 73 to 88."
+     },
+     {
+      "t": "The city that admires the earlier stage wins",
+      "l": "If power turns into money, the place that chases power gets ahead of the place that chases money.",
+      "b": "Because each city admires only one thing, a city stuck admiring a later stage can't easily switch. Founders feel second class in New York, so they go to the Valley, and the money follows them west.\n\nGraham carries the logic one step further in a note. Ideas come before economic power, so a center of ideas like Cambridge could one day beat the Valley the way the Valley beat New York. He thinks it unlikely, but as starting a startup gets easier, he wouldn't bet against it.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "What people admire drifts over time",
+    "l": "The list of things cities reward has changed over the last century, and keeps changing.",
+    "c": [
+     {
+      "t": "The full list isn't pretty",
+      "l": "Wealth, style, hipness, looks, fame, political power, economic power, intelligence, class and quality of life are what cities reward.",
+      "b": "Graham had always thought ambition was good, but only because he quietly meant ambition for things he cared about. Seeing every target laid out side by side made him a little queasy.",
+      "q": "When you list everything ambitious people are ambitious about, it's not so pretty.",
+      "p": "Section 6"
+     },
+     {
+      "t": "Looks and hipness are recent arrivals",
+      "l": "Good looks for men and being hip would not have made the list a hundred years ago.",
+      "b": "**Looks** may matter more for men now because women have more power, actors have become role models, and office workers can't show off with clothes too fancy for a factory, so they show off with their bodies.\n\n**Hipness** means knowing what's what. It may simply replace the old upper-class skill of being in the know, which could explain why London admires it so much: it is a new version of the English love of insider codes."
+     },
+     {
+      "t": "Economic power now means steering technology",
+      "l": "Economic power used to mean controlling factories and workers, and now it means deciding where technology goes.",
+      "b": "Some people who direct technology aren't even rich, such as leaders of important open source projects. The old captains of industry had labs full of clever people working for them. The new ones are those clever people.",
+      "e": "The lead maintainer of a widely used open source project can shape what millions of companies build without owning much at all."
+     },
+     {
+      "t": "Admiration is moving upstream",
+      "l": "Economic power turns into wealth, and wealth into social class, so as power gains respect, class loses it.",
+      "b": "Graham sees these three as one thing at different stages of life. The new respect for steering technology and the fading respect for class are the same shift seen from two ends. Looks and hipness show the list keeps changing, and the move upstream is the deepest current underneath.",
+      "q": "So the focus of admiration is simply shifting upstream.",
+      "p": "Section 6",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Great cities matter most in messy fields",
+    "l": "Not all great work needs a great city, but the arts, writing and technology do.",
+    "b": "All great cities inspire some ambition, but they aren't the only places that do. For some work a handful of talented colleagues is enough.",
+    "q": "What cities provide is an audience, and a funnel for peers.",
+    "p": "Section 7",
+    "c": [
+     {
+      "t": "Math and physics need only a department",
+      "l": "In fields where only your peers judge you and talent is easy to spot, the right colleagues can be anywhere.",
+      "b": "Hiring and admissions committees can judge physicists reliably, so the best ones end up collected in a few departments and labs, even somewhere remote.",
+      "e": "Los Alamos, New Mexico, gathered world-class physicists in the middle of the desert."
+     },
+     {
+      "t": "Arts, writing and tech need a crowd",
+      "l": "Where talent is hard to judge and the public pays for the work, you have to find your own peers, and only a big city gives you enough people to find them.",
+      "b": "These fields don't collect their best people in a few departments, partly because ability is hard to measure and partly because people pay for the work directly, so nobody depends on research funding. In this chaos you need two things a great city supplies: the sense that people around you care about your work, and a big enough intake of people to find peers among them."
+     },
+     {
+      "t": "The early and middle career years count most",
+      "l": "You don't need to grow up or go to college in a great city, but it helps most once you start finding your own problems.",
+      "b": "A college of a few thousand people feels big enough to most students. College also spares you the hardest kind of work: discovering new problems to solve. That step is where peers and encouragement matter most."
+     },
+     {
+      "t": "Come to find peers, then you can leave",
+      "l": "The great city's job is to give you peers and encouragement during the hard years, and once you have them you can go.",
+      "b": "Messy fields need a crowd, and the hardest stage is the start of real work, so the city does its work during a window, not for a lifetime. The Impressionists were born and died all over France, and Pissarro was born in the Caribbean, but the years they spent together in Paris made them who they were.",
+      "q": "what defined them were the years they spent together in Paris.",
+      "p": "Section 7",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Find your city by living in a few",
+    "l": "Unless you already know your field and its center, try several cities while you're young and see which one fits.",
+    "b": "Everything above says the right city is worth a lot. Since you can't judge a city's message from outside, and may not yet know your own ambition, the only reliable method is trial and error.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Your picture of a city may be out of date",
+      "l": "Cities stop sending their message, and you often won't know until you arrive.",
+      "b": "Paris in 1300 might have sent Cambridge's message. Today its message is style.",
+      "q": "I tried living in Florence when I was 25, thinking it would be an art center, but it turned out I was 450 years too late.",
+      "p": "Section 8"
+     },
+     {
+      "t": "A live center may still not be yours",
+      "l": "Even a city buzzing with ambition might be buzzing with the wrong kind for you.",
+      "b": "Graham loved New York's excitement at first, and only slowly realized he wasn't like the people there. He kept looking for the Cambridge of New York. It turned out to be an hour uptown by air, meaning Cambridge itself."
+     },
+     {
+      "t": "Ambition often comes before its object",
+      "l": "Most ambitious kids know they want to do something great long before they know what it is.",
+      "b": "Some people know at 16 exactly what they'll do. Most don't. They might become a rock star or a brain surgeon. Graham says there is nothing wrong with this, but it means you can't just look up where to go."
+     },
+     {
+      "t": "Where you feel at home shows what you want",
+      "l": "Finding the city that fits you is how you discover what kind of ambition you actually have.",
+      "b": "Your information about cities can be stale, a real center can still be wrong for you, and you may not yet know your goal. So the search runs backwards: instead of picking a goal and then a city, you try cities until one feels like home, and that feeling tells you what you've been ambitious for all along.",
+      "q": "You'll probably have to find the city where you feel at home to know what sort of ambition you have.",
+      "p": "Section 8",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

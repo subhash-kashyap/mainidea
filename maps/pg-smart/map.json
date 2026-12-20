@@ -1,0 +1,255 @@
+{
+ "slug": "pg-smart",
+ "title": "Beyond Smart",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Essay published on paulgraham.com, October 2021. No page numbers: citations give the paragraph number in the main text (para 1 to 15) or the endnote number (note 1 to 4).",
+  "url": "https://paulgraham.com/smart.html"
+ },
+ "tree": {
+  "t": "New ideas, not smartness, are what matter",
+  "l": "Being smart is only one ingredient in discovering new things, and many of the other ingredients can be learned.",
+  "b": "Graham argues that we confuse intelligence with what it is for. What we admire in great thinkers is that they found important new ideas. Being smart helped, but it wasn't the same thing.\n\nOnce you separate the two, a better question appears: if smartness isn't enough, what else goes into having new ideas? Unlike raw intelligence, which seems mostly inborn, many of those other ingredients can be grown.",
+  "q": "What was special about him was that he had important new ideas.",
+  "p": "para 1",
+  "e": "Two equally bright physics students: one solves every textbook problem, the other finds a question nobody has asked yet. Only the second changes the field.",
+  "c": [
+   {
+    "t": "An essay turned inside out",
+    "l": "The essay began as a piece about writing ability, and the idea about intelligence took over halfway through.",
+    "k": "context",
+    "b": "Graham set out to write about why good writing matters for thinking. While drafting, he hit the distinction between being smart and having new ideas, and decided it was the bigger idea. So he flipped the essay: the new distinction became the topic, and writing ability became one of its points.\n\nHe notes this is itself an example of thinking by writing. He also says it was the first time he had posed the question this way, which is why the essay explores rather than settles it.",
+    "q": "I turned the original essay inside out, making that the topic and my original topic one of the points in it.",
+    "p": "note 4"
+   },
+   {
+    "t": "Intelligence and its results are different things",
+    "l": "Being smart and producing something new are linked, but there is a wide gap between them.",
+    "c": [
+     {
+      "t": "Einstein was special for his ideas",
+      "l": "Most people say Einstein was special because he was very smart, but what set him apart was the new ideas he had.",
+      "b": "Graham admits he would have given the 'very smart' answer himself until a few years before writing. Smartness was a **precondition**, something he needed first, but it wasn't the thing itself. Plenty of people as smart as Einstein never changed physics."
+     },
+     {
+      "t": "Many smart people achieve little",
+      "l": "Anyone who has spent time in universities or research labs has seen brilliant people who never discover much.",
+      "b": "This is why the distinction isn't hair-splitting. If smartness and discovery were the same, the gap between them would be tiny. In real research settings it is huge.",
+      "q": "There are a lot of genuinely smart people who don't achieve very much.",
+      "p": "para 2"
+     },
+     {
+      "t": "The choice test shows what we want",
+      "l": "Offered the choice, you'd rather be less smart and discover a lot than be very smart and discover nothing.",
+      "b": "Graham uses a thought experiment to reveal what people really value. Put the two options side by side and the answer is obvious, even if picking it feels uncomfortable. That discomfort is a clue that our feelings about smartness lag behind what we actually want.",
+      "q": "Imagine you had a choice between being really smart but discovering nothing new, and being less smart but discovering lots of new ideas. Surely you'd take the latter.",
+      "p": "para 3"
+     },
+     {
+      "t": "Smartness has other jobs too",
+      "l": "Intelligence is also used for things like diagnosing and fixing problems, where it is even harder to tell apart from its results.",
+      "b": "In a note, Graham adds that new ideas aren't the only thing intelligence is for. Figuring out what is wrong and how to fix it overlaps with discovery, but aims at a different end. These uses are far more common, and in them the person and the result blur together, which helps hide the gap."
+     },
+     {
+      "t": "Smartness is a means, new ideas the destination",
+      "l": "Intelligence is a tool, and having new ideas is the thing the tool is for.",
+      "k": "join",
+      "b": "Einstein's case shows the gap at the top, the labs full of unproductive talent show it is common, and the choice test shows we already value the result over the tool. The note on other uses explains why the two are so easy to confuse. Together they turn smartness from the goal into one means to it."
+     }
+    ]
+   },
+   {
+    "t": "Why we keep overrating smartness",
+    "l": "The belief that being smart is what counts is built up in childhood and kept alive by adult social life and history.",
+    "c": [
+     {
+      "t": "Childhood measures only intelligence",
+      "l": "Kids are constantly judged on how smart they are, because that is easy to measure and new ideas haven't arrived yet.",
+      "b": "Tests and grades measure intelligence much more easily than they measure the value of new ideas. And even children who will later discover things usually aren't discovering them yet. So for bookish kids there is nothing else to be good at.",
+      "q": "For kids that way inclined, intelligence is the only game in town.",
+      "p": "para 4"
+     },
+     {
+      "t": "Smartness wins conversations",
+      "l": "Because intelligence wins arguments, it becomes the basis for who ranks above whom in a group.",
+      "b": "A **dominance hierarchy** is the pecking order in a group. Graham notes that what wins depends on the company: plain aggressiveness at the bottom, quick wit in the middle, something close to real intelligence at the top, though always mixed with some quickness. Either way, the visible thing gets rewarded, not the slow work of discovery.",
+      "q": "Intelligence wins in conversation, and thus becomes the basis of the dominance hierarchy.",
+      "p": "para 5",
+      "e": "At a dinner party, the quickest talker seems the smartest person in the room, even if someone quieter is the one who will write the important book."
+     },
+     {
+      "t": "Society hasn't caught up with new ideas",
+      "l": "Having new ideas is historically recent and done by very few people, so our culture hasn't learned that it is the real goal.",
+      "b": "Graham offers a proof: we can't easily say what the ingredients of new ideas are. If society had absorbed that discovery is what matters, everyone would already know the answer to such a basic question.",
+      "q": "society hasn't yet assimilated the fact that this is the actual destination, and intelligence merely a means to an end.",
+      "p": "para 5"
+     },
+     {
+      "t": "A feeling that outlasts knowing better",
+      "l": "Even when you understand that smartness isn't what matters, it still feels like it does.",
+      "k": "join",
+      "b": "Childhood plants the belief, social status rewards it every day, and a culture too new to discovery never corrects it. That is why Graham can know the truth intellectually and still feel uneasy choosing discovery over brains. The illusion is a habit, not a reasoned view."
+     }
+    ]
+   },
+   {
+    "t": "Flip the question to what else is needed",
+    "l": "Instead of asking why smart people fail, ask what the other ingredients of new ideas are and whether we can grow them.",
+    "c": [
+     {
+      "t": "From a sad question to a useful one",
+      "l": "Asking why so many smart people discover nothing is depressing, but the same gap points to missing ingredients worth studying.",
+      "b": "If intelligence isn't enough, something else must make up the difference. That turns a story of failure into a research project.",
+      "q": "Clearly intelligence is not the only ingredient in having new ideas. What are the other ingredients? Are they things we could cultivate?",
+      "p": "para 6"
+     },
+     {
+      "t": "Intelligence is mostly inborn, set it aside",
+      "l": "The evidence suggests intelligence is largely something you're born with, so Graham focuses on the ingredients that aren't.",
+      "b": "He finds the evidence fairly convincing, partly because most people don't want it to be true, so it has had to win against resistance. But he deliberately doesn't argue the point. What interests him is that many of the other ingredients clearly can be **cultivated**, meaning developed with effort."
+     },
+     {
+      "t": "'Creativity' is the wrong word",
+      "l": "Calling the missing piece 'creativity' doesn't help, because the word is vague and doesn't match the gap.",
+      "b": "Graham says the word is off target in two ways. It can't be cleanly separated from intelligence, and it doesn't explain all the difference between being smart and having new ideas. So naming it 'creativity' feels like an answer while hiding the real ingredients.",
+      "q": "it's shifted half a frame sideways from what we care about",
+      "p": "note 3"
+     },
+     {
+      "t": "From fatalism to control",
+      "l": "If only inborn intelligence mattered, life would be fixed, but if many learnable things matter, you gain power and harder choices.",
+      "b": "The childhood story leads to what Graham calls **Brave New World fatalism**, after Huxley's novel where people are born into fixed roles. In that story the best you can do is find your 'aptitude' and work hard at it.\n\nIf intelligence is only one ingredient, and many others can be grown, you have more say over what you achieve. The price is that deciding how to arrange your life gets more complicated.",
+      "q": "You have a lot more control, but the problem of how to arrange your life becomes that much more complicated.",
+      "p": "para 8"
+     },
+     {
+      "t": "The missing ingredients are the real subject",
+      "l": "What separates smart people from discoverers is a set of growable ingredients that deserve naming one by one.",
+      "k": "join",
+      "b": "Reframing the question opens the topic, setting intelligence aside keeps attention on what we can change, rejecting 'creativity' stops us settling for a vague label, and the escape from fatalism shows why it matters. The next step is to name the ingredients themselves."
+     }
+    ]
+   },
+   {
+    "t": "The other ingredients of new ideas",
+    "l": "Obsession, independence, learnable techniques, ordinary working conditions and writing skill all feed discovery.",
+    "b": "Graham says plainly that this isn't a complete list. It is a first pass at a question he has only just posed to himself.",
+    "c": [
+     {
+      "t": "Obsessive interest in a topic",
+      "l": "One of the most important ingredients is being deeply, even obsessively, interested in a particular subject.",
+      "b": "Graham points back to an earlier essay on this. The key point here is that such interest can definitely be cultivated, unlike raw brainpower."
+     },
+     {
+      "t": "Independent-mindedness",
+      "l": "You need to think for yourself rather than accept what everyone believes, and this can be developed somewhat.",
+      "b": "Graham admits this trait is hard to separate from intelligence. He'd hardly call someone smart who couldn't think independently. And it seems largely inborn. Still, he thinks it can be cultivated to some extent.",
+      "q": "I'd be reluctant to call someone smart who wasn't independent-minded",
+      "p": "para 11"
+     },
+     {
+      "t": "Techniques you can learn",
+      "l": "There are learnable methods for having new ideas, some general and some for specific kinds of idea.",
+      "b": "General techniques include how to work on your own projects and how to push through the obstacles that early work runs into. Some of these can even be learned by whole societies, not just individuals. There are also toolkits for particular kinds of ideas, such as startup ideas or essay topics."
+     },
+     {
+      "t": "Ordinary conditions matter",
+      "l": "Plain things like hard work, sleep, low stress and good colleagues help produce new ideas.",
+      "c": [
+       {
+        "t": "Every obstacle has a helpful opposite",
+        "l": "Whatever stops people doing great work can be flipped into something that helps them do it.",
+        "b": "Graham lists everyday factors: working hard, getting enough sleep, avoiding certain kinds of stress, having the right colleagues, and finding tricks to work on what you want even when you're supposed to be doing something else.",
+        "q": "Anything that prevents people from doing great work has an inverse that helps them to.",
+        "p": "para 13"
+       },
+       {
+        "t": "Youth may be a bundle of conditions",
+        "l": "New ideas are linked with youth, but maybe it's the health and freedom of youth, not age itself, that helps.",
+        "b": "If the real causes are things like good health and having few responsibilities, then people of any age could seek out those conditions. Taking youth apart this way could give older people strategies for better ideas.",
+        "q": "perhaps it's not youth per se that yields new ideas, but specific things that come with youth, like good health and lack of responsibilities.",
+        "p": "para 13",
+        "e": "A 50-year-old who clears a free season with no management duties might regain some of the idea-making room they had at 25."
+       },
+       {
+        "t": "Boring ingredients aren't boring",
+        "l": "These everyday factors are a promising area of study, because each one you understand becomes something you can adjust.",
+        "k": "join",
+        "b": "The inverse rule turns every obstacle into a lever, and the youth example shows how breaking a vague cause into parts makes it usable. Together they show that the mundane ingredients are where practical improvements are most within reach."
+       }
+      ]
+     },
+     {
+      "t": "Writing ability",
+      "l": "Surprisingly, being good at writing is an ingredient, because some ideas are found by writing, not before it.",
+      "c": [
+       {
+        "t": "Thinking happens in the writing",
+        "l": "For a class of ideas, you don't think them up and then write them down; the writing is how you find them.",
+        "b": "Graham stresses that the word 'by' in 'discovered by writing essays and books' is deliberate. Writing isn't just recording thoughts already finished. It is a way of thinking.",
+        "q": "There is a kind of thinking that one does by writing",
+        "p": "para 14"
+       },
+       {
+        "t": "Clumsy writing blocks that thinking",
+        "l": "If you write badly or don't enjoy it, you'll struggle to do the thinking that only writing allows.",
+        "b": "So writing skill isn't decoration on top of ideas. It is part of the machinery that produces some of them, and like other skills it gets better with practice. Graham notes that heavy reworking of a draft is easier to contemplate once you've done a lot of it."
+       },
+       {
+        "t": "A skill that is a way of discovering",
+        "l": "Writing ability matters because, for some ideas, the craft of writing and the act of discovering are the same process.",
+        "k": "join",
+        "b": "If thinking happens in the writing, and poor writing blocks it, then improving your writing directly improves your ability to find certain ideas. That makes it one of the most surprising, and most trainable, ingredients."
+       }
+      ]
+     },
+     {
+      "t": "Many levers beyond IQ",
+      "l": "Discovery depends on a mix of traits, methods, conditions and skills, most of which you can work on.",
+      "k": "join",
+      "b": "Obsessive interest gives direction, independent-mindedness lets you leave the crowd, techniques give method, ordinary conditions give room to work, and writing gives a way to think certain ideas into being. None of these is fixed at birth the way intelligence seems to be, so together they hand back much of the control the childhood story took away."
+     }
+    ]
+   },
+   {
+    "t": "Mine the gap for discoveries about discovery",
+    "l": "The space between being smart and having new ideas is worth exploring, because studying it can teach us how discovery works.",
+    "k": "join",
+    "b": "Everything before this points here. Smartness is only a means, our culture overrates it out of habit, the better question asks what else is needed, and a first list of ingredients shows that many can be grown. So the gap stops being an embarrassment and becomes a field of study.",
+    "q": "we can mine this gap for discoveries about discovery.",
+    "p": "para 15",
+    "c": [
+     {
+      "t": "The gap seen as waste",
+      "l": "If we treat the gap only as unused potential, it becomes a wasteland we hurry past without looking.",
+      "b": "Viewed this way, every smart person who discovered nothing is just a loss. That view is depressing, and it teaches nothing, because it never asks what was missing."
+     },
+     {
+      "t": "The gap seen as evidence",
+      "l": "The gap proves other ingredients must exist, so each case of smart-but-unproductive is a clue to what they are.",
+      "b": "Graham flips the earlier depressing question again. The very existence of the gap implies there are ingredients we haven't named, and inquiring into them is itself a kind of discovery."
+     },
+     {
+      "t": "An open question, barely started",
+      "l": "Graham posed this question for the first time in this essay, and expects answering it to take a while.",
+      "b": "He doesn't claim a full catalogue. The fact that such a basic question has no ready answer is itself the sign that society hasn't yet caught up with what matters."
+     },
+     {
+      "t": "Discovery can be studied and improved",
+      "l": "By investigating what turns smartness into new ideas, we can learn to have more of them.",
+      "k": "join",
+      "b": "Refusing to see the gap as waste, reading it as evidence, and admitting how little we yet know together turn the essay's argument into a program. The payoff is a science of discovery: knowledge that helps people of any intelligence, at any age, find more new ideas."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

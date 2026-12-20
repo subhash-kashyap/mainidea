@@ -1,0 +1,222 @@
+{
+ "slug": "pg-swan",
+ "title": "Black Swan Farming",
+ "author": "Paul Graham",
+ "year": "2012",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, September 2012. It has no page numbers, so citations name the essay's section (Opening, Harder, Harder Still) or endnote.",
+  "url": "https://paulgraham.com/swan.html"
+ },
+ "tree": {
+  "t": "Fund crazy-looking outliers, against your instincts",
+  "l": "Startup investing pays off only through a few giant winners whose ideas look bad at first, so a good investor has to overrule both gut feeling and the obvious metrics.",
+  "b": "Graham says startup investing is the most counterintuitive work he knows. Two facts drive it. Nearly all the money comes from a tiny number of huge successes, and the ideas behind those successes usually look like mistakes at the start.\n\nEach fact is strange on its own. Together they mean the startups most worth funding are often the ones that seem least likely to work. The essay explains why this is so, why it is hard to see, and why even someone who understands it struggles to act on it.",
+  "q": "effectively all the returns are concentrated in a few big winners, and (2) that the best ideas look initially like bad ideas.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2012 after running Y Combinator, a startup investor, through about 15 rounds of funding.",
+    "b": "Y Combinator (YC) funds startups in **batches**. It coaches them for a few months, and then they pitch to outside investors at **Demo Day**. By 2012 the companies YC had funded were worth around 10 billion dollars in total. Graham says he had understood the math of big winners in theory, but it only sank in once YC's own numbers showed it.",
+    "k": "context"
+   },
+   {
+    "t": "Almost all returns come from a few giants",
+    "l": "In startups the best outcomes are so much bigger than the rest that only they matter financially.",
+    "c": [
+     {
+      "t": "Two companies made three quarters of the value",
+      "l": "Of roughly 10 billion dollars in YC company value, Dropbox and Airbnb alone made up about 75 percent.",
+      "q": "just two companies, Dropbox and Airbnb, account for about three quarters of it.",
+      "p": "Opening",
+      "e": "It is like a class of 100 students where two of them earned three quarters of all the money the class ever makes."
+     },
+     {
+      "t": "Thousandfold variation breaks our sense of spread",
+      "l": "We expect outcomes to differ by a few times, not by a thousand times, so startup results feel unreal.",
+      "b": "Most things people meet in daily life, like heights or test scores, vary within a narrow range. Startup outcomes do not. Graham is not sure whether our expectations are built in or learned, but either way they leave us unready for a world where one result is a thousand times bigger than another.",
+      "q": "we are just not prepared for the 1000x variation in outcomes that one finds in startup investing.",
+      "p": "Opening"
+     },
+     {
+      "t": "Most of a batch is a cost of business",
+      "l": "In money terms, probably only one company per batch moves YC's returns, and the rest just cost money to fund.",
+      "b": "Graham admits he hasn't fully absorbed this himself, partly because it is so strange and partly because YC isn't run only for money. A YC with one company per batch would be a lonely place. Financially, though, the claim holds.",
+      "q": "there is probably at most one company in each YC batch that will have a significant effect on our returns, and the rest are just a cost of doing business.",
+      "p": "Opening"
+     },
+     {
+      "t": "Only succeeding really big counts",
+      "l": "For an investor a modest success is worth about the same as a failure, so the question is whether a startup could become enormous.",
+      "b": "Picture a day of interviews. One team seems solid and likely to do fine. Another is a group of smart 19 year olds who aren't sure what they want to build. The solid team may well have the better chance of modest success. But if it isn't going to be huge, funding it barely changes the returns. The young team's odds of becoming enormous could still be higher.",
+      "q": "it's not their chances of succeeding that matter but their chances of succeeding really big.",
+      "p": "Opening"
+     },
+     {
+      "t": "Ask a separate question: will they be huge?",
+      "l": "The chance of a huge win is not a fixed share of the chance of any win, so an investor must judge it directly.",
+      "b": "If big wins were always a steady fraction of all wins, you could just fund everyone likely to succeed and collect your share of giants. They aren't, so that shortcut fails.\n\nThe point about giants feeds this: they are all that matters. The point about 1000x variation explains why that feels wrong. The batch math shows the cost of ignoring it. What is left is a hard new question to answer, about size rather than survival.",
+      "q": "You have to ignore the elephant in front of you, the likelihood they'll succeed, and focus instead on the separate and almost invisibly intangible question of whether they'll succeed really big.",
+      "p": "Opening",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The best ideas look like bad ideas",
+    "l": "Great startup ideas usually seem foolish at first, which makes the giants even harder to spot.",
+    "c": [
+     {
+      "t": "Obviously good ideas are already taken",
+      "l": "If an idea were plainly good, someone would already be doing it, so the big openings are ones few people see.",
+      "b": "This means the most successful founders often work on things almost nobody else believes in. Graham notes this is close to a description of madness, until the results arrive.",
+      "q": "if a good idea were obviously good, someone else would already have done it.",
+      "p": "Harder"
+     },
+     {
+      "t": "The sweet spot: seems bad but is good",
+      "l": "Peter Thiel drew two overlapping circles, seems like a bad idea and is a good idea, and the overlap is where startups win.",
+      "b": "The diagram makes two points at once. There really are good ideas that look bad. But most ideas that look bad really are bad. Looking crazy is not enough, and the hard part is finding the few in the overlap.",
+      "q": "It also reminds you that the vast majority of ideas that seem bad are bad.",
+      "p": "Harder"
+     },
+     {
+      "t": "Hindsight hides how lame winners looked",
+      "l": "After a company becomes huge, people forget that it once sounded silly.",
+      "b": "Graham treasures his memory of how weak Facebook sounded at first: a site for college students to waste time on. He says Microsoft and Apple fit the same description early on. In a note he adds that not every hit looks bad for this reason. Google seemed pointless because the world already had plenty of search engines.",
+      "q": "a site (1) for a niche market (2) with no money (3) to do something that didn't matter.",
+      "p": "Harder",
+      "e": "A website for college kids to look at each other's profiles sounded like a toy, not a future giant."
+     },
+     {
+      "t": "Likely giants look unlikely to succeed",
+      "l": "The startups with the best shot at being huge tend to look like they have an especially poor shot at working at all.",
+      "b": "Here the two hard facts combine. Since good ideas hide inside bad-looking ones, and hindsight wipes out the memory of how bad they looked, the usual signal of promise points the wrong way. The question of huge success isn't just separate from the question of any success. Often the two run in opposite directions.",
+      "q": "the startups with a high probability of the former will seem to have a disproportionately low probability of the latter.",
+      "p": "Harder",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "You fly blind, and the visible metric misleads",
+    "l": "Investors learn whether they picked a giant only years later, and the one number they can measure points the wrong way.",
+    "c": [
+     {
+      "t": "Feedback takes years",
+      "l": "You can't tell you've picked a big winner until long after you've made the choice.",
+      "q": "When you pick a big winner, you won't know it for two years.",
+      "p": "Harder Still"
+     },
+     {
+      "t": "Fundraising success is the wrong scorecard",
+      "l": "How many startups raise money after Demo Day says nothing good about whether a batch holds a giant, and may even say the opposite.",
+      "b": "YC can track precisely how many of its startups get funded by outside investors. Graham says this has no link to the thing that matters, whether a batch contains a huge winner, except possibly a reverse link. A batch full of safe, fundable startups is a batch with few crazy-looking bets.",
+      "q": "fundraising is not merely a useless metric, but positively misleading.",
+      "p": "Harder Still"
+     },
+     {
+      "t": "Measuring something makes you optimize it",
+      "l": "Graham avoids calculating the fundraising rate on purpose, because tracking a number pulls you toward improving it.",
+      "b": "He did work it out once, for summer 2010, before a group of investors began funding every YC startup automatically. Back then 33 of the 35 companies that tried to raise money succeeded, about 94 percent.",
+      "q": "if you start measuring something you start optimizing it, and I know it's the wrong thing to optimize.",
+      "p": "Harder Still"
+     },
+     {
+      "t": "Investors' eyes are the wrong eyes",
+      "l": "After years of prepping startups for Demo Day, Graham catches himself judging applicants the way outside investors would.",
+      "q": "I can now look at a group we're interviewing through Demo Day investors' eyes. But those are the wrong eyes to look through!",
+      "p": "Harder Still"
+     },
+     {
+      "t": "Trust the math over the dashboard",
+      "l": "When results come late and the visible metric lies, the investor has to steer by reasoning instead of by feedback.",
+      "b": "The long delay means you get no correction. The fundraising rate offers a correction that points backwards. Tracking it would build the habit of optimizing it. And experience teaches you to see like the very investors whose taste you should ignore. All four push toward safe picks, so the only reliable guide left is the underlying logic of outsized returns.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The math says take far more risk",
+    "l": "Because giants pay so much, YC could afford to fund many more risky startups than it does.",
+    "c": [
+     {
+      "t": "One giant pays for a thousand zeros",
+      "l": "If a big winner returns 10,000 times the money, you could back a thousand total failures for each one and still come out ten times ahead.",
+      "b": "This is why the net can be thrown so wide. The cost of a miss is small and fixed. The payoff of a hit is close to unlimited.",
+      "q": "for each big winner we could pick a thousand companies that returned nothing and still end up 10x ahead.",
+      "p": "Harder Still"
+     },
+     {
+      "t": "A 30 percent fundraising rate would be right",
+      "l": "Taking ten times the risk of Demo Day investors would mean only about 30 percent of YC startups could raise money afterward.",
+      "b": "Graham's reasoning: YC can afford at least 10 times more risk than Demo Day investors, and more risk usually brings more reward. Taking that risk means funding 10 times as many startups as those investors would. Even if YC triples each startup's value, only around 30 percent would then look fundable. The real figure is far above 30 percent.",
+      "q": "If we ever got to the point where 100% of the startups we funded were able to raise money after Demo Day, it would almost certainly mean we were being too conservative.",
+      "p": "Harder Still"
+     },
+     {
+      "t": "No pitch can sell an idea investors dislike",
+      "l": "Whether a startup raises money depends on its idea as well as its pitch, and coaching can only fix the pitch.",
+      "b": "Graham worried that Airbnb would fail to raise money after Demo Day, and he couldn't convince investor Fred Wilson to back it. It may have been saved by luck. Greg McAdoo at Sequoia happened to be one of the few investors who knew the vacation rental business, having spent two years studying it.",
+      "q": "even the most convincing pitch can't sell an idea that investors don't like.",
+      "p": "Note 4"
+     },
+     {
+      "t": "The right Demo Day would look like a disaster",
+      "l": "A batch built for maximum returns would leave most startups unfundable, and everyone, YC included, would wrongly call it a failure.",
+      "b": "The huge payoff of giants sets the right level of risk very high. The 30 percent figure shows what that would look like in practice. Airbnb shows why: the best idea can be the one investors refuse. Put together, the correct strategy produces an event that looks like a mess.",
+      "q": "Everyone would agree that YC had jumped the shark. We ourselves would feel that YC had jumped the shark. And yet we'd all be wrong.",
+      "p": "Harder Still",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Override instinct to farm black swans",
+    "l": "Succeeding here means doing what you know is right even when it feels wrong, and that is very hard.",
+    "b": "This is what the four parts add up to. Concentrated returns make huge success the only target. Bad-looking ideas hide where that target is. Blind flying takes away honest feedback. The math demands more risk than feels sane. Each one says the gut is wrong, so the work is overruling it.",
+    "q": "You need to do what you know intellectually to be right, even though it feels wrong.",
+    "p": "Opening",
+    "k": "join",
+    "c": [
+     {
+      "t": "Trust instruments, like a pilot in clouds",
+      "l": "In clouds a pilot's body can feel level while the plane spirals down, so the pilot must ignore the feeling and read the instruments.",
+      "b": "Without a visible horizon, the body can't tell gravity from acceleration. Every pilot knows this, and it still causes many accidents, because ignoring what your body tells you is so hard. The investor's gut is like the pilot's inner ear: confident and wrong.",
+      "q": "The solution is to ignore what your body is telling you and listen only to your instruments.",
+      "p": "Note 2"
+     },
+     {
+      "t": "Even knowing it, YC can't do it",
+      "l": "Graham can lay out the right strategy and still admit YC will never follow it all the way.",
+      "b": "He lists respectable excuses. Many flameouts might hurt YC's brand with people who don't do the math. They might weaken the alumni network. Living surrounded by failure would wear everyone down. He sees all of these as cover for one deeper cause.",
+      "q": "But I know the real reason we're so conservative is that we just haven't assimilated the fact of 1000x variation in returns.",
+      "p": "Harder Still"
+     },
+     {
+      "t": "A wide net frees founders to choose",
+      "l": "Since YC backs so many companies, it doesn't need any one of them to go big, so founders can aim as high or low as they like.",
+      "b": "Graham stresses that giants are all that matters financially, not all that matters. YC made little from Reddit but values its effect on the world and the friendships it brought.\n\nYC's own startup, Viaweb, sold for 50 million dollars without swinging for the fences, so pushing founders to do so would feel fake. Selling early, growing slowly or even shutting down is fine. The biggest wins will find buyers for their shares anyway.",
+      "q": "we invest in so many companies that we don't have to sweat any one outcome.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Keep asking: who cares what investors think?",
+      "l": "The realistic goal is to keep backing good founders with crazy ideas, even when outside investors will frown.",
+      "b": "Full risk is out of reach, so Graham settles for one habit. The pilot analogy says to trust reasoning over feeling. The confession shows feeling usually wins. The wide net shows any single bet is cheap. The habit that follows is to stop letting investor taste veto a promising team, which is exactly how YC came to fund Airbnb.",
+      "q": "That's what we thought about Airbnb, and if we want to fund more Airbnbs we have to stay good at thinking it.",
+      "p": "Harder Still",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

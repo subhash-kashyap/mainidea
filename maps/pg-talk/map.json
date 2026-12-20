@@ -1,0 +1,210 @@
+{
+ "slug": "pg-talk",
+ "title": "Write Like You Talk",
+ "author": "Paul Graham",
+ "year": "2015",
+ "kind": "essay",
+ "themes": [
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Online essay at paulgraham.com, October 2015. The text has no page or section markers, so quotes are cited by paragraph number, counting from the first paragraph after the date.",
+  "url": "https://paulgraham.com/talk.html"
+ },
+ "tree": {
+  "t": "Write the way you'd say it to a friend",
+  "l": "If you write in the same plain language you use when talking, more people will read and understand you.",
+  "b": "Graham's whole essay serves one claim. Most people switch into a stiffer, fancier language when they write, and that language is worse at its main job, which is getting ideas into readers' heads.\n\nThe fix is simple, though not automatic: check every sentence against how you would actually say it out loud to a friend.",
+  "q": "Here's a simple trick for getting more people to read what you write: write in spoken language.",
+  "p": "para. 1",
+  "c": [
+   {
+    "t": "One pompous sentence was the last straw",
+    "l": "Graham wrote the essay after reading a history book that called Picasso \"the mercurial Spaniard\".",
+    "k": "context",
+    "b": "The sentence came from Neil Oliver's *A History of Ancient Britain*. Graham says he feels bad singling the book out, because it is no worse than lots of others. The line just made the general problem impossible to ignore.",
+    "q": "But just imagine calling Picasso \"the mercurial Spaniard\" when talking to a friend.",
+    "p": "para. 5"
+   },
+   {
+    "t": "Writing turns people into someone else",
+    "l": "When people start writing they switch to a different language from the one they speak, with other words and other sentence shapes.",
+    "c": [
+     {
+      "t": "Written words nobody says out loud",
+      "l": "Writers pick words like \"pen\" for \"write\" that would sound silly in a real conversation.",
+      "q": "No one uses \"pen\" as a verb in spoken English.",
+      "p": "para. 2",
+      "e": "Saying \"I penned a note to my landlord\" to a friend would get a funny look. \"I wrote my landlord\" would not."
+     },
+     {
+      "t": "Written sentences are built differently",
+      "l": "It isn't only the vocabulary. The structure of written sentences drifts away from how anyone talks.",
+      "b": "Labels like \"the mercurial Spaniard\" in place of a name, clauses stacked on clauses, ornate phrasing: these are habits of the page, not of speech."
+     },
+     {
+      "t": "Whole books get written this way",
+      "l": "One such sentence in conversation would raise eyebrows, yet people fill entire books with them.",
+      "b": "The odd thing is the scale. The style would feel strange for a single sentence spoken aloud, but on paper it passes as normal for hundreds of pages."
+     },
+     {
+      "t": "A gap that would be absurd in speech",
+      "l": "Put together, the swapped words, the stiff structure and the sheer volume show that writing has become a separate dialect most writers never question.",
+      "k": "join",
+      "b": "The odd words show the switch happens at the level of vocabulary. The sentence shapes show it goes deeper than that. The whole books show it is normal, not rare. Together they set up the real question: is this other language actually worse?"
+     }
+    ]
+   },
+   {
+    "t": "Written language costs you readers",
+    "l": "If you want people to read and understand you, the formal written style works against you.",
+    "c": [
+     {
+      "t": "Complexity makes reading harder work",
+      "l": "Fancier sentences take more effort to decode, so fewer people get through them.",
+      "q": "Written language is more complex, which makes it more work to read.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Distance lets attention wander",
+      "l": "A formal, distant tone gives the reader's mind permission to drift.",
+      "b": "Talking to a friend feels personal, so you stay with them. A stiff text feels like it is addressed to nobody in particular, and a reader's attention slips away."
+     },
+     {
+      "t": "Fancy words fool the writer too",
+      "l": "Ornate language makes writers think they are saying more than they really are.",
+      "b": "Graham calls this perhaps the worst cost. Impressive-sounding sentences can hide the fact that there is not much idea underneath, and the person most easily fooled is the writer.",
+      "q": "the complex sentences and fancy words give you, the writer, the false impression that you're saying more than you actually are.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Fancy language fails both ends",
+      "l": "Formal writing loses the reader and misleads the writer, so it is worse on every side of the exchange.",
+      "k": "join",
+      "b": "Harder reading and wandering attention hurt the reader. False depth hurts the writer. A style that does both has nothing left to recommend it for ordinary prose."
+     }
+    ]
+   },
+   {
+    "t": "Complex ideas don't need complex sentences",
+    "l": "Even the hardest ideas can be said in plain sentences, and experts prove it every day.",
+    "c": [
+     {
+      "t": "Experts talk shop like they talk lunch",
+      "l": "Specialists discussing hard topics use sentences no more complicated than when they are deciding what to eat.",
+      "e": "Two physicists debating a result talk in short, ordinary sentences, the same way they would argue about where to get sandwiches."
+     },
+     {
+      "t": "Special words, but only when needed",
+      "l": "Experts do use technical terms, but no more of them than the job requires.",
+      "b": "Jargon is not the same as fancy language. A precise technical word can be necessary. What experts avoid is piling on extra words to sound impressive."
+     },
+     {
+      "t": "The harder the topic, the plainer the talk",
+      "l": "In Graham's experience, experts speak more informally as the subject gets harder.",
+      "b": "He gives two reasons:\n\n- Experts have less to prove, so they don't need to sound clever.\n- With very hard ideas, you can't afford to let the language add any extra difficulty.",
+      "q": "the harder the ideas you're talking about, the less you can afford to let language get in the way.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Informal language is athletic clothing",
+      "l": "Plain language lets ideas move freely, the way sports clothes let a body move.",
+      "k": "join",
+      "b": "Experts' plain sentences show that plainness is enough. Their sparing jargon shows that precision doesn't need ornament. Their extra informality on hard topics shows that plainness actually helps. Together these say formal dress only slows ideas down.",
+      "q": "Informal language is the athletic clothing of ideas.",
+      "p": "para. 9"
+     }
+    ]
+   },
+   {
+    "t": "The exceptions are narrow",
+    "l": "Spoken language doesn't always win, but the cases where it loses are few and special.",
+    "c": [
+     {
+      "t": "Poetry plays by music's rules",
+      "l": "A poem is partly sound, so it can say things nobody would say in conversation.",
+      "q": "Poetry is as much music as text, so you can say things you wouldn't say in conversation.",
+      "p": "para. 10"
+     },
+     {
+      "t": "A rare few writers pull it off",
+      "l": "A handful of prose writers can use fancy language and still get away with it.",
+      "b": "Graham names no one. The point is that these writers are a small minority, not a model most people should copy."
+     },
+     {
+      "t": "Some writers want to be unclear",
+      "l": "When the goal is to hide meaning, as in corporate bad news or bogus academic writing, formal language does that job well.",
+      "e": "A company announcing layoffs as \"a realignment of our workforce to optimize strategic capacity\" is using murky language on purpose."
+     },
+     {
+      "t": "For nearly everyone else, speak",
+      "l": "Leaving aside music, rare talent and deliberate fog, plain spoken language is the better choice.",
+      "k": "join",
+      "b": "Poetry has a different goal. The gifted few are too rare to count. The deliberate obscurers want the opposite of clarity. Once those are set aside, anyone who wants to be understood should write as they talk."
+     }
+    ]
+   },
+   {
+    "t": "Use conversation as an editing filter",
+    "l": "Since writing in spoken language doesn't come naturally, check your draft against how you'd actually say it.",
+    "c": [
+     {
+      "t": "Ask of each sentence: would I say this?",
+      "l": "Write the first draft as usual, then test every sentence and swap in what you'd really say to a friend.",
+      "b": "This accepts that most people can't write conversationally on the first try. The fix happens in revision, one sentence at a time."
+     },
+     {
+      "t": "Read it out loud before publishing",
+      "l": "Graham reads each essay aloud and fixes whatever doesn't sound like conversation, even parts that are just awkward to pronounce.",
+      "b": "He isn't sure fixing sound-level awkwardness matters, but it costs little, so he does it anyway."
+     },
+     {
+      "t": "If it's hopeless, explain it instead",
+      "l": "When a draft is too stiff to fix line by line, explain it to a friend and use what you said as the new draft.",
+      "q": "Then replace the draft with what you said to your friend.",
+      "p": "para. 13",
+      "e": "After drafting a dense report, you tell a colleague over coffee what it says, then write down that explanation and throw the original away."
+     },
+     {
+      "t": "Your ear learns to hear the clank",
+      "l": "With practice the filter starts working while you write, so unspoken-sounding sentences jump out right away.",
+      "k": "join",
+      "b": "Sentence checks, reading aloud and the explain-it rewrite all train the same sense: noticing when a line is something you'd never say. Do it enough and the check moves from editing into the act of writing itself.",
+      "q": "When you write something you wouldn't say, you'll hear the clank as it hits the page.",
+      "p": "para. 11"
+     }
+    ]
+   },
+   {
+    "t": "An easy way to beat 95% of writers",
+    "l": "Because so few people manage to write like they talk, doing it is a cheap and large advantage.",
+    "k": "join",
+    "b": "This is where the essay's parts meet. Writing drifts into its own dialect, that dialect loses readers, plainness handles even hard ideas, the exceptions barely apply, and a simple filter fixes it. So a small habit puts you far ahead.",
+    "q": "If you simply manage to write in spoken language, you'll be ahead of 95% of writers.",
+    "p": "para. 15",
+    "c": [
+     {
+      "t": "Sounding like yourself is rare",
+      "l": "People often remark that Graham's essays sound like him talking, which shows how unusual that is.",
+      "b": "If everyone wrote in spoken language, nobody would comment on it, because everyone's writing would sound like them. The compliment reveals the gap.",
+      "q": "The fact that this seems worthy of comment shows how rarely people manage to write in spoken language.",
+      "p": "para. 14"
+     },
+     {
+      "t": "The bar is low, so the gain is big",
+      "l": "Since most writers stay in stiff written language, simply avoiding it sets you apart.",
+      "b": "You don't need rare talent to stand out here. You only need to stop doing what almost everyone else does by default."
+     },
+     {
+      "t": "One rule to keep",
+      "l": "Don't let any sentence through unless it's how you'd say it to a friend.",
+      "k": "join",
+      "b": "The rarity of conversational writing makes it valuable, and the low bar makes it reachable. Both reduce to a single gate every sentence must pass: the friend test."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

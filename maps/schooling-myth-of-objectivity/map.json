@@ -1,0 +1,407 @@
+{
+ "slug": "schooling-myth-of-objectivity",
+ "title": "Schooling and the Myth of Objectivity: Stalking the Politics of the Hidden Curriculum",
+ "author": "Henry A. Giroux",
+ "year": "1981",
+ "kind": "paper",
+ "themes": [
+  "Politics and power",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Journal article as printed (printed page numbers 282 to 304, shown at the foot of each page)",
+  "url": "https://mje.mcgill.ca/article/view/7420",
+  "license": "open access"
+ },
+ "tree": {
+  "t": "Schools teach hidden lessons that can be contested",
+  "l": "Besides the official subjects, schools quietly teach students who they are and where they belong, and teachers can expose and fight those lessons instead of pretending schooling is neutral.",
+  "b": "Giroux takes the idea of the **hidden curriculum**, the unspoken lessons carried by school routines, and argues that every existing way of studying it falls short. Some versions treat it as harmless socialization. Others see it as a trap nobody can escape.\n\nHis fix is to treat schools as places where power is both imposed and resisted. If the hidden curriculum is made central to teaching and tied to a goal of justice, teachers can use it to uncover whose interests school serves and to teach against them.\n\nThe title's \"myth of objectivity\" is the belief that school knowledge and routines are neutral, technical matters with no politics in them.",
+  "q": "Rather than celebrating objectivity and consensus, teachers must place the notions of critique and conflict at the centre of their pedagogical models.",
+  "p": 297,
+  "c": [
+   {
+    "t": "Born in an age of cost-cutting schools",
+    "l": "Giroux wrote as budget cuts and business pressure were pushing schools toward measurable skills and away from critical thinking.",
+    "k": "context",
+    "b": "Around 1980, recession and shrinking budgets turned talk about schools into talk about efficiency, control and measurement. Teaching focused on discrete competencies and basic skills, and political questions were recast as technical puzzles.\n\nBusiness leaders urged companies to fund only universities friendly to free enterprise, and endowed Chairs of Free Enterprise. One writer, James O'Toole, openly complained that schools were failing to produce enough passive, compliant workers.\n\nGiroux insists this was not new. Behaviorist curriculum models came partly from 1920s scientific management, and competency-based education from defense-industry systems engineering. Blaming it all on a short recession hides those roots, so he returns to the 1960s and 1970s debate on the hidden curriculum as a better starting point.",
+    "q": "the underlying instrumental logic that infuses educational theory and practice at the present time is not new. It has simply been recycled and repackaged",
+    "p": 283,
+    "e": "A district replacing class discussion with checklists of testable skills, justified as \"what the budget allows\"."
+   },
+   {
+    "t": "Schools are political, not neutral",
+    "l": "The early hidden curriculum debates showed that schools are tied to power and society, not neutral places that only teach facts.",
+    "b": "Before these debates, mainstream thinking treated the curriculum as socially and politically neutral and reducible to engineering behaviors. The hidden curriculum theorists of the late 1960s and 1970s broke that view, even though they drew very different conclusions.\n\nGiroux keeps their partial insights and wants to lift them out of their original frameworks into a fuller analysis.",
+    "c": [
+     {
+      "t": "Every school runs two curricula",
+      "l": "Next to the official lessons, schools teach unstated norms and values through their daily routines and relationships.",
+      "b": "The **overt curriculum** is the stated one: reading, maths, history, the teacher's objectives. The **hidden curriculum** is everything students absorb from how school is organized: who speaks, who waits, what gets praised, how time is controlled.\n\nThese lessons are systematic, not accidental, but they never appear in any official statement of what schools are for.",
+      "q": "the hidden curriculum as those unstated norms, values, and beliefs embedded in and transmitted to students through the underlying rules that structure the routines and social relationships in school",
+      "p": 286,
+      "e": "Raising your hand and waiting to be called on teaches that speaking is a permission granted by authority."
+     },
+     {
+      "t": "Schools can't be studied as black boxes",
+      "l": "Measuring only what goes in and comes out of schools hides what teachers and students actually experience inside them.",
+      "b": "Earlier research treated the school as a **black box**: it compared inputs such as family background with outputs such as test scores and job outcomes, without looking at daily classroom life.\n\nThe hidden curriculum work linked what happens inside classrooms to the economic and political society around them, and showed schools as institutions tied to power and control.",
+      "q": "schools were merely viewed as black boxes",
+      "p": 284
+     },
+     {
+      "t": "Schools shape people, not just knowledge",
+      "l": "Schools control which meanings count and help form students' personalities, so they stand between society and each person's mind.",
+      "b": "Theorists agreed that schools \"process\" people as well as knowledge. They help produce the needs and identities students carry into adult life, including relations of class, race and gender.\n\nGiroux separates **ideologies about schools**, the stated versions of what schools are for, from **ideologies in schools**, the habits, relationships and informal culture of daily school life. The gap between the two is where analysis starts."
+     },
+     {
+      "t": "Classroom common sense is socially made",
+      "l": "The values that guide classrooms feel natural, but they are built from particular political assumptions, not universal truths.",
+      "b": "What counts as good behavior, real ability or proper knowledge seems obvious to teachers. Giroux argues these are not truths fixed in advance (*a priori universals*) but social constructions that favor some groups and their assumptions.",
+      "e": "Treating quiet stillness as a sign of a \"good student\" reflects one culture's idea of respect, not a law of learning."
+     },
+     {
+      "t": "Description must become critique",
+      "l": "It isn't enough to describe hidden lessons; we must show how they control people and give different classes different schooling.",
+      "k": "join",
+      "b": "The four insights add up to a demand. Two curricula, schools tied to society, schools shaping people, and common sense as constructed: together they show that hidden lessons have political effects.\n\nSo the real task is to analyze the hidden curriculum as an agent of **social control** that hands out different kinds of schooling to different classes of students. Giroux notes that descriptions of it greatly outnumber critical analyses of how it works and what it does.",
+      "q": "analyses of the hidden curriculum gain some theoretical mileage only when they move from description to critique.",
+      "p": 286
+     }
+    ]
+   },
+   {
+    "t": "Every existing theory of it falls short",
+    "l": "The traditional, liberal and radical accounts of the hidden curriculum each see part of the picture and miss the rest.",
+    "b": "Giroux sorts the literature into three ideal types. They are not just different styles of research; they rest on clashing world views about what social reality is.\n\nHe examines each for the interests it represents, the insights it offers and the limits that stop it from grounding a critical pedagogy, meaning a way of teaching that questions power.",
+    "q": "the previous work on the hidden curriculum is either too functional or too pessimistic, and that such work needs to be critically engaged and redefined.",
+    "p": 286,
+    "c": [
+     {
+      "t": "Each theory is defined by its unasked questions",
+      "l": "To understand a theory, look at the questions it asks and also the ones it never asks.",
+      "b": "Giroux borrows the term **problematique**: the set of questions that drives a theory, the questions it leaves out, and how the two relate. Comparing the three approaches by their problematiques shows what each one is built to see and built to ignore.",
+      "q": "The problematique of any theoretical approach refers not only to the questions that govern its mode of social inquiry, but to the questions not asked, and the relationship between them.",
+      "p": 287
+     },
+     {
+      "t": "Traditional: hidden lessons keep society stable",
+      "l": "Traditional theorists see the hidden curriculum as a good thing that trains children to fit the society that already exists.",
+      "b": "This approach asks what makes the existing society possible. It values consensus, cohesion and stability, so it accepts the dominant values and studies only how they get taught. Its main figures are Talcott Parsons, Robert Dreeben and Philip Jackson.",
+      "c": [
+       {
+        "t": "School teaches norms the family can't",
+        "l": "For functionalists, school is where children learn the impersonal rules of adult society, such as achievement and independence.",
+        "b": "Parsons and Dreeben take a **functionalist** view: institutions exist to meet society's needs. Dreeben says school teaches four norms the family cannot: independence, achievement, universalism (being judged by the same standards as everyone) and specificity (being treated in a narrow role rather than as a whole person).\n\nCrowds, praise, power and uniform tasks in the classroom build the patience and discipline needed for hierarchical work."
+       },
+       {
+        "t": "Jackson's doubts end in cheerful conformity",
+        "l": "Jackson notices that classrooms make children endure power in silence, but concludes they simply need to adapt to it.",
+        "b": "Jackson sometimes sounds critical, noting that students must learn to suffer in silence and that classroom power sits uneasily with democratic ideals. But he ends by calling school a preparation for life in which power is a fact to adapt to. For Giroux the critical tone dissolves into a celebration of fitting in.\n\nRachel Sharp makes the same point: Jackson and Dreeben see the hidden curriculum as benign and never discuss its role in sustaining a class society."
+       },
+       {
+        "t": "Power vanishes behind a fixed society",
+        "l": "By accepting society as it is, the traditional view erases conflict, ideology and the abuse of power from the picture.",
+        "k": "join",
+        "b": "The two parts combine into one blind spot. If school's job is to pass on society's norms, and adapting to power is maturity, then nobody asks whose interests those norms serve.\n\nStudents become bundles of behavior, learning becomes the transfer of fixed knowledge, and schools seem to float free of capitalism and its class and gender discrimination.",
+        "q": "In the end, the notions of conflict and ideology disappear from this perspective",
+        "p": 288
+       }
+      ]
+     },
+     {
+      "t": "Liberal: meaning is negotiated in class",
+      "l": "Liberal theorists study how teachers and students build meaning together and how knowledge is shaped inside the classroom.",
+      "b": "The liberal approach treats knowledge as a social construction, not something simply handed down. It asks how meaning gets produced in the classroom, studying the hidden content of schooling, the rules of teacher-student talk, and the commonsense categories people use.\n\nIts service is twofold. It exposes how technocratic, supposedly objective models hide the value-laden patterns underneath, and it builds teaching models that take seriously intentions, consciousness and relationships.",
+      "c": [
+       {
+        "t": "Teachers' labels can guarantee failure",
+        "l": "Nell Keddie found teachers taught the same course differently to working-class and middle-class students based on assumptions about ability.",
+        "b": "Teachers believed middle-class and working-class students came with different interests. Middle-class students got richer treatment of the material and their involvement was encouraged.\n\nSuccess turned out to depend less on intelligence than on willingness to accept the teacher's framework and leave everyday knowledge behind.",
+        "q": "Working class students were taught how to follow rules, which usually meant learning how not to ask questions or raise issues that challenged teacher-based assumptions.",
+        "p": 290
+       },
+       {
+        "t": "Teachers and students shape each other",
+        "l": "Classroom studies show socialization runs both ways, with students limiting and changing what teachers do.",
+        "b": "Researchers like Hugh Mehan reject the idea that the hidden curriculum is uniformly repressive or flows only from the teacher. They show teachers and students setting limits on each other's actions and jointly producing classroom meaning. Giroux puts Mehan's \"insight\" in scare quotes: it is true but thin.",
+        "q": "a teacher teaches a child, while the child teaches the teacher",
+        "p": 290
+       },
+       {
+        "t": "Vallance empties the concept",
+        "l": "Elizabeth Vallance defines the hidden curriculum so neutrally that it ends up saying only that schools are mysterious.",
+        "b": "Vallance admits the hidden curriculum may involve authoritarian, class-based control, but adopts an apolitical definition. Wary of systematic theory, which she links to arrogance, she ends up valuing the concept mainly because it reminds us that much of schooling is too subtle to ever capture. Giroux finds this explains almost nothing."
+       },
+       {
+        "t": "Merelman blames the teachers",
+        "l": "Richard Merelman traces hidden lessons to school's split between democracy and control, then blames mediocre teachers for them.",
+        "b": "Merelman says the hidden curriculum comes from schools trying both to teach democratic values and to keep control. He never asks whether that split comes from capitalist society itself, which confines democracy to politics while accepting inequality in the economy.\n\nUnable to see those wider causes, he blames teachers, citing their low grades and calling many of them intellectual mediocrities."
+       },
+       {
+        "t": "Without structure, critique turns relativist",
+        "l": "By ignoring how society's power shapes schools, the liberal view either treats all views as equal or blames the victims.",
+        "k": "join",
+        "b": "Each liberal study adds something real: Keddie shows labels at work, Mehan shows two-way influence. But Vallance and Merelman reveal where the approach leads when it ignores structure.\n\nWith no account of how powerful groups shape school knowledge, it has no way to judge competing claims (relativism) and pins failures on individuals (blaming the victim). Hierarchical management, teacher isolation, poor material conditions and school-board pressure all vanish.",
+        "q": "powerlessness is confused with passivity and pedagogical failings are reduced to questions of mindlessness, ignorance or individual failings.",
+        "p": 292
+       }
+      ]
+     },
+     {
+      "t": "Radical: school mirrors the workplace",
+      "l": "Radical theorists argue the hidden curriculum reproduces class domination by training each class for its place in the economy.",
+      "b": "The radical approach swaps consensus for conflict and swaps classroom meaning-making for social structure. It asks how schooling reproduces dominance, exploitation and inequality between classes.\n\nIts gains are real: it explains schooling's political role through class and domination, and it points to forces outside the classroom that shape what happens inside it.",
+      "c": [
+       {
+        "t": "Tracks copy the jobs they feed",
+        "l": "The correspondence principle says school relationships roughly match workplace relationships, so different tracks prepare different classes for different jobs.",
+        "b": "In *Schooling in Capitalist America*, Bowles and Gintis argue the form of socialization, more than the content of lessons, prepares each class for its place in the workforce. This is the **correspondence principle**.\n\nRoslyn Mickelson's research applies it: working-class tracks feature close supervision like low-level jobs, while college-bound tracks teach self-control like upper white-collar work.",
+        "q": "vocational and general tracks, where most working-class adolescents are channeled, emphasize rule-following and close supervision",
+        "p": 294,
+        "e": "A vocational class with strict bell-to-bell tasks versus an honors seminar where students set their own project deadlines."
+       },
+       {
+        "t": "A link is not a mirror",
+        "l": "Schools are connected to the economy, but that doesn't make them a simple copy or effect of it.",
+        "b": "Giroux accepts that schools stand in some relation to the industrial order. But assuming the relation is pure correspondence, or cause and effect, misreads it. Schools serve capitalism and also serve other interests, some of them opposed to the economic order."
+       },
+       {
+        "t": "Students and teachers push back",
+        "l": "People in schools sometimes resist, sometimes modify and sometimes conform, but they are never just puppets of the economy.",
+        "b": "Radical accounts treat socialization as one-dimensional and people as passive role-bearers. There is no fixed link between an institutional role and how people interpret it. Teachers and students produce and reshape information, not just receive it, so the theory lacks any account of consciousness, resistance or culture.",
+        "q": "in no sense do teachers and students uniformly function in schools as simply the passive reflex of the logic of capital.",
+        "p": 294
+       },
+       {
+        "t": "Class is not the only domination",
+        "l": "Radical accounts focused on class and largely ignored racial oppression and gender discrimination in schools.",
+        "b": "Citing feminist critics such as Angela McRobbie and Madeleine MacDonald, Giroux notes the absence of detailed studies of race or gender in these accounts."
+       },
+       {
+        "t": "Air-tight domination breeds despair",
+        "l": "If school is pure domination, nothing can be done, and that hopelessness ends up helping the domination it condemns.",
+        "k": "join",
+        "b": "The parts combine into one flaw. Treat school as a mirror of work, erase resistance, flatten all oppression into class, and you get a picture of total control.\n\nSuch a picture leaves no room for social change or oppositional teaching, so it ends up reproducing the very domination it claims to resist.",
+        "q": "they help to provide a blue-print for cynicism and despair",
+        "p": 295
+       }
+      ]
+     },
+     {
+      "t": "Structure and agency got split apart",
+      "l": "All three views treat social structure and human action as opposites, when in fact each shapes the other.",
+      "k": "join",
+      "b": "The traditional view sees stable structure and no conflict. The liberal view sees active people and no structure. The radical view sees crushing structure and no active people. The problematique lens shows each one's unasked questions.\n\nGiroux calls them all **undialectical**: none grasps that structure and agency, though distinct, constantly act on each other. Caught between watered-down functionalism and unbounded subjectivity, the literature leaves meaning floating in a historical or structural vacuum.",
+      "q": "portrayed the modalities of structure and human agency as opposing forces rather than forces that, while somewhat distinct, affect each other.",
+      "p": 296
+     }
+    ]
+   },
+   {
+    "t": "Redefine the hidden curriculum",
+    "l": "To be useful, the hidden curriculum must move to the center of curriculum theory, include school knowledge, and serve a goal of liberation.",
+    "b": "Giroux wants to rescue the concept from its own intellectual heritage. He proposes three changes.",
+    "c": [
+     {
+      "t": "Put critique at the center of curriculum theory",
+      "l": "Curriculum theory must routinely question the assumptions behind its own logic and language.",
+      "b": "Right now the hidden curriculum sits at the margins of curriculum theory. Giroux wants it at the center, which means curriculum theory must build in **critique**: the habit of asking what values and interests lie behind its own categories."
+     },
+     {
+      "t": "Look at what school knowledge leaves out",
+      "l": "The concept should cover not only classroom relationships but the silences and messages built into what schools teach.",
+      "b": "Hidden lessons live in relationships and routines, and also in the form and content of school knowledge: what is included, what is missing, and how it is framed. These **structural silences** are as much part of the hidden curriculum as seating plans and bells."
+     },
+     {
+      "t": "Tie the concept to liberation",
+      "l": "Uncovering hidden assumptions isn't enough; the point must be dignity and social justice.",
+      "b": "Using the concept only as a tool to interpret, with good intentions, does not go far enough. It needs a purpose: freeing people from the forms of control it exposes.",
+      "q": "It is crucial that the notion of the hidden curriculum also be linked to a notion of liberation, grounded in the values of personal dignity and social justice.",
+      "p": 295
+     },
+     {
+      "t": "A theory of reproduction and transformation",
+      "l": "The redefined concept explains both how schools reproduce inequality and how they can help change it.",
+      "k": "join",
+      "b": "Putting critique at the center, widening the focus to knowledge, and aiming at liberation combine into one kind of theory. It must show how schools reproduce society and also how they can transform it.\n\nAt its core, it links the study of human consciousness and action to the study of structures, showing how they interpenetrate rather than treating them as separate concerns."
+     }
+    ]
+   },
+   {
+    "t": "Schools as sites of struggle",
+    "l": "A better model sees schools as places where people are shaped by power and also act on it.",
+    "b": "This is Giroux's outline of a theoretical model to replace the three failed approaches.",
+    "c": [
+     {
+      "t": "People are both constrained and mobilized",
+      "l": "In school, social structures limit people while also giving them ways to act.",
+      "b": "Schools should be studied in historical and present-day terms as places where structure and agency meet in social practices, within constraints that keep changing. Different groups both accept and reject the mix of culture, knowledge and power that gives schooling its form."
+     },
+     {
+      "t": "Schools sit inside a whole social system",
+      "l": "Schools must be understood through their links to the economic and political institutions that control wealth and culture.",
+      "b": "Giroux calls this a **theory of totality**: no part makes sense alone. Schools are connected to the institutions that produce, distribute and legitimate **economic capital** (money, property) and **cultural capital** (the knowledge and tastes that count as valuable).\n\nThis relational view only works if it explains how power and knowledge tie schools to wider inequality."
+     },
+     {
+      "t": "Critique replaces the cult of objectivity",
+      "l": "Teachers should reject theories that reduce schooling to learning techniques and put critique and conflict at the center.",
+      "b": "Learning theory and **technocratic rationality** (treating education as a technical problem of efficiency) ignore social change, power and conflict. They focus on what is immediately visible.\n\nThe hidden curriculum concept rejects that immediacy. Critique cuts through the distortions working silently behind school labels and routines, and is itself a form of resistance and oppositional teaching."
+     },
+     {
+      "t": "Power works through people, not only on them",
+      "l": "Power is not just a weight pressing down; it also flows through the ways people make sense of the world.",
+      "b": "Following Michel Foucault, power is a process always in play, not a fixed thing. Part of it is productive, built into the language and abilities people use to understand their lives. If power is reduced to domination, human agency drops out of educational theory.",
+      "q": "power must be seen as a force that works both on people and through them.",
+      "p": 297
+     },
+     {
+      "t": "Domination is never total",
+      "l": "Because people act within structures and power runs through them, schools are always sites of domination and of contest.",
+      "k": "join",
+      "b": "The four parts combine here. If people are constrained and mobilized, schools sit in a wider system of inequality, critique can cut through the routines, and power runs through people's own meanings, then control can never be complete.\n\nTeachers must study both how domination works in school and how students reproduce and resist it through their own lived experience, as Paul Willis showed in *Learning to Labour*. This is the element Giroux calls most missing from the literature.",
+      "q": "domination is never total in this perspective, nor is it simply imposed on people.",
+      "p": 297
+     }
+    ]
+   },
+   {
+    "t": "Teachers turn critique into practice",
+    "l": "In the classroom, teachers can examine school culture, ideology, materials and their own work to teach against hidden domination.",
+    "b": "Seeing schools as reproducing class, gender and racial relations matters only if the analysis serves new ways of teaching. Giroux lays out the elements.",
+    "c": [
+     {
+      "t": "Ask whose culture the school serves",
+      "l": "Teachers should ask where school culture comes from and whose interests it serves, especially when it clashes with students' lives.",
+      "b": "Domination and resistance register where the **school culture** meets the contradictory **lived experience** students and teachers bring in. There, culture gets split into legitimate and illegitimate, essential and inessential, and conformity, tension and resistance grow around those lines.\n\nSchool cultures vary, but all sit inside a network of power relations they cannot escape. Teachers must take seriously both school routines and the meanings students from different social groups bring, which fit the school culture to different degrees.",
+      "q": "where such a culture comes from, whose culture is being implemented, whose interests it serves, and how it gets inscribed and sustained in school discourse and social practices.",
+      "p": 298,
+      "e": "A school that treats one way of speaking as \"correct\" while students hear another at home every day."
+     },
+     {
+      "t": "Ideology hides and reveals",
+      "l": "Ideology is the beliefs and codes people live by, and it can both distort reality and help people see it.",
+      "b": "Giroux uses **ideology** for the beliefs, values and feelings in people's minds and personalities, and for the codes built into routines and cultural images. As distortion it becomes **hegemonic**, meaning it secures consent to domination. As illumination it allows reflection and grounds action.",
+      "q": "Ideology both distorts and illuminates the nature of social reality.",
+      "p": 298,
+      "c": [
+       {
+        "t": "Beliefs versus practices",
+        "l": "Theoretical ideologies live in the categories people think with; practical ideologies live in classroom relations and routines.",
+        "b": "**Theoretical ideologies** are the beliefs and values inside the categories teachers and students use to interpret teaching. **Practical ideologies** are the messages and norms inside classroom social relations and practices."
+       },
+       {
+        "t": "Talk and experience versus material texts",
+        "l": "Ideology lives in what people say and experience, and also in physical artifacts like textbooks and films.",
+        "b": "Giroux separates discourse and lived experience from the **material grounding** of ideology in school texts, films and other visual and audio media."
+       },
+       {
+        "t": "Ideology matters in relation to society",
+        "l": "These classroom ideologies get their meaning partly from how they connect to the wider relations of society.",
+        "b": "No classroom ideology can be read on its own. Its significance depends on its **articulation**, its linkage, with broader social relations."
+       },
+       {
+        "t": "Ideology's positive moment",
+        "l": "Ideology also gives people ground to stand on and move from, which critics of schooling have ignored.",
+        "k": "join",
+        "b": "The three distinctions give teachers a map for reading ideology in beliefs, practices, talk, materials and their ties to society. That map reveals what educational critics missed: ideology can also mobilize.\n\nFollowing Gramsci and Aronowitz, ideologies mobilize people and form the terrain where they become aware of their position. Giroux adds a caution: reflection is not the same as liberation, since economic and political conditions limit its effect.",
+        "q": "It is the positive moment in the dialectic of ideology that has been ignored by educational critics.",
+        "p": 298
+       }
+      ]
+     },
+     {
+      "t": "Teachers question their own assumptions",
+      "l": "Teachers should examine how their own beliefs about learning, authority and objectivity shape their classrooms.",
+      "b": "Ideology becomes a tool teachers can turn on themselves. Taken-for-granted ideas about learning, achievement, teacher-student relations, objectivity and school authority all need critical review. Teachers must also face their own self-formation and their role as intellectuals who pass on the dominant culture.",
+      "q": "the concept of ideology provides a starting point for raising questions about the social and political interests that underlie many of the pedagogical assumptions that are taken for granted by teachers.",
+      "p": 299
+     },
+     {
+      "t": "Affirm students' histories, then sharpen them",
+      "l": "Students whose lives clash with school culture need classrooms that respect their histories and give them tools to see how they are shaped.",
+      "b": "Some students feel daily humiliation and powerlessness because their lives are at odds with school culture. Classroom relations that \"freeze\" critical inquiry must be judged by whether they help or hinder growth.\n\nFor Giroux, **relevance** means two things at once: affirming students' experience and helping them examine how they have become part of social reproduction, so they can build a self-managed life.",
+      "q": "These students need to be placed in classroom social relationships that affirm their own histories and cultures",
+      "p": 299
+     },
+     {
+      "t": "Read the textbook against the grain",
+      "l": "Teachers must learn to decode the political messages in both the content and the form of curriculum materials.",
+      "b": "Teachers often trust the textbook as the source of knowledge. A major National Science Foundation study found the conventional textbook dominated social studies, with knowing reduced to information.",
+      "c": [
+       {
+        "t": "Textbooks preach harmony and nation",
+        "l": "Studies found social studies books stressed consensus and nationalism and left out class conflict and labour history.",
+        "b": "Jean Anyon's content analyses found social studies books dominated by:\n\n- over-valuing of social harmony and political consensus, with little on struggle or class conflict\n- intense nationalism and chauvinism\n- near-total exclusion of labour history\n- myths about political, economic and social life\n\nThomas Popkewitz found a conservative bias toward existing institutions in discipline-centered social studies.",
+        "e": "A history chapter that tells the story of the railroads through owners and inventors, with no word about strikes."
+       },
+       {
+        "t": "Silences carry messages",
+        "l": "What a text leaves out, and how it arranges what it includes, teaches as much as what it says.",
+        "b": "Teachers must learn to spot the messages in a text's structure: focusing on individuals while excluding collective action, placing fine art beside descriptions of poverty, or using language that discourages critical engagement.",
+        "q": "It is the significant \"silences\" of a \"text\" that also have to be uncovered.",
+        "p": 300
+       },
+       {
+        "t": "Materials carry a politics",
+        "l": "Curriculum materials teach a worldview through both their content and their form, so decoding them is part of a teacher's job.",
+        "k": "join",
+        "b": "The biased content Anyon found and the structural silences in presentation combine into one point: textbooks are not neutral carriers of facts. Learning to read them critically is part of the self-awareness teachers need."
+       }
+      ]
+     },
+     {
+      "t": "Challenge the school's division of labour",
+      "l": "When specialists design content, methods and tests, teachers are reduced to following rules, and that lesson in powerlessness reaches students too.",
+      "b": "Pre-packaged curriculum kits build objectives, skills, methods and evaluation into the program, splitting **conception** from **execution**. This is **de-skilling**: teachers lose the need to understand and only follow instructions.\n\nThe split between mental and manual work reappears inside teaching. Teachers must challenge it collectively, because its hidden message, don't think, follow the rules, works against them and their students. As Apple and Feinberg warn, the teacher becomes a mere conduit between a homogenized curriculum and the child.",
+      "q": "Assembly line control, in this case, parades as the newest insight in curriculum development.",
+      "p": 300
+     },
+     {
+      "t": "From reproducers to mobilizers",
+      "l": "Teachers can stop passing on the dominant culture and start helping students question and change it.",
+      "k": "join",
+      "b": "Each practice feeds the shift. Asking whose culture school serves locates the conflict. A theory of ideology gives tools to read it. Self-examination turns the tools on teachers' own assumptions. Affirming students gives the critique a human base. Decoding materials and challenging de-skilling free teachers to think.\n\nTogether they move teachers from **agents of cultural reproduction** to **agents of cultural mobilization**.",
+      "q": "if teachers are to move beyond the role of being agents of cultural reproduction to agents of cultural mobilization",
+      "p": 299
+     }
+    ]
+   },
+   {
+    "t": "Schools as ground for counter-hegemony",
+    "l": "A redefined hidden curriculum makes schools real places to resist the dominant order, though not enough on their own to change society.",
+    "k": "join",
+    "b": "Every branch leads here. The early insights show schools are political. The failed theories show what to avoid: false celebration of subjectivity, or treating people as props for structures. The redefinition and the model show schools as sites of contest. Classroom practice gives teachers the tools.\n\nThe hidden curriculum, widened to every ideological instance that silently reproduces dominant assumptions, becomes a basis for **counter-hegemonic** practice: work that challenges the consent the dominant order relies on.",
+    "q": "it will provide the foundation for using the schools as important sites to wage counter-hegemonic practices.",
+    "p": 301,
+    "c": [
+     {
+      "t": "From reproduction to intervention",
+      "l": "The focus shifts from explaining how schools copy society to asking how people can act within them.",
+      "b": "Most writing on the hidden curriculum fixated on how culture gets reproduced. Giroux's version makes **cultural intervention and social action** the main concern."
+     },
+     {
+      "t": "Schools alone won't change society",
+      "l": "Critical teaching cannot transform society by itself, but it can lay foundations for wider change.",
+      "b": "Giroux is careful not to overclaim. His approach will not change the larger society on its own. Ideology as reflection also works within economic and political conditions that limit its effects. Schools are one important site among others."
+     },
+     {
+      "t": "Opposition can do what domination does",
+      "l": "If dominant ideas help keep society as it is, organized opposing ideas can help change it.",
+      "b": "Giroux closes with Geoff Whitty: just as hegemonic ideological practice plays a crucial role in reproducing society, oppositional practice can play a role in transforming it, if it is well organized.",
+      "q": "so can oppositional ideological practice, if appropriately organized, play a significant role in social transformation.",
+      "p": 301
+     },
+     {
+      "t": "Critique as modest, real hope",
+      "l": "Neither naive nor hopeless, critical teaching offers a grounded hope that schools can help change the world.",
+      "k": "join",
+      "b": "The shift to intervention gives the direction, the admitted limits keep it honest, and Whitty's symmetry gives the reason to act. Together they steer between the radical despair Giroux rejected and empty optimism: schools are neither neutral nor sealed, so organized critique inside them matters."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "McGill Journal of Education",
+ "sub": "Everything is political"
+}

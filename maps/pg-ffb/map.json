@@ -1,0 +1,205 @@
+{
+ "slug": "pg-ffb",
+ "title": "Filters that Fight Back",
+ "author": "Paul Graham",
+ "year": "2003",
+ "kind": "essay",
+ "themes": [
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay from paulgraham.com, August 2003. There are no page numbers, so citations name the main text or the numbered note.",
+  "url": "https://paulgraham.com/ffb.html"
+ },
+ "tree": {
+  "t": "Spam filters should hit back at spammers",
+  "l": "If spam filters automatically visited every link in suspected spam, the spammer's huge mailing volume would flood his own servers and wreck his business.",
+  "b": "Graham proposes a \"punish\" mode for spam filters. When a filter suspects a message is spam, it would visit (\"spider\") every web address in it, perhaps many times over.\n\nOne person doing this changes nothing. If popular email programs did it, every spam sent would bring a visit back to the spammer's site. The tool spammers rely on, sending vast numbers of messages, would turn against them.",
+  "q": "it would be hard to imagine a more perfectly targeted counterattack on spammers.",
+  "p": "Main text",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The idea grew out of a working filter that already followed links, and out of a joke in an earlier Graham essay.",
+    "k": "context",
+    "b": "Richard Jowsey's filter, death2spam, already followed links in borderline cases to check what sat at the other end, and it worked well. Graham asked why it should do this only in borderline cases, and only once.\n\nIn his earlier essay *Will Filters Kill Spam?* he had noted, as an amusing side effect, that filters following spam links would pound spammers' servers. The more he thought about it, the more it looked like a serious idea."
+   },
+   {
+    "t": "Email is too passive",
+    "l": "Today's email system just does what it's told, so senders face no pushback however much junk they send.",
+    "b": "Plenty of people had pointed out the passivity problem. Every proposed fix so far meant inventing new email protocols, which are the shared rules all mail software would have to agree on and adopt.\n\nGraham's idea needs no new protocol. It is just a feature that individual filters could switch on.",
+    "q": "As many people have noted, one of the problems with the current email system is that it's too passive.",
+    "p": "Main text",
+    "e": "A doorbell rings for anyone who presses it. Nothing in it can tell a neighbour from a salesman pressing a thousand doorbells a day."
+   },
+   {
+    "t": "Spam volume becomes the spammer's weakness",
+    "l": "Every spam sent brings a visit back, so sending more spam means suffering more load.",
+    "q": "The huge volume of the spam, which has so far worked in the spammer's favor, would now work against him, like a branch snapping back in his face.",
+    "p": "Main text",
+    "c": [
+     {
+      "t": "Each email triggers a server hit",
+      "l": "Spam that goes out by the million comes back as visits by the million.",
+      "q": "Pump out a million emails an hour, get a million hits an hour on your servers.",
+      "p": "Main text"
+     },
+     {
+      "t": "The spammer's costs rise",
+      "l": "All those automatic visits eat bandwidth, the data traffic a website pays to serve.",
+      "b": "The spammer's bandwidth use \"would go through the roof.\" Serving pages to millions of robot visitors costs real money, and the costs grow exactly as fast as he sends spam."
+     },
+     {
+      "t": "The spammer's sales fall",
+      "l": "Overloaded servers grind to a halt, so the few real buyers can't reach the site.",
+      "b": "The damage isn't only cost. A server buried under automatic requests stops answering, which shuts out the people who would actually have responded to the spam and bought something."
+     },
+     {
+      "t": "Users can turn the pain up",
+      "l": "Each user could set how many times the filter visits every link in a suspected spam.",
+      "b": "The proposed setting is a number, n. Each link in a suspected spam gets fetched n times, and the user picks n. One filter fetching a link many times multiplies the effect."
+     },
+     {
+      "t": "A counterattack aimed only at spammers",
+      "l": "The load lands on the people sending spam and grows with how much they send.",
+      "k": "join",
+      "b": "Rising costs and falling sales come from the same mechanism. Each spam calls back a hit, and users can multiply each hit. Because the pain scales with the spammer's own volume, the people who send the most are hurt the most."
+     }
+    ]
+   },
+   {
+    "t": "Aim only at real spam sites",
+    "l": "The crawling has to be limited to confirmed spam sites so innocent websites never get flooded.",
+    "c": [
+     {
+      "t": "Mass-mailed links are usually spam, not always",
+      "l": "A link sent to millions of people is almost always spam, but some innocent ones are too.",
+      "b": "Free email services such as Yahoo Mail and Hotmail put a link at the bottom of every message their users send. Those links travel to millions of inboxes, yet the sites are not spammers. Crawling every link blindly would hammer them.",
+      "e": "A \"Get your free email at Hotmail\" footer shows up in millions of perfectly normal messages."
+     },
+     {
+      "t": "Crawl only human-checked blacklists",
+      "l": "Filters should only crawl sites that people have inspected and listed as advertised by spam.",
+      "b": "A blacklist is a list of banned sites. Here a site goes on the list only after a human has looked at it, which guards against mistakes and against people trying to aim the flood at an innocent target.\n\nSpeed isn't a problem. A spam campaign lasts at least several hours, enough time to list a new site while the campaign is still running.\n\nGraham first called these lists \"whitelists\" in the hope of making them harder to attack legally. Readers found that confusing, so he switched to \"blacklist.\""
+     },
+     {
+      "t": "Use several blacklists",
+      "l": "Several independent lists are safer than one, which could be attacked or misused.",
+      "q": "A single point of failure would be vulnerable both to attack and abuse.",
+      "p": "Note 2"
+     },
+     {
+      "t": "Scale the visits to the evidence",
+      "l": "The number of visits could rise with how many spams have mentioned a site, not stay fixed.",
+      "b": "Graham suggests making n depend on how many spams mentioning the site have been seen. A site that shows up in a few messages gets little traffic. One pushed in a huge campaign gets a lot. This is another layer of protection against accidents and abuse."
+     },
+     {
+      "t": "Force, but only where it is earned",
+      "l": "Human review, several lists and evidence-scaled visits together keep the punishment off the innocent.",
+      "k": "join",
+      "b": "Mass-mailed links are a good but imperfect sign of spam. Human-checked lists catch the exceptions, several lists remove any single target for abuse, and scaling visits to evidence tunes the force. Together they make the counterattack safe enough to switch on widely."
+     }
+    ]
+   },
+   {
+    "t": "The crawl must look like a real visitor",
+    "l": "Filters have to behave like ordinary browsers so spammers can't spot and ignore them.",
+    "c": [
+     {
+      "t": "Follow redirects and click-through pages",
+      "l": "The filter must follow forwarding links and sometimes go more than one link deep.",
+      "b": "Spammers often send links that forward somewhere else, or land on a page that just says \"click here.\" A useful filter follows these to reach the real sales page."
+     },
+     {
+      "t": "Be indistinguishable from popular browsers",
+      "l": "The filter's web requests should match those of common browsers, down to their order and referrer.",
+      "b": "If a spammer could tell filter visits from human ones, he could simply refuse to answer the filters. The referrer is the part of a web request that says which page the visitor came from. Matching it, and the order of requests, leaves nothing to filter out."
+     },
+     {
+      "t": "A slow response counts as evidence",
+      "l": "If a linked site doesn't answer in time, the filter should treat the email as probably spam.",
+      "b": "A site that goes silent, perhaps because it is already buried under filter traffic, shouldn't let its spam slip through. The filter defaults to a fairly high spam probability."
+     },
+     {
+      "t": "A crawl the spammer can't dodge",
+      "l": "Following every hop, blending in and treating silence as guilt leave the spammer nowhere to hide.",
+      "k": "join",
+      "b": "Following redirects reaches the real site, browser-like requests stop him from screening the filters out, and timeouts stop him from escaping by going quiet. Each closes an exit the others leave open."
+     }
+    ]
+   },
+   {
+    "t": "The majority can finally stop the gullible",
+    "l": "Most people ignore spam, and this gives them a way to keep the few who answer it from paying off.",
+    "c": [
+     {
+      "t": "Spam aims at the gullible few",
+      "l": "Spammers mail everyone only to reach the small number of people who will respond.",
+      "b": "Most recipients will never buy anything. They get spam anyway because mailing everyone is the cheapest way to find the few who will.",
+      "q": "The non-gullible recipients are merely collateral damage.",
+      "p": "Main text"
+     },
+     {
+      "t": "Spam lasts as long as someone answers",
+      "l": "The sensible majority keeps getting spam until the gullible stop responding, or can be blocked from it.",
+      "b": "Ignoring spam yourself doesn't help, because the spammer only needs the few who reply. The majority has to break the link between spammer and buyer."
+     },
+     {
+      "t": "Fast connections are enough",
+      "l": "Only users with high-bandwidth connections could crawl heavily, but there are plenty of them.",
+      "b": "Fetching links over and over takes a fast internet connection. Not everyone has one, but enough people do to cause spammers serious trouble."
+     },
+     {
+      "t": "The fix mirrors the problem",
+      "l": "Spam uses the majority to reach the few, and the filters use the majority to cut the few off.",
+      "k": "join",
+      "b": "Spammers profit by hitting everyone to reach the gullible. Auto-retrieving filters let that same broad majority, through its faster connections, jam the servers the gullible would visit. The many who were collateral damage become the defense."
+     }
+    ]
+   },
+   {
+    "t": "It can be tested a piece at a time",
+    "l": "Unlike new protocols, this scheme can be tried on a small slice of the spam problem first.",
+    "b": "Graham admits he can't be sure the plan works until it has been tried. Its advantage is that it can be tried in part. He suggests running the filters only against sites whose domains begin with A.",
+    "q": "If spammers start to avoid such domains, we'll know we're winning, and we can roll down the rest of the alphabet one letter at a time.",
+    "p": "Closing note"
+   },
+   {
+    "t": "Spam becomes a plague of the unprotected",
+    "l": "Spammers' cheapest defense is to honor unsubscribe requests, so spam would hit only people without the right software.",
+    "k": "join",
+    "b": "The pieces combine. The rebound makes spam costly, the blacklists keep the rebound safe, the browser mimicry makes it hard to escape, and the high-bandwidth majority supplies the force. Spammers then have to adapt, and the easiest way to adapt changes what spam is.",
+    "q": "spam would, like OS crashes, viruses, and popups, become one of those plagues that only afflict people who don't bother to use the right software.",
+    "p": "Main text",
+    "c": [
+     {
+      "t": "Big spammers could defend themselves",
+      "l": "The largest spammers could probably shield their servers, so this wouldn't quite kill spam.",
+      "b": "Graham doesn't claim total victory. Well-funded operations might build servers that survive the load."
+     },
+     {
+      "t": "Working unsubscribe links are the cheap way out",
+      "l": "The easiest way to escape the flood is to include an unsubscribe link that really works.",
+      "b": "Shielding servers is costly. Letting filters unsubscribe their users is cheap, because the filter can just click the link instead of crawling the site."
+     },
+     {
+      "t": "Small spammers would have no choice",
+      "l": "Small operators and businesses that hire spammers couldn't survive the load, so they'd have to comply.",
+      "b": "Small spammers, and \"legitimate\" companies that pay spammers to promote them, can't afford to armor their servers. For them a working unsubscribe link becomes a necessity."
+     },
+     {
+      "t": "Fighting filters become unsubscribing filters",
+      "l": "Once spammers honor unsubscribes, the filters end up quietly opting users out of spam.",
+      "q": "So if auto-retrieving filters became widespread, they'd become auto-unsubscribing filters.",
+      "p": "Main text",
+      "k": "join",
+      "b": "Big spammers might defend themselves, but the cheapest defense for everyone is a real unsubscribe link, and small players must use it. So the end state isn't endless warfare. Filters that once attacked now unsubscribe their users, and only people running no such filter keep getting spam.",
+      "e": "Like a virus scanner, you stop meeting the problem once you install the tool, while people who skip it keep getting hit."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,212 @@
+{
+ "slug": "pg-sfp",
+ "title": "What I Did This Summer",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2005. It has no page numbers, so citations give the essay's section headings (Opening, Age, Morale, What Got Learned, Independence).",
+  "url": "https://paulgraham.com/sfp.html"
+ },
+ "tree": {
+  "t": "Independence turns young hackers into founders",
+  "l": "Give smart, energetic young programmers money and real freedom, and they grow into people who can build real companies.",
+  "b": "Paul Graham looks back on the first summer of Y Combinator, his then new startup investment firm. The bet behind the firm was that young programmers (\"hackers\") could start companies that last. The summer seemed to prove it.\n\nThe larger lesson goes beyond age. The qualities a founder needs, such as hard work, responsibility and independence, are mostly not fixed traits. A situation that hands people ownership brings those qualities out. A situation that tells people what to do wears them down.",
+  "q": "Young hackers can start viable companies.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "A summer experiment that worked too well",
+    "l": "Y Combinator funded eight tiny startups for one summer, expecting maybe one to look promising, and most of them did.",
+    "k": "context",
+    "b": "The Summer Founders Program of 2005 was Y Combinator's first batch. Only about 10% of startups succeed overall, but Graham guessed three or four of the eight would make it. The ones that needed more money were raising it, and two had already turned down low acquisition offers.\n\nGraham worried that the applicants might have been unusually good by chance, but he couldn't think of a reason why. Y Combinator's whole model depended on young founders being able to do this, so the result mattered to the firm as well as to the founders."
+   },
+   {
+    "t": "Drive matters more than age or experience",
+    "l": "What made a founder succeed was how smart and energetic they were, not how old they were or how much business they knew.",
+    "q": "success in a startup depends mainly on how smart and energetic you are, and much less on how old you are or how much business experience you have.",
+    "p": "Age",
+    "c": [
+     {
+      "t": "Age showed no link to success",
+      "l": "Founders ranged from 18 to 28, and the younger ones did no worse than the older ones.",
+      "b": "The average age was 23, and how well a group was doing had nothing to do with its age. Graham says this shouldn't surprise anyone. Bill Gates and Michael Dell were both 19 when they started their companies. Young founders appeared as soon as computers got cheap enough for college students to own one.",
+      "e": "A 19 year old and a 27 year old building similar web apps were equally likely to be ahead by the end of the summer."
+     },
+     {
+      "t": "A startup needs far less money than people think",
+      "l": "No group got more than $20,000, and three months of that was enough to build a working product.",
+      "b": "Other investors were surprised the sums were so small. Graham knew it could work because his own company, Viaweb, started on $10,000. Ten weeks in, at a demo day for investors, seven of the eight groups had a working prototype, and one, Reddit, had already launched its live site."
+     },
+     {
+      "t": "Real work makes young people work hard",
+      "l": "Young people look lazy mostly because the work they're usually given is boring, and with real work of their own they worked ridiculously hard.",
+      "b": "A researcher who studied the groups said their one shared trait was working extremely hard. Graham doesn't think this is because Y Combinator pushed them. They weren't anyone's employees. They worked on their own projects, and what drove them was the competition, the way a good athlete trains to win and not because the coach shouts.",
+      "q": "if you let motivated people do real work, they work hard, whatever their age.",
+      "p": "Age"
+     },
+     {
+      "t": "Given power, they act responsibly",
+      "l": "The founders never broke a promise or showed up late, which suggests young people seem careless mainly because they're given no power.",
+      "b": "The world hadn't caught up yet. One founder found that the hardest part of setting up a meeting with executives at a big phone company was getting a rental agency to rent him a car, because he was too young.",
+      "q": "if you let people in their early twenties be their own bosses, they rise to the occasion.",
+      "p": "Age"
+     },
+     {
+      "t": "Laziness and carelessness come from the situation",
+      "l": "The traits people blame on youth are mostly reactions to pointless work and no power, and a real stake brings out the opposite.",
+      "k": "join",
+      "b": "Each part points the same way. Age didn't predict success. Little money was enough when the people were driven. Hard work showed up once the work was real, and responsibility showed up once the power was real. So what looked like a fact about young people turns out to be a fact about how young people are usually treated."
+     }
+    ]
+   },
+   {
+    "t": "Wanting to get rich by changing the world",
+    "l": "The founders wanted money badly, but they wanted to earn it by making things people use, and that combination made them stronger.",
+    "p": "Morale",
+    "c": [
+     {
+      "t": "Idealism and greed can fit together",
+      "l": "These founders were idealistic and also wanted to be rich, and the two goals didn't clash.",
+      "b": "They had no interest in getting rich by trading stocks (seven of the eight groups, anyway). They wanted to make something people would actually use, and to get rich doing it."
+     },
+     {
+      "t": "A cause drives harder than money",
+      "l": "People work hard for money but harder for something they believe in, and in a startup effort is most of the game.",
+      "q": "As hard as people will work for money, they'll work harder for a cause.",
+      "p": "Morale",
+      "e": "The founders of Kiko, a web calendar, cared about design more than pure money seeking would explain, and you could see it in the product."
+     },
+     {
+      "t": "Hackers may outrun MBAs on motive",
+      "l": "Startups run by programmers might win not only because they know the technology but because their reasons for working are stronger.",
+      "b": "An MBA is someone trained in business administration. Graham suggests the hacker's mix of wanting to build something good and wanting to win is more powerful fuel. He calls Microsoft's harsh culture a misleading model that only works for monopolies, and points to Google as the better one."
+     },
+     {
+      "t": "The richest are not in it just for money",
+      "l": "Because a cause fuels more effort, the founders most likely to get rich are the ones who care about more than getting rich.",
+      "k": "join",
+      "b": "Idealism and wanting wealth live side by side. The cause adds effort on top of the money, and effort is what decides startups. That is the paradox: caring about the thing itself is the better route to the money, which is also why builders can beat pure business people."
+     }
+    ]
+   },
+   {
+    "t": "Startups win by staying light and fast",
+    "l": "The founders' biggest fears, rivals and rewrites, mattered less than they thought, and what really counts is moving quickly.",
+    "c": [
+     {
+      "t": "Competitors are rarely as dangerous as they seem",
+      "l": "New founders blow rivals up into monsters, but if you're ahead and fastest, the number of rivals doesn't matter.",
+      "b": "Graham remembers reacting to every competitor at Viaweb with \"we're doomed\", like a hypochondriac sure every symptom is fatal. When one founder worried about a crowded market, Graham asked whether they were leading and whether anyone could build faster. Yes and probably not, so they would stay ahead. A marathon winner doesn't care how many runners are behind him.",
+      "q": "competitors are rarely as dangerous as they seem. Most will self-destruct before you can destroy them.",
+      "p": "Morale"
+     },
+     {
+      "t": "The first version exists to be rewritten",
+      "l": "Early software is a tool for finding out what to build, so it should be small and easy to change, not built to last.",
+      "b": "Graham tells founders to ignore scalability (handling huge numbers of users), translation into other languages, and defense against truly determined attackers at first. Adding those later is painful. The only bigger pain is a first version so big and rigid it can't grow into what users actually want. Big companies feel constant pressure to over-build, and that is one reason startups beat them.",
+      "q": "The main function of your initial version is to be rewritten.",
+      "p": "Morale"
+     },
+     {
+      "t": "Business problems are unfamiliar, not hard",
+      "l": "Patents, pricing and investors baffled the founders at first, but they learned all of it astonishingly fast.",
+      "b": "At a practice session before demo day, every pitch was terrible. Graham warned the investors not to expect polish from hackers. Then every group gave a slick presentation. He thinks watching each other helped. As in college, the founders probably learned more from one another than from Y Combinator, since they faced the same problems.",
+      "q": "These problems aren't intrinsically difficult, just unfamiliar.",
+      "p": "What Got Learned"
+     },
+     {
+      "t": "What kills a startup is not getting enough done",
+      "l": "The summer's troubles were ordinary growing pains, and a startup that dies usually dies from too little progress, not from outside attack.",
+      "b": "There were problems: an investor offer with a sudden deadline, big companies doing everything painfully slowly, the usual server nightmares. Graham calls these childhood diseases. Big companies being slow is expected, since if they weren't, there would be no room for startups.",
+      "q": "But what kills them will not be dramatic, external threats, but a mundane, internal one: not getting enough done.",
+      "p": "What Got Learned"
+     },
+     {
+      "t": "Speed is the real defense",
+      "l": "Since rivals, rewrites and unfamiliar problems all yield to fast progress, the one thing a startup must protect is its pace.",
+      "k": "join",
+      "b": "Rivals don't matter if you stay fastest. Light first versions keep you able to change. Business skills come quickly once needed. The real threat is slowness inside the company. Put together, a startup's edge over big companies is that it can stay small, careless in the right places, and quick."
+     }
+    ]
+   },
+   {
+    "t": "An investor, not a boss",
+    "l": "Y Combinator found that backing founders with little control gets more effort and a better relationship than employing them would.",
+    "c": [
+     {
+      "t": "Less control, more effort",
+      "l": "Y Combinator has less power than a boss, yet the founders work harder than employees.",
+      "b": "The catch is the money. An employer keeps nearly all the value its workers create. Y Combinator gets only about 5 to 7% of each company, and is betting that it will be a share of something much larger."
+     },
+     {
+      "t": "More like an older brother than a parent",
+      "l": "The bond with founders was warmer and more equal than a boss's bond with workers, and much of the help was simply connecting people.",
+      "b": "Graham spent a surprising amount of time making introductions, and could usually reach the right person in one step. Wondering how his friends had become so important, he realized it was because he was forty. Weekly dinners also gave founders a guaranteed social event, saving them from working so hard they had no life.",
+      "q": "Y Combinator ends up being more like an older brother than a parent.",
+      "p": "What Got Learned"
+     },
+     {
+      "t": "Funding in batches beats one at a time",
+      "l": "The three-month group format, forced by the summer calendar, worked so well that Y Combinator decided to invest only this way.",
+      "b": "The plan had been to judge proposals one by one as they arrived, like other venture firms. The batch was just a way to get started. It proved more efficient for the investors and better for the startups, so the firm moved to one batch each summer and one each winter."
+     },
+     {
+      "t": "The opposite of an incubator",
+      "l": "Incubators control startups closely, often making them work in the incubator's office, and that kills the sense that the company is yours.",
+      "b": "Incubators failed badly during the dot-com bubble. Graham thinks they were simply a bad idea, because they attract the wrong founders. The people likely to succeed are the ones who say: we can find our own office, just give us the money.",
+      "q": "If investors get too involved, they smother one of the most powerful forces in a startup: the feeling that it's your own company.",
+      "p": "Independence"
+     },
+     {
+      "t": "Ownership is the engine to protect",
+      "l": "An investor helps most by giving money, contacts and company while leaving the founders fully in charge.",
+      "k": "join",
+      "b": "Lighter control produced harder work. A friendly, older brother role added help without taking over. Batches let founders support each other. Refusing the incubator model keeps away people who want to be managed. Each choice protects the same thing: the founders' feeling that the company is theirs."
+     }
+    ]
+   },
+   {
+    "t": "Freedom grows the qualities it demands",
+    "l": "Founders aren't mainly born independent; being put in charge is what makes them able to handle being in charge.",
+    "k": "join",
+    "b": "This is what the other parts add up to. Young people worked hard and kept promises once the work and power were real. A cause pushed them harder than money. They picked up unfamiliar business skills fast. And they flourished under an investor who refused to boss them. Each time, the setting produced the trait.",
+    "c": [
+     {
+      "t": "Environment counts more than people think",
+      "l": "Independence is partly inborn and partly learned, but this summer showed the learned part is bigger than expected.",
+      "b": "All the founders shared a spirit of independence. Graham asks whether some people are just like that, or whether anyone would be, given the chance. Probably some of each. Yet he watched attitudes change over the summer. After about twenty years of being told what to do, the founders were surprised by total freedom, then grew into it fast. Some seemed, in his words, four inches taller by the end.",
+      "e": "One founder, asked what surprised them most, said the most shocking thing was that it worked."
+     },
+     {
+      "t": "Throw them off a cliff and they find wings",
+      "l": "Graham guesses that many programmers could start companies if placed in a position where they have to.",
+      "q": "Throw them off a cliff, and most will find on the way down that they have wings.",
+      "p": "Independence"
+     },
+     {
+      "t": "Being an employee shapes you the other way",
+      "l": "The same force runs in reverse: years as an employee make starting a company feel impossible.",
+      "b": "This is why the idea sounds new. Most hackers are employees, and that role molds them just as surely as running a startup molds a founder. People mistake the result of their situation for their nature.",
+      "q": "Most hackers are employees, and this molds you into someone to whom starting a startup seems impossible",
+      "p": "Independence"
+     },
+     {
+      "t": "Power is shifting to the people who build",
+      "l": "If independence can make founders out of hackers, then control of companies will move from money people to technology people, and that's good.",
+      "k": "join",
+      "b": "If the setting creates the founder, and employment has been holding hackers back, then changing the setting unlocks a large group of new founders. Graham predicts that in twenty years \"hacker\" will increasingly mean the people who run the company. He sees Y Combinator as speeding up a shift that would have happened anyway.",
+      "q": "Power is shifting from the people who deal with money to the people who create technology",
+      "p": "Independence"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

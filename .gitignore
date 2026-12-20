@@ -9,7 +9,7 @@ __pycache__/
 # generated: CI builds these from each map.json
 maps/index.html
 maps/*/index.html
-maps/.index.html.tmp
+maps/.index.html*.tmp
 _site/
 # book text never goes in the repo
 plain.txt
@@ -17,4 +17,4 @@ source.txt
 *.epub
 *.pdf
 maps/search.json
-maps/.search.json.tmp
+maps/.search.json*.tmp

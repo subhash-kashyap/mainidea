@@ -1,0 +1,219 @@
+{
+ "slug": "pg-startuphubs",
+ "title": "Why to Move to a Startup Hub",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2007. The text has no page numbers, so quotes are cited by paragraph number in the essay (and by endnote number for the notes).",
+  "url": "https://paulgraham.com/startuphubs.html"
+ },
+ "tree": {
+  "t": "Startups thrive where startups are understood",
+  "l": "Building a startup is a narrow specialty, so founders should go to the places where people understand it best.",
+  "b": "Graham argues that a startup's location matters a great deal, and that the best location is the biggest **startup hub**, a city packed with founders, investors and know-how. At the time of writing that meant Silicon Valley.\n\nThe case rests on one idea: startups are as specialized a trade as diamond cutting. Specialist knowledge collects in a few places, and the people there, above all the investors, act better because they understand the work.",
+  "q": "Startups are a very specialized business, as specialized as diamond cutting. And in startup hubs they understand it.",
+  "p": "para. 23",
+  "c": [
+   {
+    "t": "A heckled talk in London",
+    "l": "Graham wrote this after a conference organizer in London rebutted his talk on stage for saying startups should move to Silicon Valley.",
+    "k": "context",
+    "b": "The British audience heard the advice as an American saying \"just move to America\". Graham points out he is British by birth, so he felt no need to be diplomatic with them.\n\nHe also admits he might look biased, since startups moving to the US could do it through Y Combinator, his own firm. His reply is that he gives the same advice to the American startups he funds."
+   },
+   {
+    "t": "This is about cities, not countries",
+    "l": "The advice to move has nothing to do with nationality. It applies just as much to American startups in American cities.",
+    "q": "This is about cities, not countries.",
+    "p": "para. 5",
+    "c": [
+     {
+      "t": "Boston founders get the same advice",
+      "l": "Even startups in Boston, the second biggest hub in the world, are told their best bet is Silicon Valley.",
+      "b": "Y Combinator ran every other funding batch in Boston. It still told those founders to move west. If the advice holds for the second best hub, it holds even more for every smaller city.",
+      "e": "A team that went through Y Combinator in Cambridge, Massachusetts, would be told to pack up for California after Demo Day."
+     },
+     {
+      "t": "Staying for your country is the real nationalism",
+      "l": "The nationalistic view is the opposite one: that a startup should stay in a city just because of which country it sits in.",
+      "b": "If you truly see the world as one place, moving from London to Silicon Valley is no different from moving from Chicago to Silicon Valley. Treating the border as special is what brings flags into it."
+     },
+     {
+      "t": "Location is about the hub, not the flag",
+      "l": "Once nationality is set aside, the only question left is how strong a startup hub a city is.",
+      "k": "join",
+      "b": "The Boston example shows the advice crosses no border, and the note on nationalism shows that borders are the wrong lens. Together they turn the dispute into a comparison between cities, which sets up the argument from degree."
+     }
+    ]
+   },
+   {
+    "t": "Hubs differ only by degree",
+    "l": "Every argument for staying in London would also argue that a farm town is as good as London, which nobody believes.",
+    "b": "Graham calls this reducing the opposing argument to absurdity. He takes the other side's reasoning and shows where it leads if you apply it fairly.",
+    "c": [
+     {
+      "t": "A farm town would clearly gain by moving",
+      "l": "Almost everyone agrees a startup in a small agricultural town would be better off in a startup hub.",
+      "b": "People can see the value of being near startup infrastructure, built-up knowledge of what works, and other people trying the same thing. A small town has none of these."
+     },
+     {
+      "t": "The same logic runs all the way up",
+      "l": "Whatever reasoning says London is good enough could just as well say a small town is good enough.",
+      "b": "There is no special line where location suddenly stops mattering. If the benefits are real between a village and London, they are real between London and Silicon Valley."
+     },
+     {
+      "t": "If the Valley beats Boston, it beats everywhere",
+      "l": "Nearly everyone who knows agrees startups do better in Silicon Valley than in Boston, so they do better there than anywhere smaller too.",
+      "q": "The difference between cities is a matter of degree.",
+      "p": "para. 7"
+     },
+     {
+      "t": "The bigger the hub, the better",
+      "l": "All else being equal, startups do better the more of a startup hub their city is.",
+      "k": "join",
+      "q": "all other things being equal, the more of a startup hub a place is, the better startups will do there.",
+      "p": "para. 9",
+      "b": "The farm town sets the starting point everyone accepts, the scaling argument shows nothing stops the logic partway, and the Boston comparison names the top of the scale. Together they give a simple ranking: more hub, better odds."
+     }
+    ]
+   },
+   {
+    "t": "Real reasons can outweigh moving",
+    "l": "Graham does not say every startup must move. Some concrete costs are bigger than the benefit of a better hub.",
+    "c": [
+     {
+      "t": "Families should not be uprooted",
+      "l": "Founders with families may find a move halfway around the world too big a distraction to be worth it."
+     },
+     {
+      "t": "Immigration eats a startup's attention",
+      "l": "Visa problems swallow all of a founder's focus, which a young startup cannot spare.",
+      "q": "Dealing with immigration problems is like raising money: for some reason it seems to consume all your attention.",
+      "p": "para. 10",
+      "e": "A Canadian startup Y Combinator funded spent about six months trying to move to the US, then gave up because the work was taking too much time away from their software.",
+      "b": "Graham adds an aside: a country that wanted to rival Silicon Valley could do no better than create a special visa for startup founders. He calls US immigration policy one of the Valley's biggest weaknesses."
+     },
+     {
+      "t": "Some industries have their own centers",
+      "l": "A startup tied to one industry may do better in that industry's hub than in a general startup hub.",
+      "e": "A startup in entertainment might be better off in New York or Los Angeles."
+     },
+     {
+      "t": "Never trade a real offer for a move",
+      "l": "If a good investor has truly committed to fund you where you are, you should probably stay, because funding is hard to find.",
+      "b": "The key word is committed. An investor who only seems like he will fund you someday can be ignored, because that vague warmth is how investors politely decline.",
+      "q": "Seeming like they will fund you one day is the way investors say No.",
+      "p": "note 2"
+     },
+     {
+      "t": "Move unless something concrete stops you",
+      "l": "The default is to go to the best hub, and only a specific, heavy cost like family, visas, industry or a real offer justifies staying.",
+      "k": "join",
+      "b": "Each exception is a particular situation, not a general case for staying home. Family and immigration are costs in attention, industry is a different kind of hub, and a funding offer is the very thing hubs are good for, already in hand. None of them weakens the main claim."
+     }
+    ]
+   },
+   {
+    "t": "Hub investors are bolder because they understand",
+    "l": "The biggest advantage of a hub may be its investors, who act faster and take bigger bets because they know the business.",
+    "c": [
+     {
+      "t": "West coast investors snatch the deals",
+      "l": "Silicon Valley investors keep grabbing startups that slower Boston investors saw first.",
+      "e": "A west coast VC who had met a Y Combinator founder a week earlier beat a Boston VC who had known him for years. By the time the Boston investor understood what was happening, the deal was gone.",
+      "b": "Graham warned the Boston Demo Day audience that this happened every year. Within a month it happened again."
+     },
+     {
+      "t": "Caution comes from not understanding",
+      "l": "Boston investors are more conservative not out of Yankee prudence, but because they understand startups less well.",
+      "q": "Occam's razor suggests the truth is less flattering.",
+      "p": "para. 15",
+      "b": "**Occam's razor** is the rule of thumb that the simplest explanation is usually right. The simple one here: Boston investors are more cautious than Silicon Valley ones for the same reason Chicago investors are more cautious than Boston ones. Each step down knows startups a bit less.\n\nGraham adds that anyone who thinks this is calm prudence should watch an east coast VC frantically losing a deal to a west coast one."
+     },
+     {
+      "t": "Venture returns come from the big hits",
+      "l": "Venture investing pays off by landing a few huge winners, not by avoiding losses, and the winners often look risky at first.",
+      "q": "The way you get big returns is not by trying to avoid losses, but by trying to ensure you get some of the big hits.",
+      "p": "para. 16",
+      "b": "So boldness is not a personality quirk. It is the core skill of the job, like a skilled skier choosing the hardest slopes."
+     },
+     {
+      "t": "Boston passed on Facebook",
+      "l": "Facebook started in Boston, Boston VCs said no, and it raised money in Silicon Valley instead.",
+      "q": "may turn out to have been a mistake.",
+      "p": "para. 17",
+      "b": "The quote is from the Boston partner who turned Facebook down. It is a big hit that looked too risky to an investor who did not see what it was."
+     },
+     {
+      "t": "The record shows boldness wins",
+      "l": "Silicon Valley has pulled ahead of Boston since the 1970s, and kept pulling ahead even after the dot-com bubble burst.",
+      "b": "If west coast aggressiveness were reckless, the crash of the Bubble would have been its punishment. Instead the west coast's lead only grew afterward."
+     },
+     {
+      "t": "Understanding shows up as fast yeses",
+      "l": "Investors who truly know startups are confident enough to act quickly, and that speed and nerve is what founders gain in a hub.",
+      "k": "join",
+      "q": "They're bolder because they know what they're doing.",
+      "p": "para. 16",
+      "b": "The stolen deals show the behavior, the Occam argument explains its cause, the logic of big hits shows why boldness is correct, Facebook shows what caution costs, and the long record confirms boldness pays. Put together, boldness is simply what expertise looks like from the founder's side of the table."
+     }
+    ]
+   },
+   {
+    "t": "Hubs are markets, and markets cluster",
+    "l": "A startup hub is also a marketplace for deals, and marketplaces tend to gather in a few places.",
+    "c": [
+     {
+      "t": "Face to face still beats technology",
+      "l": "Traders could work from anywhere, yet they still crowd into a few cities, because meeting in person makes deals happen.",
+      "q": "It's hard to say exactly what it is about face to face contact that makes deals happen, but whatever it is, it hasn't yet been duplicated by technology.",
+      "p": "para. 20"
+     },
+     {
+      "t": "Total immersion in one subject",
+      "l": "In the Valley everyone around you is thinking about startups, which can be tiring but is ideal if startups are your goal.",
+      "e": "Walk down University Avenue in Palo Alto at the right time and you might overhear five different people on the phone talking about deals.",
+      "b": "Graham admits this is part of why Y Combinator spent half of each year in Boston: it is hard to stand all year. Still, being surrounded by people focused on one thing is the place to be if that thing is what you are doing."
+     },
+     {
+      "t": "Deals concentrate where dealmakers meet",
+      "l": "Because deals need people in the same room, the startup market piles up in one place and pulls more founders and investors in.",
+      "k": "join",
+      "b": "The face to face effect explains why the market centralizes, and the street scene shows what that density feels like. On top of the knowledge that comes from specialization, the hub gives founders easy access to the market itself."
+     }
+    ]
+   },
+   {
+    "t": "Go where your craft is understood",
+    "l": "Knowledge of how startups work gathers in hubs, and that shared understanding is what makes startups there succeed.",
+    "k": "join",
+    "b": "Each part feeds this. Framing it as cities, not countries, makes it a question of where knowledge sits. The argument from degree ranks cities by how much of it they hold. The exceptions show when other costs win. Bold investors are that knowledge turned into action, and the market effect is that knowledge brought into the same room.",
+    "c": [
+     {
+      "t": "Google won search by understanding it",
+      "l": "A Google search engineer said Google beat Yahoo not through any one trick, but because it simply understood search far better.",
+      "q": "He said it wasn't anything specific Google did, but simply that they understood search so much better.",
+      "p": "para. 22",
+      "b": "Graham uses this as the model for hubs. Deep, shared understanding of a field produces better results across the board, even when you cannot point to a single cause."
+     },
+     {
+      "t": "Startups are a trade like diamond cutting",
+      "l": "Building startups is a narrow specialty whose know-how lives in a few places, the way a fine craft does.",
+      "b": "Specialized trades concentrate. If startups are one of them, then the general skill of a city matters less than how much it knows about this one craft."
+     },
+     {
+      "t": "Understanding itself is the advantage",
+      "l": "What a startup gains by moving is not weather or prestige but being among people who deeply get what it is trying to do.",
+      "k": "join",
+      "b": "The Google story shows that understanding beats any single tactic, and the diamond cutting comparison shows that this understanding lives in specific places. Together they give the final reason to move: the hub's edge is accumulated understanding, and you only get it by being there."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

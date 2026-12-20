@@ -1,0 +1,340 @@
+{
+ "slug": "pg-road",
+ "title": "The Other Road Ahead",
+ "author": "Paul Graham",
+ "year": "2001",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, September 2001 (from a talk at BBN Labs). It has no page numbers, so citations name the essay's section headings, with \"Introduction\" for the untitled opening and \"Note N\" for the footnotes.",
+  "url": "https://paulgraham.com/road.html"
+ },
+ "tree": {
+  "t": "Web software is the startups' new road",
+  "l": "Software is moving off people's desktops onto servers reached through a browser, and that shift favors small, fast startups the way the first personal computers did.",
+  "b": "Graham argues that much of the next generation of software will run on servers and use Web pages as its screen. This is easier for users. It also changes nearly everything about how programmers build, release, fix and sell software.\n\nHis bigger point is about who wins. The new model needs little money and few people but a lot of intensity. That is exactly what a startup has and a big company lacks. So he sees it as the best opening for small companies since the personal computer arrived.",
+  "q": "To the extent software does move onto servers, what I'm describing here is the future.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "Born from building Viaweb",
+    "l": "Graham learned all this by co-founding Viaweb, an early online store builder that ran on its own servers and became Yahoo Store.",
+    "k": "context",
+    "b": "In 1995 Graham and his friend Robert Morris set out to write software for building online shops. For about a week they planned an ordinary desktop program. Then they tried running it on their Web server with the browser as the interface, and it was clearly better.\n\nAlmost nobody understood what \"runs on the server\" meant until Hotmail launched a year later. By 2001 the model had a name, Application Service Provider, and Viaweb, now Yahoo Store, had about 14,000 users. The essay grew out of a talk at BBN Labs about what the first visitors to this world found there.",
+    "q": "If we wrote our software to run on the server, it would be a lot easier for the users and for us as well.",
+    "p": "Introduction"
+   },
+   {
+    "t": "Users stop being system administrators",
+    "l": "Web apps keep the messy machinery on someone else's server, so ordinary people deal only with the program they actually want.",
+    "b": "Desktop software makes every owner partly a technician. Web-based software moves that work onto servers run by people who are good at it. For most users it will be easier, cheaper, more mobile, more reliable and often more powerful.",
+    "c": [
+     {
+      "t": "Owning a computer still demands expertise",
+      "l": "Like early cars, desktop computers force their owners to learn far more about the insides than they ever wanted.",
+      "b": "For the first twenty or thirty years, you had to be a car expert to own a car. Graham says computers are in that phase now. His mother uses hers for email and keeping accounts, yet Apple mailed her an offer for a new operating system, and that alarmed her.",
+      "q": "Ordinary users shouldn't even know the words \"operating system,\" much less \"device driver\" or \"patch.\"",
+      "p": "The Next Thing?",
+      "e": "A retiree who just wants email has to decide whether to install a system upgrade she doesn't understand."
+     },
+     {
+      "t": "Your data, not your computer",
+      "l": "What matters is reaching your files from anywhere, so the device in your hand becomes a cheap window rather than a vault.",
+      "b": "Desktop software traps your files on one machine. Web email taught millions that messages should follow you, and calendars and documents come next.\n\nSo a **client**, the device you use, need not even be a computer. It could be a gadget costing about $200 that people pick by how the case looks, or a phone. Keeping data off it is also safer: a lost PDA hands your files to a stranger. Only heavily interactive programs such as Photoshop still need local computing, because a click takes about a tenth of a second to reach the server and come back.",
+      "q": "The whole idea of \"your computer\" is going away, and being replaced with \"your data.\"",
+      "p": "The Win for Users",
+      "e": "Checking your email from a friend's laptop or a library terminal as easily as from home."
+     },
+     {
+      "t": "No installs, free trials, silent upgrades",
+      "l": "Because nothing runs on your machine, you can try the software instantly and new features simply appear without any work from you.",
+      "b": "With no installation, nothing can go wrong in installing, and nothing can clash with your operating system. You can test-drive any Web app just by visiting its site. Signing up should take one brief form, and that should be the user's last chore. Upgrades stop being shocks, because the application quietly grows more powerful over time.",
+      "e": "Viaweb's whole website worked like a big arrow pointing visitors to the free test drive."
+     },
+     {
+      "t": "Fewer bugs, safer data, fewer viruses",
+      "l": "One shared version fixed by professionals means fewer bugs, real backups and less for viruses to attack.",
+      "b": "Everyone uses the same version, so a bug can be fixed the moment it is found. Viaweb rarely had even ten known bugs at once.\n\nDisks still crash, but inside server farms, and the companies really do back up. Losing customers' data would ruin them, and people get far angrier at a company than at themselves. A client that runs only a browser holds no local data for a virus to damage, and the servers themselves should be well defended."
+     },
+     {
+      "t": "Convenience decides, and it favors the Web",
+      "l": "People pick whatever takes least effort, and Web software wins on almost every kind of effort at once.",
+      "k": "join",
+      "b": "Each sibling removes a chore. Owning a machine stops demanding expertise. Your data follows you. Installing and upgrading vanish. Bugs, lost files and viruses become someone else's problem.\n\nGraham thinks the average Windows user holds a huge untapped desire for software that is simply less stressful. If that desire is released, it could be a powerful force.",
+      "q": "Most people, most of the time, will take whatever choice requires least work.",
+      "p": "The Win for Users",
+      "e": "A bumper sticker near Graham's house reads \"death before inconvenience.\""
+     }
+    ]
+   },
+   {
+    "t": "Servers change how software is made",
+    "l": "When the code lives on your own machines, you can build, ship, fix and learn in a tight daily loop instead of a yearly launch.",
+    "b": "Graham saw that hosting the software changes much more than delivery. It reshapes what the program is, how often it changes, how bugs are handled, how support works and how you learn what users want.",
+    "c": [
+     {
+      "t": "A city of programs, not one building",
+      "l": "A Web app is many cooperating programs in any language, running on hardware you control, so you can choose the best tool for every job.",
+      "b": "Viaweb included the main applications plus programs that watched for problems, restarted things that broke, built search indexes, pretended to be users to test speed, did backups, paged staff and talked to credit card processors. Some of it was even the deliberate *absence* of programs, since running fewer utilities means fewer ways to break in.\n\nDesktop software practically forced you to write in C or C++, the language of the operating system, so managers came to treat those as the \"serious\" languages. On your own servers you can use anything. Viaweb's editor was written in Lisp, which let it behave like desktop software when competitors' C programs were stuck with one-page forms and an Update button. Owning the hardware also lets you give every user a new feature, such as faxing or paging, in one step. When competitors have that freedom too, using it stops being optional.",
+      "q": "designing Web-based software is like desiging a city rather than a building",
+      "p": "City of Code"
+     },
+     {
+      "t": "Releases become small and constant",
+      "l": "Instead of one painful launch a year, you ship many tiny changes a day.",
+      "b": "A typical desktop company does one or two releases a year, and each one strains the whole company. Graham argues that many of the industry's worst problems come from how catastrophic those releases are.",
+      "q": "At Viaweb we often did three to five releases a day.",
+      "p": "Releases",
+      "c": [
+       {
+        "t": "Big releases breed bug fatalism",
+        "l": "Rebuilding half the code before a yearly deadline creates countless bugs that no one ever fully clears.",
+        "b": "Testers count the bugs and programmers work down the list, but they rarely reach the end, and no one knows where the end is. You get only a statistical sort of correctness. Since you are shipping bugs anyway, a few more seem fine, and soon whole broken features ship.",
+        "q": "It's like fishing rubble out of a pond.",
+        "p": "Releases",
+        "e": "Apple shipped a new operating system without its unfinished CD and DVD support and told users to install those parts later."
+       },
+       {
+        "t": "Small changes keep a firm grip",
+        "l": "When each change is small, you know exactly what to test, the last thing you changed, and you understand your own code.",
+        "q": "you do it like a pilot scanning the instrument panel, not like a detective trying to unravel some mystery.",
+        "p": "Releases"
+       },
+       {
+        "t": "Version numbers survive only for the press",
+        "l": "Web software has no real versions, so Viaweb invented them only because journalists pay attention to new numbers.",
+        "b": "Trade magazines gave big coverage to a new first digit and barely a paragraph to a point release. So when Viaweb wanted publicity, it listed the features added since the last \"release\", picked a new number and announced it was available immediately. It reached about Version 4.1. After Yahoo bought it, the numbers were quietly dropped.",
+        "q": "Amazingly, no one ever called us on it.",
+        "p": "Releases"
+       },
+       {
+        "t": "Ship only when it works, as soon as it works",
+        "l": "Without fixed versions or promised dates, code goes out exactly when it is ready, never earlier and never later.",
+        "k": "join",
+        "b": "Big releases are what force broken software out the door. Small changes keep the code understood. Fake versions show that dates and numbers were never the real thing. Put together, release timing stops fighting quality.",
+        "q": "With Web-based software, you never have to release software before it works, and you can release it as soon as it does work.",
+        "p": "Releases"
+       }
+      ]
+     },
+     {
+      "t": "Bugs get caught fresh and fixed fast",
+      "l": "Hosting the software lets you see each bug for yourself and fix it within hours, before it can hide or combine with others.",
+      "c": [
+       {
+        "t": "You can reproduce the user's bug",
+        "l": "The user's data sits on your own disk, so you can recreate the error instead of guessing about it.",
+        "b": "Web software is used around the clock, so every change gets tested hard and problems show up quickly. Code that notices errors may even tell you before the customer calls.",
+        "q": "you should be able to reproduce the error while they're on the phone with you.",
+        "p": "Bugs"
+       },
+       {
+        "t": "Fresh bugs are cheap, compound bugs rare",
+        "l": "A bug in code you wrote this morning is quick to fix, and catching bugs early stops two of them from tangling together.",
+        "b": "A bug in code from six months ago, the average age with yearly releases, is slow to find and tempting to patch in an ugly way. A **compound bug** is two separate bugs that interact, like tripping on the stairs and then having the handrail come off in your hand. Compound bugs are the hardest to find and do the most damage. The \"break everything, then filter out the bugs\" method produces many of them. Small releases produce few.",
+        "q": "The floors are constantly being swept clean of any loose objects that might later get stuck in something.",
+        "p": "Bugs"
+       },
+       {
+        "t": "Functional code is easy to retest",
+        "l": "Code without side effects holds no hidden state, so it is easy to test again after every small change.",
+        "b": "**Functional programming** means writing code that only computes results and changes nothing else. It usually belongs to research papers, but it fits constant small modifications well. Graham wrote much of Viaweb's editor this way, and the scripting language RTML was purely functional."
+       },
+       {
+        "t": "Letting users debug becomes a good plan",
+        "l": "When bugs are rare, short-lived and found only at the edges, the few users who hit them barely mind, and the average user never sees one.",
+        "k": "join",
+        "b": "Being able to reproduce bugs, fixing them while they are fresh, and keeping code easy to retest together make released bugs both rare and brief. Viaweb never had enough bugs to need a formal tracking system.\n\nThe bugs that slipped through involved borderline cases, so the people who found them were advanced users, often pushing a feature they had asked for. They were forgiving, and often proud.",
+        "q": "They would call support in a spirit more of triumph than anger, as if they had scored points off us.",
+        "p": "Bugs"
+       }
+      ]
+     },
+     {
+      "t": "Support becomes a line to the programmers",
+      "l": "Since every reported bug can be reproduced and fixed, customer calls turn from a nuisance into valuable news.",
+      "b": "At most software companies, support exists to soothe callers and to shield the programmers. Viaweb made support free because it wanted to hear about problems. The support staff sat about thirty feet from the programmers and could interrupt anything with a real bug. Founders would leave a board meeting to fix one.\n\nCustomers felt like messengers bringing important news. The support people got to help instead of reading scripts, and they judged bugs more carefully because their honor was on the line. Only when Yahoo moved them far away did the team realize support had also been its testing department, its record of confusing features and a focus group that was always right.",
+      "q": "They used to bring us bugs with the same expectant air as a cat bringing you a mouse it has just killed.",
+      "p": "Support"
+     },
+     {
+      "t": "Watching real users guides everything",
+      "l": "Every click happens on your server, so you can learn what users actually do instead of guessing.",
+      "b": "Intuit was famous for following customers home to watch them use its software. Server software lets you watch every user, though you must choose carefully what to look at so you respect their privacy.",
+      "c": [
+       {
+        "t": "Measure real load, not benchmarks",
+        "l": "To decide what to speed up, look at what real users are making the server work hardest on.",
+        "b": "Efficiency matters because you pay for the hardware, and the number of users each server can handle sets your cost per user. Viaweb got that cost down to about $5 per user. Viaweb also knew when to stop optimizing: once the editor was limited by memory rather than processor speed, there was little left to gain.",
+        "q": "Benchmarks are simulated users.",
+        "p": "Watching Users"
+       },
+       {
+        "t": "Users' workarounds are a suggestion box",
+        "l": "When users build their own fix, it shows you a feature you should offer everyone.",
+        "q": "We found that RTML became a kind of suggestion box, because users only used it when the predefined page styles couldn't do what they wanted.",
+        "p": "Watching Users",
+        "e": "Several users used RTML to put buttons down the left side of their pages, so Viaweb made that the default style."
+       },
+       {
+        "t": "Fix the step where users stumble",
+        "l": "Tracing users' clicks showed exactly where newcomers got lost, and one small message fixed it.",
+        "b": "Nearly all new users came through the test drive, in which they built a real working store in about five minutes. Their click trails showed confused people hitting the browser's Back button at one step. Graham added a note saying they were nearly done and should not click Back. Completions rose from 60% to 90%, and revenue growth went up by 50%."
+       },
+       {
+        "t": "Instant feedback on every change",
+        "l": "Because you see real behavior right away, each change tells you at once whether it helped.",
+        "k": "join",
+        "b": "Real load data, users' workarounds and click trails are all forms of seeing the true effect of the software. Together they replace guessing with a fast loop of change, observe and adjust.",
+        "q": "Another great thing about Web-based software is that you get instant feedback from changes",
+        "p": "Watching Users"
+       }
+      ]
+     },
+     {
+      "t": "Ideas go straight into the product",
+      "l": "With no waiting for a release, an idea from the morning walk can be live that day, and that keeps more ideas coming.",
+      "k": "join",
+      "b": "Every part of the loop feeds this one. The city of programs gives freedom to build. Small releases let changes out at once. Fresh bugs keep the code healthy. Support and user watching bring in what to do next.\n\nGraham notes that building one idea sparks others, so shelving an idea costs all the ideas it would have led to. Big companies plan features instead of building them. Viaweb had no plans, only whatever looked like the biggest win. Each piece of code had one owner who could release it without approval. The only safeguard was fear of looking like an idiot, and close attention, not slowness, kept things reliable. He admits this suits a small team of trusted, good programmers far better than a big company.",
+      "q": "Plans are just another word for ideas on the shelf.",
+      "p": "Morale",
+      "e": "A Navy pilot lands a heavy jet on a pitching carrier deck at night more safely than a teenager cuts a bagel, because he is paying close attention."
+     }
+    ]
+   },
+   {
+    "t": "Small teams beat big ones here",
+    "l": "Web software needs few programmers and little money but asks them to carry the whole live system, which suits hungry startups.",
+    "b": "In a startup writing Web apps, everything typical of startups is pushed further: fewer people, less money, more speed, more informality. Viaweb launched as three people in an apartment living room with a server at an ISP.",
+    "c": [
+     {
+      "t": "Brooks in reverse",
+      "l": "Fewer programmers means fewer connections to coordinate, so a small team works dramatically faster.",
+      "b": "Graham once worked at a desktop software company with over 100 engineering staff, of whom only 13 built the product. The rest handled releases and ports to other machines, jobs that disappear on the Web. Viaweb was written by three people.\n\nFred Brooks showed in *The Mythical Man-Month* that adding people slows a project, because the links between them multiply and so do meetings and surprise bugs. Graham points out that this runs backwards too. Viaweb's programmers never had an actual meeting; they said all they needed on the walk to lunch.",
+      "q": "as groups get smaller, software development gets exponentially more efficient.",
+      "p": "Brooks in Reverse",
+      "e": "To look worth buying, Viaweb hired more programmers, then created new projects to keep them out of the way."
+     },
+     {
+      "t": "Programmers become the sysadmins",
+      "l": "Live software never ships, so the people who write it must also watch it day and night.",
+      "b": "Only the authors can really watch the servers, and the line between software and infrastructure kept moving, so Viaweb never hired a pure server person. You don't release code late at night and go home.\n\nThe hours can stretch without end: you can, so your competitors can, so you must. Worse is the responsibility. Programmers usually get to forget their code at night, and system administrators who get paged at 4 a.m. usually face simple fixes. Here the two worries merge. Graham says the second biggest benefit of selling to Yahoo, after the money, was handing off that responsibility.",
+      "q": "Desktop software forces users to become system administrators. Web-based software forces programmers to.",
+      "p": "Startups but More So"
+     },
+     {
+      "t": "Cheap to launch, natural to charge for",
+      "l": "Web apps cost little to start, sell easily and bill as subscriptions, as long as you keep the servers yourself.",
+      "b": "Software is really an ongoing service, so charging a subscription is more honest than making people buy new versions. It gives steady income, no bills you can't collect and no piracy. Graham notes that losing piracy has a cost: piracy works as the lowest price tier, letting people who would never pay still spread your standard.\n\nWeb software is also easy to buy, especially right after a demo. Users should need little more than a credit card number. Selling through internet providers as resellers throws away control of the servers, and with it most of the advantages. Graham compares it to selling sushi through vending machines. Viaweb launched on under $10,000, and he says by 2001 it would cost less than a fancy office chair.",
+      "q": "if something is hard to buy, people will change their mind about whether they wanted it.",
+      "p": "Money",
+      "e": "Graham buys more books because Amazon makes them so easy to buy."
+     },
+     {
+      "t": "Small customers first, big ones later",
+      "l": "Individuals and small firms try new things first, while big companies keep paying more for worse custom solutions.",
+      "b": "Hosted apps are usually better for big companies too. Large merchants feared their customers' card data was safer at home, but a company whose whole business is running servers hires better security people and has far more to lose from a break-in. Using Web apps is outsourcing IT, which exposes it to real competition.\n\nBig customers still buy expensive solutions, partly because sellers of expensive things can afford to send impressive salespeople. Viaweb, at $300 a month, lost merchants to consultants charging half a million dollars for custom stores that then struggled under Christmas loads. So go for the small customers first.",
+      "q": "If you want to keep your money safe, do you keep it under your mattress at home, or put it in a bank?",
+      "p": "Customers"
+     },
+     {
+      "t": "A straightforward way to outwork rivals",
+      "l": "Because the work is hard and needs little capital, a committed startup can simply outwork a big company.",
+      "k": "join",
+      "b": "Small teams move faster. The constant sysadmin load rewards people who own their company. Cheap launches mean money is not the barrier. Small customers give a foothold.\n\nTrevor Blackwell adds that companies can hire skilled people for easy jobs or unskilled people for hard ones, but not highly skilled people to work themselves to exhaustion. Since capital is no longer needed, big companies have little to bring. Teams have shrunk from rooms of men in narrow ties writing ten lines a day in 1960 to a couple of people with laptops on a sofa.",
+      "q": "Web-based applications offer a straightforward way to outwork your competitors. No startup asks for more.",
+      "p": "Startups but More So"
+     }
+    ]
+   },
+   {
+    "t": "This is the PC revolution again",
+    "l": "Desktops beat mainframes because startups could write software for them, and the Web reopens that door while the reigning giant hesitates.",
+    "b": "Server-based software is the old model, since mainframe programs all ran on central machines. Graham asks why it lost last time and why it should win now.",
+    "c": [
+     {
+      "t": "Startups won the desktop era",
+      "l": "Personal computers took over because they had better software, written by tiny companies that could never have tackled mainframes.",
+      "b": "Startups in their earliest \"larval\" stage are fragile, often just a couple of people with day jobs, and any real obstacle kills them. Mainframe software needed expensive machines and an impressive sales force. Desktop software needed an Apple II in the evenings and a computer store or mail order.\n\nVisiCalc, the first spreadsheet, was written by two people (Dan Bricklin and Bob Frankston) working in an attic. It did things no mainframe software could, and people bought Apple IIs just to run it.",
+      "q": "desktop computers won because startups wrote software for them.",
+      "p": "Son of Server"
+     },
+     {
+      "t": "Now servers are cheap and the Web sells",
+      "l": "Cheap processors and the browser let a startup host and sell software with almost no money, skipping Windows entirely.",
+      "b": "The same cheap Intel chips in desktops now power servers, even Yahoo's. Viaweb's first server was its development desktop on a dialup line, and its only costs were food and rent. Once written, software needs only a website to sell it.\n\nWriting desktop software now means working on Microsoft's terms, on its buggy system, and risking that a hit just does Microsoft's market research for it. Good programmers mostly run Linux or FreeBSD and wouldn't start a company that required living in Windows.",
+      "q": "The Web let us do an end-run around Windows, and deliver software running on Unix direct to users through the browser.",
+      "p": "Son of Server"
+     },
+     {
+      "t": "Web pages are just good enough",
+      "l": "Web pages are a clumsy interface, but like the first microcomputer chips they are good enough to enable something new.",
+      "b": "The chips in early microcomputers were meant for things like traffic lights. Ed Roberts saw that, with 256 bytes of memory and front-panel switches, one could still make a working computer for people desperate to own one.\n\nLikewise, a spreadsheet in HTML may not look the best, but several people can use it at once from anywhere, with live data and alerts. Better still are new kinds of applications that don't have names yet. A custom client program would be convenient only if everyone installed it. The browser assumes nothing, so it works wherever the Web works, even if a client war breaks out between Microsoft and AOL.",
+      "q": "Web pages weren't designed to be a UI for applications, but they're just good enough.",
+      "p": "Just Good Enough"
+     },
+     {
+      "t": "Microsoft is stuck guarding its cash cow",
+      "l": "If apps run on servers no one needs Windows, and Microsoft, like IBM before it, can't bring itself to undercut its own core business.",
+      "b": "Graham expects Microsoft to try a hybrid in which Windows works with servers it controls, rather than accept a world where any browser will do. But there will be too many kinds of clients to control, and rivals whose apps work on all of them will win.\n\nIBM entered microcomputers late and half-heartedly to protect its mainframes. Microsoft deliberately built its business in IBM's blind spot. Graham thinks it will be held back the same way, by wanting to save the desktop.",
+      "q": "A cash cow can be a damned heavy monkey on your back.",
+      "p": "Microsoft"
+     },
+     {
+      "t": "A long stretch of cheerful chaos",
+      "l": "No giant will rule the new world soon, so there is a long open season for small companies making cool things.",
+      "k": "join",
+      "b": "Startups won the last shift. Cheap servers and the browser lower the barrier again. Web pages are just good enough. The incumbent is hobbled. Together these predict a period like the early microcomputer days.\n\nGraham can't predict which clients will win, but betting on Web apps doesn't require knowing. No one can break them without breaking browsing itself.",
+      "q": "But I think that there will be a good long period of cheerful chaos, just as there was in the early days of microcomputers.",
+      "p": "Microsoft"
+     }
+    ]
+   },
+   {
+    "t": "The fences holding hackers back carry no current",
+    "l": "The two fears that stop programmers from starting companies, not knowing business and fearing competition, turn out to be empty.",
+    "k": "join",
+    "b": "Everything before feeds this. Users want Web software. Hosting gives builders a fast loop. Small teams have the edge. History says startups win these shifts. So the only things left in the way are fears.\n\nE. B. White learned from a farmer that many electric fences have no current, because cows learn to avoid them. Graham says the same of the two fences hackers face.",
+    "q": "Neither of these fences have any current in them.",
+    "p": "Why Not?",
+    "c": [
+     {
+      "t": "Business is just two rules",
+      "l": "Make something users love and bring in more money than you spend; the rest you can learn as you go.",
+      "b": "You may lose money at first, and that is fine as long as the gap closes fast. Starting underfunded builds frugality, and the less you spend, the easier it is to earn more than you spend.",
+      "q": "There are only two things you have to know about business: build something users love, and make more than you spend.",
+      "p": "Why Not?"
+     },
+     {
+      "t": "Build what you'd want to use",
+      "l": "Ship a simple first version fast, then keep improving it while listening closely to users and using it yourself.",
+      "b": "- Make something clean and simple you would want yourself.\n- The least sophisticated users show what to simplify. The most sophisticated show what to add.\n- Make software easy by getting the defaults right, not by limiting choices.\n- Compare it to what it could be, not to lame competitors.\n- Use it yourself all the time. Viaweb built its own site with Viaweb.\n- Take good ideas from anyone, but don't defer to job titles. If you can't design software as well as build it, don't start a startup.",
+      "q": "software has to be designed by hackers who understand design, not designers who know a little about software.",
+      "p": "Why Not?"
+     },
+     {
+      "t": "Big companies should fear you",
+      "l": "A couple of hackers can learn to rent an office faster than a big company can learn to write software.",
+      "b": "Working inside Yahoo after the sale felt like running through waist-deep water. Even an exceptional big company was only about a tenth as productive as a small startup.\n\nAnd no one can block you. You need no licensing deals, no store shelf space and no place in the operating system bundle. The browser goes straight to users, and no one can get between you and them without stopping them from browsing.",
+      "q": "They're like a mountain that can walk.",
+      "p": "Why Not?",
+      "e": "Graham's picture of Microsoft: so big that it is scary it can write software at all."
+     },
+     {
+      "t": "Bill Gates was you in 1975",
+      "l": "The man atop the giant knows the danger, because he rose by riding the last new way of delivering software.",
+      "k": "join",
+      "b": "Simple business rules, building what users love and the weakness of big rivals all point to one thing. The newcomer, not the incumbent, holds the advantage. Gates understands this from his own story, even if his middle managers don't.",
+      "q": "Bill is, because he was you once, back in 1975, the last time a new way of delivering software appeared.",
+      "p": "Why Not?"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

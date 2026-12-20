@@ -1,0 +1,273 @@
+{
+ "slug": "pg-microsoft",
+ "title": "Microsoft Is Dead",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Paul Graham essay, April 2007 (paulgraham.com). No page numbers; quotes are cited by paragraph of the essay or by endnote.",
+  "url": "https://paulgraham.com/microsoft.html"
+ },
+ "tree": {
+  "t": "Microsoft is dead because nobody fears it",
+  "l": "Microsoft still makes money, but by the mid 2000s it had stopped being the dangerous giant that shaped the whole software world.",
+  "b": "Graham's claim is not about revenue. A company is \"dead\" in his sense when it no longer sets the terms for everyone else, when founders, investors and programmers stop planning around it.\n\nHe argues that four shifts landed at the same moment and ended Microsoft's long shadow. He welcomes this as the end of a monopoly era, and he thinks Microsoft could only come back through a move its own pride will never allow.",
+  "q": "But it's gone now. I can sense that. No one is even afraid of Microsoft anymore.",
+  "p": "para. 4",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A young founder's blank look when Graham mentioned fearing Microsoft made him realize the fear had vanished.",
+    "k": "context",
+    "b": "Graham was explaining that Yahoo had been warped by fear of Microsoft, which is why it called itself a \"media company\" instead of a technology company. The founder plainly could not imagine anyone being scared of Microsoft.\n\nGraham had written in 2001 that Microsoft was less dangerous than it looked, so he knew the fear was still real then. He guesses it was gone by 2005. He admits he barely noticed, since he never used Microsoft software and felt its shadow only indirectly, for example through spam sent by botnets.",
+    "q": "It was as if I'd told him how much girls liked Barry Manilow in the mid 80s.",
+    "p": "para. 1"
+   },
+   {
+    "t": "Death means losing fear, not losing money",
+    "l": "A company stops mattering when others stop planning around it, even if its profits stay huge.",
+    "c": [
+     {
+      "t": "Microsoft cast a twenty-year shadow",
+      "l": "From the late 1980s, Microsoft loomed over all software, the way IBM had before it.",
+      "b": "Companies shaped their whole strategy around not getting crushed by Microsoft. Graham's example is Yahoo, which branded itself a media company partly to stay out of Microsoft's path."
+     },
+     {
+      "t": "Startups now ignore Microsoft completely",
+      "l": "Y Combinator never even invites Microsoft to its demo days, and Microsoft has never once emailed them.",
+      "b": "Yahoo, Google and other internet companies get invited to see new startups pitch. Nobody bothered with Microsoft, and the startups Y Combinator funds don't treat it as a competitor at all.",
+      "q": "They're in a different world.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Profit isn't the same as power",
+      "l": "Microsoft, like IBM, keeps earning a lot but no longer threatens anyone.",
+      "q": "They still make a lot of money, so does IBM, for that matter. But they're not dangerous.",
+      "p": "para. 4",
+      "e": "An old department store can stay profitable for years while every new shop opens without a thought about it."
+     },
+     {
+      "t": "Dead is a judgment about influence",
+      "l": "Put together, the long shadow and the sudden indifference show that Microsoft's death is a loss of influence, not a loss of income.",
+      "k": "join",
+      "b": "The twenty-year shadow sets the baseline for what being alive meant: everyone planned around you. The startups' indifference shows that baseline is gone. Continued profit explains why the death was easy to miss."
+     }
+    ]
+   },
+   {
+    "t": "Four forces struck at once",
+    "l": "Google, web apps, broadband and Apple all arrived in the mid 2000s and together knocked Microsoft out.",
+    "q": "What killed them? Four things, I think, all of them occurring simultaneously in the mid 2000s.",
+    "p": "para. 6",
+    "c": [
+     {
+      "t": "Google became the big man in town",
+      "l": "By 2005 Google, not Microsoft, was the company that set the terms everyone else reacted to.",
+      "b": "Graham calls Google the most dangerous company \"in both the good and bad senses of the word.\" Only one company can hold that spot, so Microsoft can at best limp along behind.",
+      "q": "There can only be one big man in town, and they're clearly it.",
+      "p": "para. 7",
+      "c": [
+       {
+        "t": "The lead came in 2005, not at the IPO",
+        "l": "Google went public in 2004, but it only started setting the agenda a year later.",
+        "b": "People will be tempted to date Google's dominance to its stock market debut in August 2004. Graham says it wasn't yet \"setting the terms of the debate\" then."
+       },
+       {
+        "t": "Gmail proved Google was more than search",
+        "l": "Gmail showed Google could build big products outside search, which tipped it into the lead.",
+        "q": "Gmail showed they could do more than search.",
+        "p": "para. 8"
+       },
+       {
+        "t": "A company that can do anything is a threat",
+        "l": "Holding the agenda and proving it could branch out made Google the new center of fear.",
+        "k": "join",
+        "b": "The timing shows when the power actually moved. Gmail shows why: Google could now compete anywhere, which is what being dangerous means."
+       }
+      ]
+     },
+     {
+      "t": "The desktop is over",
+      "l": "Software was moving into the web browser, and Microsoft's power lived on the desktop.",
+      "b": "Gmail showed how much you could do with web software using the technique later called **Ajax**, a way of making web pages behave like desktop programs. Graham thinks every kind of application will follow, even Microsoft can see it.",
+      "q": "It now seems inevitable that applications will live on the web, not just email, but everything, right up to Photoshop.",
+      "p": "para. 9",
+      "c": [
+       {
+        "t": "Microsoft accidentally built a key piece",
+        "l": "The tool that lets web pages talk to servers quietly in the background was invented by Microsoft for its own email program.",
+        "b": "The \"x\" in Ajax comes from **XMLHttpRequest**. Before it existed, a page could only get new data by loading a whole new page. Microsoft made it in the late 1990s for Outlook.",
+        "q": "What they didn't realize was that it would be useful to a lot of other people too",
+        "p": "para. 10"
+       },
+       {
+        "t": "Microsoft kept Javascript broken",
+        "l": "Microsoft saw that browser code was a danger and let Internet Explorer's version stay buggy for as long as it could.",
+        "b": "**Javascript** is the programming language that runs inside the browser, the other essential part of Ajax.",
+        "c": [
+         {
+          "t": "Incompatibility needs no conspiracy",
+          "l": "A big company doesn't have to sabotage on purpose. It just has to not try hard to fix its many bugs.",
+          "b": "Graham compares it to literary theorists, who mostly don't try to be obscure. They just don't make the effort to be clear, because it wouldn't pay.",
+          "q": "It doesn't take a conscious effort to make software incompatible.",
+          "p": "note 1"
+         },
+         {
+          "t": "Open source grew around the damage",
+          "l": "Free Javascript libraries smoothed over Explorer's bugs so developers could ignore them.",
+          "q": "Javascript libraries that grew over the brokenness of Explorer the way a tree grows over barbed wire.",
+          "p": "para. 11"
+         },
+         {
+          "t": "Neglect only slowed the web down",
+          "l": "Passive foot-dragging delayed web apps, but outside developers routed around it.",
+          "k": "join",
+          "b": "Because the brokenness came from neglect rather than a determined fight, it was the kind of obstacle a community could patch over, and it did."
+         }
+        ]
+       },
+       {
+        "t": "Microsoft's own tools built its replacement",
+        "l": "Both halves of Ajax ran through Microsoft, one invented by it and one held back by it, and both ended up powering web apps.",
+        "k": "join",
+        "b": "XMLHttpRequest gave the web a way to act like the desktop. Microsoft's attempt to block Javascript failed. Together they produced the web apps that made the desktop matter less."
+       }
+      ]
+     },
+     {
+      "t": "Broadband shrank the desktop's role",
+      "l": "Once anyone could get fast internet, software could live on servers instead of on your own machine.",
+      "q": "And the bigger the pipe to the server, the less you need the desktop.",
+      "p": "para. 12"
+     },
+     {
+      "t": "Apple won the people who care",
+      "l": "Thanks to OS X, programmers and founders switched to Macs, leaving Windows to people who don't care about computers.",
+      "b": "Nearly every Y Combinator founder and the audience at Startup School used Apple laptops, and serious computer people used Macs or Linux. Apple was also pushing Microsoft out of music, with TV and phones coming next.",
+      "q": "Windows is for grandmas, like Macs used to be in the 90s.",
+      "p": "para. 13",
+      "c": [
+       {
+        "t": "A comeback almost unheard of in tech",
+        "l": "Apple came back from the dead, something technology companies almost never manage.",
+        "p": "para. 13"
+       },
+       {
+        "t": "The comeback started with a blunder",
+        "l": "Apple only needed to bounce back because its board let John Sculley push Steve Jobs out.",
+        "b": "Graham notes that ousting a founder that way is itself rare among tech companies. Without that mistake, there would have been no fall to recover from.",
+        "p": "note 2"
+       },
+       {
+        "t": "Even the desktop stopped being Microsoft's",
+        "l": "A rare return, made possible by an unusual fall, put Apple on the machines of the people who set tech's direction.",
+        "k": "join",
+        "b": "The unusual history explains why Apple could rise again. The result is that even what remained of desktop computing no longer belonged to Microsoft among the people who mattered."
+       }
+      ]
+     },
+     {
+      "t": "The ground under Microsoft vanished",
+      "l": "Microsoft's power rested on owning the desktop, and all four forces took that desktop away at the same time.",
+      "k": "join",
+      "b": "Google took the role of the feared company. Web apps and broadband made the desktop less necessary. Apple meant that the desktop that remained, among people who care, wasn't Windows.\n\nAny one of these Microsoft might have survived. All four together left it nowhere to stand."
+     }
+    ]
+   },
+   {
+    "t": "A half-century monopoly may be over",
+    "l": "Software had been ruled by one giant or another since the 1950s, and Microsoft's death may finally end that.",
+    "c": [
+     {
+      "t": "Microsoft inherited its throne from IBM",
+      "l": "Microsoft's monopoly didn't start with Microsoft. It was passed down from IBM, which had dominated since the mid 1950s.",
+      "b": "Graham compares Microsoft to the Roman emperors Nero and Commodus, who were born into power rather than earning it. In his view, inherited power breeds a special kind of badness.",
+      "q": "They were like Nero or Commodus, evil in the way only inherited power can make you.",
+      "p": "para. 15"
+     },
+     {
+      "t": "Monopoly covered nearly all of software's history",
+      "l": "From about 1955 to about 2005, the software business was almost always under some monopoly's shadow.",
+      "p": "para. 15"
+     },
+     {
+      "t": "Web 2.0 euphoria is relief at freedom",
+      "l": "Part of the excited mood around new web startups comes from feeling that no single giant rules anymore.",
+      "q": "the feeling, conscious or not, that this era of monopoly may finally be over.",
+      "p": "para. 15"
+     },
+     {
+      "t": "Software is open for the first time",
+      "l": "Taken together, these mean Microsoft's death isn't just one company falling but the first break in a chain of monopolies.",
+      "k": "join",
+      "b": "Because power passed from IBM to Microsoft, and because that chain covered almost all of software history, its ending feels like a new era. That is why Graham is glad, and why the mood of the moment is so hopeful."
+     }
+    ]
+   },
+   {
+    "t": "A way back Microsoft will never take",
+    "l": "Microsoft could return by buying the best young web startups and keeping them far from its own culture.",
+    "c": [
+     {
+      "t": "Brilliant hackers are cheap to buy",
+      "l": "Next to Microsoft's cash pile, even world-changing founders cost little.",
+      "b": "Graham asks the reader to picture two things: Microsoft's huge cash reserves, and Larry Page and Sergey Brin, ten years earlier, trying to sell the idea for Google for a million dollars and being turned down everywhere.\n\nMicrosoft can no longer hire smart people, but it could buy them for only about ten times more.",
+      "q": "brilliant hackers, dangerously brilliant hackers, can be had very cheaply, by the standards of a company as rich as Microsoft.",
+      "p": "para. 17"
+     },
+     {
+      "t": "Buy every good Web 2.0 startup",
+      "l": "Microsoft could get nearly all the good new web startups for less than the price of Facebook alone.",
+      "p": "para. 18"
+     },
+     {
+      "t": "Wall them off from Redmond",
+      "l": "The bought startups would need to sit in Silicon Valley, kept away from Microsoft's headquarters so its culture couldn't smother them.",
+      "q": "surrounded by lead shielding to protect them from any contact with Redmond.",
+      "p": "para. 19"
+     },
+     {
+      "t": "Cash could buy a revival if culture stayed away",
+      "l": "Money can buy the talent, but only isolation would keep that talent alive inside Microsoft.",
+      "k": "join",
+      "b": "Cheap founders make the plan affordable. Buying them all makes it big enough to matter. Walling them off makes it work. The plan depends on Microsoft admitting its own way of building software is the problem."
+     }
+    ]
+   },
+   {
+    "t": "Power belongs to whoever owns the current world",
+    "l": "Microsoft is still strong by the rules of a world that has ended, which is why it can't see that it lost.",
+    "k": "join",
+    "b": "The lost fear shows Microsoft's death. The four forces explain it. The end of monopoly shows what it means. The comeback plan shows the one door left open.\n\nAll of it points to one thing: Microsoft's strengths belong to the desktop era. From inside that era, it still looks fine.",
+    "c": [
+     {
+      "t": "Microsoft doesn't know how much it sucks",
+      "l": "Microsoft still believes it can write great software in house, and that belief is its biggest weakness.",
+      "b": "Graham feels safe publishing his comeback plan because Microsoft would never follow it. Maybe it can write good software by desktop standards, but that world ended a few years ago.",
+      "q": "Microsoft's biggest weakness is that they still don't realize how much they suck.",
+      "p": "para. 20"
+     },
+     {
+      "t": "Readers will split by age",
+      "l": "Older readers will say Microsoft is still hugely profitable, and younger ones will say this is old news.",
+      "b": "Graham predicts half his readers will warn him not to judge from a small \"Web 2.0 bubble.\" The other half never felt Microsoft's shadow in the first place.",
+      "q": "The other half, the younger half, will complain that this is old news.",
+      "p": "para. 21"
+     },
+     {
+      "t": "The death is only visible from the new world",
+      "l": "People still inside the old world can't see the change, and people raised in the new one can't imagine it being any other way.",
+      "k": "join",
+      "b": "Microsoft judges itself by desktop standards, and so do older critics judging by profit. Younger people never knew the fear. Only someone who lived through both eras notices the moment the shadow lifted, which is exactly what happened to Graham with the young founder."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

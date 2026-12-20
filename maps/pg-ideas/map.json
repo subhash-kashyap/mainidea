@@ -1,0 +1,285 @@
+{
+ "slug": "pg-ideas",
+ "title": "Ideas for Startups",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2005. It has no page numbers, so citations name the essay's section headings ('Introduction' is the untitled opening).",
+  "url": "https://paulgraham.com/ideas.html"
+ },
+ "tree": {
+  "t": "Startup ideas are grown, not found",
+  "l": "Good startup ideas aren't rare miracles. You can produce them on purpose by asking rough questions about problems you care about, with new tools and the right friends.",
+  "b": "People ask Graham where good startup ideas come from more than they ask him anything else. His answer is that the question rests on a mistake. People think ideas are precious and rare, so they never try to make any.\n\nOnce you see an idea as a cheap, probably wrong starting question, generating ideas becomes ordinary work. You need the right surroundings, the right mental habits, a problem that bothers you, and a check that people will pay. The surprising end point is that the most fruitful method looks like play: building things for fun with friends.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay grew out of a talk Graham gave at the 2005 Startup School, where would-be founders kept asking how to get ideas.",
+    "b": "Graham co-founded Viaweb, an early web store builder that Yahoo bought, and in 2005 he started Y Combinator, which funds very young startups. The essay draws on both: on his own hacking and painting, his work on spam filters, and on what he saw funding founders.",
+    "k": "context"
+   },
+   {
+    "t": "An idea is a cheap question, not a treasure",
+    "l": "Your first idea is worth little in itself. Its job is to start a search that leads to the real idea.",
+    "c": [
+     {
+      "t": "Ideas aren't million dollar miracles",
+      "l": "People overrate ideas, so they assume ideas are too valuable to be lying around and never try to think of any.",
+      "b": "If a startup is worth millions and a startup is just an idea carried out, then an idea must be worth millions. Something that valuable feels impossible to find, so people wait for inspiration.\n\nGraham's test: try to sell a startup idea. Markets spring up for anything people want, yet nobody buys startup ideas. In a narrow market sense, they are worthless.",
+      "q": "They assume ideas are like miracles: they either pop into your head or they don't.",
+      "p": "Introduction",
+      "e": "Someone says 'I just don't have any ideas' when really they have never sat down and tried to make some."
+     },
+     {
+      "t": "The real idea hides inside the broken one",
+      "l": "Most startups end up far from where they began, so the first idea matters mainly because fixing its flaws leads somewhere better.",
+      "q": "most startups end up nothing like the initial idea.",
+      "p": "Questions"
+     },
+     {
+      "t": "Questions invite tries, claims invite attacks",
+      "l": "Saying 'I will build X' brings on a flood of objections, while asking 'could one build X?' invites you to just try.",
+      "b": "Announce a web-based spreadsheet and critics, the loudest ones in your own head, list the reasons it will fail: Microsoft, the interface, people's worries about where their data lives. Ask whether one could make it and the natural reply is to try and see how far you get. You might end up with a new kind of collaboration tool that has no name yet, something you could only reach by building toward it.",
+      "q": "an assertion provokes objections in a way a question doesn't.",
+      "p": "Questions",
+      "e": "'Could one make a shared, web-based spreadsheet?' instead of 'My idea is a web-based spreadsheet.'"
+     },
+     {
+      "t": "Solving part of a problem is fine",
+      "l": "A useful way for an idea to be wrong is to solve only a piece of the problem, then grow from that piece.",
+      "b": "When a problem looks too big, Graham asks whether you can take a small slice and expand later. The risk is a **local maximum**: a spot that looks like progress but is a dead end, so no small step from it leads higher. He gives 1980s-style AI and the C language as examples.",
+      "q": "is there some way to bite off some subset of the problem, then gradually expand from there?",
+      "p": "Questions"
+     },
+     {
+      "t": "A question only has to be fruitfully wrong",
+      "l": "If the idea is a question rather than a blueprint, it doesn't need to be right, only wrong in ways that lead to more ideas.",
+      "b": "Seeing ideas as worthless frees you to start. Seeing your first idea as the thing that will break shows why being wrong is expected. Phrasing it as a question keeps the critics quiet long enough to build. Allowing partial solutions makes the first step small. Together they shrink the task from finding a million dollar idea to asking a mistaken but productive question.",
+      "q": "But if it's a question, it can be wrong, so long as it's wrong in a way that leads to more ideas.",
+      "p": "Questions",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Stay upwind: new tech and the right friends",
+    "l": "To make those questions you need contact with new technology and friends to talk ideas over with.",
+    "q": "New technologies are the ingredients startup ideas are made of, and conversations with friends are the kitchen they're cooked in.",
+    "p": "Upwind",
+    "c": [
+     {
+      "t": "Universities brim with both ingredients",
+      "l": "So many startups come out of universities because they are full of new technology and flexible, smart people.",
+      "b": "Research only counts if it is new, so universities are packed with fresh technology. Fellow students are smart and very open-minded. The opposite is a well-paid, boring job at a big company, which tends to avoid new technology and surrounds you with the wrong people for this."
+     },
+     {
+      "t": "Boring jobs pay more for a reason",
+      "l": "Jobs that teach you little pay well partly because they close off your future options, and every job is partly school.",
+      "b": "Staying **upwind** means working on things that keep the most future options open. A job writing routine Java for a bank is downwind: it pays more to make up for what you don't learn. Grad school is the other extreme, with low pay and mostly new things. Graham's adult version of the rule: stay upwind as long as you can, then cash in when you need money, for example to raise children.",
+      "q": "A job that lets you work on exciting new stuff will tend to pay less, because part of the compensation is in the form of the new skills you'll learn.",
+      "p": "Upwind"
+     },
+     {
+      "t": "Ideas grow by pushing against other people",
+      "l": "You can't really develop ideas alone, because they take shape as you explain them to someone who pushes back.",
+      "b": "Even Einstein needed people to bounce ideas off. That's one reason Y Combinator wouldn't fund one-person startups. Nearly every successful company has at least two founders, and under that much pressure they had better already be friends.\n\nGraham adds a side argument. If founders are usually pairs of existing friends, and best friends tend to be the same sex, then a group that is a minority among programmers becomes a much smaller minority among founding pairs: a 'minority squared'. He offers this as one possible reason so few funded startups had women founders.",
+      "q": "You need that resistance, just as a carver needs the resistance of the wood.",
+      "p": "Upwind",
+      "e": "You only notice the hole in your plan when a friend asks 'but why would anyone switch?'"
+     },
+     {
+      "t": "Find a setting that's mostly school",
+      "l": "The right place to have startup ideas is any situation where you are mostly learning new things alongside sharp friends.",
+      "b": "Universities give you new technology and the right people. The pay argument shows the trade you make to get there: less money now for more options later. The need for friends explains why the people matter as much as the tools. It doesn't have to be a university, only a place with a large share of school.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Ideas come like doodles from habits of mind",
+    "l": "New ideas form when a relaxed mind replays the mental moves it has learned on random new material.",
+    "c": [
+     {
+      "t": "Together, alone, then together again",
+      "l": "Co-founders talk over a hard problem, one of them gets an idea alone later, often in the shower, and then they refine it together.",
+      "b": "A shower is like meditation: you are alert but nothing distracts you, so your mind roams and runs into new ideas. The group supplies the problem and the polishing. The lone moment supplies the spark."
+     },
+     {
+      "t": "A wandering mind repeats learned gestures",
+      "l": "Like doodles, wandering thoughts aren't random. They are moves you've practiced, applied to whatever happens to be around.",
+      "b": "After studying painting, Graham's doodles changed into the strokes he'd use drawing from life, the atoms of drawing arranged at random. A wandering mind does the same with the thinking moves from your work. In programming terms, it calls familiar functions on random arguments.\n\nWhile writing, his own mind wandered to 'would metaphors be useful in a programming language?', his language-design habit firing by itself.",
+      "q": "That's what a metaphor is: a function applied to an argument of the wrong type.",
+      "p": "Doodling"
+     },
+     {
+      "t": "No expertise, no ideas",
+      "l": "You must work in a field for a while before ideas come, because until then you have no habits of mind to set off.",
+      "b": "The usual point is that beginners can't judge ideas. Graham's stronger claim is that beginners can't even produce them, since there are no practiced mental moves to replay."
+     },
+     {
+      "t": "Borrow habits from distant, hard fields",
+      "l": "The freshest ideas come from applying a habit learned in one field to a faraway one, and hard fields give the strongest habits.",
+      "b": "Hackers habitually ask 'could one open-source X?' An open-source operating system is good but not new. An open-source play might be. Math is a rich source of metaphors because hard problems need powerful tools. Closely linked fields, like computer science and electrical engineering, pay off little, because everyone already trades between them. Fields linked in unexpected ways, like hacking and painting, which both make things, are almost untouched ground.",
+      "q": "you have a better chance of generating those if you combine stuff from distant fields.",
+      "p": "Doodling",
+      "e": "Asking 'could you open-source a play?' instead of 'could you open-source an operating system?'"
+     },
+     {
+      "t": "New ideas are old moves in new places",
+      "l": "Putting it together: work long enough to build mental habits, collect them from distant fields, then let your mind wander near friends and problems.",
+      "b": "The together-alone rhythm creates the moments of wandering. The doodling model explains what happens in them. Expertise supplies the moves. Distant fields make the results new instead of obvious. That still leaves a question: wander around what?",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Start from a problem you can't stand",
+    "l": "Random combining doesn't work. Good ideas come from fixing on a real problem and letting your mind wander just a little around it.",
+    "c": [
+     {
+      "t": "Random combinations are a hopeless search",
+      "l": "Gluing concepts together at random, like 'peer-to-peer dating site', mostly gives nonsense, because the space of combinations is too big.",
+      "b": "Some random combinations don't even mean anything: 'turn theorems into a commodity' is a name without an idea. Graham compares this to knowing a great sculpture is hidden in a marble block. That's comforting, but no help in finding it.",
+      "q": "You have to start with a problem, then let your mind wander just far enough for new ideas to form.",
+      "p": "Problems"
+     },
+     {
+      "t": "People deny their problems",
+      "l": "Problems are harder to see than solutions, because problems are irritating and people would rather ignore them.",
+      "b": "Imagine people in 1700 seeing their lives as we'd see them; it would have been unbearable. The denial is so strong that even when shown a possible solution, people often prefer to believe it can't work.",
+      "q": "Most people prefer to remain in denial about problems.",
+      "p": "Problems"
+     },
+     {
+      "t": "Spam yielded once someone really tried",
+      "l": "In 2002 most people put up with spam, but Graham found it intolerable, and a simple statistical filter solved it.",
+      "b": "Most people ignored spam or assumed the rule-based filters of the day were the best possible. Graham was sure spam could be recognized statistically, from how often words show up in spam versus normal mail, and a 'ridiculously simple' algorithm did it. In a note he credits Bill Yerazunis, who reached it another way, through a general file classifier good enough to catch spam too.",
+      "q": "It was just that no one had really tried to solve the problem.",
+      "p": "Problems"
+     },
+     {
+      "t": "Intolerable, yet surely solvable",
+      "l": "The recipe behind many startup ideas is to find a problem intolerable while believing it must be possible to solve.",
+      "b": "Random search fails, so you need a problem to anchor the wandering. Denial hides most problems, so refusing to put up with one is already an edge. The spam story shows that once you refuse, the answer can be surprisingly easy.",
+      "q": "finding the problem intolerable and feeling it must be possible to solve it.",
+      "p": "Problems",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A startup idea is something people want",
+    "l": "What sets startup ideas apart is that they must make money, which means making something people will actually pay for.",
+    "c": [
+     {
+      "t": "Good and valuable aren't quite the same",
+      "l": "Value is set by what people want, so a good idea may not sell, but in tech the two are close enough to sort out at the end.",
+      "b": "Graham calls wealth 'what people want' a tautology, true by definition. New theorems are good but few people pay for them, while celebrity gossip sells. In technology, good and valuable ideas overlap so much that you can chase good ideas and only at the last step ask whether people will pay. RPN calculators, which use an unusual key order, might be an idea that fails only at that step.",
+      "q": "Wealth is defined democratically.",
+      "p": "Wealth"
+     },
+     {
+      "t": "Fix things people use that are broken",
+      "l": "Products with millions of unhappy users prove a real want is going badly served.",
+      "b": "Dating sites have huge numbers of users, so they promise something people want, yet everyone who uses them says they work horribly. The most obvious breakage is Windows, but you can't beat a monopoly head on. You change the question from 'which desktop operating system?' to 'how should people use applications?', and some answers don't involve desktop computers at all. Graham thought a small startup had better than even odds of making Windows irrelevant.",
+      "e": "Online dating: millions sign up, almost nobody says it works well."
+     },
+     {
+      "t": "Turn a luxury into a commodity",
+      "l": "If people pay a lot for something they clearly want it, and almost anything can be made far cheaper.",
+      "b": "Henry Ford made the car, once a luxury, into an everyday product. Roman water mills did the same for mechanical power. Making something dramatically cheaper does more than sell more units. It changes how people use it: once most people could own a computer, computers became communication devices.",
+      "q": "it is a very rare product that can't be made dramatically cheaper if you try.",
+      "p": "Wealth",
+      "e": "The Model T came only in black but got people from place to place, which was what they cared about most."
+     },
+     {
+      "t": "Redefine the problem",
+      "l": "Often the best way to solve a problem is to change it into an easier one that still gives people what they need.",
+      "b": "Graham learned this from the computer scientist Michael Rabin. Need a big prime number? Those are costly to guarantee. A number with a 1 in 10 to the 100 chance of not being prime is cheap and serves just as well. The trick also hides you from rigid competitors, who don't see the threat. A company can say 'we're just working on search' while quietly changing the game.",
+      "q": "the best way to solve a problem is often to redefine it.",
+      "p": "Wealth"
+     },
+     {
+      "t": "Make technology just work",
+      "l": "Most technology is badly designed, so nearly any big-company product could be made much easier to use.",
+      "b": "Graham's mother's new stove had buttons and a display instead of knobs, and when he pressed what seemed the right buttons it showed 'Err'. The old stove had one knob for heat and one for the timer, and errors were impossible. Simplicity takes real effort, and to the average engineer more options just mean more ways to fail.",
+      "q": "You should design the UI so that errors are impossible.",
+      "p": "Wealth",
+      "e": "A stove that says 'Err' instead of just getting hot."
+     },
+     {
+      "t": "Making things easier is the core move",
+      "l": "Most ways to create wealth come down to making something easier, whether cheaper, simpler to use, or easier through a smarter framing.",
+      "b": "Cheaper is a kind of easier, and for a long time it was most of it. As products grow complicated, easier to use is the fast-growing part. Fixing broken products and redefining problems are both ways of getting there, and the good-versus-valuable check makes sure people will pay for the result.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Design for exit",
+    "l": "Since most startup success means being bought, you can openly aim for that, and it becomes another source of ideas.",
+    "c": [
+     {
+      "t": "Success usually means getting bought",
+      "l": "Startups need stock options worth something to hire great people, few ever go public, so success nearly always means being acquired.",
+      "b": "The old etiquette was to pretend you wanted to build a giant public company and act surprised at an offer. Graham argues that if success means getting bought about 98% of the time, it makes sense to be honest about it and see the work as product development on spec, meaning built in advance for big companies hoping one buys it."
+     },
+     {
+      "t": "Build what big companies should build",
+      "l": "Look at what big companies ought to be doing and do it yourself, because you will probably finish first.",
+      "q": "look at big companies, think what they should be doing, and do it yourself.",
+      "p": "Design for Exit"
+     },
+     {
+      "t": "Make something many buyers want",
+      "l": "Work where several companies might buy you, because a single possible buyer can simply copy you instead.",
+      "b": "Fixing Windows is a trap: only Microsoft would buy it, and with no rival bidder it has no reason to hurry. To get a market price you need competition among buyers.",
+      "q": "when there's only one acquirer, they don't have to hurry.",
+      "p": "Design for Exit"
+     },
+     {
+      "t": "Startups route around monopolies",
+      "l": "Startups openly built to be bought keep technology moving fast, working against monopolies that change at big-company speed.",
+      "b": "Being bought is the usual goal, so aiming at it is honest. Watching big companies' gaps supplies ideas. Needing several buyers steers you toward contested markets. The overall effect is that technology a monopoly controls stalls while the alternatives race ahead.",
+      "q": "A free market interprets monopoly as damage and routes around it.",
+      "p": "Design for Exit",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The Woz route: build fun things with friends",
+    "l": "The most productive way to get startup ideas is by accident: making things you want for yourself, with friends, for fun.",
+    "b": "This is where all the earlier threads meet. Building for yourself means the problem is one you really feel. Building with friends supplies co-founders and the resistance ideas need. Tinkering turns ideas into questions you explore by building, and new technology is what hackers play with anyway.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Famous startups began as side projects",
+      "l": "Many big companies weren't meant to be companies at first. They began as something someone built for themselves or a friend.",
+      "b": "Lotus started as a program Mitch Kapor wrote for a friend. Apple began because Steve Wozniak wanted to build microcomputers and his employer, Hewlett-Packard, wouldn't let him do it at work. Yahoo started as David Filo's personal list of links. You can also sit down and plan an idea, as Graham did, but measured by total company value, building for yourself may produce more."
+     },
+     {
+      "t": "Fun hacks hold every ingredient",
+      "l": "Playing with friends on amusing hacks naturally combines new tech, the right people, real problems and question-style ideas.",
+      "b": "Graham finds the conclusion surprising. Startups should have several founders who were friends first, and the best ideas come from building for yourself. Put those together and the method is simply what hackers already do for fun: cook up amusing hacks with friends."
+     },
+     {
+      "t": "The million dollar idea comes from play",
+      "l": "It seems too good to be true, but the best way to get a valuable startup idea is to do what hackers enjoy doing anyway.",
+      "b": "The essay opened by saying people think ideas are too valuable to be easy. It closes with what looks like a broken conservation law: the most valuable ideas come from the least strained activity. Side projects show it in history, and the ingredients explain why it works.",
+      "q": "the best way to get a \"million dollar idea\" is just to do what hackers enjoy doing anyway.",
+      "p": "The Woz Route",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

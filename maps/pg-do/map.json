@@ -1,0 +1,218 @@
+{
+ "slug": "pg-do",
+ "title": "What to Do",
+ "author": "Paul Graham",
+ "year": "2025",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2025. No page numbers; cited by paragraph number (para 1 to 17) and endnote.",
+  "url": "https://paulgraham.com/do.html"
+ },
+ "tree": {
+  "t": "Help people, tend the world, make good new things",
+  "l": "Graham's answer to 'what should one do?' is to take care of people and the world, and, beyond that, to make good new things.",
+  "b": "The first two principles are obvious, and Graham doesn't argue for them. The essay is about the third: why making good new things belongs on the list, why older moral traditions left it out, and how it fits with the other two.\n\nHe admits these are first principles, so he can't prove them. He can only explain why they make sense.",
+  "q": "So there's my guess at a set of principles to live by: take care of people and the world, and make good new things.",
+  "p": "para 16",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham ran into this big childlike question while working on something else, and decided he should at least try to answer it.",
+    "b": "He calls it the sort of question kids ask before they learn not to ask big questions. He insists it is neither meaningless nor unanswerable.",
+    "k": "context"
+   },
+   {
+    "t": "Making is the best proof of thinking",
+    "l": "Thinking is the most impressive thing humans do, and making good new things is the clearest sign that someone has thought well.",
+    "c": [
+     {
+      "t": "Thinking is the most impressive act",
+      "l": "Of everything humans can do, and maybe everything that can be done at all, thinking is the most impressive.",
+      "q": "And the best kind of thinking, or more precisely the best proof that one has thought well, is to make good new things.",
+      "p": "para 3"
+     },
+     {
+      "t": "Things, not just ideas",
+      "l": "He says 'things' rather than 'ideas' so that art and music count fully, not only for whatever ideas they contain.",
+      "b": "His first version was 'have good new ideas'. That turned out too narrow. A painting or a song carries more than ideas, unless you stretch 'idea' so thin that it covers everything passing through your nervous system.",
+      "e": "Newton's physics is a good new thing. So is a great new piece of music."
+     },
+     {
+      "t": "Expressing understanding deepens it",
+      "l": "You don't really understand something until you can model it or write about it, and trying to do so improves your understanding.",
+      "b": "Discovering things or understanding them deeply are other ways to describe the best thinking. Graham still prefers 'making', because building a model or an explanation both tests understanding and sharpens it.",
+      "q": "trying to express what you understand is not just a way to prove that you understand it, but a way to understand it better.",
+      "p": "para 5"
+     },
+     {
+      "t": "A bias toward creation over criticism",
+      "l": "The phrase nudges us to value building things over picking apart what others built, which is easy to overrate.",
+      "b": "Criticism is a kind of idea too, and sometimes a valuable one. But it looks sophisticated, while early attempts at making look clumsy, so people fool themselves about which is worth more.",
+      "q": "Criticism seems sophisticated, and making new things often seems awkward, especially at first; and yet it's precisely those first steps that are most rare and valuable.",
+      "p": "para 6"
+     },
+     {
+      "t": "Making is thinking made visible",
+      "l": "Taken together, these mean the best thinking shows up as something new that you built, in any medium.",
+      "b": "Thinking is the highest human act. 'Things' widens the field to art. Expressing an idea deepens it. Favoring creation keeps us from settling for clever critique. So 'make good new things' names the best thinking in a form you can check.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Newness is essential",
+    "l": "A thing has to be new to count; a perfect copy, even of your own past work, isn't the impressive part.",
+    "c": [
+     {
+      "t": "Copying in science is dishonest",
+      "l": "Publishing someone else's paper as your own isn't just unimpressive, it's cheating.",
+      "e": "A student who resubmits a classic proof under their own name has added nothing."
+     },
+     {
+      "t": "Repeating yourself is copying too",
+      "l": "A copy of a good painting can be pleasant, but it lacks the original's achievement, and the same goes for making the same thing again and again.",
+      "q": "it's not impressive to make the same thing over and over, however well; you're just copying yourself.",
+      "p": "para 7"
+     },
+     {
+      "t": "Originality is what makes it count",
+      "l": "In science and in art alike, the value lies in being first to make it, so the principle demands new work, not polished repetition.",
+      "b": "The science case shows that copying others is worthless. The art case extends that to copying yourself. Together they make newness a requirement, not a bonus.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Two different kinds of should",
+    "l": "Caring for people and the world is a duty, while making new things is about living up to your full potential.",
+    "c": [
+     {
+      "t": "The should of duty",
+      "l": "Taking care of people and the world is something you owe.",
+      "b": "Graham sets people and the world apart even though people are part of the world. He won't defend that split, but he doubts anyone who claims otherwise really lives that way (Note 1)."
+     },
+     {
+      "t": "The should of full potential",
+      "l": "Making good new things isn't owed to anyone; it's how to live as fully as you can.",
+      "q": "making good new things is a should in the sense that this is how to live to one's full potential.",
+      "p": "para 8"
+     },
+     {
+      "t": "No need to disguise flourishing as duty",
+      "l": "Some Christians called it a duty to use God-given gifts, but Graham sees that as a clever excuse we no longer need.",
+      "b": "That reasoning let people study math instead of praying or doing charity, because refusing a divine gift would be wrong. Graham calls it a *casuistry*, meaning a clever argument built to dodge a strict rule. Useful, he says, but unnecessary (Note 1)."
+     },
+     {
+      "t": "Rules for living blend both shoulds",
+      "l": "Most moral codes in history have mixed duty with flourishing, usually leaning toward duty.",
+      "b": "Seeing the two kinds side by side explains why making new things can sit on the same list as helping people without being an obligation. One is what you owe, the other is what you could become, and old rulebooks tilted toward the first.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Why tradition left making out",
+    "l": "Old moral answers never mention making new things because they answered a different question for people with no choice of work.",
+    "c": [
+     {
+      "t": "The timeless old recipe",
+      "l": "From Cicero to Confucius to the Victorians, the answer was to be wise, brave, honest, temperate and just, uphold tradition, and serve the public.",
+      "b": "Even where the answer became 'serve God', these virtues stayed the practical ideal. That is worrying, because a question this basic seems like its answer shouldn't change much."
+     },
+     {
+      "t": "Caring for the world is newly urgent",
+      "l": "Tradition skipped caring for the world simply because nobody thought we could ruin it, so that gap doesn't bother him.",
+      "e": "No ancient sage warned about climate change because no ancient society could cause it."
+     },
+     {
+      "t": "How to be, not what to do",
+      "l": "The old audience was the landowning political class, whose work was already set, so the advice was about character, not about choosing a calling.",
+      "b": "Their job was fixed: run the estate, do politics, fight when needed. Spare-time work was allowed, but ideally you had none. Cicero said he wrote *De Officiis* only because politics had shut him out, and Confucius likewise became famous after losing a power struggle (Note 2).",
+      "q": "They were answers to the question of how to be, rather than what to do.",
+      "p": "para 11"
+     },
+     {
+      "t": "Archimedes was a prodigy, not a model",
+      "l": "Original thinkers were admired in the ancient world, but nobody told readers to copy them.",
+      "e": "Archimedes was proud to be first to prove a sphere has two thirds the volume of its enclosing cylinder, yet no ancient writer urged people to be like him."
+     },
+     {
+      "t": "Choice turned the prodigy into a model",
+      "l": "Now that many people can choose their work, makers like Archimedes have become a group worth following.",
+      "b": "The old virtues fit a class with fixed jobs. Caring for the world wasn't needed yet. Making was admired but not prescribed. Once ordinary people could devote themselves to one kind of work, the scattered line of makers became visible as a model, which is why the timeless answer has to include it.",
+      "q": "the vein of people making new things ran at right angles to the social hierarchy.",
+      "p": "para 13",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Don't police what counts as new",
+    "l": "Graham refuses to set a bar for which new things qualify, and leaves that to the makers.",
+    "c": [
+     {
+      "t": "New kinds of work start despised",
+      "l": "Fields that later earn respect often look low at first, so any threshold would wrongly exclude them.",
+      "e": "Raymond Chandler wrote literal pulp fiction and is now seen as one of the twentieth century's best writers."
+     },
+     {
+      "t": "Seek out the overlooked",
+      "l": "If you're excited about unprestigious work and can explain what everyone else is missing about it, that's a sign to pursue it.",
+      "b": "The pattern of despised work turning great is so common that Graham turns it into a recipe. Such work isn't merely acceptable; it's worth hunting for."
+     },
+     {
+      "t": "Let makers be their own judges",
+      "l": "Real makers don't need rules to stay honest, and rules would only shut out the next Chandler.",
+      "b": "Thresholds would be harmful because new fields look low at first, and unnecessary because people who truly make good new things police themselves. So the principle stays open-ended.",
+      "q": "The kind of people who make good new things don't need rules to keep them honest.",
+      "p": "para 15",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Making and helping reinforce each other",
+    "l": "The principles aren't rivals: makers should avoid harm, aiming to help gives them energy, and great work tends to help anyway.",
+    "b": "Each earlier branch feeds this. Making is the best thinking, newness keeps it real, duty and potential are different but compatible, tradition's silence is explained, and the open definition invites people in. What's left is how to combine the principles in a life.",
+    "k": "join",
+    "c": [
+     {
+      "t": "People will mix them differently",
+      "l": "Many will focus entirely on caring for people, and a few will focus mostly on making new things.",
+      "b": "Nobody has to split their time evenly. The principles describe a range of good lives, not a single schedule."
+     },
+     {
+      "t": "Makers must not net harm",
+      "l": "Even someone devoted to making should make sure what they build doesn't, on balance, hurt people or the world.",
+      "b": "This is the floor the duty-type should sets under the potential-type should."
+     },
+     {
+      "t": "Aiming to help pays for itself",
+      "l": "Trying to make things that actually help narrows your options but fuels you with more energy, so you may come out ahead.",
+      "q": "You'll be more constrained in what you can make, but you'll make it with more energy.",
+      "p": "para 16"
+     },
+     {
+      "t": "Amazing work helps by accident",
+      "l": "Truly great creations usually end up helping the world even when the maker didn't intend it.",
+      "e": "Newton worked from curiosity and ambition, not practical goals, yet his physics changed the practical world enormously. Graham thinks this is the rule, not the exception."
+     },
+     {
+      "t": "If you can make something amazing, do it",
+      "l": "Because great work tends to help and harmless work is the minimum, someone who can make something amazing should simply go ahead.",
+      "b": "Different mixes are fine, harm sets the limit, helping adds energy, and greatness spills over into helping on its own. So the deepest practical advice of the essay is permission: don't hold back a real creation waiting for a guaranteed use.",
+      "q": "So if you think you can make something amazing, you should probably just go ahead and do it.",
+      "p": "para 17",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

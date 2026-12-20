@@ -1,0 +1,258 @@
+{
+ "slug": "pg-ycombinator",
+ "title": "A New Venture Animal",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2008, revised May 2013. It has no page numbers, so citations give paragraph numbers, counting the opening note in brackets as paragraph 1.",
+  "url": "https://paulgraham.com/ycombinator.html"
+ },
+ "tree": {
+  "t": "At the earliest stage, funding is mostly help",
+  "l": "Backing a brand-new startup is less about handing over money than about helping a tiny, fragile company get off the ground, so Y Combinator is a new kind of firm, not a small venture fund.",
+  "b": "Graham starts by correcting his own description of Y Combinator (YC) as a firm that \"does seed funding.\" **Seed funding** means the very first money a startup raises. He argues that the label misses what YC does.\n\nThe money YC gives is small. What it really supplies is close, hands-on help during the months when a startup is most likely to die. That difference is big enough that YC works by different rules from the venture capital firms it is usually compared to.",
+  "q": "funding very early stage startups is not mainly about funding.",
+  "p": "para 2",
+  "e": "A first-time driver doesn't mainly need a car. They need someone in the passenger seat for the first few weeks.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this to work out for himself what YC actually does, three years after he co-founded it.",
+    "b": "The essay grew out of private notes. YC was about three years old and its founders were still working out what they had built. The trigger was irritation at a one-line description of YC that Graham had written himself.\n\nHe also draws on his own history. He co-founded Viaweb, an early web startup that later sold to Yahoo, and YC is partly modelled on that experience.",
+    "k": "context"
+   },
+   {
+    "t": "Money and help scale differently",
+    "l": "Investors give both money and help, but the mix changes sharply with how young the company is.",
+    "b": "Graham borrows an idea from biology. As things change size, their parts don't grow in step, so the rules change. Startup investing works the same way: shrink the company and the money matters less while the help matters more.",
+    "c": [
+     {
+      "t": "You can't scale an animal in proportion",
+      "l": "Making an animal bigger or smaller changes which problems it has, so small animals aren't just shrunken big ones.",
+      "b": "Volume grows with the cube of an animal's length, but skin area only grows with the square. A big animal makes a lot of heat and has relatively little skin to lose it through. A small animal has the opposite problem. That is why mice are furry and elephants are not.",
+      "q": "You can't make a mouse by scaling down an elephant.",
+      "p": "para 4",
+      "e": "A mouse loses heat so fast it needs fur. An elephant needs big ears to get rid of heat."
+     },
+     {
+      "t": "Late-stage deals are almost all money",
+      "l": "When a company is close to going public, investors mostly just write a very large check.",
+      "b": "A **mezzanine round** is a late investment made just before a company sells shares to the public. A $50 million round at that point is a financial deal. The company already works and needs little advice.",
+      "q": "Late stage investors supply huge amounts of money and comparatively little help",
+      "p": "para 7"
+     },
+     {
+      "t": "Earlier means less money, more help",
+      "l": "Younger companies are cheaper to run but much more fragile, so they need more help for each dollar invested.",
+      "b": "A **series A** is usually the first big round from a venture capital (VC) firm, for example $2 million. VCs at that stage already expect to give real advice along with the money. Even good VCs, though, are still basically sources of money. Graham calls them \"smart money,\" but money all the same."
+     },
+     {
+      "t": "At the earliest end, money hardly matters",
+      "l": "YC companies are often just the founders, so cash is a minor need and help is the main one.",
+      "b": "YC invests one or two steps before VCs, usually before an angel round, which is a round from wealthy individuals. The main cost is the founders' rent and food, and most founders are under 30 and live cheaply.\n\nWhat they lack is answers. Some have built software for a year. Others haven't chosen an idea, or even settled who the founders are. YC differs from a series A as much as a series A differs from a mezzanine round.",
+      "q": "At our end, money is almost a negligible factor.",
+      "p": "para 9",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Young startups are far more fragile than they look",
+    "l": "In the early months, a few wrong choices can kill even a company that later turns out huge.",
+    "c": [
+     {
+      "t": "Hindsight makes success look destined",
+      "l": "Once a startup is famous, its early days get retold as if winning was always certain.",
+      "b": "PR people and journalists aren't lying on purpose. It is just hard to picture a giant like Google as small and helpless, so its garage days get told as the first scene of a story whose ending was already fixed.",
+      "q": "all they had to do was roll forward along the railroad tracks of destiny.",
+      "p": "para 10"
+     },
+     {
+      "t": "Six bad months could have killed Google",
+      "l": "Many startups with starts as promising as Google's failed, and Google itself could have died early.",
+      "b": "Google now has so much momentum that almost nothing could stop it. At the start, though, its two employees focusing on the wrong things for half a year could have been fatal."
+     },
+     {
+      "t": "Founders get rich because the risk is huge",
+      "l": "The big payoffs from early startups exist because so many of them fail.",
+      "b": "Graham ties the danger directly to the reward. Investors and founders who get in when the odds are worst get the biggest share of any success.",
+      "q": "Reward is always proportionate to risk, and very early stage startups are insanely risky.",
+      "p": "para 12"
+     },
+     {
+      "t": "Early help pays off because early mistakes are fatal",
+      "l": "Since small errors kill young startups, help that prevents them is worth far more early on than later.",
+      "b": "Hindsight hides the fragility, the Google example shows how real it is, and the risk is what makes the reward so large. Put together, they explain why the earliest stage is exactly where hands-on help does the most good.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The first question is what to make",
+    "l": "Early startup problems are mostly about the product itself, not about business deals.",
+    "c": [
+     {
+      "t": "Later questions are about business",
+      "l": "Bigger startups mostly worry about deals, hiring and how to organize.",
+      "b": "Between a series A and going public, the hard problems are commercial and organizational. That is the kind of expertise VCs have, and Graham says that is how it should be."
+     },
+     {
+      "t": "\"Make something people want\" sets every bound",
+      "l": "YC's motto matters most at the start, because the product decides every other choice.",
+      "b": "Making something people want is good advice at any stage. Early on it is the question everything else depends on: who to hire, how much to raise and how to market all follow from what you build.",
+      "q": "Who you hire, how much money you raise, how you market yourself, they all depend on what you're making.",
+      "p": "para 16"
+     },
+     {
+      "t": "So the helpers must be hackers",
+      "l": "Because early problems are technical and about design, the people helping need to be programmers themselves.",
+      "b": "Graham notes that some VCs have technical backgrounds, but he knows none who still write code. A **hacker** here means a skilled programmer who builds things."
+     },
+     {
+      "t": "Early help is technical help",
+      "l": "The kind of help a brand-new startup needs comes from builders, not deal-makers.",
+      "b": "Later-stage business questions suit VCs. The early question of what to make comes before all the others, and answering it takes people who code. Together these explain why a firm for the earliest stage looks so different from a VC firm.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "YC launches startups straight",
+    "l": "YC works like a steam catapult on an aircraft carrier: it gets startups set up properly and flings them into the air.",
+    "q": "What we really do at Y Combinator is get startups launched straight.",
+    "p": "para 13",
+    "c": [
+     {
+      "t": "Three months of setup before launch",
+      "l": "YC works so closely with each startup for three months that founders must move to where YC is.",
+      "b": "A plane on a catapult has to point straight, have its wings trimmed and its engines at full power, or it is just a projectile. The startup versions of these checks are:\n\n- sorting out tensions between cofounders\n- getting the legal paperwork right so nothing nasty surfaces later\n- deciding what to focus on first\n- removing an obstacle, or steering the startup sideways around it"
+     },
+     {
+      "t": "Clear distractions so founders can build",
+      "l": "The point of the setup is to free the founders' time for making something impressive.",
+      "b": "Every other job YC takes on serves this goal: founders spend the three months building, or finishing, a product that will impress people."
+     },
+     {
+      "t": "Demo Day is the catapult button",
+      "l": "At the end, the startups present to nearly every investor in Silicon Valley at once.",
+      "b": "Demo Day replaces the slow, one-by-one hunt for investors with a single event where the whole batch is seen together."
+     },
+     {
+      "t": "A launched company isn't a launched product",
+      "l": "Some startups raise money and get going before their product is even released.",
+      "b": "Some products take too long to build before the next funding round. Several of YC's most promising startups had no public product yet, but they were clearly up and running as companies."
+     },
+     {
+      "t": "Barely airborne, but able to accelerate",
+      "l": "YC's job ends once a startup has just enough lift to speed up on its own.",
+      "b": "Setup points the startup straight, clearing distractions gives it the power to build, and Demo Day supplies the push. The result is a company that may have no finished product but can now grow fast.",
+      "q": "We get startups airborne. Barely airborne, but enough that they can accelerate fast.",
+      "p": "para 13",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Everyone ends up ahead",
+    "l": "YC's share pays for itself for founders, and later investors don't lose either.",
+    "c": [
+     {
+      "t": "YC is an improved version of Viaweb's start",
+      "l": "Graham's own startup had a similar start, but without expert advice or a crowd of investors.",
+      "b": "Viaweb began with $10,000 from a friend, Julian, a lawyer who handled the paperwork so the founders could just code. They spent three months building a first version, then showed it to investors. That is YC's pattern.\n\nBut Julian's advice stopped at law and business, so they made basic mistakes, and they pitched to only two investors because those were all they knew. Graham thinks better advice and a Demo Day might have got them a valuation 3 to 5 times higher."
+     },
+     {
+      "t": "7% pays for itself with a slightly better round",
+      "l": "If YC takes 7% of a company, the founders only need a 7.5% better next deal to come out ahead.",
+      "b": "Giving up 7% leaves founders 93% of the company. If that 93% is valued at least about 7.5% higher in the next round, they own more in dollar terms than they would have without YC. Graham says YC easily beats that.",
+      "q": "the founders only have to do 7.5% better in their next round of funding to end up net ahead.",
+      "p": "para 19"
+     },
+     {
+      "t": "Later investors pay more for something better",
+      "l": "Later investors do pay higher prices, but only because the companies are actually worth more.",
+      "b": "VCs don't mind this, because a fund's results depend on how good its companies are, not on buying shares cheaply.",
+      "q": "The returns of a VC fund depend on the quality of the companies they invest in, not how cheaply they can buy stock in them.",
+      "p": "para 20"
+     },
+     {
+      "t": "YC's cut comes from value it creates",
+      "l": "Since founders and later investors both win, YC's share is paid for by the extra value it adds.",
+      "b": "Viaweb shows how much was left on the table without help. The 7% math shows founders gain overall. Later investors pay more only for better companies. So YC isn't taking a slice from anyone. It makes the pie bigger.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Why nobody did this before",
+    "l": "Early help used to be patchy and startups used to be expensive, so the model didn't fit until recently.",
+    "c": [
+     {
+      "t": "Angels did it, but by luck",
+      "l": "Before YC, wealthy individuals gave seed money and advice, but only to founders who happened to know them.",
+      "b": "Google's founders got seed money from Andy Bechtolsheim, a co-founder of Sun Microsystems, who probably gave good advice too. But for most **angel investors** investing is a sideline. They do a few deals a year, spend little time on each, and avoid strangers pitching business plans.",
+      "q": "It generally takes a personal introduction with angels.",
+      "p": "para 21"
+     },
+     {
+      "t": "Web startups became cheap",
+      "l": "Better technology made it possible to get a web company going for about $15,000.",
+      "b": "This is why YC funds web startups and not biotech. Biotech still needs a lot of money, so the small-check, big-help model doesn't work there."
+     },
+     {
+      "t": "Cheap startups made organized help possible",
+      "l": "Once a startup cost little, a firm could back many of them and give each one serious, systematic help.",
+      "b": "Angels showed that early help mattered but delivered it by chance. Falling costs meant money stopped being the bottleneck. Together they left room for someone to provide early help at scale, for anyone, without a personal introduction.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A new animal for a new niche",
+    "l": "YC isn't a smaller VC. It is a different creature that moved into a gap that newly opened next to venture capital.",
+    "b": "Help matters more than money early on, early startups are fragile, their problems are technical, YC's launch adds value, and cheap startups opened the space. Together these mean YC lives in its own niche with its own rules. That niche is the essay's deepest point.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Next to venture capital, not replacing it",
+      "l": "YC sits in a niche beside VCs and hands its companies on to them rather than competing with them.",
+      "b": "Graham stresses that the whole structure of the business differs, not just the problems it handles."
+     },
+     {
+      "t": "Creating deal flow instead of fighting over it",
+      "l": "VCs compete for a fixed supply of good startups, while YC creates new ones from people who would have taken jobs.",
+      "b": "**Deal flow** is the stream of investable startups an investor sees. For VCs it is a zero-sum contest: one firm's win is another's loss, and that explains much of how they behave. YC instead talks hackers into founding companies, so its real rival is the employer who would have hired them.",
+      "q": "We compete more with employers than VCs.",
+      "p": "para 23"
+     },
+     {
+      "t": "Maturing fields split into specialties",
+      "l": "As an area develops it becomes more specialized, so a new kind of investor was bound to appear.",
+      "b": "Venture capital in its modern form was only about forty years old, and startups had changed a great deal in recent decades. It would be strange if the business hadn't evolved new forms."
+     },
+     {
+      "t": "New things get named after old ones",
+      "l": "People describe a new kind of thing using words for the old kind, even when that misleads.",
+      "b": "This explains the essay's opening problem. \"Seed funding\" describes YC in terms of earlier models, and even YC's own founders fell into it.",
+      "q": "It's like calling a car a horseless carriage.",
+      "p": "para 3"
+     },
+     {
+      "t": "Not a funder but a small, furry steam catapult",
+      "l": "YC is best understood as a launcher built for the smallest startups, not as a business that hands out money.",
+      "b": "The two images join here. \"Small and furry\" comes from the mouse: a creature whose size makes its rules different. The \"steam catapult\" is what it does, flinging startups into the air. The niche is real, YC creates rather than competes for startups, fields naturally specialize, and the old vocabulary hides all this. So the honest name is a new one.",
+      "q": "Really we're more of a small, furry steam catapult.",
+      "p": "para 25",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

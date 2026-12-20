@@ -1,0 +1,169 @@
+{
+ "slug": "pg-simply",
+ "title": "Write Simply",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Online essay (paulgraham.com, March 2021). It has no page or section numbers, so quotes are cited by paragraph, counted from the top of the essay.",
+  "url": "https://paulgraham.com/simply.html"
+ },
+ "tree": {
+  "t": "Plain words let ideas leap into the head",
+  "l": "Write with ordinary words and simple sentences, because then readers spend their effort on your ideas instead of your prose.",
+  "b": "Graham's whole essay defends one habit: use ordinary words and simple sentences. He gives four real advantages. Simple writing is easier to absorb, kinder to readers, more honest, and longer lasting.\n\nThen he turns around and says none of those is why he does it. The deepest reason is taste. A needlessly complicated sentence strikes him as clumsy, and his habit of drafting fast and then cutting for days pushes his writing toward simplicity anyway.",
+  "q": "I try to write using ordinary words and simple sentences.",
+  "p": "para 1",
+  "c": [
+   {
+    "t": "Less effort on words leaves more for ideas",
+    "l": "Readers have limited energy, so every bit you save them on decoding sentences goes into understanding what you mean.",
+    "b": "Graham treats reading as work with a fixed budget. Hard prose spends that budget on the surface. Easy prose leaves it free for the thinking you actually want readers to do.",
+    "q": "The less energy they expend on your prose, the more they'll have left for your ideas.",
+    "p": "para 2",
+    "c": [
+     {
+      "t": "Easier reading means deeper engagement",
+      "l": "The easier something is to read, the more seriously readers get involved with what it says.",
+      "b": "Engagement here means real attention: following the argument, weighing it, remembering it. Friction in the sentences eats that attention before it reaches the ideas.",
+      "e": "A clear recipe gets you cooking. A cluttered one leaves you rereading step three while the onions burn."
+     },
+     {
+      "t": "Low friction carries readers to the end",
+      "l": "Most readers tire partway through a piece, and simple writing keeps more of them going until the last line.",
+      "b": "Energy runs down over the length of an essay. If each paragraph costs little, more readers still have some left at the end, which is often where the payoff is.",
+      "q": "If the friction of reading is low enough, more keep going till the end.",
+      "p": "para 3"
+     },
+     {
+      "t": "Saltintesta: words you barely notice",
+      "l": "The goal is writing where the ideas jump straight into your head and the words almost vanish.",
+      "b": "Graham borrows from the Italian dish *saltimbocca*, \"leap into the mouth\", and coins *saltintesta*, \"leap into the head\". Deeper engagement and readers who reach the end both come from the same thing: prose that gets out of the way.\n\nHe admits writing can never be pure ideas, and you might not even want that. Still, it is the right direction for most writers most of the time. What stands between ordinary writing and pure ideas is usually clutter, not beauty.",
+      "q": "My goal when writing might be called saltintesta: the ideas leap into your head and you barely notice the words that got them there.",
+      "p": "para 4",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Fancy prose makes readers carry your train",
+    "l": "Writing to impress hands the reader extra work so the writer can look clever.",
+    "b": "Graham calls simple writing more considerate. Showing off in prose is a cost you put on someone else.",
+    "q": "It's like trailing a long train behind you that readers have to carry.",
+    "p": "para 6",
+    "c": [
+     {
+      "t": "Showing off spends the reader's effort",
+      "l": "When you write in a fancy way to seem cool, the reader pays for your image with their time and attention.",
+      "e": "Writing \"utilize\" instead of \"use\" adds nothing for the reader. It only makes the writer sound official."
+     },
+     {
+      "t": "Many readers are not native speakers",
+      "l": "If you write in English, a lot of your readers learned it as a second language, and their grasp of ideas may be far ahead of their grasp of English.",
+      "b": "A reader can be an expert in your subject and still stumble over a rare word or a tangled sentence. Simple language lets them meet you at the level of the ideas."
+     },
+     {
+      "t": "Hard topics don't license hard words",
+      "l": "A difficult subject is no excuse for difficult language, because the readers who can follow the ideas may not be able to follow the vocabulary.",
+      "b": "Put the two points together. Fancy words cost every reader something, and they cost non-native readers the most. So the difficulty of the subject is exactly when plain words matter most.",
+      "q": "So you can't assume that writing about a difficult topic means you can use difficult words.",
+      "p": "para 7",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Simple writing keeps you honest",
+    "l": "Plain language exposes whether you actually have something to say.",
+    "b": "Fancy writing can hide ideas, but it can also hide the absence of ideas. Simple writing removes that hiding place.",
+    "c": [
+     {
+      "t": "Fancy prose can hide an empty head",
+      "l": "Some people write in an inflated way precisely to cover up that they have nothing to say.",
+      "e": "A mission statement full of \"synergistic value-driven frameworks\" can sound impressive while saying nothing at all."
+     },
+     {
+      "t": "Nothing said simply looks like nothing",
+      "l": "If you write an empty point in plain words, everyone sees it is empty, including you.",
+      "q": "If you say nothing simply, it will be obvious to everyone, including you.",
+      "p": "para 8"
+     },
+     {
+      "t": "Clarity tests your own thinking",
+      "l": "Writing simply works as a check on yourself, because it shows you where your ideas are thin before readers find out.",
+      "b": "Fancy words can hide emptiness, and plain words reveal it. So choosing plain words means choosing to face what you actually think. The honesty runs inward as much as outward.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Simple writing lasts",
+    "l": "Plain writing stays readable long after fashions in language and culture have changed.",
+    "b": "Graham says simple writing ages better. Future readers lose the context that fancy, of-the-moment prose relies on.",
+    "c": [
+     {
+      "t": "Future readers are like foreigners",
+      "l": "People reading your work years from now will be in the same position as readers from other countries today, because the culture and the language will have moved on.",
+      "b": "This links durability to the earlier point about non-native readers. Writing that works across countries also tends to work across time."
+     },
+     {
+      "t": "Caring about lasting isn't vanity",
+      "l": "Wanting your writing to last is no more vain than a woodworker wanting a chair to last.",
+      "q": "It's not vain to care about that, any more than it's vain for a woodworker to build a chair to last.",
+      "p": "para 9",
+      "e": "A carpenter who glues joints properly isn't seeking fame. A chair that wobbles after a year is just a bad chair."
+     },
+     {
+      "t": "Lasting is a sign of a good job",
+      "l": "Durability isn't a lucky side effect of good work. It is evidence that the work was done well.",
+      "b": "Future readers resemble today's foreign readers, and building to last is ordinary craftsmanship. Together these make lasting a measure of quality, for chairs and for essays alike.",
+      "q": "It's a sign you did a good job.",
+      "p": "para 10",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Simplicity is a craftsman's instinct",
+    "l": "Beyond all its benefits, simple writing is what good work looks and feels like to someone who cares about the craft.",
+    "b": "This is where the four advantages lead. Easier reading, kindness, honesty and durability are all real. But Graham says they aren't what drives him. The care for the reader's energy, the refusal to burden people, the honesty and the wish to last all settle into a single habit of taste, which his way of working then reinforces.",
+    "q": "The main reason I write simply is that it offends me not to.",
+    "p": "para 11",
+    "k": "join",
+    "c": [
+     {
+      "t": "Needless complexity reads as clumsy",
+      "l": "A too-complicated sentence or an unnecessarily intellectual word doesn't look fancy to a good writer. It looks badly made.",
+      "b": "This flips the usual assumption. Many people think big words signal sophistication. Graham experiences them the way a craftsman sees a rough joint, as a flaw."
+     },
+     {
+      "t": "Fancy only on purpose",
+      "l": "A complicated sentence or fancy word is fine when you choose it for effect, but never when it just slips in.",
+      "b": "Graham isn't banning ornament. His rule is about control: every departure from plain writing should be a deliberate choice.",
+      "q": "But you should never do it by accident.",
+      "p": "para 12"
+     },
+     {
+      "t": "Draft fast, then cut for days",
+      "l": "Graham writes a quick first draft and spends days editing, and most of that editing is cutting.",
+      "b": "Cutting removes words, so a process built on cutting naturally makes writing shorter and plainer. Simplicity partly comes out of the method, not only out of intention.",
+      "q": "Much of this editing is cutting, and that makes simple writing even simpler.",
+      "p": "para 13",
+      "e": "Revising \"due to the fact that\" down to \"because\" is a cut that makes the sentence both shorter and easier."
+     },
+     {
+      "t": "Taste plus cutting makes simplicity automatic",
+      "l": "When complexity offends you and your process is mostly cutting, simple writing becomes the default outcome rather than a rule you follow.",
+      "b": "The instinct that complexity is clumsy tells you what to remove. The rule against accidental fanciness keeps ornament rare and deliberate. Days of cutting do the removing. Together they turn simplicity from an effort into a habit, which is why the essay's benefits arrive almost as side effects.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

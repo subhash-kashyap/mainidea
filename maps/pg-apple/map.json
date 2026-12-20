@@ -1,0 +1,245 @@
+{
+ "slug": "pg-apple",
+ "title": "Apple's Mistake",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, November 2009. No page numbers. Citations give the essay's section (1 to 4, split at its * * * breaks) or its endnote number.",
+  "url": "https://paulgraham.com/apple.html"
+ },
+ "tree": {
+  "t": "Mistreating developers will cost Apple its platform",
+  "l": "By running the App Store like a fussy gatekeeper, Apple is burning the goodwill of the programmers who decide which platforms win.",
+  "b": "Graham's claim is not just that the App Store approval process is annoying. He argues it is broken, and that Apple badly underestimates how much that matters.\n\nThe chain of reasoning: Apple treats software like music or hardware. That slows and worsens apps and makes programmers see Apple as evil. Programmers are exactly the people a platform company can't afford to lose, because they build its apps and staff its offices. So the policy opens a door for any rival device that programmers like more.",
+  "q": "The way Apple runs the App Store has harmed their reputation with programmers more than anything else they've ever done.",
+  "p": "Section 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham, who runs the startup funder Y Combinator, wrote this in late 2009 after talking with many iPhone developers.",
+    "k": "context",
+    "b": "The App Store had opened in 2008, and every app had to pass Apple's review before users could get it. Graham collected complaints from developers he knew, several of whom he quotes.\n\nHe writes as a long-time Apple fan who had just bought a new iMac. He also writes as someone whose own startup in the 1990s built web apps partly to escape the Windows monoculture. That history shapes his fear of a new locked-down platform."
+   },
+   {
+    "t": "Apple misunderstands how software works",
+    "l": "Apple runs apps the way it runs music sales and hardware launches, and neither model fits software.",
+    "b": "Graham says Apple's root problem is that it doesn't understand software. It brings over habits from two businesses it knows well, selling songs through iTunes and building physical devices, and both habits misfire when applied to apps.",
+    "p": "Section 2",
+    "c": [
+     {
+      "t": "Software can't have a middleman",
+      "l": "Software is too complicated for a third party to stand between the people who make it and the people who use it.",
+      "b": "With music, Apple is the channel and owns the customer, and the record labels reluctantly went along. Apple tries the same thing with apps, acting as a **software publisher**: a company that sits between developer and user and sets the terms.\n\nThe software industry already tried this in the early 1980s. Companies like VisiCorp showed that the word \"publisher\" fits software but the idea doesn't. Apple is an especially overreaching version, with fussy tastes and a strict house style.",
+      "q": "It's too complicated for a third party to act as an intermediary between developer and user.",
+      "p": "Section 2",
+      "e": "A bookshop can sell a finished novel without understanding it, but a store that must approve every bug fix in an app has to sit inside a process it can't really follow."
+     },
+     {
+      "t": "Good software grows by small, fast releases",
+      "l": "Modern apps get better by shipping early and updating constantly, so long random delays wreck the process.",
+      "b": "Apple's product habits come from hardware: work on something until it's finished, then release it. Hardware has to work that way. Software is easy to change, so its design improves through evolution. The standard method is **launch fast and iterate**: ship a version, see what happens, fix and improve, repeat.\n\nApple seems to think developers should just be more careful before submitting. Graham's reply: programmers don't iterate out of laziness, and blocking iteration forces them to do worse work. He asks how Apple would feel if every urgent fix to its own OS X had to wait a month with an outside reviewer, only to be rejected over an icon.",
+      "q": "Programmers don't use launch-fast-and-iterate out of laziness. They use it because it yields the best results.",
+      "p": "Section 2"
+     },
+     {
+      "t": "Review makes apps worse, not better",
+      "l": "Because updates get stuck in review, the version users actually download tends to be old and buggy.",
+      "b": "Apple means the approval process to protect quality. Graham argues it does the reverse. One developer says he releases a new version to testers almost daily, while the App Store version feels stale. Another says bugs slip through review anyway, and then the fix can take 4 to 8 weeks to approve. Users conclude iPhone apps just don't work, while the same apps run fine on platforms that approve updates at once.",
+      "q": "the version of an app currently available in the App Store tends to be an old and buggy one.",
+      "p": "Section 2"
+     },
+     {
+      "t": "Developer anger looks like normal grumbling",
+      "l": "Apple likely ignores the complaints because partners always complain and the iPhone keeps selling.",
+      "b": "Graham names this as Apple's third mistake: thinking the complaints aren't serious. A big company expects suppliers to grumble. Silence would suggest it was being too soft. With sales at record highs, nothing seems to need fixing.",
+      "q": "But partners and suppliers are always complaining. It would be a bad sign if they weren't",
+      "p": "Section 2"
+     },
+     {
+      "t": "A hardware-and-music mindset breaks software",
+      "l": "Treating apps like songs and gadgets produces worse apps, angry makers, and a company that can't see the problem.",
+      "k": "join",
+      "b": "The parts stack up into one diagnosis:\n\n- The middleman model puts Apple where software doesn't allow anyone to stand.\n- The hardware model clashes with how software now improves.\n- Together they produce the opposite of the quality Apple wants.\n- And because sales are strong and grumbling seems normal, Apple can't see any of it."
+     }
+    ]
+   },
+   {
+    "t": "Apple is leaking goodwill while sales boom",
+    "l": "Programmers who once adored Apple now see it as evil, though great products hide the damage for now.",
+    "p": "Section 1",
+    "c": [
+     {
+      "t": "Programmers now see Apple as evil",
+      "l": "Apple went from having fans who admired it too much to being seen by many programmers as a villain.",
+      "b": "Not long before, the common complaint about Apple was that its fans praised it too uncritically. The App Store changed that. Graham guesses Apple may have lost a third or half of its goodwill with programmers, and the loss is still going on.",
+      "q": "The App Store is an ongoing karma leak.",
+      "p": "Section 1"
+     },
+     {
+      "t": "Great hardware masks the damage",
+      "l": "Apple gets away with it because its machines are so good that people buy them anyway, though now with guilt.",
+      "b": "Graham had just bought a 27-inch iMac and loved it, despite a shiny screen and a loud disk. For the first time, though, buying Apple felt uneasy, like buying from a country with a bad human rights record. The joy of the product now came bundled with doubt about supporting the company.",
+      "q": "This time it felt like a Faustian bargain. They make such great stuff, but they're such assholes.",
+      "p": "Section 2",
+      "e": "Someone who still buys a favourite brand of clothing after learning how its factories are run, but no longer enjoys wearing it."
+     },
+     {
+      "t": "Goodwill draining behind strong sales",
+      "l": "Sales hide a real loss: the people closest to the platform are turning against it.",
+      "k": "join",
+      "b": "The shift in reputation is the loss. The great hardware is what keeps the loss out of the sales figures. Together they describe a slow leak that won't show up in revenue until much later, which is why Apple can afford to ignore it now and why it shouldn't."
+     }
+    ]
+   },
+   {
+    "t": "Programmers decide a platform's fate",
+    "l": "The small group Apple is alienating is the one it most needs, both as employees and as app builders.",
+    "b": "Graham anticipates the objection: why should Apple care if a small minority of users is upset? His answer is that this minority is special in two ways. They are the people Apple wants to hire, and they are the people who build the apps that make a platform worth owning.",
+    "p": "Section 3",
+    "c": [
+     {
+      "t": "The best programmers avoid evil companies",
+      "l": "Top programmers can work anywhere, so a company that seems evil quietly loses the people it never gets to hire.",
+      "b": "Microsoft is Graham's example. From the 1990s, programmers felt sheepish working there and joked about going over to the dark side. The real cost was the talent that went elsewhere, largely to Google and Apple, which he credits for their later success.\n\nProgrammers can be picky about their employers' morals partly because they can afford to be. The best ones have options.",
+      "q": "But the real problem for Microsoft wasn't the embarrassment of the people they hired. It was the people they never got.",
+      "p": "Section 3"
+     },
+     {
+      "t": "Evil begets stupidity",
+      "l": "A company that wins by using power gradually forgets how to win by doing better work.",
+      "b": "This is Graham's deeper reason programmers care about ethics. Bad behaviour isn't only unpleasant. It rots an organization's ability to think well, and smart people don't enjoy working where the best ideas don't win.",
+      "p": "Section 3",
+      "c": [
+       {
+        "t": "Winning by power crowds out good work",
+        "l": "Once you can force outcomes, you stop needing better ideas, and the skill of having them fades.",
+        "q": "An organization that wins by exercising power starts to lose the ability to win by doing better work.",
+        "p": "Section 3"
+       },
+       {
+        "t": "Google's motto was a vaccine",
+        "l": "Google adopted \"Don't be evil\" mainly to protect itself from its own arrogance, not to impress outsiders.",
+        "b": "Graham notes Google chose the motto while still so small that nobody expected it to be evil yet. In his view it has mostly held to its principles, apart from growing more bureaucratic.",
+        "q": "not so much to impress the outside world as to inoculate themselves against arrogance.",
+        "p": "Section 3"
+       },
+       {
+        "t": "Apple now resembles its own 1984 villain",
+        "l": "Apple's famous ad cast it as the rebel smashing a dictator's screen, but today it looks more like the dictator.",
+        "b": "In the 1984 Macintosh ad, a woman throws a hammer at a giant screen where a Big Brother figure speaks. The dictator stood for IBM, not Microsoft. Graham notes that IBM, frightening as it seemed, was friendlier to developers than Apple is now.\n\nHe finds the dictator's speech, about a \"garden of pure ideology\" free of confusing truths, uncannily like a description of the curated App Store.",
+        "q": "it's easier to imagine Apple as the dictator on the screen than the woman with the hammer.",
+        "p": "Section 3"
+       },
+       {
+        "t": "Arrogance makes a company dumber",
+        "l": "Using power instead of merit drives away smart people, and only a deliberate guard like Google's motto stops the slide.",
+        "k": "join",
+        "b": "The mechanism (power replacing good work), the defence (Google's motto) and the warning case (Apple as the 1984 dictator) add up to one point. Ethics and competence are linked, so programmers who shun an 'evil' company are making a practical judgment, not just a moral one."
+       }
+      ]
+     },
+     {
+      "t": "Developers make or break a platform",
+      "l": "A computing platform is only as valuable as the software people write for it.",
+      "b": "Apple should know this better than anyone. The Apple II took off because of VisiCalc, the first spreadsheet program, which gave businesses a reason to buy one.",
+      "q": "when you sell a platform, developers make or break you.",
+      "p": "Section 3"
+     },
+     {
+      "t": "Programmers build for the devices they carry",
+      "l": "Most apps start as personal projects, so programmers write for whatever device they use themselves.",
+      "b": "Apple began because Steve Wozniak built a computer he wanted and could afford. He couldn't even afford a monitor, so the Apple I used a TV. Microsoft began because Bill Gates and Paul Allen wanted to use small computers themselves.\n\nThe same logic explains the flood of iPhone apps: programmers own iPhones. A rival may have a big market share on paper, but if programmers don't carry it, it barely exists to them.",
+      "q": "It's a rare startup that doesn't build something the founders use.",
+      "p": "Section 3",
+      "e": "A developer who reads that BlackBerry sells well still writes an iPhone app, because that's the phone in her own pocket."
+     },
+     {
+      "t": "Captive developers looking for the exit",
+      "l": "Programmers keep building for the iPhone because they love it, but they resent Apple and would leave for a real alternative.",
+      "k": "join",
+      "b": "Each part explains why the trap is both strong and fragile:\n\n- Talent flees companies that seem evil, and evil makes companies dumber.\n- Platforms live on developers, and developers build for what they personally use.\n\nSo programmers are stuck: they own iPhones, so they build for iPhones, even while Apple mistreats them. One developer says he won't make more iPhone apps unless he has to. Palm and RIM have no hope of pulling them away. Android is the only credible rival, but Graham calls it an orphan that Google doesn't care about the way Apple cares about the iPhone.",
+      "q": "They're like someone stuck in an abusive relationship.",
+      "p": "Section 3"
+     }
+    ]
+   },
+   {
+    "t": "How Apple's lock could be broken",
+    "l": "The way to end Apple's grip is a device programmers prefer for their own use, most likely one they can program on.",
+    "p": "Section 4",
+    "c": [
+     {
+      "t": "A locked-down monoculture is a real danger",
+      "l": "If Apple controls handheld software, we repeat the 1990s, when writing for users meant writing for Windows.",
+      "b": "A **monoculture** is a world where one platform is so dominant that there is effectively no other choice. Graham lived through the Windows version in 1995 and found it grim. His response then was to build software that ran on the web instead.",
+      "q": "Our horror at that prospect was the single biggest thing that drove us to start building web apps.",
+      "p": "Section 4"
+     },
+     {
+      "t": "Get iPhones out of programmers' hands",
+      "l": "Since programmers build for what they carry, a rival only needs to become the device programmers carry.",
+      "b": "This follows directly from the personal-project logic. If programmers used another device for mobile web access, apps for that device would follow.",
+      "q": "You'd have to get iPhones out of programmers' hands.",
+      "p": "Section 4"
+     },
+     {
+      "t": "Win on programmer appeal, not general design",
+      "l": "Nobody will out-design Apple, so a rival must offer something programmers specifically need and the iPhone forbids.",
+      "b": "Apple leaves no room to beat it on polish or general appeal. The opening is an application programmers must have that can't exist inside Apple's controlled world.",
+      "p": "Section 4"
+     },
+     {
+      "t": "A pocket-sized development machine",
+      "l": "If a phone-sized device could replace a programmer's laptop, programmers would need control Apple won't give.",
+      "b": "Laptops replaced desktops for development. If handhelds replaced laptops, programmers would want full control of their device, which the iPhone doesn't allow.\n\nGraham works on a MacBook Air and would happily take one half the size. That still isn't pocket-sized, but he reckons the gap is only about a factor of four, and he has learned not to bet against technology.",
+      "q": "A phone-sized device that would work as a development machine is no more miraculous by present standards than the iPhone itself would have seemed by the standards of 1995.",
+      "p": "Section 4"
+     },
+     {
+      "t": "Wanted: a new woman with a hammer",
+      "l": "Graham asks startups to build the rebel device that breaks Apple's grip, as Apple once broke IBM's.",
+      "k": "join",
+      "b": "The fear of a monoculture gives the motive. The programmer-carries-it logic gives the target. The design reality rules out beating Apple head-on. The pocket development machine is the concrete opening.\n\nTogether they become a Request for Startups (Y Combinator's public list of ideas it wants founders to work on), framed with the 1984 ad: someone needs to play the rebel again.",
+      "q": "Wanted: Woman with hammer.",
+      "p": "Section 4"
+     }
+    ]
+   },
+   {
+    "t": "Apple's choice, not Apple's fate",
+    "l": "The damage comes from policy, not products, and policy is the easiest thing for Apple to change.",
+    "k": "join",
+    "b": "Each branch feeds this conclusion:\n\n- The misunderstanding of software explains why the policy is wrong.\n- The leaking goodwill shows the cost is already real.\n- The power of programmers shows why the cost matters.\n- The path to a rival shows what Apple risks if it does nothing.\n\nThe twist is that none of this is forced on Apple. It is a choice it could reverse overnight.",
+    "p": "Note 4",
+    "c": [
+     {
+      "t": "Developers like Apple's tools",
+      "l": "Programmers praised the iPhone's development kit, so the trouble isn't the technology.",
+      "b": "Several developers told Graham how much they liked the iPhone SDK, the set of tools Apple provides for building apps. The products are good. The rules around them are the problem.",
+      "p": "Note 4"
+     },
+     {
+      "t": "Policies are software",
+      "l": "Unlike hardware, a rule can be rewritten instantly, so Apple could fix this whenever it wants.",
+      "b": "Graham ends with a dig. The thing Apple doesn't understand, that software can change quickly, is exactly what would let it repair the App Store at once.",
+      "q": "Fortunately policies are software; Apple can change them instantly if they want to.",
+      "p": "Note 4"
+     },
+     {
+      "t": "Good products, bad rules, easy fix",
+      "l": "Since the tools are loved and the rules are changeable, staying broken is a decision Apple keeps making.",
+      "k": "join",
+      "b": "Liked tools show the platform is worth saving. Changeable policies show saving it is cheap. Put together, the ongoing harm is not bad luck but a mistake Apple chooses to keep making, which is the point of the essay's title."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

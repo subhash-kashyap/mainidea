@@ -1,0 +1,298 @@
+{
+ "slug": "orwell-politics-english-language",
+ "title": "Politics and the English Language",
+ "author": "George Orwell",
+ "year": "1946",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Project Gutenberg Australia ebook (no page numbers; quotes are cited by the part of the essay they come from)",
+  "url": "http://www.gutenberg.net.au/ebooks02/0200151h.html",
+  "license": "public domain in Australia"
+ },
+ "tree": {
+  "t": "Clear English is a fight against political lies",
+  "l": "Sloppy language and sloppy politics feed each other, so writing plainly and precisely is a real way to resist dishonest power.",
+  "b": "Orwell argues against the common view that English is just decaying along with civilization and nothing can be done. Bad writing comes from bad thinking, but it also makes bad thinking easier.\n\nPolitical language is the worst case. It exists largely to defend things that can't be defended in plain words. If you write clearly, you can't hide behind its stock phrases, and you start to think more clearly. That is a first step towards better politics.",
+  "q": "the fight against bad English is not frivolous and is not the exclusive concern of professional writers",
+  "p": "opening section",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Orwell wrote this essay just after the Second World War, when propaganda from every side had shown how words could cover up atrocities.",
+    "b": "The essay came out in 1946. Orwell was a journalist, a novelist and a socialist who had fought in the Spanish Civil War and worked in wartime broadcasting. He had watched both the right and the left lie in print.\n\nHis examples come from his own moment: British rule in India, Soviet purges and deportations, the atom bombs on Japan. A few years later he turned the same ideas into the invented language Newspeak in *Nineteen Eighty-Four*.",
+    "k": "context"
+   },
+   {
+    "t": "Bad language and foolish thought feed each other",
+    "l": "Foolish thinking makes language sloppy, and sloppy language makes foolish thinking easier, in a loop.",
+    "c": [
+     {
+      "t": "Language is a tool, not a plant",
+      "l": "People assume language just grows and decays on its own, but really it is an instrument we shape on purpose.",
+      "b": "The fatalist view says civilization is decadent, so language must decay too, and fighting it is as silly as preferring candles to electric light. Orwell thinks this rests on a hidden assumption: that we don't control our words. If language is a tool, we can sharpen it.",
+      "q": "Underneath this lies the half-conscious belief that language is a natural growth and not an instrument which we shape for our own purposes.",
+      "p": "opening section"
+     },
+     {
+      "t": "An effect can become a cause",
+      "l": "Bad politics causes bad language at first, but then bad language goes on to cause worse thinking.",
+      "b": "Orwell grants that the decline of a language has political and economic roots in the end. But a result can loop back and strengthen what caused it.",
+      "q": "It becomes ugly and inaccurate because our thoughts are foolish, but the slovenliness of our language makes it easier for us to have foolish thoughts.",
+      "p": "opening section",
+      "e": "A man drinks because he feels like a failure, then fails even more because he drinks."
+     },
+     {
+      "t": "Stock phrases invade and numb the mind",
+      "l": "Ready-made phrases slip into your head without asking and quietly switch off part of your thinking.",
+      "b": "Even people who know better fall into them, because bad usage spreads by imitation. Orwell admits his own essay is full of the faults he attacks.\n\nHe quotes a pamphlet whose author \"felt impelled\" to write, as if he had something new to say, yet whose words lined up in the usual dreary pattern, like cavalry horses answering a bugle.",
+      "q": "every such phrase anesthetizes a portion of one's brain.",
+      "p": "section on how thought and language corrupt each other",
+      "e": "Writing \"lay the foundations for\" a plan instead of saying what you will actually do first."
+     },
+     {
+      "t": "A vicious circle, not a fated decline",
+      "l": "Because thought and language shape each other both ways, decline is a loop we are caught in, not a fate we must accept.",
+      "b": "Seeing language as a tool explains why the loop can be broken at all. The effect becoming a cause explains why it gets worse over time. Stock phrases are how the loop actually runs inside one person's head. Put together, the problem is a habit, and habits can be changed.",
+      "q": "But if thought corrupts language, language can also corrupt thought.",
+      "p": "section on how thought and language corrupt each other",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Modern prose is stale and vague",
+    "l": "Most modern writing, and political writing above all, uses worn-out images and says nothing precisely.",
+    "c": [
+     {
+      "t": "Two faults run through every bad sample",
+      "l": "Orwell quotes five real passages, and all of them share tired imagery and a lack of precise meaning.",
+      "b": "The samples come from two professors, a psychology essay, a Communist pamphlet and a letter to a newspaper. They aren't the worst he could find, just typical.\n\nIn each, the writer either can't express his meaning, says something he didn't intend, or hardly cares whether his words mean anything. One professor stacks five negatives into 53 words and ends up saying the opposite of what he means.",
+      "q": "The first is staleness of imagery; the other is lack of precision.",
+      "p": "after the five specimens"
+     },
+     {
+      "t": "Four tricks that dodge the work",
+      "l": "Bad writers lean on four habits that let them avoid choosing their own words.",
+      "c": [
+       {
+        "t": "Dying metaphors",
+        "l": "Half-dead images like \"Achilles' heel\" or \"toe the line\" are used because they are handy, not because anyone pictures them.",
+        "b": "A fresh metaphor helps you see. A fully dead one, like \"iron resolution\", has just become a normal word. The trouble is the huge pile in between: worn-out images used without thought, often misunderstood or mixed together.",
+        "q": "In real life it is always the anvil that breaks the hammer, never the other way about",
+        "p": "on dying metaphors",
+        "e": "People write \"tow the line\" without noticing the image has changed from a line on the ground to a rope."
+       },
+       {
+        "t": "Verbal false limbs",
+        "l": "Simple verbs get replaced by padded phrases, so \"break\" becomes \"render inoperative\".",
+        "b": "Orwell calls these operators. A short verb turns into a general verb plus a noun (\"give rise to\", \"make contact with\"). Add the passive voice, words ending in \"-ize\", the \"not un-\" trick that makes banal statements sound deep, and grand phrases like \"deserving of serious consideration\" that stop sentences from falling flat.",
+        "q": "The keynote is the elimination of simple verbs.",
+        "p": "on operators, or verbal false limbs"
+       },
+       {
+        "t": "Pretentious diction",
+        "l": "Fancy Latin, Greek and foreign words are used to sound scientific, cultured or noble when plain words would do.",
+        "b": "Words like \"phenomenon\" and \"utilize\" make biased opinions look objective. Words like \"epoch-making\" and \"inexorable\" make grubby politics sound grand. War writing reaches for old words like \"sword\" and \"banner\". Foreign phrases like \"status quo\" add a false air of culture.",
+        "q": "used to dress up simple statements and give an air of scientific impartiality to biased judgments",
+        "p": "on pretentious diction",
+        "e": "Gardeners began calling the snap-dragon \"antirrhinum\", for no practical reason except that the Greek name felt more scientific."
+       },
+       {
+        "t": "Meaningless words",
+        "l": "Some words point to nothing definite, so writers can use them to praise, condemn or mislead.",
+        "b": "In art criticism, words like \"living\" and \"dead\" mean nothing you could check. In politics, \"democracy\", \"freedom\" and \"justice\" carry several clashing meanings, and people resist defining them. Calling a country democratic is praise, so every regime claims the word.\n\nThis is often done on purpose: the speaker keeps a private meaning and lets the listener assume another.",
+        "q": "The word Fascism has now no meaning except in so far as it signifies \"something not desirable.\"",
+        "p": "on meaningless words",
+        "e": "\"The Soviet Press is the freest in the world\" works only if \"free\" quietly means something different from what you think."
+       },
+       {
+        "t": "Prose assembled from prefabricated parts",
+        "l": "All four tricks let a writer bolt together ready-made pieces instead of building sentences from meaning.",
+        "b": "Dying metaphors supply the images, operators supply the verbs, pretentious words supply the tone, and meaningless words supply the claims. In each case the writer gets something that looks like prose without doing the thinking.",
+        "q": "phrases tacked together like the sections of a prefabricated hen-house",
+        "p": "after the five specimens",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "A Bible verse translated into bad English",
+      "l": "Orwell rewrites a vivid verse from Ecclesiastes in modern jargon, and its meaning drains away.",
+      "b": "The original says the race is not to the swift, nor the battle to the strong, nor bread to the wise, but time and chance happen to everyone. It has six vivid images in short everyday words.\n\nOrwell's parody is longer in syllables, full of Latin roots, and gives only a shortened version of the meaning. The race, the battle and the bread melt into one vague phrase. Yet he admits that if you or he had to write on the topic, you would probably end up closer to the parody.",
+      "q": "Objective consideration of contemporary phenomena compels the conclusion that success or failure in competitive activities exhibits no tendency to be commensurate with innate capacity",
+      "p": "the Ecclesiastes parody"
+     },
+     {
+      "t": "The drift away from the concrete",
+      "l": "Modern prose keeps replacing specific, picturable things with abstract phrases that blur them.",
+      "b": "The five samples show the two faults. The four tricks show how they are produced. The Ecclesiastes parody shows what is lost: concrete images give way to abstractions that say less while sounding like more.",
+      "q": "The whole tendency of modern prose is away from concreteness.",
+      "p": "after the Ecclesiastes parody",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Bad style wins because it is easy",
+    "l": "People write this way because borrowed phrases save effort, though the price is not knowing what you mean.",
+    "c": [
+     {
+      "t": "Stock phrases are easier than thinking",
+      "l": "Ready-made phrases spare you from hunting for words and from getting the rhythm of a sentence right.",
+      "b": "They come pre-arranged to sound smooth, so they are especially tempting when you are in a hurry, dictating or making a speech. Tags like \"a conclusion to which all of us would readily assent\" stop a sentence from ending with a bump.",
+      "q": "It is easier, even quicker, once you have the habit, to say In my opinion it is a not unjustifiable assumption that than to say I think.",
+      "p": "section on why bad writing is easy"
+     },
+     {
+      "t": "Mixed metaphors show no one is looking",
+      "l": "When a writer's images clash, it proves he isn't picturing anything, so he isn't really thinking.",
+      "b": "A metaphor exists to make you see something. If the images contradict each other, the writer never saw them himself.",
+      "q": "The sole aim of a metaphor is to call up a visual image.",
+      "p": "section on why bad writing is easy",
+      "e": "\"The Fascist octopus has sung its swan song\": octopuses don't sing."
+     },
+     {
+      "t": "The scrupulous writer's questions",
+      "l": "A careful writer asks of every sentence what he means, which words say it, and whether his images are fresh.",
+      "b": "Orwell lists four questions plus two more: Could I put it more shortly? Have I said anything that is avoidably ugly?\n\nThe alternative is to open your mind and let the familiar phrases rush in. That takes no effort at all.",
+      "q": "What am I trying to say? What words will express it? What image or idiom will make it clearer? Is this image fresh enough to have an effect?",
+      "p": "section on why bad writing is easy"
+     },
+     {
+      "t": "Borrowed phrases hide your meaning from you",
+      "l": "The real cost of easy phrases is that they let you avoid knowing, even privately, what you are saying.",
+      "b": "Stock phrases save effort. Mixed metaphors show the effort was never made. The scrupulous questions are the effort you skip. Skipping it leaves your meaning vague for your reader and for yourself, and that is exactly what makes this style useful to politics.",
+      "q": "at need they will perform the important service of partially concealing your meaning even from yourself.",
+      "p": "section on why bad writing is easy",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Political language defends the indefensible",
+    "l": "Political writing is bad because it has to defend cruel things without letting anyone picture them.",
+    "c": [
+     {
+      "t": "Orthodoxy demands a lifeless style",
+      "l": "Anyone repeating a party line falls into dead, borrowed phrases and starts to sound like a machine.",
+      "b": "Good political writing usually comes from rebels speaking for themselves. A speaker reciting \"bloodstained tyranny\" and \"free peoples of the world\" can seem like a dummy with blank discs for eyes. His brain isn't choosing the words, and that half-awake state suits political conformity.",
+      "q": "Orthodoxy, of whatever color, seems to demand a lifeless, imitative style.",
+      "p": "section on political writing"
+     },
+     {
+      "t": "Euphemism names things without showing them",
+      "l": "Political jargon gives atrocities bland names so nobody sees what is actually being done.",
+      "b": "Bombing villages, machine-gunning cattle and burning huts is called \"pacification\". Driving millions of peasants off their farms is \"transfer of population\". Imprisoning or shooting people without trial is \"elimination of unreliable elements\". These things could be defended only with arguments too brutal for most people to face.",
+      "q": "Such phraseology is needed if one wants to name things without calling up mental pictures of them.",
+      "p": "section on the defense of the indefensible"
+     },
+     {
+      "t": "Inflated style is itself a euphemism",
+      "l": "Long Latin words pile onto facts and blur them, even without any single dishonest term.",
+      "b": "Orwell imagines a comfortable English professor defending Stalin's purges. He can't say \"I believe in killing off your opponents when you can get good results by doing so\", so he talks about \"a certain curtailment of the right to political opposition\" in \"transitional periods\".",
+      "q": "A mass of Latin words falls upon the facts like soft snow, blurring the outlines and covering up all the details.",
+      "p": "section on the defense of the indefensible"
+     },
+     {
+      "t": "Insincerity is the great enemy",
+      "l": "When what you claim to want differs from what you really want, you reach for long words and tired phrases.",
+      "b": "Orwell compares this to a cuttlefish squirting ink to hide. Since every issue is now political and politics is full of lies, the whole language suffers. He guesses that German, Russian and Italian have worsened under dictatorship, though he admits he can't prove it.",
+      "q": "The great enemy of clear language is insincerity.",
+      "p": "section on the defense of the indefensible"
+     },
+     {
+      "t": "Language built to make lies sound true",
+      "l": "Taken together, political language is a machine for making lies sound honest and murder sound respectable.",
+      "b": "Party orthodoxy supplies the dead phrases. Euphemism hides the pictures. Inflated style blurs the rest. Insincerity is the motive behind all three. Orwell says this holds, with variations, for every party from Conservatives to Anarchists.",
+      "q": "Political language … is designed to make lies sound truthful and murder respectable",
+      "p": "closing section",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Let the meaning choose the word",
+    "l": "Good writing starts from a clear meaning and then finds words for it, instead of letting words come first.",
+    "q": "What is above all needed is to let the meaning choose the word, and not the other way about.",
+    "p": "section on what the defense of English implies",
+    "c": [
+     {
+      "t": "What defending English does not mean",
+      "l": "It isn't about old-fashioned words, correct grammar, a fancy style or faking a chatty tone.",
+      "b": "Orwell isn't calling for a fixed \"standard English\" or for avoiding Americanisms. He even wants worn-out words thrown away. He doesn't insist on Saxon words over Latin ones every time. What he does insist on is the fewest and shortest words that cover the meaning.",
+      "q": "It has nothing to do with correct grammar and syntax, which are of no importance so long as one makes one's meaning clear",
+      "p": "section on what the defense of English implies"
+     },
+     {
+      "t": "Think in pictures before words",
+      "l": "Get your meaning clear through images and sensations first, then pick words that fit it.",
+      "b": "With a concrete object you think without words and then search for the right ones. With abstract topics, words come first and the stock dialect takes over, blurring or even changing what you meant.\n\nSo delay the words. Then choose phrases, rather than just accepting them, and finally check what impression they will make on someone else. That last check cuts out stale images and humbug.",
+      "q": "Probably it is better to put off using words as long as possible and get one's meaning as clear as one can through pictures or sensations.",
+      "p": "section on what the defense of English implies"
+     },
+     {
+      "t": "Six rules for when instinct fails",
+      "l": "When you can't tell if a phrase works, a few simple rules will usually steer you right.",
+      "b": "- Never use a figure of speech you are used to seeing in print.\n- Never use a long word where a short one will do.\n- If you can cut a word, cut it.\n- Never use the passive where you can use the active.\n- Never use a foreign phrase, scientific word or jargon if an everyday English word exists.\n- Break any of these rules rather than say anything barbarous.\n\nThe last rule matters: the rules serve clarity and are not ends in themselves.",
+      "q": "Break any of these rules sooner than say anything barbarous.",
+      "p": "the six rules"
+     },
+     {
+      "t": "Rules that make the worst prose impossible",
+      "l": "The rules won't guarantee good writing, but they rule out the kind of rubbish the essay began with.",
+      "b": "Knowing what not to aim for keeps the goal on meaning. Thinking in pictures gets the meaning clear. The rules catch what slips through. They sound basic, but following them takes a deep change of attitude for anyone used to the fashionable style.",
+      "q": "One could keep all of them and still write bad English, but one could not write the kind of stuff that I quoted in these five specimens",
+      "p": "after the six rules",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Start at the verbal end",
+    "l": "Since the loop runs both ways, cleaning up our own language is a practical place to begin improving politics.",
+    "b": "The vicious circle means change is possible. The diagnosis shows what has gone wrong. The ease of bad style explains why it spreads. Political language shows what is at stake. The method shows how to write better. Together they lead to one modest, practical conclusion: you can't fix politics with words alone, but words are a real lever you can actually reach.",
+    "q": "The point is that the process is reversible.",
+    "p": "opening section",
+    "k": "join",
+    "c": [
+     {
+      "t": "Abstract words still matter",
+      "l": "Vague political words are abused, but that doesn't mean they are empty or that we should stop fighting over them.",
+      "b": "The writer Stuart Chase and others came close to saying all abstract words are meaningless, and used that as an excuse to stay out of politics. Orwell rejects this. The point is to use such words honestly, not to give up on them.",
+      "q": "Since you don't know what Fascism is, how can you struggle against Fascism?",
+      "p": "closing section"
+     },
+     {
+      "t": "Plain English exposes your own stupidity",
+      "l": "If you write simply, you can't use party jargon, and your foolish ideas become obvious to you.",
+      "b": "Simple English frees you from the worst follies of orthodoxy, because you can no longer speak any of the required dialects. Without the padding, a bad idea has nowhere to hide.",
+      "q": "when you make a stupid remark its stupidity will be obvious, even to yourself.",
+      "p": "closing section"
+     },
+     {
+      "t": "A jeering minority can kill phrases",
+      "l": "Silly phrases have died before because a few people mocked them, not because language evolved.",
+      "b": "Language's general tone may reflect society, but details can be changed by hand. Orwell thinks many tired metaphors, the \"not un-\" trick, excess Latin and showy foreign phrases could be laughed out of fashion the same way.",
+      "q": "Silly words and expressions have often disappeared, not through any evolutionary process but owing to the conscious action of a minority.",
+      "p": "section on whether the decline is curable",
+      "e": "\"Explore every avenue\" and \"leave no stone unturned\" were killed off by the jeers of a few journalists."
+     },
+     {
+      "t": "Change your own habits, one phrase at a time",
+      "l": "You can't fix political language overnight, but you can fix your own writing and mock dead phrases into the bin.",
+      "b": "Abstract words are worth defending, so giving up on politics is not the answer. Plain writing protects your own mind from orthodoxy. Mockery shows that a few people can change common usage. So the task starts with yourself and spreads by example and ridicule, the same way bad habits spread by imitation.",
+      "q": "send some worn-out and useless phrase … into the dustbin where it belongs.",
+      "p": "closing section",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Horizon",
+ "sub": "Why we disagree"
+}

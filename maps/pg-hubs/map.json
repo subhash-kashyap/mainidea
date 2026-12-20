@@ -1,0 +1,217 @@
+{
+ "slug": "pg-hubs",
+ "title": "Why Startup Hubs Work",
+ "author": "Paul Graham",
+ "year": "2011",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Paul Graham's essay, October 2011, as published on paulgraham.com. It has no page numbers, so citations name the essay's section (Opening, Environment, Chance, Numbers) or its numbered note.",
+  "url": "https://paulgraham.com/hubs.html"
+ },
+ "tree": {
+  "t": "Startup hubs are an antidote made of people",
+  "l": "Startups fail by default everywhere, and a few places save them because crowds of startup people make founding feel normal and bring lucky, helpful meetings.",
+  "b": "Graham's central move is to flip the question. Ordinary towns aren't killing startups. Startups die on their own, and places like Silicon Valley are unusual because they rescue some of them.\n\nThe rescue has two parts: being somewhere startups are **the cool thing to do**, and **chance meetings** with people who can help. Both come from one cause, the sheer number of startup people around you.",
+  "q": "it's more accurate to think of startups as all being poisoned, and a few places being sprayed with the antidote.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham spent years puzzling over why some cities produce vastly more successful startups per person than others.",
+    "b": "Sort US cities by population and the number of successful startups per person varies by orders of magnitude. Graham pictured the average town as a **roach motel** for ambition: smart, ambitious people went in and no startups came out.\n\nHe couldn't find what was doing the killing until he realised he had framed the question wrong. He wrote this as the founder of Y Combinator (YC), a firm that funds and coaches batches of early startups in the Valley.",
+    "q": "Somehow it's as if most places were sprayed with startupicide.",
+    "p": "Opening",
+    "k": "context"
+   },
+   {
+    "t": "Death is the default for startups",
+    "l": "Startups naturally fail, so the puzzle isn't what kills them in most towns but what saves them in a few.",
+    "c": [
+     {
+      "t": "Failure is what startups naturally do",
+      "l": "A startup outside a hub isn't being attacked by its town, it's just meeting the usual fate of startups.",
+      "b": "This reframing moves attention away from hunting for some local poison, like bad laws or dull culture. The poison is already in every startup. Most towns simply lack the cure.",
+      "q": "It's that death is the default for startups, and most towns don't save them.",
+      "p": "Opening"
+     },
+     {
+      "t": "A startup is a rare kind of company",
+      "l": "A startup isn't any new business, it's one designed to grow huge, and that makes starting one an unusual leap.",
+      "b": "Lots of people start companies, but most new companies are **service businesses**, like a plumbing firm or a consultancy, which rarely scale. A startup aims to scale from the start. That ambition is uncommon, so people around a founder often don't know what to make of it.",
+      "q": "essentially a startup is a new business designed for scale.",
+      "p": "Note 3",
+      "e": "Opening a bakery is starting a company. Building an app meant for millions of users is starting a startup."
+     },
+     {
+      "t": "The same holds for any unusual ambition",
+      "l": "Most odd, outsized goals fail unless their owner finds a community that shares them.",
+      "b": "Graham notes in passing that startups are only one case of a broader pattern. Anything unusual you try to do is fragile alone and much sturdier among people doing the same thing.",
+      "q": "Most unusual ambitions fail, unless the person who has them manages to find the right sort of community.",
+      "p": "Note 2",
+      "e": "A teenager who wants to be a composer in a town with no musicians is far likelier to give up than one at a music school."
+     },
+     {
+      "t": "So ask what saves them, not what kills them",
+      "l": "Because failure is the baseline and ambition needs company, the useful question is what makes a place like the Valley rescue startups.",
+      "b": "Natural failure sets the baseline. The rarity of startups explains why the baseline is so harsh. The pattern for unusual ambitions points to where the cure must lie: in the community. That turns the investigation toward what hubs *add*.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Startups must be the cool thing to do",
+    "l": "Where founding a startup seems normal and even fashionable, far more people make the leap from wanting to start one to actually doing it.",
+    "b": "This first part of the antidote works mostly at the very beginning, when an interest turns into an actual company. It acts like **background radiation**: a steady, even pressure on everyone in the place.",
+    "c": [
+     {
+      "t": "Elsewhere a founder looks unemployed",
+      "l": "In most towns people see someone starting a startup as someone without a real job.",
+      "b": "That reaction quietly tells you you're doing something strange and probably foolish. Over months it wears down the will to keep going.",
+      "q": "In most places, if you start a startup, people treat you as if you're unemployed.",
+      "p": "Environment"
+     },
+     {
+      "t": "Valley veterans don't default to doubt",
+      "l": "People in the Valley aren't automatically impressed by founders, but they pay attention because they've seen unlikely founders become billionaires.",
+      "b": "Anyone who has been there a while has watched inexperienced founders with unpromising ideas turn into huge successes a few years later. So they hold back the reflexive skepticism most people offer by default."
+     },
+     {
+      "t": "Being cared about moves even the willful",
+      "l": "Having people around you care about what you're doing is so strong that it sways even very stubborn people.",
+      "b": "Graham's own example: about a year after starting YC, a remark of his made a well known venture capitalist think he might start another startup. The VC responded so eagerly that for about half a second Graham found himself considering it.",
+      "q": "Having people around you care about what you're doing is an extraordinarily powerful force.",
+      "p": "Environment"
+     },
+     {
+      "t": "Too many founders is the right mistake",
+      "l": "A fashionable startup scene pushes some unsuited people to try, and that's fine, because nobody can tell in advance who is suited.",
+      "b": "Few people are cut out to run a startup, and Graham, whose job is predicting this, says it is very hard to tell beforehand. If you can afford to fail at that point in your life, trying is the best test there is.",
+      "q": "so lots of people starting startups who shouldn't is probably the optimal state of affairs.",
+      "p": "Environment"
+     },
+     {
+      "t": "The leap stops feeling like a leap",
+      "l": "Attention instead of scorn, plus a crowd that cares, makes starting a startup feel real and normal rather than reckless.",
+      "b": "Not looking unemployed removes a daily discouragement. Veterans' open minds give a newcomer a fair hearing. Others caring adds active push. Accepting that some will fail lets the culture encourage everyone rather than only the 'safe' bets. Together they lower the barrier at the exact moment most would-be founders give up.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Chance meetings bring startups miracles",
+    "l": "In a hub you keep bumping into people who can help, and those lucky meetings offset the disasters every startup suffers.",
+    "b": "This second part of the antidote works at both stages: getting started and going on to succeed. It's less steady than a supportive atmosphere, but at its strongest it is far more powerful.",
+    "c": [
+     {
+      "t": "Lightning has a sign bit",
+      "l": "Startups everywhere get hit by bad surprises, but in the Valley they also get hit by good ones.",
+      "b": "A **sign bit** is the part of a computer number that says whether it is positive or negative. Graham's point: random strikes of fortune elsewhere are almost always bad, while in a hub they can be good too, which is why startups there are more likely to make it.",
+      "q": "In the Valley, lightning has a sign bit.",
+      "p": "Chance"
+     },
+     {
+      "t": "The Sean Parker encounter",
+      "l": "Facebook's founder ran into exactly the person his company needed on a random Palo Alto street.",
+      "b": "A student moves to the Valley for a summer to work on a site for college students. By chance he meets Sean Parker, who had built a similar startup, knew all the investors, and held views, advanced for 2004, on founders keeping control of their companies. You can't plan a meeting like that, but in a hub such meetings keep happening."
+     },
+     {
+      "t": "Acquaintance should drift just a little",
+      "l": "Chance meetings work like a morning shower: letting things wander slightly off your path finds the right answer next to it.",
+      "b": "When you're stuck on a problem, sleeping on it and letting your thoughts drift in the shower often shakes you off the wrong track onto the right one beside it. Chance meetings do the same for who you know.\n\nThe drift must be the right size. Larry Page and Sergey Brin met someone new, but someone with a lot in common with themselves.",
+      "q": "Chance meetings let your acquaintance drift in the same way taking a shower lets your thoughts drift.",
+      "p": "Chance"
+     },
+     {
+      "t": "People help without expecting a return",
+      "l": "Hub founders are unusually willing to help one another for nothing, which makes each chance meeting more useful.",
+      "b": "Graham isn't sure why. Two guesses:\n\n- Startups are less **zero sum** than most business, meaning one's gain isn't another's loss. They are rarely killed by competitors.\n- Many founders come from the sciences, where collaboration is the norm."
+     },
+     {
+      "t": "Good luck you can stand near",
+      "l": "You can't predict which miracle will come, but in a hub some unexpected good thing will probably happen, especially if you deserve it.",
+      "b": "Good strikes of lightning are the payoff. The Parker story shows the shape one can take. The right amount of drift explains why random meetings land usefully. The habit of helping for free makes them pay off. Graham bets this luck is a real boost even for YC startups, which already get deliberate help.",
+      "q": "if you're in a startup hub, unexpected good things will probably happen to you, especially if you deserve them.",
+      "p": "Chance",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The number of startup people drives both",
+    "l": "A supportive atmosphere and lucky meetings both depend on having lots of startup people packed into one place.",
+    "c": [
+     {
+      "t": "Density makes the meetings happen",
+      "l": "Without enough startup people nearby, chance meetings simply don't occur.",
+      "b": "While writing the essay, Graham walked to lunch and frozen yogurt in Palo Alto and ran into about ten founders and investors he knew along the way. He wasn't trying to meet anyone. For each person he recognised, he guesses there were five more he didn't.",
+      "q": "This is everyday life in Palo Alto.",
+      "p": "Note 4"
+     },
+     {
+      "t": "Each startup needs something different",
+      "l": "Startups need such varied help that only a big community is likely to hold the one person yours needs.",
+      "b": "Sean Parker was exactly what Facebook needed in 2004. Another startup might need a database expert, or someone with connections in the film business. That variety is one reason YC funds so many companies.",
+      "q": "The bigger the community, the greater the chance it will contain the person who has that one thing you need most.",
+      "p": "Numbers"
+     },
+     {
+      "t": "A big enough crowd sets the norms",
+      "l": "Once enough people care about the same problem, they start deciding what counts as normal behaviour.",
+      "b": "Norms matter most when they push you toward something that would otherwise seem too ambitious. Small numbers can't do that. In most places the default norm drags you toward the ordinary.",
+      "q": "In most places the atmosphere pulls you back toward the mean.",
+      "p": "Numbers"
+     },
+     {
+      "t": "Numbers make ambition the default",
+      "l": "With enough startup people around, helpful meetings become routine and outsized ambition becomes the local habit.",
+      "b": "Density supplies the meetings. Size supplies the variety of help. A critical mass supplies the norms. So one quantity, how many startup people surround you, feeds both parts of the antidote at once. That is why building a hub means gathering a lot of people interested in startups.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The antidote is people, not the place",
+    "l": "What keeps a hub working is its crowd of founders and helpers, not its buildings or weather, so a crowd can be built on purpose.",
+    "b": "An atmosphere that makes founding normal, luck from chance meetings, and the numbers behind both add up to one conclusion. For Larry Page the most important part of the antidote was Sergey Brin, and the reverse.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Weather and infrastructure only started it",
+      "l": "The Valley's physical advantages helped get it going, but now the reaction runs on its people.",
+      "b": "Graham compares the Valley to a chemical reaction that has become **self-sustaining**. The original spark doesn't matter much once the reaction feeds itself.",
+      "q": "It's not the physical infrastructure of Silicon Valley that makes it work, or the weather, or anything like that.",
+      "p": "Chance"
+     },
+     {
+      "t": "YC is a Valley within the Valley",
+      "l": "Y Combinator tries to concentrate the hub effect further by packing founders together and amplifying their habit of helping each other.",
+      "b": "If people are the active ingredient, you can raise the dose. YC artificially increases both the density of people working on startups and their willingness to help, and speeds up the process a hub runs naturally.",
+      "q": "We're a sort of Valley within the Valley",
+      "p": "Chance"
+     },
+     {
+      "t": "Without a crowd you need your own morale",
+      "l": "Succeeding far from a hub is possible but harder, and it takes founders who can supply their own encouragement.",
+      "b": "Graham's example is Wufoo, which succeeded from Tampa. He calls them exceptionally disciplined. The exception confirms the rule: the hub's crowd supplies what isolated founders must generate inside themselves.",
+      "q": "If you're sufficiently good at generating your own morale, you can survive without external encouragement.",
+      "p": "Note 1"
+     },
+     {
+      "t": "A crowd you can feel as optimism",
+      "l": "A hub's people give off a mood so strong you can sense it flying over, and that mood is optimism.",
+      "b": "The physical places only lit the fire. YC shows the crowd can be concentrated deliberately. Wufoo shows what founders must manage without one. What remains is the people and the mood they create. Flying into the Bay Area, Graham notices the Valley looks prosperous in a way unlike Boston, New York, LA or DC. Searching for a word for the feeling it gives off, he lands on optimism: the visible trace of many people expecting good things to happen.",
+      "q": "the word that came to mind was optimism.",
+      "p": "Numbers",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,173 @@
+{
+ "slug": "pg-rootsoflisp",
+ "title": "The Roots of Lisp",
+ "author": "Paul Graham",
+ "year": "2001",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "paulgraham.com web page (the introduction to the essay). There are no page numbers, so quotes are cited by paragraph: 'preface' is the opening note in brackets, then para. 1 to 3.",
+  "url": "https://paulgraham.com/rootsoflisp.html"
+ },
+ "tree": {
+  "t": "Lisp is a language that can write itself",
+  "l": "John McCarthy showed that a whole programming language can grow from a few simple pieces, and the language that results can describe its own workings.",
+  "b": "Graham's essay retraces what McCarthy found in 1960. Start with a tiny set of operations and a way to write functions, and you get a complete language called Lisp.\n\nThe most unusual thing about that language is that a program written in Lisp can explain how Lisp itself runs. Graham argues that this small, self-describing core matters for more than history. It points to where programming languages in general are heading.",
+  "q": "The unusual thing about Lisp in fact, the defining quality of Lisp is that it can be written in itself.",
+  "p": "para. 3",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote the essay to make sure he understood exactly what McCarthy had discovered in a 1960 paper.",
+    "b": "In 1960 John McCarthy published a paper that defined Lisp. Forty years later Graham went back to it. He wanted to see the essence of Lisp in two senses: where it came from, and what its core meaning is.\n\nHe says you do not need any of this to write Lisp programs day to day. It is for anyone who wants to know why Lisp is the way it is.",
+    "q": "I wrote this article to help myself understand exactly what McCarthy discovered.",
+    "p": "preface",
+    "k": "context"
+   },
+   {
+    "t": "A few axioms build a whole language",
+    "l": "McCarthy did for programming what Euclid did for geometry: he built everything up from a small set of starting rules.",
+    "b": "Euclid began geometry from a handful of basic assumptions and proved everything else from them. McCarthy did the same kind of thing for computing. He picked a minimal starting kit and showed that a full language follows from it.",
+    "q": "he did for programming something like what Euclid did for geometry.",
+    "p": "para. 1",
+    "c": [
+     {
+      "t": "Simple operators plus a function notation",
+      "l": "A handful of basic operations and a way to write down functions are enough to make a complete programming language.",
+      "b": "An *operator* is a basic built-in action, such as taking a list apart or comparing two things. A *notation for functions* is a way of writing 'take these inputs and do this with them'.\n\nMcCarthy showed that you do not need a huge toolbox. With these few pieces you can build up everything else a language needs.",
+      "q": "He showed how, given a handful of simple operators and a notation for functions, you can build a whole programming language.",
+      "p": "para. 1",
+      "e": "It works like LEGO: a few basic brick shapes can build almost any model you can imagine."
+     },
+     {
+      "t": "One structure, the list, for everything",
+      "l": "Lisp stores both programs and data as lists, which is why it is called 'List Processing'.",
+      "b": "A *list* is just an ordered sequence of items, like (a b c). In most languages the program is one kind of thing and the data it works on is another.\n\nMcCarthy's key move was to write the program itself as lists too. The name Lisp comes straight from this idea."
+     },
+     {
+      "t": "Code you can handle like data",
+      "l": "Because programs and data share one simple form, a Lisp program can read, build and run other programs, including a description of Lisp itself.",
+      "b": "The small set of operators gives you a way to work on lists. Using lists for code means those same operators also work on programs. Together, the two make it possible for Lisp to be written in Lisp.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A clear core is why Lisp has dialects",
+    "l": "Lisp has a small, well-defined center, so many different versions of it can exist and still all count as Lisp.",
+    "c": [
+     {
+      "t": "The semantic core is small and exact",
+      "l": "At the heart of Lisp is a short set of rules that fixes what Lisp programs mean.",
+      "b": "*Semantics* means what a program means, that is, what it does when it runs. Lisp's meaning can be pinned down by the few pieces McCarthy started from. Most languages have no such compact center. Their meaning is spread across many special cases."
+     },
+     {
+      "t": "Dialects share the core, unlike other languages",
+      "l": "Because the core is so clear, people can build different versions of Lisp that differ on the surface but share the same heart.",
+      "b": "A *dialect* is a variant of a language. Common Lisp and Scheme are both dialects of Lisp. Graham says having a core is what makes this possible. With no clear center, a variant would simply be a different language.",
+      "q": "The fact that it has such a core is one of Lisp's distinguishing features, and the reason why, unlike other languages, Lisp has dialects.",
+      "p": "preface"
+     },
+     {
+      "t": "Lisp is a family around one idea",
+      "l": "Lisp is best seen as a family of languages held together by McCarthy's small core, not as one fixed product.",
+      "b": "The exact core supplies the shared identity. Dialects are the different ways people have built on top of it. To understand Lisp itself, you study the core.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Two clean models of programming",
+    "l": "So far there have been only two really consistent ways to design programming languages: the C model and the Lisp model.",
+    "c": [
+     {
+      "t": "The C model and the Lisp model",
+      "l": "C and Lisp each follow one consistent idea of what computing is, and that makes them stand out.",
+      "b": "Graham calls these two the clean models. Each one hangs together on its own terms. C stays close to how the machine works. Lisp starts from McCarthy's mathematical core.",
+      "q": "two really clean, consistent models of programming so far: the C model and the Lisp model.",
+      "p": "para. 2"
+     },
+     {
+      "t": "Swampy lowlands in between",
+      "l": "Languages that sit between the two models are messier, because they mix ideas instead of following one.",
+      "q": "These two seem points of high ground, with swampy lowlands between them.",
+      "p": "para. 2",
+      "e": "Picture two hilltops with a marsh between them. You can stand firmly on either hill, but in the middle you keep sinking."
+     },
+     {
+      "t": "New languages bolt Lisp parts onto C",
+      "l": "For about 20 years, a popular way to design a language has been to start from C and add Lisp features one at a time.",
+      "b": "Two examples Graham gives:\n\n- **Runtime typing**: the program keeps track of what kind of value something is while it runs, instead of the programmer declaring it all in advance.\n- **Garbage collection**: the language frees memory you no longer use automatically, so the programmer doesn't have to.\n\nBoth came from Lisp. They were added piecemeal, which is part of why the middle ground feels swampy.",
+      "q": "take the C model of computing and add to it, piecemeal, parts taken from the Lisp model, like runtime typing and garbage collection.",
+      "p": "para. 2"
+     },
+     {
+      "t": "More computer power pulls languages toward Lisp",
+      "l": "As computers got faster, languages could afford Lisp's conveniences, so they drifted steadily in its direction.",
+      "b": "Features like garbage collection cost computing power. Once machines had power to spare, designers adopted them. The drift is steady rather than sudden.",
+      "q": "As computers have grown more powerful, the new languages being developed have been moving steadily toward the Lisp model.",
+      "p": "para. 2"
+     },
+     {
+      "t": "Each step toward power is a step toward Lisp",
+      "l": "Of the two clean models, Lisp is the one other languages are moving toward, borrowing its features as hardware allows.",
+      "b": "There are two high points. The ground between them is messy. New designs keep borrowing from Lisp, and faster machines make that borrowing affordable. Taken together, the direction is clear.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Understand Lisp by rebuilding it",
+    "l": "Graham explains McCarthy's discovery by retracing it step by step, in real code you can run.",
+    "c": [
+     {
+      "t": "Math notation turned into running code",
+      "l": "McCarthy wrote in mathematical notation. Graham translates each step into Common Lisp so readers can actually run it.",
+      "q": "we're going to retrace his steps, with his mathematical notation translated into running Common Lisp code.",
+      "p": "para. 3"
+     },
+     {
+      "t": "The simplest possible terms",
+      "l": "Graham's goal is to explain the discovery as plainly as he can, so that a reader without the math can follow it."
+     },
+     {
+      "t": "Rebuilding shows what 'written in itself' means",
+      "l": "If you rebuild Lisp from its few pieces, you see directly how a language can describe its own workings.",
+      "b": "Plain explanation makes the steps followable. Running code makes them concrete and checkable. Together they turn an abstract claim into something you watch happen.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Lisp's core is a map of where languages head",
+    "l": "McCarthy's small, self-describing core is the model that programming as a whole is moving toward.",
+    "b": "The parts combine in this way:\n\n- **A few axioms** give Lisp its compact core.\n- **The clear core** makes Lisp a stable family with many dialects.\n- **The two models** show that other languages keep drifting toward Lisp.\n- **Rebuilding it** makes the core plain to see.\n\nPut together, understanding the core tells you where programming is going.",
+    "k": "join",
+    "c": [
+     {
+      "t": "A model, not just a landmark",
+      "l": "McCarthy's result is worth studying as a picture of programming's direction, not only as an event in computer history.",
+      "q": "not just as a landmark in the history of computers, but as a model for what programming is tending to become in our own time.",
+      "p": "para. 2"
+     },
+     {
+      "t": "The destination is already defined",
+      "l": "Because Lisp's core is small and exact, the place languages are drifting toward can be described precisely today.",
+      "b": "Languages that add Lisp features piecemeal are moving toward something. Lisp's core shows what that something is, in full and in one place. Graham's point is that this core was worked out in 1960, decades before mainstream languages began heading toward it."
+     },
+     {
+      "t": "Learn the core to see the future",
+      "l": "Grasping the few ideas at Lisp's root lets you recognize where new languages are heading before they get there.",
+      "b": "The result is a landmark that doubles as a model of the future, and its destination is already fully described. So studying a 40-year-old result becomes a way to read where programming is going.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

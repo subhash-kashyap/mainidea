@@ -1,0 +1,213 @@
+{
+ "slug": "pg-foundersatwork",
+ "title": "Learning from Founders",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay (foreword to Jessica Livingston's Founders at Work), January 2007. No page numbers; citations count paragraphs of the essay, and 'Blurb' marks the short book note at the end.",
+  "url": "https://paulgraham.com/foundersatwork.html"
+ },
+ "tree": {
+  "t": "Real productivity looks weird, not professional",
+  "l": "The most productive work, like a startup's first months, looks nothing like our picture of business, and chasing that picture actually slows organizations down.",
+  "b": "Graham's claim is that we judge productivity by how it looks: suits, tidy offices, meetings, reports. Real output often looks messy and odd.\n\nEffort spent on looking productive is not neutral. It competes with real work and makes it worse. Startups show this most clearly, but very few people ever get to watch one up close, so the wrong picture survives.",
+  "q": "This is what real productivity looks like. This is the Formula 1 racecar. It looks weird, but it goes fast.",
+  "p": "para. 7",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2007 as the foreword to a book of interviews with startup founders, drawing on his own startup years.",
+    "b": "Jessica Livingston's *Founders at Work* collects interviews with founders about their earliest days. Graham uses the foreword to argue why those stories matter beyond startups: they show what productive work really looks like.\n\nHis evidence also comes from running his own startup, where he saw the gap between how work looked and how it got done.",
+    "k": "context"
+   },
+   {
+    "t": "The first sprint is the fastest",
+    "l": "A startup usually does its best and most important work at the very beginning.",
+    "c": [
+     {
+      "t": "Winners slow down the least",
+      "l": "Sprinters hit top speed right off the blocks and then slow down, and the winners are the ones who slow down least.",
+      "b": "Graham uses this as a picture of a company's life. Speed peaks early. Later success is mostly about losing less of that early speed.",
+      "e": "A 100 metre runner is fastest around the middle of the race, not at the finish line."
+     },
+     {
+      "t": "The big ideas come at the start",
+      "l": "The earliest phase is when a startup has its really big ideas.",
+      "q": "Imagine what Apple was like when 100% of its employees were either Steve Jobs or Steve Wozniak.",
+      "p": "para. 1"
+     },
+     {
+      "t": "The stock photo of business",
+      "l": "Ask people to picture business and they imagine suits, serious meetings, slide decks and thick reports.",
+      "b": "Early startups are the exact opposite of this image. They have no conference tables, no formal reports and no dress code.",
+      "e": "Search a stock photo site for 'business' and you get handshakes in suits, not two people in hoodies at a kitchen table at midnight."
+     },
+     {
+      "t": "The most productive place looks least like business",
+      "l": "The part of the economy that gets the most done looks nothing like what people think business is.",
+      "b": "Put the sprinter idea next to the stock photo and you get a puzzle. Early startups are the peak of productivity, and they are also the opposite of the standard image of work. That puzzle drives the rest of the essay.",
+      "q": "And yet they're probably the most productive part of the whole economy.",
+      "p": "para. 2",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Effort on looks eats effort on work",
+    "l": "When people put energy into seeming impressive, they usually perform worse.",
+    "c": [
+     {
+      "t": "Weak performers compensate with appearances",
+      "l": "The less energy people put into actually doing well, the more they put into looking like they do.",
+      "q": "the less energy people expend on performance, the more they expend on appearances to compensate.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Strip the fake parts, gain speed",
+      "l": "A car magazine made a 'sports' car faster just by removing the parts that only made it look fast.",
+      "b": "The parts bolted on to suggest speed added weight and drag. Taking them off improved real performance, which is the whole principle in one picture.",
+      "q": "They cut off all the crap the manufacturer had bolted onto the car to make it look fast.",
+      "p": "para. 3",
+      "e": "A fake spoiler on a family sedan adds weight and does nothing for speed."
+     },
+     {
+      "t": "Suits do not help anyone think",
+      "l": "The trappings of a professional office do nothing for the quality of people's thinking.",
+      "q": "Suits do not help people to think better.",
+      "p": "para. 4",
+      "c": [
+       {
+        "t": "Best ideas come in a bathrobe",
+        "l": "Executives probably think best at home on a quiet Sunday morning, not at the office.",
+        "b": "Graham's guess is that relaxed, unwatched, unhurried time is when ideas come. The office, built to look productive, rarely offers it.",
+        "e": "Making coffee in your bathrobe while a problem you couldn't crack all week suddenly makes sense."
+       },
+       {
+        "t": "Startups think that way at work, sometimes",
+        "l": "In a startup you get Sunday-morning-quality thinking on the job, at least half the time.",
+        "b": "The other half you are in a panic because the servers are on fire. Even so, the deep half is something most workplaces never provide."
+       },
+       {
+        "t": "Work could feel like Sunday morning",
+        "l": "A company where people could think at work as well as they do on a calm Sunday would be far more productive.",
+        "b": "The bathrobe observation shows where good thinking happens. The startup observation shows it can happen at work. Together they suggest the office costume is blocking something possible.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Looking productive makes you slower",
+      "l": "Effort spent seeming productive is worse than wasted, because it makes organizations less productive.",
+      "b": "The principle says appearance replaces performance. The car shows that appearance adds drag. Suits and offices show the same drag in business. So business, like that car, is weighed down by things meant to make it look good.",
+      "q": "The effort that goes into looking productive is not merely wasted, but actually makes organizations less productive.",
+      "p": "para. 4",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Even founders believe the costume",
+    "l": "The idea of professionalism is so strong that even people doing great unprofessional work feel they must hide it.",
+    "c": [
+     {
+      "t": "Tidying up for visitors",
+      "l": "When outsiders visited Graham's startup, the team cleaned up, dressed better and made sure people were in during office hours.",
+      "e": "Like hiding the pizza boxes and pulling on a collared shirt when an investor is about to walk in."
+     },
+     {
+      "t": "The real work was a mess",
+      "l": "The programming actually got done by scruffy people in junk-filled rooms in the middle of the night.",
+      "q": "It got done by badly dressed people (I was notorious for programmming wearing just a towel) in offices strewn with junk at 2 in the morning.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Investors can't tell either",
+      "l": "Even investors, whose job is to spot real productivity, would not have recognized it if they saw it.",
+      "b": "This is why the team performed for visitors. The people judging them were judging by the same false picture."
+     },
+     {
+      "t": "Feeling like impostors",
+      "l": "The founders thought they were succeeding in spite of being unprofessional, not because of how they worked.",
+      "b": "Graham compares it to building a Formula 1 car and feeling embarrassed that it doesn't look like a normal car.",
+      "q": "We thought of ourselves as impostors, succeeding despite being totally unprofessional.",
+      "p": "para. 5"
+     },
+     {
+      "t": "The myth misleads the people who disprove it",
+      "l": "A false picture of work can make even its living counterexamples doubt themselves and fake the opposite.",
+      "b": "The tidying, the hidden mess, the blind investors and the impostor feeling all come from one belief. That shows how strong the belief is: it survives even direct evidence against it, held by the very people producing that evidence.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Few people have seen real speed",
+    "l": "The false picture survives because almost nobody gets to watch a startup in its fastest phase.",
+    "c": [
+     {
+      "t": "Car people know what fast looks like",
+      "l": "In cars, at least some people know a fast car looks like a Formula 1 racer, not a sedan with a fake spoiler.",
+      "b": "Graham asks why business has no such group of people who can recognize the real thing."
+     },
+     {
+      "t": "Explosive growth has tiny audiences",
+      "l": "A startup grows most dramatically when it has three or four people, so only those few see it happen.",
+      "q": "The really dramatic growth happens when a startup only has three or four people, so only three or four people see that",
+      "p": "para. 6"
+     },
+     {
+      "t": "Big companies have huge audiences",
+      "l": "Tens of thousands of people see business as it is done at giants like Boeing or Philip Morris.",
+      "e": "Most people's idea of 'a job' comes from big employers they or their parents worked for, not from a garage startup."
+     },
+     {
+      "t": "Our picture comes from the slowest examples",
+      "l": "Because big firms are seen by many and fast startups by few, our idea of business is modeled on the less productive kind.",
+      "b": "Car culture has people who know what speed looks like. Business doesn't, because its fastest moments have only a handful of witnesses while its slowest have tens of thousands. The image of business is a sampling error.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Show the racecar and goals change",
+    "l": "Letting everyone see what a startup's first year is really like can change what all organizations aim for.",
+    "b": "This is where the argument lands. If the false image comes from too few witnesses, the fix is to give everyone a view. That is the job of Livingston's book.",
+    "k": "join",
+    "c": [
+     {
+      "t": "The book opens a rare view",
+      "l": "Livingston got the few people who saw a startup's earliest days to describe them.",
+      "q": "There can't be more than a couple thousand people who know first-hand what happens in the first month of a successful startup.",
+      "p": "Blurb"
+     },
+     {
+      "t": "Interviews that work as a how-to",
+      "l": "Even though it is a collection of interviews, the book is really a guide to building a startup.",
+      "b": "Graham calls it probably the single most valuable book a startup founder could read, because it shows the real process and not the polished version.",
+      "q": "So despite the interview format, this is really a how-to book.",
+      "p": "Blurb"
+     },
+     {
+      "t": "Big companies can't copy everything",
+      "l": "Large organizations will always have more politics and less room for individual decisions than a tiny startup.",
+      "b": "Graham does not claim every company can work like four people in a messy office. The point is direction, not imitation."
+     },
+     {
+      "t": "Corporations may try to look like startups",
+      "l": "Graham predicts the pressure may flip, with big companies wanting to seem like startups instead of startups wanting to seem corporate.",
+      "b": "The view the book offers sets a new target. The limits of big companies mean they can only move toward it. Together that adds up to a reversal of which image counts as impressive, and Graham thinks that would be a good thing.",
+      "q": "The time may soon be coming when instead of startups trying to seem more corporate, corporations will try to seem more like startups.",
+      "p": "para. 8",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

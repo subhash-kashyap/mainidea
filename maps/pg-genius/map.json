@@ -1,0 +1,282 @@
+{
+ "slug": "pg-genius",
+ "title": "The Bus Ticket Theory of Genius",
+ "author": "Paul Graham",
+ "year": "2019",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, November 2019. It has no page numbers, so locations are given as paragraph numbers of the main essay (para. N) or as its endnotes (note N).",
+  "url": "https://paulgraham.com/genius.html"
+ },
+ "tree": {
+  "t": "Genius is disinterested obsession with what matters",
+  "l": "Great work usually grows out of a deep, pointless-seeming love for some topic, aimed at a topic that turns out to be important.",
+  "b": "Most people think great work takes two things: natural ability and determination. Graham argues that a third ingredient does most of the work. That ingredient is an obsessive interest in a particular topic, pursued for its own sake.\n\n**Disinterested** here means not out for gain. It does not mean bored. Graham's one-sentence recipe joins that kind of love to one condition: the topic has to matter.",
+  "q": "to have a disinterested obsession with something that matters.",
+  "p": "para. 7",
+  "e": "A kid who spends every afternoon working out patterns in prime numbers, just because they find it fascinating.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this 2019 essay to name an ingredient of great work that he felt was poorly understood.",
+    "k": "context",
+    "b": "Paul Graham is a programmer, essayist and cofounder of the startup accelerator Y Combinator. He writes often about how good ideas and great work happen.\n\nHe picked bus ticket collectors as his example on purpose. Other hobbies would illustrate the point better, but they are more popular, so calling them pointless would offend more people. Among the people who read drafts was his 7 year old.",
+    "q": "It seemed just as well to use an inferior example rather than offend more people by telling them their hobby doesn't matter.",
+    "p": "note 1"
+   },
+   {
+    "t": "The collector's kind of love",
+    "l": "The trait behind genius looks like a collector's passion: intense, detailed and done for no outside reason.",
+    "c": [
+     {
+      "t": "Obsession tracks tiny distinctions",
+      "l": "Collectors care so much that they notice and remember differences the rest of us would never bother with.",
+      "b": "Bus ticket collectors can tell apart kinds of tickets that would all look the same to an outsider. They aren't smarter. They simply care enough to pay that much attention.",
+      "e": "A coin collector who can date a coin from a tiny change in the lettering."
+     },
+     {
+      "t": "The love has no point",
+      "l": "The collector isn't trying to impress anyone or get rich, and does it purely for its own sake.",
+      "b": "Graham calls this the second feature of the obsession, and in the end its most important one. Some readers take *disinterested* to mean uninterested. Graham keeps the word anyway and jokes that anyone who expects to be a genius may as well learn what it means.",
+      "q": "A bus ticket collector's love is disinterested.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Great people start as collectors",
+      "l": "People who did great work often began with an obsession that looked pointless to the people around them.",
+      "b": "Darwin's account of the Beagle voyage shows an interest in natural history that seems to have no limit. Ramanujan, the Indian mathematician, sat for hours working out on his slate what happens to infinite series of numbers.\n\nGraham warns against saying they were \"preparing\" for later discoveries. That puts too much planning into it. They did it because they liked it.",
+      "q": "It's a mistake to think they were \"laying the groundwork\" for the discoveries they made later.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Point the love at something that matters",
+      "l": "The only difference between Ramanujan and a bus ticket collector is that his topic was important.",
+      "k": "join",
+      "b": "The collector supplies the intensity, and the detail-tracking gives that intensity a form. Great workers share both of these with collectors. The pointlessness keeps the love pure. One condition separates genius from a hobby: series matter and bus tickets don't. Put together, these give the recipe.",
+      "q": "Series matter, and bus tickets don't.",
+      "p": "para. 6"
+     }
+    ]
+   },
+   {
+    "t": "Interest swallows the other ingredients",
+    "l": "Obsessive interest stands in for ability and determination, so it does more work than it first seems to.",
+    "c": [
+     {
+      "t": "Interest signals ability",
+      "l": "You only find a hard subject fascinating if you have some talent for it.",
+      "b": "Someone without enough mathematical aptitude won't find infinite series interesting. Obsession with a hard topic is therefore a sign, or **proxy**, that the ability is already there.",
+      "e": "A student who loves puzzling over chess endgames almost certainly has a feel for chess."
+     },
+     {
+      "t": "Curiosity replaces willpower",
+      "l": "When you love something, you don't have to force yourself to keep going.",
+      "b": "Determination means pushing yourself. Interest pulls you instead, so the same hours cost much less effort.",
+      "q": "you don't need to push yourself as hard when curiosity is pulling you.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Obsession attracts luck",
+      "l": "An obsessed mind is ready to spot a lucky chance when it comes along.",
+      "b": "Louis Pasteur said that chance favors the prepared mind. Someone who has thought about a topic constantly has exactly that kind of mind.",
+      "q": "if there's one thing an obsessed mind is, it's prepared.",
+      "p": "para. 9"
+     },
+     {
+      "t": "Carlyle's pains come from interest",
+      "l": "Genius as 'an infinite capacity for taking pains' is right, but the pains come from love, and they must be about something that matters.",
+      "b": "The Victorian writer Thomas Carlyle defined genius roughly as an endless willingness to take trouble. Long before him, the naturalist Buffon was quoted saying genius is only a greater aptitude for patience.\n\nGraham makes two changes:\n- the endless effort comes from a collector's endless interest, not endless diligence\n- the effort has to be about something that matters",
+      "p": "para. 14"
+     },
+     {
+      "t": "Interest is the engine, not a side ingredient",
+      "l": "Because interest signals ability, replaces willpower and attracts luck, it sits at the center of great work.",
+      "k": "join",
+      "b": "Each sibling shows interest taking over a job usually credited to something else. The talent shows up as fascination, determination becomes pull, and luck becomes readiness. Carlyle's famous idea turns out to describe the same engine. What's left is love of a topic, and that makes it the ingredient worth understanding."
+     }
+    ]
+   },
+   {
+    "t": "Disinterest is how hidden paths get found",
+    "l": "Because the obsessed don't care whether a path looks promising, they follow paths that ambitious people skip.",
+    "c": [
+     {
+      "t": "New ideas look unpromising",
+      "l": "If a path toward a new idea looked promising, someone would already have taken it.",
+      "b": "The obvious, attractive paths get crowded and worked through quickly. Whatever is still undiscovered tends to sit down paths that look like a waste of time.",
+      "q": "The paths that lead to new ideas tend to look unpromising. If they looked promising, other people would already have explored them.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Not better vision, just can't stop",
+      "l": "Great discoverers didn't see further ahead; they were simply too interested to stop.",
+      "b": "The popular story is that geniuses are so talented they see paths others miss. Graham says that isn't how discoveries actually happen. Darwin didn't study individual species closely because he foresaw a payoff. He studied them because he couldn't help it.",
+      "q": "Darwin couldn't turn it off. Neither could Ramanujan.",
+      "p": "para. 12"
+     },
+     {
+      "t": "No rational plan looks like this",
+      "l": "Nobody would plan to write great novels by first inventing an elvish language or visiting every household in a region.",
+      "b": "Tolkien spent years building imaginary languages before his novels. Trollope, the Victorian novelist, worked for the Post Office and set up rural postal routes with an intensity that surprised even him. Newton was embarrassed by how many digits of pi he had calculated. Ramanujan built number tables longer than most people could bear.",
+      "q": "It is amusing to watch how a passion will grow upon a man.",
+      "p": "note 6"
+     },
+     {
+      "t": "Only the uncalculating reach overlooked ground",
+      "l": "Pointless love is what carries people down the unpromising paths where new ideas actually wait.",
+      "k": "join",
+      "b": "New ideas hide on paths that look bad. Ambition steers away from bad-looking paths, and better foresight isn't what great discoverers have. The obsessions they followed looked irrational even to themselves. So disinterest is more than a filter for sincerity. It is the mechanism of discovery."
+     }
+    ]
+   },
+   {
+    "t": "You can't know in advance what matters",
+    "l": "Since no one can tell which paths will pay off, following interest is a real bet, and bets can lose.",
+    "c": [
+     {
+      "t": "Clues that an obsession might matter",
+      "l": "Some signs make an interest more likely to lead somewhere, though none is a guarantee.",
+      "c": [
+       {
+        "t": "Creating beats consuming",
+        "l": "An obsession is more promising if you are making something, not just taking in what others made.",
+        "b": "Trying to understand nature counts as creating. Newton's theology shows where the line falls: chasing paradoxes in nature pays off in a way that chasing paradoxes in sacred texts does not.",
+        "q": "Working to understand the natural world counts as creating rather than consuming.",
+        "p": "note 7"
+       },
+       {
+        "t": "Hard for others, easier for you",
+        "l": "An interest is more promising if it is difficult, especially if it is harder for other people than for you.",
+        "e": "Someone who finds abstract proofs fun while classmates find them painful."
+       },
+       {
+        "t": "Talented people's whims aren't random",
+        "l": "When gifted people get curious about odd things, the curiosity usually has a hidden reason.",
+        "b": "Because interest tracks ability, an able person's strange fascination is more likely to point at something real."
+       },
+       {
+        "t": "Creative, hard and talent-led interests are better bets",
+        "l": "Together these clues raise the odds that an obsession matters without ever making it certain.",
+        "k": "join",
+        "b": "Creating separates fruitful work from mere enjoyment. Difficulty, above all difficulty that is uneven between you and others, points to an edge. Talent suggests the pull isn't arbitrary. Stacked together they let you guess, but you can never be sure."
+       }
+      ]
+     },
+     {
+      "t": "Great work may require wasted time",
+      "l": "If bigger rewards come with bigger risks, finding great paths may mean spending effort on dead ends too.",
+      "c": [
+       {
+        "t": "Newton's three obsessions",
+        "l": "Newton's math-based physics paid off hugely, while his alchemy and theology seem to have been wasted.",
+        "b": "In most areas reward is proportionate to risk. Newton fits that rule: one bet won so big that it covered two losers. Graham admits he doesn't know whether the losing bets were necessary. He also notes that hard work on something interesting rarely ends up fully wasted.",
+        "q": "it may be that to do great work, you also have to waste a lot of time.",
+        "p": "para. 17"
+       },
+       {
+        "t": "Some people lose every bet",
+        "l": "Plenty of obsessed people probably back only bad paths, and we never hear about them.",
+        "b": "This is a kind of **survivorship bias**: the people whose bets all failed never became famous, so the stories we know make obsession look safer than it is."
+       },
+       {
+        "t": "Timing changes the payoff",
+        "l": "The same obsession can be worth a lot in one era and nothing in another.",
+        "b": "Around 1830 natural history was ripe for discovery. A Darwin born a century earlier, with the same passion, might have left no mark.",
+        "q": "If Darwin had been born in 1709 instead of 1809, we might never have heard of him.",
+        "p": "para. 21"
+       },
+       {
+        "t": "Interest is a high-risk, high-reward bet",
+        "l": "Following an obsession can win enormously or lose completely, depending on the path and the era.",
+        "k": "join",
+        "b": "Newton shows that one big win can outweigh several losses. The forgotten failures show that total loss is possible. Timing shows that even a good path can pay nothing in the wrong century. Together they describe a gamble with wide outcomes, not a reliable method."
+       }
+      ]
+     },
+     {
+      "t": "Hedge less, spread across real interests",
+      "l": "Playing it safe cuts your upside, so it is better to keep several genuine interests and go deep where it works.",
+      "b": "One response to the uncertainty is to **hedge**: follow obviously promising paths instead of private obsessions. That lowers risk but also lowers reward, and probably costs as many discoveries as failed geniuses do.\n\nThe other response is to have many genuine interests and switch toward whichever seems to be working. That keeps the upside. The danger is spreading yourself so thin that you never get deep enough into any of them."
+     },
+     {
+      "t": "Bet on genuine interest and accept losses",
+      "l": "Since what matters can't be known ahead, the best strategy is to follow real interests boldly and live with some waste.",
+      "k": "join",
+      "b": "The clues improve your guesses. The risk-reward picture explains why the guesses sometimes fail badly. The hedging problem shows that playing safe is its own kind of loss. What follows is that uncertainty is the very reason following interest finds new ideas: if anyone could see the good paths, they would already be taken."
+     }
+    ]
+   },
+   {
+    "t": "Interest explains who does great work",
+    "l": "Since interest varies far more between people than ability does, it can explain patterns in who excels where.",
+    "c": [
+     {
+      "t": "Uneven interest explains skewed fields",
+      "l": "Different kinds of people excel in different fields mostly because they are drawn to different things.",
+      "b": "If great work needed only ability, and ability were spread evenly, you would need complicated theories to explain why some groups dominate some fields. A simpler explanation is that people are interested in different things.",
+      "q": "Interest is much more unevenly distributed than ability.",
+      "p": "para. 24"
+     },
+     {
+      "t": "Children compete with work for interest",
+      "l": "People do less great work after having kids mainly because a new, powerful interest takes over.",
+      "b": "Having less time is the easy part. The real change is that the work no longer pulls at you the way it did, because something else pulls harder.",
+      "q": "The real change is that you don't want to.",
+      "p": "para. 25"
+     },
+     {
+      "t": "Interest shapes where great work appears",
+      "l": "Who does great work, and when, follows the shape of people's interests more than the shape of their talents.",
+      "k": "join",
+      "b": "The skew across fields shows interest choosing the domain. The parenthood effect shows a rival interest switching the work off. Both point the same way: if you want to predict great work, watch what people love."
+     }
+    ]
+   },
+   {
+    "t": "Grow genius by growing interest",
+    "l": "If interest drives great work, then protecting and encouraging interest is a way to encourage genius itself.",
+    "k": "join",
+    "b": "This is where the threads meet. The collector's love supplies the drive, and interest does the work usually credited to talent and grit. Disinterest finds hidden paths. Uncertainty means you must bet on real interests. And interest explains who succeeds. If genius were just ability plus effort, all you could do is hope and grind. Because interest is the key ingredient, there are things you can actually do.",
+    "q": "if interest is a critical ingredient in genius, we may be able, by cultivating interest, to cultivate genius.",
+    "p": "para. 26",
+    "c": [
+     {
+      "t": "Ask what you'd do just for fun",
+      "l": "Very ambitious people may do better work by relaxing and following what interests them, not what peers call important.",
+      "b": "Richard Hamming, a famous scientist, asked researchers what the most important problems in their field were, and why they weren't working on one. Graham likes the question but thinks it overfits a little. He adds another: if you could take a year off to work on something probably unimportant but really interesting, what would it be? If you're stuck, that may be the way out.",
+      "q": "what are the most important problems in your field, and why aren't you working on one of them?",
+      "p": "para. 28"
+     },
+     {
+      "t": "Stay irresponsible as you age",
+      "l": "People may have fewer new ideas with age partly because, once established, they stop messing about with side projects.",
+      "b": "The fix is to keep taking up odd projects. That is hard, because outsiders will read the random projects as signs of decline, and you can't be sure they're wrong. Graham notes how many geniuses must have been stopped by being told to be responsible. Ramanujan's mother let him stay home doing math. He also adds that this is no excuse for not getting a job.",
+      "q": "The solution to that is obvious: remain irresponsible.",
+      "p": "para. 30"
+     },
+     {
+      "t": "Take kids deep, not just broad",
+      "l": "When a child gets interested in something, however random, encourage them to go absurdly deep.",
+      "b": "Schools usually start broad and shallow, then specialize. Graham leaves the broad part to school and goes deep at home. His real reason is to let his kids feel the joy of learning, which only comes from something they chose. He thinks most of a child's interests are inborn. Adults can give a topic a fair showing but can't make an interest stick.",
+      "q": "I'm just following the path of least resistance; depth is a byproduct.",
+      "p": "para. 32"
+     },
+     {
+      "t": "There are still discoveries about discovery",
+      "l": "How great work happens is still poorly understood, which means the subject itself is open ground.",
+      "k": "join",
+      "b": "Relaxing at work, staying playful with age and going deep as a child are all ways of protecting interest. Graham admits he doesn't know whether any of them work. He treats that uncertainty as the most interesting point of all. If something this basic is still unsolved, human civilization is younger than it feels, and the study of discovery is itself a path worth obsessing over, for anyone who finds it interesting.",
+      "q": "It's exciting to think there are still discoveries to make about discovery.",
+      "p": "para. 33"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

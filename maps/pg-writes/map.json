@@ -1,0 +1,188 @@
+{
+ "slug": "pg-writes",
+ "title": "Writes and Write-Nots",
+ "author": "Paul Graham",
+ "year": "2024",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2024. It has no page numbers, so citations give the paragraph number counted from the first paragraph after the date.",
+  "url": "https://paulgraham.com/writes.html"
+ },
+ "tree": {
+  "t": "AI will make thinking a choice few make",
+  "l": "AI can now write for us, so most people will stop learning to write, and because writing is how we think, only people who choose to write will keep thinking well.",
+  "b": "Graham predicts that within a couple of decades few people will be able to write. Writing is hard and many jobs demand it, so until now people were pushed into learning it. AI removes that push.\n\nHe argues this matters more than the loss of an ordinary skill, because writing is a kind of thinking. If fewer people write, fewer people think clearly. The way out is the same as for physical strength today: do it on purpose.",
+  "q": "in a couple decades there won't be many people who can write.",
+  "p": "para. 1",
+  "c": [
+   {
+    "t": "A reluctant forecaster's bet",
+    "l": "Graham usually avoids predicting technology, but he is confident enough about this one to make an exception.",
+    "b": "The essay was written in October 2024, soon after AI writing tools became part of everyday school and office work. Graham writes essays for a living, and he notices how often people ask writers for help. That habit of noticing is where the prediction starts.",
+    "k": "context"
+   },
+   {
+    "t": "Writing is hard because thinking is hard",
+    "l": "The hard part of writing is the clear thinking it needs, and that is why so many people struggle with it.",
+    "c": [
+     {
+      "t": "Most people struggle to write",
+      "l": "Writers find out, the way specialists do, how many people quietly need help with writing.",
+      "b": "Graham compares this to other experts. They get a skewed but revealing view of how common a problem is, because people bring that problem to them.",
+      "q": "writers know how many people need help writing.",
+      "p": "para. 2",
+      "e": "A doctor learns how many people are worried about a mole, and someone who is good with computers learns how many people can't set one up."
+     },
+     {
+      "t": "Good writing needs clear thinking",
+      "l": "You can't write well unless you think clearly, and thinking clearly is hard.",
+      "q": "To write well you have to think clearly, and thinking clearly is hard.",
+      "p": "para. 3"
+     },
+     {
+      "t": "The difficulty can't be engineered away",
+      "l": "The hard part is the thinking itself, so no trick makes writing easy: you either do the thinking or you skip it.",
+      "b": "This is what Graham later calls the **irreducible** difficulty of writing. The struggle with writing doesn't come from grammar or spelling, which can be fixed. It comes from having to work out what you mean. Both observations point here: many people struggle because writing requires a kind of effort that has no shortcut.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Demand plus difficulty forced people to learn",
+    "l": "Jobs required writing and offered few ways to dodge it, so people who had to write learned how.",
+    "c": [
+     {
+      "t": "Prestigious jobs demand more writing",
+      "l": "Writing runs through many jobs, and the higher the status of the job, the more writing it usually requires.",
+      "p": "para. 4",
+      "e": "A professor, a lawyer or an executive spends much of the day writing papers, briefs or memos."
+     },
+     {
+      "t": "The squeeze shows in petty plagiarism",
+      "l": "The pressure is strong enough that eminent professors get caught copying even dull boilerplate.",
+      "b": "What strikes Graham is how small these thefts are. The copied passages are usually routine filler that any half-decent writer could produce without effort. So the people copying them are not even half-decent writers, even though their jobs demand writing.",
+      "q": "The stuff they steal is usually the most mundane boilerplate, the sort of thing that anyone who was even halfway decent at writing could turn out with no effort at all.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Few escape routes existed",
+      "l": "Until recently you could only avoid writing by paying someone or by stealing words.",
+      "b": "Graham's examples are JFK, who had others write for him, and MLK, who plagiarized. Both routes were open to only a few people or carried real risk, so they were not a convenient escape valve for everyone else.",
+      "p": "para. 6"
+     },
+     {
+      "t": "So nearly everyone expected to write learned how",
+      "l": "With no easy way out, the pressure itself trained a large middle group of competent writers.",
+      "b": "Jobs demanded writing and the difficulty could not be avoided. The squeeze was real, as the plagiarism cases show, and dodging it was rare. Together these meant most people facing the demand simply had to get good enough.",
+      "q": "And as a result nearly everyone who was expected to write had to learn how.",
+      "p": "para. 6",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "AI opened an escape valve for everyone",
+    "l": "AI now writes on demand, so the pressure that once forced people to learn is almost gone.",
+    "c": [
+     {
+      "t": "AI removes the pressure to write",
+      "l": "At school and at work you can now have AI write for you, so almost nobody is forced to learn.",
+      "q": "Almost all pressure to write has dissipated.",
+      "p": "para. 7"
+     },
+     {
+      "t": "The middle ground of ok writers vanishes",
+      "l": "There used to be good, ok and bad writers, but the ok middle will disappear and leave only the good and the unable.",
+      "b": "The ok writers existed because they were pushed into it. Take the push away and they never develop, so the spread of skill splits into two ends.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Some keep writing because they like it",
+      "l": "A minority will still write, not because they must but because they enjoy it.",
+      "q": "There will still be some people who can write. Some of us like it.",
+      "p": "para. 8"
+     },
+     {
+      "t": "A world of writes and write-nots",
+      "l": "Society divides into people who can write well and people who can't write at all.",
+      "b": "AI takes away the reason most people learned. The middle group that formed under pressure disappears. Only those who write for its own sake remain. The result is a sharp split with nothing in between, which Graham names the writes and the write-nots.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Losing writing means losing thinking",
+    "l": "This is not like other lost skills, because writing is a form of thinking that can't be done any other way.",
+    "c": [
+     {
+      "t": "The blacksmith objection",
+      "l": "Skills often die out when technology replaces them, and nobody misses them, so why worry about writing?",
+      "b": "Graham raises the obvious counterargument himself. Few blacksmiths are left and that causes no harm. If AI makes writing obsolete, perhaps writing can fade the same way.",
+      "p": "para. 9"
+     },
+     {
+      "t": "Some thinking happens only by writing",
+      "l": "Writing is not just recording finished thoughts, because some kinds of thinking can only be done on the page.",
+      "b": "Putting an idea into sentences exposes gaps, vague spots and contradictions that stay hidden while the idea lives only in your head. That is the sense in which Graham says writing *is* thinking.",
+      "q": "writing is thinking. In fact there's a kind of thinking that can only be done by writing.",
+      "p": "para. 10"
+     },
+     {
+      "t": "Unwritten thinking is often an illusion",
+      "l": "Computer scientist Leslie Lamport put it bluntly: thinking without writing only feels like thinking.",
+      "q": "If you're thinking without writing, you only think you're thinking.",
+      "p": "para. 11",
+      "e": "A plan that seems clear in your head falls apart the moment you try to write out step three."
+     },
+     {
+      "t": "Writes and write-nots become thinks and think-nots",
+      "l": "Because writing is thinking, the split in writing skill is really a split in who can think clearly.",
+      "b": "The blacksmith comparison fails because smithing was only a trade, while writing is a way of thinking that can't happen otherwise. If Lamport is right, people who stop writing also lose that kind of thinking. That makes the coming divide more dangerous than it first sounds.",
+      "q": "It will be a world of thinks and think-nots.",
+      "p": "para. 12",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Thinking becomes like strength: optional exercise",
+    "l": "As machines made physical strength optional, AI will make clear thinking something you have to choose to train.",
+    "b": "Each earlier branch feeds this conclusion. Writing is hard because it is thinking. Pressure used to force people to learn it. AI removed the pressure. Losing writing means losing thinking. Graham ends with a precedent that shows what such a world looks like.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Work once made people strong",
+      "l": "Before industry, most jobs were physical, so most people became strong without trying.",
+      "q": "In preindustrial times most people's jobs made them strong.",
+      "p": "para. 13"
+     },
+     {
+      "t": "Now strength takes a deliberate workout",
+      "l": "Machines took over the heavy work, so today only people who choose to exercise become strong.",
+      "p": "para. 13",
+      "e": "An office worker who never lifts anything heavy at work goes to the gym to stay fit."
+     },
+     {
+      "t": "Writing will follow the same path",
+      "l": "Just as jobs stopped building muscle, they will stop building writing skill, so the work alone will no longer train it.",
+      "p": "para. 14"
+     },
+     {
+      "t": "Stay smart by choosing to write",
+      "l": "If you want to be in the thinking half, keep writing on purpose, as exercise, even when AI could do it for you.",
+      "b": "Strength used to come free with work and now has to be chosen. Thinking through writing is heading the same way. Smart people will still exist, but they will be the ones who kept up the practice on purpose. Graham says he knows which half he wants to be in, and bets the reader does too.",
+      "q": "There will still be smart people, but only those who choose to be.",
+      "p": "para. 14",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

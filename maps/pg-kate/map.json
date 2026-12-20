@@ -1,0 +1,252 @@
+{
+ "slug": "pg-kate",
+ "title": "What Kate Saw in Silicon Valley",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Paul Graham essay, August 2009 (paulgraham.com). No page numbers; quotes are cited by item number on Kate's list, or as 'Closing' for the final paragraphs.",
+  "url": "https://paulgraham.com/kate.html"
+ },
+ "tree": {
+  "t": "Startups preview how all work will run",
+  "l": "The things that surprised an outsider about startups show that startup culture isn't just odd, it is where ordinary working life is heading.",
+  "b": "Paul Graham asked Kate Courteau, an architect newly helping to run Y Combinator, what surprised her most about the startup world. She gave a list of nine things.\n\nGraham then reads her list backwards. What startups are, the normal world is not. The normal world turns out to look a lot like the past, which suggests startups are running ahead of everyone else.",
+  "q": "So startup culture may not merely be different in the way you'd expect any subculture to be, but a leading indicator.",
+  "p": "Closing",
+  "c": [
+   {
+    "t": "An architect's fresh eyes",
+    "l": "Graham had been around startups so long they seemed normal, so he asked a newcomer what stood out.",
+    "k": "context",
+    "b": "Kate Courteau designed Y Combinator's office. She later joined to help run YC between architecture projects. She had heard about YC for years, but the nine months before the essay were her full immersion.\n\nHer value as a witness is that she comes from a slow, physical, expensive industry. Things insiders stopped noticing still looked strange to her."
+   },
+   {
+    "t": "Startups live inside uncertainty",
+    "l": "Startups face constant danger of failing and keep changing what they do, and both are normal.",
+    "c": [
+     {
+      "t": "Failure threatens everyone, always",
+      "l": "Even famous, admired startups are under constant threat of dying, not just the small ones.",
+      "b": "Kate knew in theory that startups are risky. What surprised her was how *constant* the threat was. Founders invited to speak as success stories were still fighting for survival.",
+      "e": "A founder gives an inspiring talk at a YC dinner while privately worrying about making payroll next quarter."
+     },
+     {
+      "t": "Ideas change, like science",
+      "l": "About half of each YC batch ends up working on something quite different from what they started with, and that is encouraged.",
+      "b": "By Demo Day, the day startups pitch to investors, roughly half had changed direction significantly. Graham compares this to science: you follow the evidence wherever it goes.\n\nOutside startups, people usually wait until they're sure before starting anything, then stick to the plan even after it proves wrong.",
+      "q": "Starting a startup is like science in that you have to follow the truth wherever it leads.",
+      "p": "Item 2",
+      "e": "A team that set out to build a tool for teachers finds that office managers love it, and rebuilds the product for them."
+     },
+     {
+      "t": "Uncertainty is the job",
+      "l": "Constant risk and constant course changes go together, because a startup is hunting for something true that nobody has found yet.",
+      "k": "join",
+      "b": "The risk of failure is why startups must keep changing course, and the course changes are how they try to survive. Neither is a sign of something going wrong. Both are what working toward an unknown destination looks like."
+     }
+    ]
+   },
+   {
+    "t": "The work is cheap and done alone",
+    "l": "Starting a tech startup takes little money and long stretches of quiet, solitary work.",
+    "c": [
+     {
+      "t": "Less money than a bathroom",
+      "l": "Starting a software startup can cost less than renovating one room of a house.",
+      "b": "In architecture everything is physical, so everything is expensive. Software is not made of materials, so the starting costs can be tiny by comparison.",
+      "q": "You can barely renovate a bathroom for the cost of starting a startup.",
+      "p": "Item 3"
+     },
+     {
+      "t": "A startup could happen in a box",
+      "l": "Tech startups need long uninterrupted stretches of work, unlike jobs built around meetings.",
+      "b": "Architects spend their days talking face to face with clients, builders and colleagues. Building a tech product mostly needs focus and time alone.",
+      "q": "You could do it in a box.",
+      "p": "Item 9"
+     },
+     {
+      "t": "Small means anyone can start",
+      "l": "Because it is cheap and solitary, a startup can begin without permission, a big budget, or a large team.",
+      "k": "join",
+      "b": "Low cost removes the need for big backers before you begin. Solitary work removes the need for a large organization. Together they let a few people start something real on their own terms."
+     }
+    ]
+   },
+   {
+    "t": "Founders don't perform status",
+    "l": "Successful founders are scrappy and casual, and they don't try to look important.",
+    "c": [
+     {
+      "t": "Founders are scrappy",
+      "l": "Founders are small but combative, both threatening and undignified, and Graham thinks that is ideal.",
+      "b": "Kate's own word was *scrappy*. Graham calls it the small version of *belligerent*, meaning ready to fight. In most organizations calling someone scrappy would not be praise.",
+      "q": "Someone who's scrappy manages to be both threatening and undignified at the same time.",
+      "p": "Item 4",
+      "c": [
+       {
+        "t": "Threatening means doing something new",
+        "l": "If nobody feels threatened by your work, you probably aren't changing anything.",
+        "b": "New things push old things aside, so anyone doing something new will worry someone. Being harmless is a warning sign."
+       },
+       {
+        "t": "Dignity is mere decoration",
+        "l": "Dignity is just a plaque on the wall, something for show that doesn't help the work.",
+        "b": "Graham calls dignity \"merely a sort of plaque\": a display of standing rather than anything useful. Founders who don't care about looking dignified can do whatever the work requires."
+       },
+       {
+        "t": "The right stance for any work",
+        "l": "Being threatening without caring about dignity is what you would want in any kind of work, not just startups.",
+        "k": "join",
+        "q": "If you're not threatening, you're probably not doing anything new, and dignity is merely a sort of plaque.",
+        "p": "Item 4",
+        "b": "Being threatening shows you are doing something new. Not caring about dignity frees you to do it. Graham's point is that scrappiness belongs in every job, and the rest of the world undervalues it."
+       }
+      ]
+     },
+     {
+      "t": "Famous founders look ordinary",
+      "l": "Most famous Silicon Valley founders are people you'd walk past on the street without noticing.",
+      "b": "It isn't only their clothes. They don't give off any air of power at all.",
+      "q": "They're not trying to impress anyone.",
+      "p": "Item 7"
+     },
+     {
+      "t": "Investors, by contrast, stand out",
+      "l": "Kate couldn't spot successful founders, but she could recognize venture capitalists by their dress and manner.",
+      "b": "VCs (venture capitalists) are the professional investors who fund startups. Their recognizable look and bearing marks them as part of an older, status-conscious world, unlike the founders they fund."
+     },
+     {
+      "t": "Substance over appearances",
+      "l": "Founders put their energy into the work instead of into looking powerful or proper.",
+      "k": "join",
+      "b": "Scrappiness drops dignity. Casualness drops the aura of power. The VC contrast shows these aren't universal in the Valley, they belong to the people actually building things."
+     }
+    ]
+   },
+   {
+    "t": "A dense network surrounds founders",
+    "l": "Silicon Valley is packed with tech people, and founders badly need the advice that crowd can give.",
+    "c": [
+     {
+      "t": "Everybody seems to be in tech",
+      "l": "The Valley is so full of tech people that strangers nearby probably know the people you're discussing.",
+      "b": "It isn't literally true that everyone works in tech, but the place feels different in kind from elsewhere. Graham says you keep your voice down in cafes there, something he never felt in Boston.",
+      "q": "It seems like everybody here is in the industry.",
+      "p": "Item 5"
+     },
+     {
+      "t": "Nearby strangers can help you",
+      "l": "The same density that makes you lower your voice means the person at the next table might be useful to you.",
+      "q": "there's also a good chance the person at the next table could help you in some way.",
+      "p": "Item 5"
+     },
+     {
+      "t": "Without advice, founders are lost",
+      "l": "Founders depend heavily on people they can ask for advice.",
+      "b": "Kate raised this on her own; Graham says he didn't prompt it. In her words, without advice founders would \"just be sort of lost.\""
+     },
+     {
+      "t": "Helping each other is Valley custom",
+      "l": "YC startups help other YC startups, but that habit comes from wider Valley culture.",
+      "q": "But we didn't invent that idea: it's just a slightly more concentrated form of existing Valley culture.",
+      "p": "Item 8"
+     },
+     {
+      "t": "Closeness turns into help",
+      "l": "A crowded, generous community supplies the advice founders can't do without.",
+      "k": "join",
+      "b": "Density puts experienced people within reach. A habit of helping means they actually give their time. Since founders are lost without advice, this network is one of the Valley's real advantages."
+     }
+    ]
+   },
+   {
+    "t": "Experienced founders agree on what works",
+    "l": "The speakers at YC kept giving the same advice, which tells you the lessons have settled.",
+    "b": "Graham always worried guest speakers would contradict what YC tells its startups. It rarely happened. Kate remembered three repeated messages.",
+    "c": [
+     {
+      "t": "Launch fast, listen, iterate",
+      "l": "Ship something quickly, hear what users say, then keep improving it.",
+      "e": "Put out a rough first version in weeks instead of polishing it for a year, then fix what users complain about."
+     },
+     {
+      "t": "Expect an emotional rollercoaster",
+      "l": "Startups swing between highs and lows, so founders need resilience."
+     },
+     {
+      "t": "Most investors follow the herd",
+      "l": "Speakers said most venture capitalists are sheep, copying each other instead of judging for themselves."
+     },
+     {
+      "t": "Yesterday's heresy, today's practice",
+      "l": "Launching fast was a rebel idea a decade earlier and has become standard.",
+      "q": "That was contrarian advice 10 years ago, but it's clearly now the established practice.",
+      "p": "Item 6"
+     },
+     {
+      "t": "The playbook has settled",
+      "l": "When many successful founders independently say the same things, those things are probably true.",
+      "k": "join",
+      "b": "Fast launches, resilience and wariness of herd investors came up again and again. The shift of launch-fast from contrarian to normal shows how startup ideas move from the edge into accepted practice, a small preview of the essay's last point."
+     }
+    ]
+   },
+   {
+    "t": "Invert the list, see the old world",
+    "l": "Flip each of Kate's surprises and you get a picture of normal work, which is also a picture of the past.",
+    "k": "join",
+    "b": "Each surprise is a surprise because the rest of the world works the other way. Uncertainty, cheapness, solitude, scrappiness, casualness: reverse them and you get the ordinary workplace.",
+    "c": [
+     {
+      "t": "Portrait of the normal world",
+      "l": "Normal work is talkative, slow, harmonious, conservative, expensive, planned in advance and shaped by rank.",
+      "q": "It's populated by people who talk a lot with one another as they work slowly but harmoniously on conservative, expensive projects whose destinations are decided in advance",
+      "p": "Closing",
+      "c": [
+       {
+        "t": "Talk instead of solitude",
+        "l": "Normal work is built around constant conversation rather than long focused stretches.",
+        "b": "This is the reverse of the startup that could be done in a box."
+       },
+       {
+        "t": "Fixed, expensive, conservative projects",
+        "l": "Normal projects cost a lot, play it safe, and have their endpoint decided before they begin.",
+        "b": "This reverses three surprises at once: cheapness, constant change of direction, and the willingness to risk failure."
+       },
+       {
+        "t": "Manner tuned to hierarchy",
+        "l": "People in normal workplaces carefully adjust how they act to fit their place in the ranking.",
+        "b": "This is the reverse of founders who are casual and scrappy. It looks more like the investors Kate could pick out by their dress and bearing."
+       },
+       {
+        "t": "Plans and rank before truth",
+        "l": "The normal world values keeping to the plan and the pecking order over following what is actually true.",
+        "k": "join",
+        "b": "Talk keeps everyone in harmony, fixed expensive plans make changing course costly, and rank decides how people behave. Together they make a world that resists the startup habit of following the truth wherever it goes."
+       }
+      ]
+     },
+     {
+      "t": "That portrait is the past",
+      "l": "The description of normal work also describes how work used to be.",
+      "q": "That's also a fairly accurate description of the past.",
+      "p": "Closing"
+     },
+     {
+      "t": "A leading indicator, not a quirk",
+      "l": "Since the normal world matches the past, startups may be showing what everyone's work will become.",
+      "k": "join",
+      "b": "A subculture is simply different. A leading indicator is different because it is ahead. Because the opposite of startup culture looks like the past, Graham suggests startup culture looks like the future: cheap, fast-changing, truth-following, unpretentious work.\n\nThe launch-fast advice that went from contrarian to standard in ten years is one small example of this happening already."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

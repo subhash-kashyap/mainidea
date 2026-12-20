@@ -1,0 +1,270 @@
+{
+ "slug": "pg-guidetoinvestors",
+ "title": "The Hacker's Guide to Investors",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, April 2007, from a keynote at the ASES Summit. The text has no page numbers, so quotes are cited by the essay's 23 numbered points (§1 to §23) or 'Intro'.",
+  "url": "https://paulgraham.com/guidetoinvestors.html"
+ },
+ "tree": {
+  "t": "Understand investors so you need them less",
+  "l": "Investors are a foreign tribe of dealmakers who copy each other and fear looking bad, so founders should learn how they behave, take their money, and never depend on it.",
+  "b": "Graham lists 23 surprising things he learned about investors, both as a founder and as an investor himself. Under the list runs one argument. Investors are unlike hackers. They judge by buzz rather than by understanding, and their goals only partly match a founder's. Their help is still real and worth having.\n\nSo the practical lesson is double. Don't treat investors as judges of your worth or as gatekeepers you need permission from. Do treat their money as a real advantage. The safest position combines the two: a startup cheap and tough enough that it could go on without any particular investor.",
+  "q": "The dangerous thing about investors is that hackers don't know how little they know about this strange world.",
+  "p": "Intro",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay grew out of a 2007 keynote at Stanford, drawing on Graham's years as a founder and as co-founder of the startup funder Y Combinator.",
+    "k": "context",
+    "b": "Graham gave the talk at the 2007 ASES Summit at Stanford. He had dealt with investors for years, first while raising money for his own startup and later while funding startups himself. Some of the lessons, he says, he only learned in the year before the talk.\n\nAt Y Combinator, coaching founders on investors came right after the obvious priority of building something good.",
+    "q": "Teaching hackers how to deal with investors is probably the second most important thing we do at Y Combinator.",
+    "p": "Intro"
+   },
+   {
+    "t": "Investors are a different species",
+    "l": "Most investors are dealmakers rather than builders, and the most important ones are often the ones you never hear about.",
+    "c": [
+     {
+      "t": "Investors, not hackers, anchor a startup hub",
+      "l": "A tech hub needs rich people and nerds, and the rich are the ones who won't move, so investors decide where hubs form.",
+      "b": "Graham once asked what it would take to rebuild Silicon Valley somewhere else. His answer was people: investors and founders. Everything else follows them.\n\nOf the two, investors are the bottleneck. They don't contribute more than founders. They are just the least willing to relocate. Hackers will move to the Bay Area to find money, but money will not move to wherever the hackers happen to be.",
+      "q": "They're rich. They're not going to move to Albuquerque just because there are some smart hackers there they could invest in.",
+      "p": "§1"
+     },
+     {
+      "t": "Angels quietly do the critical early funding",
+      "l": "Angels, who invest their own money, fund the risky early stage that VCs avoid, and they stay out of the spotlight.",
+      "b": "**VCs** (venture capitalists) invest other people's money, pooled from pension funds, university endowments and rich families. **Angels** invest their own. Angels back riskier, earlier projects, and many are former founders who can give real advice. Most companies that reach a VC round already had outside money first.\n\nWe hear about VCs because they need publicity. They have to market themselves to the people whose money they manage, and they need a strong brand to win deals against rival firms. Angels answer to no one and don't want strangers pestering them with business plans, so they stay quiet.\n\nAngels also come from earlier startups. That makes a hub self-feeding: startups are there because startups were there.",
+      "q": "Really, Google was funded with angel money.",
+      "p": "§2",
+      "e": "Google's famous VC round from Kleiner and Sequoia was a late series B at a $75 million valuation, when Google was already a success. The real early bet had come from angels."
+     },
+     {
+      "t": "VCs are dealmakers, skilled at reading people",
+      "l": "Few hackers would want a VC's job, so VCs are a different type of person, expert at sizing people up and making deals go their way.",
+      "b": "Graham's thought experiment: picture a job where you never make anything. You spend your days hearing mostly terrible pitches, deciding whether to fund them, and sitting on boards. Most hackers would find that dull, a bit like being an administrator. So there are almost no hacker VCs.\n\nThat makes VCs hard for founders to read. They are not stupid, though. Their skill is reading people and bending deals to their advantage, and a founder who tries to out-negotiate them on their home turf will probably lose.",
+      "q": "They're as expert in their world as you are in yours.",
+      "p": "§4"
+     },
+     {
+      "t": "Top firms live in a different world",
+      "l": "Investor quality varies hugely, and the top 20 or so VC firms are smarter, calmer and more trustworthy than the rest.",
+      "b": "To a founder, all VCs look alike: they're all \"suits\". But venture funding rewards past winners. A firm with a good record gets first pick of new deals, so it keeps winning.\n\nThe top firms have a reputation to protect and no need for shady tactics, so they behave better. They are also confident enough to let a technical founder run the company. Weaker firms in the 1990s tended to install a business person as CEO. If you can choose, take money only from the top tier, or from strong new firms too young to have joined it yet."
+     },
+     {
+      "t": "A small closed world with its own logic",
+      "l": "Investors are unlike founders, mostly hidden, and very unequal, so you can't predict them from your own instincts and have to learn their world on its terms.",
+      "k": "join",
+      "b": "Each part shows a different way investors are foreign. The hub point shows they hold the scarce resource. The angel point shows the most important players are the least visible. The dealmaker point shows they think differently from builders. The top-tier point shows that \"investors\" is not one uniform group.\n\nPut together, a founder walks into a secretive, unfamiliar culture, and the rest of the essay maps how that culture actually behaves."
+     }
+    ]
+   },
+   {
+    "t": "Investors follow each other, not the product",
+    "l": "Because most investors don't understand the technology, they judge startups by traction, by other investors' opinions, and by how a bet will look to their peers.",
+    "c": [
+     {
+      "t": "Momentum beats prediction",
+      "l": "Most VCs don't try to predict winners; they try to notice, slightly before everyone else, that something is already taking off.",
+      "b": "How can people make money investing in things they don't understand? Graham's answer is that they work like **momentum investors** in the stock market. Those traders buy when a price jumps and sell when it drops. They profit from the fact that someone knows something, without knowing it themselves.\n\nSpotting early traction pays almost as well as truly picking winners. The cost is wild swings in a startup's \"stock price\". With no traffic to look at, investors fall back on what other investors think, and one big investor cooling on you can turn the whole crowd.\n\nYou could try to ride this wave by working up from small investors to big ones until the buzz peaks. Graham calls that very risky and slow, and wouldn't try it himself.",
+      "q": "Actually what they care most about is your traffic, then what other investors think, then the team.",
+      "p": "§5",
+      "e": "Y Combinator regularly saw startups go from hot to cold, or cold to hot, within days, while nothing about the company had changed."
+     },
+     {
+      "t": "Fear of looking bad, not fear of risk",
+      "l": "VCs avoid bets that would look foolish to their partners if they failed, even when those bets are actually safer.",
+      "b": "VCs pass on deals for their funds that they might make with their own money as angels. The reason is not that they hate risk. It's that they must answer to their partners and to the funds whose money they invest.\n\nA failed bet on two brilliant 18-year-olds looks reckless. A failed bet on three ex-bankers in their 40s who plan to outsource the product looks prudent, though Graham thinks it is the riskier bet. Angels can take more real risk because they answer to no one.",
+      "q": "They're less willing to do things that might look bad. That's not the same thing.",
+      "p": "§11"
+     },
+     {
+      "t": "They pattern-match on today's star founders",
+      "l": "Investors look for the next version of whoever is famous now, but they picture the star as he is today, not as he looked at the start.",
+      "b": "A decade earlier everyone wanted the next Bill Gates. That was a poor model, since Microsoft became huge partly by luck, when IBM handed it the PC standard. In 2007 everyone wanted the next Larry Page and Sergey Brin, the Google founders. That is a better model, and it pushed investors toward technical founders and away from teams of business-school graduates planning to hire programmers.\n\nThe catch is that investors picture confident media stars. Very few could have spotted the same people as uncertain graduate students.",
+      "q": "What investors still don't get is how clueless and tentative great founders can seem at the very beginning.",
+      "p": "§9"
+     },
+     {
+      "t": "Investors are emotional",
+      "l": "Behind the businesslike surface, investors take things personally, and pride or rivalry can drive their decisions.",
+      "b": "Graham expected cold calculation and often found the opposite. Negotiations turn personal, and offended investors walk away.\n\nIn one case a well-known VC firm gave a startup an **exploding termsheet**, an offer that expires within, say, 24 hours. They did it because they feared a rival firm would win. Asked whether they would still invest if the rival dropped out, they said no. There was no rational reason. It was like breaking up with someone before they can break up with you.",
+      "q": "They just couldn't stand the idea of taking this rival firm's rejects.",
+      "p": "§13"
+     },
+     {
+      "t": "Investors act as a pack",
+      "l": "Investors happily split deals and quietly cooperate against founders, because their bonds with each other outlast any one startup.",
+      "b": "**Co-investing.** VCs share deals far more than you'd expect. One sensible reason is that a co-investor can't fund your competitor. The main reason is fear of looking bad: a failure backed by several firms looks like a sensible group decision, not one partner's whim.\n\n**Colluding.** Investors sometimes talk each other out of competing offers in exchange for future deals. An investor's tie to a founder lasts a couple of years, while his ties to other firms last a whole career, so he keeps trading favours. Investors also guard their power as a group. In 2007 they would rather lose a deal than let founders run an auction for it.",
+      "q": "In principle investors are all competing for the same deals, but the spirit of cooperation is stronger than the spirit of competition.",
+      "p": "§16"
+     },
+     {
+      "t": "A no is a question, not a verdict",
+      "l": "Investors reject good startups all the time, often for trivial reasons or in vague words, so a rejection is a prompt to check yourself, not proof you're bad.",
+      "b": "Almost every successful startup was turned down at some point. Lots of VCs rejected Google. Investors see so many deals that they can drop one over a surface flaw, like skipping a bruised apple in a shop full of good ones.\n\nThey also dislike saying no clearly. Things change fast and they don't fully understand them, so they want to be able to change their minds later. \"We're really excited and want to keep in close touch\" means no. \"We need to see some traction\" means you are still at square one.\n\nGraham's test for whether a VC said yes: look at your hands and see whether you are holding a termsheet.",
+      "q": "Rejection is a question, not an answer.",
+      "p": "§12",
+      "e": "One VC reportedly turned down a startup because it had given away so many small slices of stock that closing would need too many signatures."
+     },
+     {
+      "t": "Their verdicts measure buzz, not your worth",
+      "l": "Investors mostly track each other's mood and their own reputations, so both their excitement and their rejections say more about the herd than about your company.",
+      "k": "join",
+      "b": "Each part shows a different way investor judgment drifts away from the merits. Momentum makes them follow traffic and peers. Fear of looking bad makes them pick what seems safe. Pattern-matching makes them look for the wrong version of a great founder. Emotion makes them act from pride. Pack behaviour makes them move together. Vague rejections hide what they actually think.\n\nThe result is a noisy, herd-driven signal. A founder should neither be crushed by a no nor dazzled by a yes, and should judge the company by its product and users instead."
+     }
+    ]
+   },
+   {
+    "t": "Their goals differ from yours",
+    "l": "Investors make money from a whole portfolio, so they want bigger, riskier outcomes from each company than its founders would choose.",
+    "c": [
+     {
+      "t": "VCs need potential giants",
+      "l": "VCs rely on a few huge wins to cover many failures, so they only fund companies with at least a small chance of becoming enormous.",
+      "b": "The VC model is to fund many companies, most of which fail, and hope one is the next Google. A company that will very likely sell for $20 million doesn't interest them. Angels are different: they'll back a likely $20 million sale if the price is low enough.\n\nAn ambitious long-term plan pleases both. But VC deal terms block early sales, so taking VC money commits you to going for the big outcome.",
+      "q": "If you take VC money, they won't let you sell early.",
+      "p": "§6"
+     },
+     {
+      "t": "Funds push toward big checks",
+      "l": "A big VC fund has to place huge sums with few partners, so VCs prefer large deals and don't value a startup that needs little money.",
+      "b": "VCs usually sit on the board of each company they fund, and no partner wants dozens of boards. So they want to put a lot of money to work in each deal.\n\nNeeding little money doesn't make you a bargain to them. It can even count against you, since a small investment does less to keep competitors out. Angels happily write small checks, sometimes as little as $20,000. If your project is cheap, go to angels.",
+      "e": "A $400 million fund with 10 partners means $40 million each. At $1 million a deal, every partner would sit on 40 boards."
+     },
+     {
+      "t": "Portfolio thinking writes off the living dead",
+      "l": "Big investors need the portfolio to win, not your company, so they will gamble with or sacrifice a startup that is merely doing okay.",
+      "b": "Startups work well because everyone with power owns equity, so everyone pulls the same way. Large investors are close to that, but not quite there. They don't need any single startup to succeed.\n\nThey sort companies into successes, failures and the **living dead**: firms that are fine by normal standards but unlikely to sell or go public soon, while still eating attention. For those, VCs will push a risky kill-or-cure strategy over a safer one, because resolution is better for them. A struggling company may even be sold cheaply to another company the same VC owns, which Philip Greenspun said happened to his company, Ars Digita.",
+      "q": "To them the company is already a write-off.",
+      "p": "§17"
+     },
+     {
+      "t": "Rich enough to keep rolling the dice",
+      "l": "Investors can afford to prefer a small chance at a fortune over a sure smaller sum, while for founders that same bet can mean losing everything.",
+      "b": "Most people would take a certain $1 million over a 20% chance of $10 million. Investors are rich enough to choose the bet with the higher average payoff, so they press founders to turn down acquisition offers.\n\nTurning offers down often does pay off. But it is still a huge gamble for a founder, and no financial adviser would put all of a client's wealth into one private company. Graham sees the fix in letting founders sell some of their shares early. VCs adopt this slowly, because they fear looking irresponsible.",
+      "q": "saying no is equivalent to having $5 million and betting it all on one spin of the roulette wheel.",
+      "p": "§18"
+     },
+     {
+      "t": "Aligned, but not identical",
+      "l": "Investors want your company to win, but in their own way and size, so founders must notice when advice serves the fund more than them.",
+      "k": "join",
+      "b": "Each part shows where the interests split. The hunt for giants and the size of the funds push toward bigger, costlier, all-or-nothing plans. Portfolio thinking makes a modest company expendable. Wealth makes risk feel cheaper to investors than to founders.\n\nTogether these mean investor pressure is not neutral wisdom. It is shaped by the fund's needs, and a founder can listen to it without simply obeying it."
+     }
+    ]
+   },
+   {
+    "t": "Fundraising traps founders fall into",
+    "l": "Founders often chase the wrong prize in a funding round and pay for it in lost chances and lost momentum.",
+    "c": [
+     {
+      "t": "Valuations are made up",
+      "l": "A valuation just falls out of how much money VCs give and how much of the company they want, so chasing a high one is vanity that can backfire.",
+      "b": "VCs admit that valuations are an artifact. The figure rises with the size of the investment, which shows it isn't measuring what the company is worth.\n\nA high valuation can hurt you. It raises the price at which investors will let you sell, and far fewer buyers can pay that price. Founders chase high numbers mostly to boast to other founders. If what you want is less dilution, meaning giving up a smaller share of the company, you can get it more simply by taking less money.",
+      "q": "And since a startup is like a pass/fail course for the founders, what you want to optimize is your chance of a good outcome, not the percentage of the company you keep.",
+      "p": "§8",
+      "e": "Raise at a $10 million valuation and you probably can't sell for $20 million. You'd need over $50 million just to give the VCs a 5x return, which they'd consider low."
+     },
+     {
+      "t": "A termsheet is not a deal",
+      "l": "A signed outline of terms isn't binding, so until the deal closes you must keep looking hot or the other side may drift or back out.",
+      "b": "Deals come in two phases. First the big terms are agreed in a **termsheet**, a non-binding outline. Then lawyers work out the details, which can take months. Founders want the deal to be done, so they relax. Meanwhile investors can get buyer's remorse, read the open details against you, or walk away over a technicality.\n\nCompeting offers, your best leverage, tend to fade once you sign a termsheet. So the best pressure is to keep doing what made you look hot: ship features, gain users, get mentioned in the press and on blogs.",
+      "q": "So you have to keep pushing, keep selling, all the way to the close.",
+      "p": "§14"
+     },
+     {
+      "t": "Raising money stalls the company",
+      "l": "A funding round can take months of a startup's full attention, and investors don't realize how much momentum that costs.",
+      "b": "Closing a round often takes five or six months, and six weeks counts as fast. While it goes on, fundraising is the company's main job, so building the product isn't. Afterwards founders come back to work as if after a long illness, having lost much of their momentum.\n\nGraham sees room for a new kind of fund: smaller checks at lower valuations, but a quick yes or no. He says he would recommend such a fund over any prestigious one.",
+      "q": "Startups live on speed and momentum.",
+      "p": "§20",
+      "e": "A Y Combinator startup that closes a round 8 weeks after its demo day, which comes in week 10, has spent 44% of its life raising money, and that is a good outcome."
+     },
+     {
+      "t": "Optimize for the outcome, not the round",
+      "l": "Funding is not the real test, so the best deal is a decent one closed quickly that leaves you free to get back to building.",
+      "k": "join",
+      "b": "Each trap swaps the real goal for a stand-in. Valuation swaps it for bragging rights. Treating a termsheet as a done deal swaps it for a feeling of having arrived. A drawn-out round swaps building time for meetings.\n\nAll three point the same way: judge a deal by how it changes your odds of a good final outcome. A sensible valuation, firm follow-through and speed matter more than headline numbers."
+     }
+    ]
+   },
+   {
+    "t": "Investors still matter",
+    "l": "Despite their quirks, investors give more help than anyone admits, and skipping them hands an edge to competitors who don't.",
+    "c": [
+     {
+      "t": "Investors add more than money",
+      "l": "Good investors help with deals, introductions and product advice, but everyone downplays this so the founders look like geniuses.",
+      "b": "Graham says the best investors stand out from the average ones by the quality of their advice. That help stays hidden because everyone gains from the myth that all the good ideas came from inside the company, and the press loves founders. Even an early employee who supplied a tenth of the ideas gets ignored.\n\nThe danger is that new founders see established ones as supermen they could never match. In fact many people just offscreen make those founders' success possible.",
+      "q": "I say this as a founder: the contribution of founders is always overestimated.",
+      "p": "§10"
+     },
+     {
+      "t": "Competitors who raise will outrun you",
+      "l": "Nearly every successful startup takes outside money, because a rival who does gains a small lead that can grow into a decisive one.",
+      "b": "\"Who needs investors?\" forgets about competitors. The real question is not whether you need money but whether it could help. If it could and you refuse it, a funded rival gets an advantage, and in startups small advantages compound.\n\nGraham allows that cheaper startups might one day win without funding. As of 2007, the evidence said raising money was a net win despite its costs.",
+      "q": "Sometimes a small lead can grow into the yes half of a binary choice.",
+      "p": "§22",
+      "e": "Mike Moritz said he invested in Yahoo because it seemed a few weeks ahead of its competitors."
+     },
+     {
+      "t": "Funding is a real edge worth having",
+      "l": "Investors' hidden help and the race against funded rivals make outside money something founders should want, even if they shouldn't depend on it.",
+      "k": "join",
+      "b": "The hidden-help point shows investors are worth more than their checks. The competition point shows that refusing them has a cost even if you could survive alone.\n\nTogether they balance the rest of the essay. The criticisms of investors are not a case for avoiding them. They are a case for dealing with them knowingly."
+     }
+    ]
+   },
+   {
+    "t": "Be a cockroach, not a fragile flower",
+    "l": "Investors like startups that don't need them, so build one cheap and tough enough to survive without any particular investor, and treat their money as a boost rather than a lifeline.",
+    "k": "join",
+    "b": "This is what the whole guide adds up to. Investors are a foreign world, so learn it. Their judgments follow buzz, so don't let a yes or a no define you. Their goals differ from yours, so keep some independence. Fundraising has traps, so aim at the outcome. Their money really helps, so take it.\n\nThe position that resolves all of this is independence. A startup that could keep going without any one investor gets better treatment, negotiates from strength, and keeps its attention on the product.",
+    "q": "Instead of a beautiful but fragile flower that needs to have its stem in a plastic tube to support itself, better to be small, ugly, and indestructible.",
+    "p": "§23",
+    "c": [
+     {
+      "t": "Investors chase the train leaving the station",
+      "l": "You don't need investors' permission to start a company, and they are most excited by startups that clearly don't need them.",
+      "b": "Many founders treat investors like a college admissions office. But for most companies investors make things easier, not possible. What excites investors is a startup saying \"the train's leaving the station; are you in or out?\", not one asking for money to get started.\n\nGraham warns against faking it, though. VCs read people well and will see through toughness you haven't earned. Only the real next Google can afford to play hard to get.",
+      "e": "Google set a high $75 million valuation on Kleiner and Sequoia, and that deal probably made them more money than any other."
+     },
+     {
+      "t": "Always have a backup plan",
+      "l": "Keep some other way to get started if any given investor says no, which is what lets you deal with investors without desperation.",
+      "b": "Instead of acting tough, most startups should simply hold an alternative. If any single investor walks away, you can still move. That changes how you negotiate and how investors see you, without any bluffing.",
+      "q": "Having one is the best insurance against needing one.",
+      "p": "§23"
+     },
+     {
+      "t": "Start with a cheap subset",
+      "l": "Don't start a startup that is expensive to begin; do a cheaper slice of the big idea first and grow your ambitions as money arrives.",
+      "b": "An expensive startup is at investors' mercy from day one. If your long-term vision costs a lot, find the part of it you can build cheaply now. Expand only once you've raised more. Cheapness is what makes a backup plan possible."
+     },
+     {
+      "t": "Take a decent deal and build",
+      "l": "Rather than gaming the funding market for the best possible terms, accept a reasonable offer and get back to the product.",
+      "b": "Trying to ride investor momentum to the highest price is slow and risky. Graham's advice is to play it safe: when someone offers a decent deal, take it and move on. The funding round is not what decides a startup's fate.",
+      "q": "Startups win or lose based on the quality of their product, not the quality of their funding deals.",
+      "p": "§5"
+     },
+     {
+      "t": "Independence is your bargaining power",
+      "l": "A scrappy, cheap startup with alternatives gets better treatment from investors and keeps its focus on the product, which is what really decides its fate.",
+      "k": "join",
+      "b": "Each part supports the others. Investors' preference for founders who don't need them makes independence attractive. A backup plan makes it real. Starting cheap makes a backup plan possible. Taking a decent deal quickly keeps fundraising from eating the company.\n\nTogether they produce the cockroach: small, unglamorous, hard to kill. Such a startup can use investors' money and help without being bent by their herd moods or fund-driven goals. That is the deepest point of the essay. The way to handle a world you can't fully understand is to need it as little as possible."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

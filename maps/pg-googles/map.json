@@ -1,0 +1,176 @@
+{
+ "slug": "pg-googles",
+ "title": "Why There Aren't More Googles",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Paul Graham essay, April 2008. No page numbers; citations name the essay's sections: Opening (before the VCs heading), VCs, What's Next, and Notes.",
+  "url": "https://paulgraham.com/googles.html"
+ },
+ "tree": {
+  "t": "Investors undervalue the boldest startups",
+  "l": "There aren't more Googles because investors are too cautious to fund truly new ideas, not because startups sell out too early.",
+  "b": "Graham takes on a popular explanation: that startups get bought before they can grow big, and only purpose-driven ones like Google refuse to sell. He argues the real pattern runs the other way. The people with the money, both corporate buyers and venture capitalists (VCs, firms that invest other people's money in young companies), keep underestimating the most original startups.\n\nWith buyers, that mistake actually helped Google and Facebook stay independent. With VCs, it does damage, because the boldest startups never get funded at all. Graham also sees an opening here: a funding gap that bolder investors could fill.",
+  "q": "money guys undervalue the most innovative startups.",
+  "p": "VCs",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham was answering a claim by writer Umair Haque, drawing on three years of running Y Combinator alongside VCs.",
+    "k": "context",
+    "b": "Umair Haque had written that most startups get bought before they can change the world, and that Google survived because it had a deep sense of purpose. Graham runs Y Combinator, which gives small amounts of money to brand-new startups and then often helps them raise more from VCs. That close work with investors is where his evidence comes from."
+   },
+   {
+    "t": "The sell-out story gets Google wrong",
+    "l": "Google and Facebook were happy to sell. They stayed independent only because buyers offered too little.",
+    "c": [
+     {
+      "t": "Google and Facebook would have sold",
+      "l": "Neither company refused to sell on principle. They just named prices that buyers wouldn't pay.",
+      "b": "Haque's story says a mission kept Google from becoming Yahoo's search box. Graham says that sounds nice but isn't true. Google's founders were open to selling early on, and Facebook would have sold to Yahoo if Yahoo had offered enough.",
+      "q": "Google's founders were willing to sell early on. They just wanted more than acquirers were willing to pay.",
+      "p": "Opening"
+     },
+     {
+      "t": "Refusing an offer predicts success",
+      "l": "Startups that turn down buyout offers usually do better later, with a bigger offer or a stock market listing.",
+      "b": "This isn't necessarily because every offer is too low. More likely, founders brave enough to say no to a lot of money are also the kind of people who build big companies. That nerve is what you want in a startup.",
+      "q": "That spirit is exactly what you want in a startup.",
+      "p": "Opening",
+      "e": "A founder who turns down $10 million because she believes the company is worth $100 million is showing the same conviction she'll need to build it."
+     },
+     {
+      "t": "Big buyers keep losing the best deals",
+      "l": "Corporate buyers miss the most valuable startups, because the ones that reject reasonable offers are exactly the ones that will grow huge.",
+      "b": "Mergers and acquisitions (M&A, the business of buying companies) has a built-in trap. A startup that says no to a fair price is passing the best test anyone could design for future success, and the buyer walks away from it.\n\nGraham gives buyers two tips. When a startup turns you down, think about raising your offer, because the outrageous price may later look cheap. And once you buy a startup, don't wreck it: give the founders enough freedom to grow it into what it would have become.",
+      "q": "turning down reasonable offers is the most reliable test you could invent for whether a startup will make it big.",
+      "p": "Opening"
+     },
+     {
+      "t": "Independence came from being underestimated",
+      "l": "Google and Facebook stayed independent because buyers misjudged them, not because they had a nobler purpose.",
+      "k": "join",
+      "b": "Founders were willing to sell, so selling wasn't the barrier. Bold founders asked high prices, and buyers, trapped by their own caution, refused to pay. What kept these companies free was the money side's mistake. That same mistake, Graham argues next, is what stops more Googles from being born."
+     }
+    ]
+   },
+   {
+    "t": "VCs are cautious bureaucrats",
+    "l": "Venture capitalists look bold from outside but mostly avoid anything truly new.",
+    "c": [
+     {
+      "t": "Bureaucrats, not pirates",
+      "l": "Up close, VCs turned out to be more honest than Graham expected, but much less daring.",
+      "b": "VC firms advertise themselves as champions of innovation. Graham found that only a handful really are, and even those are more conservative than their websites suggest.",
+      "q": "I used to think of VCs as piratical: bold but unscrupulous. On closer acquaintance they turn out to be more like bureaucrats.",
+      "p": "VCs"
+     },
+     {
+      "t": "Consensus filters out the best ideas",
+      "l": "VCs mostly back what other VCs like, and a truly great idea is one most people think is bad.",
+      "b": "If a good new idea looked good to everyone, someone would already be doing it. So the best ideas always seem wrong to most observers. Yet the biggest factor in how a VC feels about a startup is how other VCs feel about it. A rule that needs many people to agree will screen out exactly the oddballs that bring the biggest returns.\n\nGraham compares this to computer pioneer Howard Aiken's line that you never need to worry about people stealing good ideas, because you'll have to force them on people. VCs are scared of really novel ideas unless the founders are good enough salespeople to make up for it.",
+      "q": "The more people who have to like a new idea, the more outliers you lose.",
+      "p": "VCs"
+     },
+     {
+      "t": "Big checks and other people's money",
+      "l": "VCs play it safe because their bets are large, the money isn't theirs, and most don't understand the technology.",
+      "b": "Graham names three likely causes:\n\n- **Size.** Large investments make anyone careful.\n- **Other people's money.** VCs worry they'll get in trouble if a risky bet fails.\n- **No technical background.** Most are finance people, so they can't judge what a technical startup is really doing."
+     },
+     {
+      "t": "Still investing like it's 1985",
+      "l": "Startups have become cheap to start, which makes good bets riskier, but VCs still act as if they were funding costly hardware companies.",
+      "b": "Graham suspects VCs haven't changed much. The startup world has. When a startup needed millions just to build its first product, careful screening made sense. Now that starting is cheap, the average good bet is a riskier one, and old habits miss it.",
+      "q": "most existing VC firms still operate as if they were investing in hardware startups in 1985.",
+      "p": "VCs"
+     },
+     {
+      "t": "The next Google is told to wait",
+      "l": "Cautious VCs are probably turning away the next Google right now, asking it to come back once it's already succeeding.",
+      "k": "join",
+      "b": "Put the parts together. Investors who follow the crowd, fear blame, can't judge the technology and use outdated habits will reliably demand proof before they invest. \"Traction\" means early signs of success, like users or revenue. Demanding it filters out the strangest, most promising ideas at the moment they most need money. That is the real reason there aren't more Googles.",
+      "q": "Whoever the next Google is, they're probably being told right now by VCs to come back when they have more \"traction.\"",
+      "p": "VCs"
+     }
+    ]
+   },
+   {
+    "t": "The funding gap is an opportunity",
+    "l": "VC caution leaves a large, unclaimed space for investors willing to make medium-sized bets on promising startups.",
+    "c": [
+     {
+      "t": "Stupidity equals opportunity",
+      "l": "In a market, when established players keep making the same mistake, someone else can profit by not making it.",
+      "q": "The exciting thing about market economies is that stupidity equals opportunity.",
+      "p": "What's Next"
+     },
+     {
+      "t": "Nobody writes the $200k check",
+      "l": "Money is available for brand-new startups and for ones already taking off, but little for the promising ones in between.",
+      "b": "Some firms give $20k to a startup that is just its founders. Others give $2 million to one that's already growing. Few give $200k to a startup that looks very promising but still has things to figure out.\n\nThat middle zone is mostly left to angel investors, wealthy individuals who invest their own money, often part time. Graham likes angels, but there aren't enough of them.",
+      "e": "Andy Bechtolsheim gave Google $100k when it looked promising but was still working things out, exactly the kind of bet that is now in short supply."
+     },
+     {
+      "t": "Cheaper startups want less money",
+      "l": "Many startups now need only a few hundred thousand dollars and don't want the hassle of a multi-million dollar round.",
+      "b": "The typical startup leaving Y Combinator wants to raise $250k to $500k. When founders go to VCs, they ask for more than they need, because they know VCs aren't interested in deals that small. Because starting is cheaper, there are also many more startups."
+     },
+     {
+      "t": "Make five small bets, not one big one",
+      "l": "VCs could put their money to work by spreading it across many smaller investments in place of a few large ones.",
+      "b": "Graham's pitch to VCs: instead of one $2 million investment, make five $400k ones. Worried about sitting on too many company boards? Don't join them. Worried about too much due diligence (the checking investors do before they invest)? Do less. A smaller stake at a lower price needs less certainty.",
+      "q": "If you're investing at a tenth the valuation, you only have to be a tenth as sure.",
+      "p": "What's Next"
+     },
+     {
+      "t": "VCs won't change their habits",
+      "l": "When Graham suggests that VC firms set aside a partner for smaller bets, they react as if the idea were absurd.",
+      "b": "The idea seems obvious, but the firms are deeply attached to their usual way of operating.",
+      "q": "they react as if I'd proposed the partners all get nose rings.",
+      "p": "What's Next"
+     },
+     {
+      "t": "New investors will fill the gap",
+      "l": "Since VCs won't move into medium-sized bets, new investors will likely take that space.",
+      "k": "join",
+      "b": "The pieces fit together. Cheap startups want medium amounts of money, VCs only write big checks, and angels are too few. Splitting money into smaller bets would work, but VCs refuse. An opportunity this large won't stay empty. Either VCs evolve downward or, more likely, newcomers move in."
+     }
+    ]
+   },
+   {
+    "t": "Bolder investors will produce more Googles",
+    "l": "Investors who fill the gap will be forced to take bolder bets, and that boldness will let more great companies grow.",
+    "k": "join",
+    "b": "This is where the essay's three parts meet. Buyers underestimate bold startups, which can keep them independent. VCs underestimate them too, which starves them of funding. The gap left by VC caution invites a new kind of investor whose way of working rewards boldness.",
+    "c": [
+     {
+      "t": "Small stakes force boldness",
+      "l": "Investors making many smaller, cheaper bets can't afford VC-style caution, so they will naturally back stranger ideas.",
+      "b": "Graham doesn't count on these investors being braver people. The kind of deals they make will push them to be bold: with lower prices and more bets, being wrong about any one startup matters less, and waiting for consensus would mean missing everything.",
+      "q": "these new investors will be compelled by the structure of the investments they make to be ten times bolder than present day VCs.",
+      "p": "What's Next"
+     },
+     {
+      "t": "Only if buyers keep underbidding",
+      "l": "Newly funded bold startups still need buyers to keep underestimating them, or they'll be bought before they grow big.",
+      "b": "Graham ends with a joke that carries his argument. Early funding gets bold startups started. Their independence still depends on buyers making the mistake that saved Google and Facebook."
+     },
+     {
+      "t": "More Googles come from the gap",
+      "l": "Bold early funding plus buyers who keep underbidding is how the next generation of Googles gets built.",
+      "k": "join",
+      "b": "Investment structures that force boldness let the strangest, best ideas get funded. Buyers who stay too cautious to pay full price let those startups stay independent long enough to become giants. The same caution that held back innovation becomes, at the buying stage, what protects it.",
+      "q": "And that will get us a lot more Googles. At least, as long as acquirers remain stupid.",
+      "p": "What's Next"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,155 @@
+{
+ "slug": "pg-pypar",
+ "title": "The Python Paradox",
+ "author": "Paul Graham",
+ "year": "2004",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, August 2004. No page numbers; 'para. N' counts the essay's paragraphs from the first.",
+  "url": "https://paulgraham.com/pypar.html"
+ },
+ "tree": {
+  "t": "An unfashionable language attracts the best programmers",
+  "l": "If you pick a programming language people only learn out of love, you'll mostly attract programmers who love programming, and they are the good ones.",
+  "b": "Graham's claim is about **selection**. A tool few people need for a paycheck works like a filter. The only people who have bothered to learn it are the ones who care about the craft.\n\nThe same filter works in both directions. Companies who use it get better hires, and programmers who learn such a language show they are worth hiring.",
+  "q": "if a company chooses to write its software in a comparatively esoteric language, they'll be able to hire better programmers, because they'll attract only those who cared enough to learn it.",
+  "p": "para. 3",
+  "c": [
+   {
+    "t": "A remark that upset Java programmers",
+    "l": "The essay defends something Graham said in a talk: that a Python project could draw smarter programmers than a Java project.",
+    "k": "context",
+    "b": "In 2004 Java was the safe, mainstream language companies hired for. Python was a niche choice. Graham's remark sounded like an insult to Java programmers, so he wrote this essay to explain what he meant.",
+    "q": "I didn't mean by this that Java programmers are dumb. I meant that Python programmers are smart.",
+    "p": "para. 2"
+   },
+   {
+    "t": "Learning a niche language signals real interest",
+    "l": "Someone who learns a language nobody requires is showing that they like programming for its own sake.",
+    "c": [
+     {
+      "t": "Learning a new language is costly",
+      "l": "Picking up a new programming language takes real time and effort, so people don't do it casually.",
+      "q": "It's a lot of work to learn a new programming language.",
+      "p": "para. 2",
+      "e": "Learning a new language means unlearning habits, reading new docs and writing clumsy code for weeks before it feels natural."
+     },
+     {
+      "t": "Python wasn't learned for jobs",
+      "l": "In 2004 hardly anyone needed Python to get hired, so the people who knew it had learned it for other reasons.",
+      "b": "If the job market doesn't reward a skill, the motive for learning it has to come from inside: curiosity, taste, or being unhappy with the tools you already have.",
+      "q": "people don't learn Python because it will get them a job; they learn it because they genuinely like to program and aren't satisfied with the languages they already know.",
+      "p": "para. 2"
+     },
+     {
+      "t": "Unrewarded effort filters for passion",
+      "l": "Paying a high cost with no career payoff is something only enthusiasts do, so knowing the language marks you as one.",
+      "k": "join",
+      "b": "The cost of learning makes the signal believable, and the missing job payoff tells you what the motive was. Together they leave a group of people who are, almost by definition, the ones who care.",
+      "e": "A guitarist who learned an obscure tuning nobody asks for at gigs probably just loves the instrument."
+     }
+    ]
+   },
+   {
+    "t": "The paradox cuts both ways",
+    "l": "The choice of language works as a hiring tool for companies and as a career signal for programmers.",
+    "c": [
+     {
+      "t": "Companies hire better with esoteric languages",
+      "l": "A company that writes its code in a rarer language will find that the people who apply are better than average.",
+      "b": "It sounds backwards. A mainstream language gives you a bigger pool of applicants. But the smaller pool is richer in the people you actually want.",
+      "e": "A job ad for a popular language gets 500 replies. One for a niche language gets 30, but more of those 30 are people you'd want to hire."
+     },
+     {
+      "t": "Learn what nobody learns for jobs",
+      "l": "If you want a good programming job, the smart move is to learn a language people don't usually learn just to get hired.",
+      "b": "This is the sharper half of the paradox. Chasing the most employable skill makes you look like everyone else chasing a job. Learning something for love makes you stand out to the employers worth working for.",
+      "q": "the language to learn, if you want to get a good job, is a language that people don't learn merely to get a job.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Companies who see this are the desirable ones",
+      "l": "Only a few companies have noticed the effect, and those are exactly the companies good programmers most want to join.",
+      "b": "There is a second round of selection. Firms smart enough to hire this way are also places with taste, so the match is good on both sides. Graham's example is Google, which asked for Python experience even in Java job ads.",
+      "q": "When they advertise Java programming jobs, they also want Python experience.",
+      "p": "para. 4"
+     },
+     {
+      "t": "Language choice as a mutual signal",
+      "l": "Picking a niche language lets good programmers and good companies recognise each other without saying a word.",
+      "k": "join",
+      "b": "The company's choice tells programmers what kind of place it is. The programmer's skills tell the company what kind of person they are. Google's job ads show both signals meeting in one place."
+     }
+    ]
+   },
+   {
+    "t": "How code looks really matters",
+    "l": "Good programmers care about how readable and well-shaped their code is, and that is a serious reason to choose a language, not a whim.",
+    "b": "Graham tells of a friend who knows almost every major language yet uses Python for most projects, mainly because he likes the way the code looks. That sounds shallow, but Graham argues it isn't.",
+    "c": [
+     {
+      "t": "Programmers read more than they write",
+      "l": "Most programming time goes into reading existing code, so a language that reads badly costs you all day long.",
+      "q": "when you program, you spend more time reading code than writing it.",
+      "p": "para. 5",
+      "e": "Fixing a bug usually means reading hundreds of lines to change three."
+     },
+     {
+      "t": "Code is like a sculptor's clay",
+      "l": "Programmers keep reshaping code by hand, so a language with an ugly texture is as maddening as lumpy clay to a sculptor.",
+      "b": "The comparison makes code a physical material you handle all day. A careful craftsperson notices every flaw in the material, and those flaws get in the way of the work.",
+      "q": "You push blobs of source code around the way a sculptor does blobs of clay.",
+      "p": "para. 5"
+     },
+     {
+      "t": "True ugliness is wrong concepts",
+      "l": "Ugly code isn't about harsh-looking symbols. It's about being forced to build programs out of the wrong ideas.",
+      "b": "Perl looks messy on the surface, full of odd symbols. Graham says that kind of ugliness is shallow, and Perl sometimes beats Python in its underlying ideas. What really hurts is a language whose basic building blocks don't fit the problem.",
+      "q": "Perl may look like a cartoon character swearing, but there are cases where it surpasses Python conceptually.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Exacting programmers choose by how languages think",
+      "l": "Careful programmers pick languages that give them good material and good concepts, because that is what they spend their working lives shaping.",
+      "k": "join",
+      "b": "Reading time makes appearance matter. The clay image shows why it frustrates a careful worker. The Perl point shows the deepest layer is the concepts underneath. So a language preference is a judgement about craft, and having one is itself a sign of someone who takes the craft seriously."
+     }
+    ]
+   },
+   {
+    "t": "Languages made by people who care",
+    "l": "The best languages are built and used by people who love programming, and people who love programming tend to do it well.",
+    "k": "join",
+    "b": "This ties the essay together. Passion is why people learn niche languages, it is what the hiring paradox filters for, and it shows up as fussiness about how code looks and what concepts it uses. Graham's final bet is that caring and skill go together.",
+    "q": "they're created by, and used by, people who really care about programming. And those tend to be the ones who do it well.",
+    "p": "para. 7",
+    "c": [
+     {
+      "t": "A family of enthusiast languages",
+      "l": "Python shares this quality with Perl, Ruby, Lisp, Smalltalk, Icon, Joy and J, all made and used by devoted programmers.",
+      "b": "The point isn't that Python is uniquely good. It's that a whole set of languages grew out of love for programming rather than corporate need, and their users carry that mark."
+     },
+     {
+      "t": "Languages keep changing",
+      "l": "Which language is best at any moment can shift, because these languages keep evolving.",
+      "b": "Graham hedges his Python versus Perl comparison. What lasts isn't any one language's lead but the kind of people the language attracts.",
+      "q": "Both languages are of course moving targets.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Caring is the real marker of skill",
+      "l": "Behind every language choice, what predicts good work is whether a person genuinely cares about programming.",
+      "k": "join",
+      "b": "Languages change and rankings shift, but the community each enthusiast language draws stays a community of people who care. That care, more than any particular tool, is what companies are really hiring for and what makes programmers good."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

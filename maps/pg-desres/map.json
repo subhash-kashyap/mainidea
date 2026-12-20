@@ -1,0 +1,317 @@
+{
+ "slug": "pg-desres",
+ "title": "Design and Research",
+ "author": "Paul Graham",
+ "year": "2003",
+ "kind": "essay",
+ "themes": [
+  "Design and products",
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com (January 2003). It has no page numbers, so quotes cite paragraph numbers counted from the start of the essay.",
+  "url": "https://paulgraham.com/desres.html"
+ },
+ "tree": {
+  "t": "Design means making things good for humans",
+  "l": "If you treat a programming language as design rather than research, you aim for something good to use, and good always means good for particular people.",
+  "b": "Graham contrasts two ways of working. Research chases what is **new**. Design chases what is **good**.\n\nHe says the second path changes almost everything: whom you build for, how you build, how you stay motivated, and who gets to decide. All of it follows from one fact. Design is for humans, and it is made by humans.",
+  "q": "Design doesn't have to be new, but it has to be good. Research doesn't have to be good, but it has to be new.",
+  "p": "para. 3",
+  "c": [
+   {
+    "t": "A Lisp designer's keynote",
+    "l": "Graham gave this as a talk to programming-language researchers in 2002, while he was designing a new dialect of Lisp.",
+    "k": "context",
+    "b": "The talk was a keynote at NEPLS, a regional meeting of programming-language researchers. Graham opens with a joke: when people ask what he does, he says he is designing a new dialect of Lisp, and the conversation moves on to other topics at once.\n\nHe says he is not doing research. He is designing a language the way someone designs a building, a chair or a typeface. He isn't trying to discover anything, only to make something good to program in."
+   },
+   {
+    "t": "New and good meet at the top",
+    "l": "Design and research start from opposite demands, but their best work ends up in the same place.",
+    "b": "Great design usually beats what came before by using new ideas. Great research solves new problems that are also worth solving.\n\nSo the two paths aim at the same summit from different sides. Graham's talk describes that shared target \"from the back\": what changes when you come at languages as a design problem.",
+    "q": "the best design surpasses its predecessors by using new ideas, and the best research solves problems that are not only new, but actually worth solving.",
+    "p": "para. 3"
+   },
+   {
+    "t": "Start from the humans who'll use it",
+    "l": "Good design is defined by the people it serves: what they truly need, which people they are, and how human minds work.",
+    "c": [
+     {
+      "t": "Design what users need, not what they ask for",
+      "l": "The user is the measure of good design, but a designer serves the user's real needs rather than taking orders.",
+      "c": [
+       {
+        "t": "The user is the final judge",
+        "l": "A chair that hurts to sit in is a bad chair, whatever theory it follows.",
+        "b": "In this sense the customer is always right. If the thing doesn't work for the people using it, you failed. Appealing to advanced principles is no excuse.",
+        "q": "It's no defense to say that the novel or the chair is designed according to the most advanced theoretical principles.",
+        "p": "para. 7",
+        "e": "A novel that bores every reader is a failed novel, however clever its structure."
+       },
+       {
+        "t": "Users can't see all the choices",
+        "l": "People don't know what is possible and are often wrong about what they want, so a designer can't be a short-order cook.",
+        "b": "A short-order cook makes exactly what is ordered. Graham says no field's best work comes from people who simply build to the customer's instructions.",
+        "q": "Users don't know what all the choices are, and are often mistaken about what they really want.",
+        "p": "para. 8"
+       },
+       {
+        "t": "Treat the cause, like a doctor",
+        "l": "Treat what users say as symptoms, then work out what is really wrong and fix that.",
+        "b": "This solves the paradox. You design *for* the user, but you design what the user needs, not just what he says he wants.",
+        "q": "When a patient tells you his symptoms, you have to figure out what's actually wrong with him, and treat that.",
+        "p": "para. 9"
+       },
+       {
+        "t": "User focus is design's axiom",
+        "l": "Almost every rule of good design follows from serving what the user truly needs.",
+        "k": "join",
+        "b": "The user being the judge sets the goal. Users not knowing the options means you can't just obey them. The doctor's method shows how to hold both at once. Together they make one starting principle from which the rest of good practice can be derived.",
+        "q": "This focus on the user is a kind of axiom from which most of the practice of good design can be derived",
+        "p": "para. 10"
+       }
+      ]
+     },
+     {
+      "t": "Be one of your own users",
+      "l": "Good design needs a chosen audience, and it works best when the designer belongs to that audience.",
+      "c": [
+       {
+        "t": "No user, no good or bad",
+        "l": "A design can only be good for someone, and what suits beginners may be wrong for experts.",
+        "b": "Designing for users doesn't mean aiming at the lowest common denominator. You can pick any group, from beginners to experts. But you must pick one, because \"good\" only makes sense relative to some intended user.",
+        "q": "I don't think you can even talk about good or bad design except with reference to some intended user.",
+        "p": "para. 11"
+       },
+       {
+        "t": "Designing down corrupts the designer",
+        "l": "When you design for people you see as less sophisticated, looking down on them, even kindly, ruins the work.",
+        "b": "When people design for a group they don't belong to, it is almost always a group they think of as below them. Graham's language examples: C, Lisp and Smalltalk were made for their own designers to use. Cobol, Ada and Java were made for other people.\n\nIt also hurts morale. It's hard to stay interested in something you don't like yourself.",
+        "q": "If you think you're designing something for idiots, the odds are that you're not designing something good, even for idiots.",
+        "p": "para. 14",
+        "e": "Few American housing projects, Graham suspects, were designed by architects who expected to live in them."
+       },
+       {
+        "t": "Build what you yourself would use",
+        "l": "Choosing an audience that includes you keeps your standards honest and your interest alive.",
+        "k": "join",
+        "b": "You have to choose some user to design for. Designing for people beneath you goes wrong. So the safest choice is a group you are part of, where your own judgement of \"good\" matches theirs."
+       }
+      ]
+     },
+     {
+      "t": "Languages must fit the human mind",
+      "l": "Even expert programmers are human, so a language has to suit how real brains work.",
+      "c": [
+       {
+        "t": "Science ignores comfort, the arts can't",
+        "l": "Math picks whatever abstraction makes the proof shortest, but a chair has to fit a real body.",
+        "b": "Scientific ideas don't have to be easy for people to grasp. The arts are the opposite: they have to cater to human interests and limits.\n\nGraham's example is that, other things being equal, a painting with people in it is more interesting. He argues it is no accident that the great Renaissance paintings are full of people.",
+        "q": "Scientific ideas are not meant to be ergonomic.",
+        "p": "para. 15"
+       },
+       {
+        "t": "Our brains choke on detail",
+        "l": "People can juggle very little detail at once, and that is why programming languages exist at all.",
+        "b": "Machine language is the raw instructions a computer runs. If we could hold all that detail in our heads, we wouldn't need higher-level languages. Languages exist to work around a human limit.",
+        "q": "if we could handle the detail, we could just program in machine language.",
+        "p": "para. 17"
+       },
+       {
+        "t": "The brain is as lumpy as the body",
+        "l": "A language has to be shaped around how minds actually work, the way a chair is shaped around a body.",
+        "k": "join",
+        "b": "Science can ignore human comfort, but design can't. The basic human limit with detail shows that languages are human tools from the start. So a language designer is working with an odd, uneven organ: some ideas come easily to it and some don't.",
+        "q": "I suspect the human brain is just as lumpy and idiosyncratic as the human body.",
+        "p": "para. 17"
+       }
+      ]
+     },
+     {
+      "t": "Good means good for someone human",
+      "l": "Serve true needs, for a chosen group that includes you, within the limits of human minds: that is what good means in design.",
+      "k": "join",
+      "b": "Serving needs rather than orders sets the aim. Being one of your own users sets the audience and keeps you honest. Fitting the lumpy human brain sets the shape. Together they turn \"design for the user\" from a slogan into a working standard."
+     }
+    ]
+   },
+   {
+    "t": "Grow the design through use",
+    "l": "Languages are where programs get made, so design them for the messy process of making, and build them the same way, by steady refining.",
+    "c": [
+     {
+      "t": "A language is a workshop, not a display case",
+      "l": "Judge a language by how easy it is to reach a program in it, not only by how neat the finished program looks.",
+      "c": [
+       {
+        "t": "Programs are pruned trees",
+        "l": "A finished program hides all the false starts that came before it, so the path matters as much as the result.",
+        "b": "Graham admits that some of his own code looks elegant now but took hours of ugly trial and error to write. A design choice that makes finished programs elegant may still make writing them painful.",
+        "q": "A program, like a proof, is a pruned version of a tree that in the past has had false starts branching off all over it.",
+        "p": "para. 19",
+        "e": "Graham's macro-defining macros look like little gems, but writing them was the ugliest trial and error, and he still isn't sure they're correct."
+       },
+       {
+        "t": "Don't build a language of marble",
+        "l": "A medium that is great for finished work can be terrible for working out new ideas.",
+        "b": "We often judge languages by putting the same program side by side in two of them and seeing which is shorter. That test only looks at the finished product. Artists know you may want different materials for developing an idea and for preserving it.",
+        "q": "Marble, for example, is a nice, durable medium for finished ideas, but a hopelessly inflexible one for developing new ideas.",
+        "p": "para. 18"
+       },
+       {
+        "t": "A live toplevel rules out forced declarations",
+        "l": "If you want to type code and see results instantly, the language can't demand that you declare every variable's type first.",
+        "b": "A **toplevel**, which Lisp calls a read-eval-print loop, is a prompt where you type an expression and see its result at once. Graham calls it a huge win for development.\n\nHis argument: if a language needs a toplevel to be convenient, and mandatory type declarations clash with a toplevel, then no language with mandatory declarations can be convenient to program in.",
+        "q": "When you're just typing expressions into the toplevel, you want to be able to set x to some value and then start doing things to x.",
+        "p": "para. 21"
+       },
+       {
+        "t": "Choose the medium for sketching",
+        "l": "The real test of a language is how smooth the path to a finished program is, not just how polished the end looks.",
+        "k": "join",
+        "b": "Programs grow through false starts. Marble shows that a medium for display can block exploration. The toplevel shows how one feature of the working process ends up shaping the whole language. Together they say: design the language for the making.",
+        "q": "So the test of a language is not simply how clean the finished program looks in it, but how clean the path to the finished program was.",
+        "p": "para. 19"
+       }
+      ]
+     },
+     {
+      "t": "Get a prototype in front of users fast",
+      "l": "To stay close to what users need, show them a rough version early and keep improving it.",
+      "c": [
+       {
+        "t": "Read it aloud, like Jane Austen",
+        "l": "Testing your work on real people constantly keeps it from turning self-indulgent.",
+        "b": "Because Austen read her novels to her family, she never slipped into arty landscape descriptions or pretentious philosophizing. Her philosophy is woven into the story, not pasted on like a label.\n\nGraham's test: imagine reading an average \"literary\" novel aloud to your friends as your own work, and you'll feel what an imposition it is on the reader.",
+        "q": "One of the reasons Jane Austen's novels are so good is that she read them out loud to her family.",
+        "p": "para. 22"
+       },
+       {
+        "t": "Worse is Better beats the Hail Mary",
+        "l": "Shipping a rough version early and refining it works. Trying to build the whole finished product in one go is a recipe for disaster.",
+        "b": "**Worse is Better** is a software slogan that mixes several ideas. One of them is to get a prototype in front of users as soon as possible.\n\nThe opposite, which Graham names the **Hail Mary strategy** after a desperate long football pass, is to build the complete product in one long push. He says countless startups destroyed themselves this way during the Internet bubble, and he has never heard of it working.",
+        "q": "you try to create the complete, finished, product in one long touchdown pass.",
+        "p": "para. 24"
+       },
+       {
+        "t": "Artists sketch first, then refine",
+        "l": "Drawing teachers say to rough in the whole shape quickly and then sharpen it, not to perfect one part at a time.",
+        "b": "If you slowly trace around an object's outline, small errors add up and the lines don't meet at the end. Worse is Better is found throughout the arts. In drawing it was discovered during the Renaissance.",
+        "q": "draw a few quick lines in roughly the right place, and then gradually refine this initial sketch.",
+        "p": "para. 25"
+       },
+       {
+        "t": "Let the prototype become the product",
+        "l": "Like oil paint, software lets you turn the rough version itself into the finished work.",
+        "b": "In most crafts the prototype was made of a different material: typefaces drawn with a brush before being cut in metal, statues modelled in wax before being cast in bronze, stone buildings tested at small scale in wood.\n\nOil paint changed that, and software can do the same. Refining the prototype itself lets you use new insights as you go, and it is good for morale.",
+        "q": "What made oil paint so exciting, when it first became popular in the fifteenth century, was that you could actually make the finished work from the prototype.",
+        "p": "para. 27"
+       },
+       {
+        "t": "Calibrate constantly on real users",
+        "l": "A rough version that real people see early, and that keeps growing into the final thing, steers the design toward what actually works.",
+        "k": "join",
+        "b": "Austen shows the value of constant feedback. Worse is Better versus the Hail Mary shows that early prototypes win. The drawing method shows why: errors get caught while they're small. Oil paint shows you don't have to throw the prototype away. Together they describe how to get close to users and stay close."
+       }
+      ]
+     },
+     {
+      "t": "Morale shows in the work",
+      "l": "A bored designer makes boring things, so the way you work has to keep you engaged.",
+      "c": [
+       {
+        "t": "Bored drawing looks boring",
+        "l": "When you lose interest and start working mechanically, the result looks worse than if you had done less.",
+        "b": "Graham learned this from one of his first drawing teachers, and says he is surprised people don't talk about morale more.",
+        "q": "if you're bored when you're drawing something, the drawing will look boring.",
+        "p": "para. 29",
+        "e": "Draw every brick of a building, get bored halfway and start making bricks mechanically, and the drawing looks worse than if you had only suggested the bricks."
+       },
+       {
+        "t": "Always have working code",
+        "l": "Refining something that already works gives you a reward to look forward to soon, which keeps you going.",
+        "b": "If what you're writing can be tested within an hour, you have an immediate reward to motivate you. Painters who start from a blurry sketch never have to end the day with something that looks unfinished.\n\nPainters even say a painting is never finished, you just stop working on it. Anyone who has worked on software will know that feeling.",
+        "q": "In software, my rule is: always have working code.",
+        "p": "para. 30"
+       },
+       {
+        "t": "The designer is human too",
+        "l": "Design must account not only for the user's human limits but for the maker's, including boredom and motivation.",
+        "k": "join",
+        "b": "Boredom showing in the work, and working code keeping interest alive, point the same way. The person making the thing has needs too. That is another reason designing for people you look down on fails: it's hard to stay excited about it.",
+        "q": "Design means making things for humans. But it's not just the user who's human. The designer is human too.",
+        "p": "para. 32"
+       }
+      ]
+     },
+     {
+      "t": "Rough, live, and constantly refined",
+      "l": "A medium that suits sketching, a prototype users see early, and a maker who stays engaged all come from one habit: steady refining of something that works.",
+      "k": "join",
+      "b": "The workshop view says languages should support the messy path. Early prototypes keep the design true to users. Morale keeps the designer doing good work along the way. Each is the same idea seen from a different angle: the tool, the product and the person."
+     }
+    ]
+   },
+   {
+    "t": "One person must be in control",
+    "l": "Research can be shared among collaborators, but a good design needs one person making the final calls.",
+    "b": "Graham calls this one of the most interesting differences between research and design. He doesn't know why research tolerates collaboration. Maybe the best research is also good design and can't be done by groups either. Many famous scientists worked alone, but that may only be because collaboration was rarer in their time.",
+    "c": [
+     {
+      "t": "Art collaborations are bonding, not fusion",
+      "l": "Famous joint works in the arts are really separate designs placed side by side, each controlled by one person.",
+      "b": "In opera, one person often writes the words and another the music. In the Renaissance, northern European journeymen painted the background landscapes in Italian paintings. Graham compares these to Robert Frost's line \"good fences make good neighbors.\" You can stick good designs together, but within each one, one person is in control.",
+      "q": "most of them seem to have been cases of molecular bonding rather than nuclear fusion.",
+      "p": "para. 34"
+     },
+     {
+      "t": "Take advice, but one person decides",
+      "l": "Trusted advice is precious, yet the final decision has to rest with a single person.",
+      "b": "Single control doesn't mean one person thinks of everything. Graham says nothing is more valuable than advice from someone whose judgement you trust.",
+      "q": "But after the talking is done, the decision about what to do has to rest with one person.",
+      "p": "para. 35"
+     },
+     {
+      "t": "Design by committee is bad design",
+      "l": "True collaboration is so rare in the arts that design by committee has become another name for failure, and Graham doubts it can be fixed.",
+      "k": "join",
+      "b": "Joint art works turn out to be separate pieces fenced off from each other, and even shared advice ends in one person's decision. So the pattern holds: good design seems to require a dictator.",
+      "q": "Design by committee is a synonym for bad design.",
+      "p": "para. 37"
+     }
+    ]
+   },
+   {
+    "t": "One mind's design fits one user's mind",
+    "l": "A good design is a single whole that fits in one head, so it can also fit in the head of the person who uses it.",
+    "k": "join",
+    "b": "This ties the essay together. The new-versus-good framing says design answers to people. Starting from humans defines what good means. Growing the design through use is how you reach it. Single control keeps it whole. The final step is that a design from one mind matches a user who also has one mind.",
+    "c": [
+     {
+      "t": "Good design is all of a piece",
+      "l": "A design has to hang together as one consistent whole, which a committee struggles to produce.",
+      "b": "This is Graham's first reason for thinking good design needs a dictator. Parts made by different minds rarely fit together into one consistent idea.",
+      "q": "good design has to be all of a piece.",
+      "p": "para. 38"
+     },
+     {
+      "t": "Design is for individual humans",
+      "l": "Users are not a crowd but single people, each understanding the thing with one head.",
+      "q": "Design is not just for humans, but for individual humans.",
+      "p": "para. 38"
+     },
+     {
+      "t": "What fits one head fits another",
+      "l": "If a whole design fits inside its designer's head, it will fit inside the user's head too.",
+      "k": "join",
+      "b": "Because a design must be a single whole, it has to come from one mind. Because it is used by single people, it has to make sense to one mind. One designer bridges the two: the same human limits that make a committee fail are what let one person's coherent idea reach another person.",
+      "q": "If a design represents an idea that fits in one person's head, then the idea will fit in the user's head too.",
+      "p": "para. 38"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,185 @@
+{
+ "slug": "pg-sun",
+ "title": "General and Surprising",
+ "author": "Paul Graham",
+ "year": "2017",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Online essay, September 2017. It has no page numbers, so quotes are cited by paragraph (para. 1 is the opening paragraph).",
+  "url": "https://paulgraham.com/sun.html"
+ },
+ "tree": {
+  "t": "A little new about big ideas counts",
+  "l": "Saying even something slightly new about a very general idea is worth a lot, so don't stop just because it seems familiar.",
+  "b": "Graham's essay is short, and its whole point is encouragement with a bit of arithmetic behind it. An insight's value grows with two things: how widely it applies (**generality**) and how unexpected it is (**surprise**).\n\nThe most general ideas have been chewed over for centuries, so you will rarely find much that is new about them. But because they apply so widely, a tiny bit of novelty there gets multiplied into something big. The right response to \"that's not very new\" is to keep going.",
+  "q": "Remember the huge multiplier that kicks in when you do manage to think of something even a little new.",
+  "p": "para. 4",
+  "c": [
+   {
+    "t": "Great insights are general and surprising",
+    "l": "The most valuable ideas apply almost everywhere and also tell you something you didn't expect.",
+    "b": "Graham sets up two qualities as the measure of an insight. A **general** idea covers a huge range of cases. A **surprising** idea changes what you thought you knew. The best ideas have both at once.",
+    "q": "The most valuable insights are both general and surprising.",
+    "p": "para. 1",
+    "c": [
+     {
+      "t": "F = ma shows both at once",
+      "l": "Newton's law of force applies to every moving thing and was far from obvious before it was stated.",
+      "e": "The same equation explains a thrown ball, a braking car and a planet's orbit. That is huge reach, and nobody would have guessed one rule covers all three."
+     },
+     {
+      "t": "That territory is already picked clean",
+      "l": "Because general and surprising ideas are so valuable, people have hunted for them hard, and few easy ones are left.",
+      "b": "It works like a goldfield. The richer the seam, the more prospectors have already been through it. Valuable territory gets searched first and most thoroughly.",
+      "q": "That territory tends to be picked clean, precisely because those insights are so valuable.",
+      "p": "para. 1"
+     },
+     {
+      "t": "Usually you get only one quality",
+      "l": "Most ideas are either surprising but narrow, like gossip, or broad but obvious, like platitudes.",
+      "b": "Gossip surprises you, but it only tells you about one person on one occasion. A platitude such as \"honesty matters\" applies to everyone, but you already knew it.",
+      "q": "either surprising without being general (e.g. gossip), or general without being surprising (e.g. platitudes).",
+      "p": "para. 2",
+      "e": "\"My neighbor secretly races pigeons\" is surprising but useless elsewhere. \"Hard work pays off\" is useful everywhere and tells you nothing new."
+     },
+     {
+      "t": "Value comes from the two multiplied",
+      "l": "Since an insight needs both qualities, a big amount of one can make a small amount of the other worth a lot.",
+      "b": "F = ma shows what the full combination looks like. The picked-clean territory explains why you will rarely get there. Gossip and platitudes show where most ideas land instead. Put together, they suggest treating value as a product: generality times surprise. A product rewards topping up whichever factor is missing, which is where the rest of the essay goes.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Two routes to moderately good insights",
+    "l": "You can add a little generality to something surprising, or a little surprise to something general.",
+    "b": "Graham says the interesting zone is not the rare great insight but the **moderately valuable** one. You reach it by adding a small amount of whichever quality was missing.",
+    "c": [
+     {
+      "t": "Make gossip teach something",
+      "l": "The common route is to take a surprising particular case and draw a lesson about the world from it.",
+      "b": "This is the more usual approach. A story is \"more than just gossip\" when it shows how things work in general.",
+      "e": "A story about one startup's odd hiring mistake becomes useful when it reveals something about how all small teams fail."
+     },
+     {
+      "t": "Find something new about broad ideas",
+      "l": "The less common route is to start from the most general ideas and look for anything fresh to say about them.",
+      "b": "Few people take this path, perhaps because it feels presumptuous or seems hopeless. Graham argues it is underrated.",
+      "q": "Because these start out so general, you only need a small delta of novelty to produce a useful insight.",
+      "p": "para. 3"
+     },
+     {
+      "t": "The general route has a built-in multiplier",
+      "l": "Starting from huge generality means even a sliver of novelty adds up to a real insight.",
+      "b": "Both routes reach the middle. The gossip route has to add a lot of reach to something narrow. The general route already has nearly all the reach it could want, so it only needs a small **delta** (a small difference) of newness. That is why Graham steers the reader toward it.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Expect your ideas to feel familiar",
+    "l": "On the general route, new ideas will look a lot like old ones, and that is normal, not a failure.",
+    "c": [
+     {
+      "t": "Small novelty is all you'll usually get",
+      "l": "Most of the time the newness you find in a general idea will be slight.",
+      "b": "Because the territory is so well searched, big jumps are rare. Expecting small steps keeps you from deciding you have found nothing."
+     },
+     {
+      "t": "Sometimes you merely rediscover",
+      "l": "Now and then your idea will turn out to exist already, and you shouldn't let that discourage you.",
+      "b": "If you work near old, well-explored ideas, you will sometimes walk the same path someone else did. That is a sign you are in the right territory, not proof you can't contribute."
+     },
+     {
+      "t": "Don't fear repeating yourself",
+      "l": "The more general your subject, the less you should worry about saying something you've said before.",
+      "b": "Graham admits he feels as though he is \"plagiarizing myself\" when he notices a repeat, but he argues the feeling is irrational.",
+      "c": [
+       {
+        "t": "Same brain, same inputs",
+        "l": "If you write a lot, repetition is inevitable, because you and your surroundings change slowly.",
+        "q": "Your brain is much the same from year to year and so are the stimuli that hit it.",
+        "p": "para. 5"
+       },
+       {
+        "t": "Each retelling varies a little",
+        "l": "You never say a thing exactly the same way twice, and that variation is a chance for something new.",
+        "q": "You won't say something exactly the same way the second time, and that variation increases the chance you'll get that tiny but critical delta of novelty.",
+        "p": "para. 5",
+        "e": "Explaining the same idea to a friend and then in an essay often turns up a sharper angle the second time."
+       },
+       {
+        "t": "Repetition is a search, not a copy",
+        "l": "Coming back to a general idea is another chance to find its missing sliver of newness.",
+        "b": "Repetition is unavoidable because your mind and world are stable. Each pass also differs slightly. So revisiting a theme works like sampling it again, and every sample is a chance to land on the small difference that matters.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Familiarity is the price of the route",
+      "l": "Looking a lot like existing ideas is simply what working on general ideas feels like.",
+      "b": "Small deltas, occasional rediscovery and self-repetition all come from the same fact: general ideas are well trodden. Once you expect that, familiarity stops being a reason to quit and becomes the normal texture of the work.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Ideas beget ideas, if you continue",
+    "l": "A slightly new idea can lead to a more new one, but only if you keep working instead of giving up.",
+    "b": "Graham notes, with a joke, that \"ideas beget ideas\" sounds familiar itself, which is his point in miniature.",
+    "c": [
+     {
+      "t": "Small novelty compounds",
+      "l": "One small new thought opens the way to the next, and the steps can add up to something much newer.",
+      "e": "A small twist on an old business rule leads to a better question, and that question leads to an idea nobody has had."
+     },
+     {
+      "t": "Ignore \"not much new\"",
+      "l": "When people say your discovery isn't very new, remember that a little new about big ideas is a real achievement.",
+      "q": "\"Not much new\" is a real achievement when you're talking about the most general ideas.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Discouragement costs twice",
+      "l": "Quitting loses both the small idea you have and the bigger ones it might have led to.",
+      "b": "Because small novelty compounds, giving up after a lukewarm reaction throws away the whole chain that would have followed. That is why Graham calls it \"doubly important\" not to be discouraged.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Almost nothing new, times everything, is a lot",
+    "l": "Even if some areas hold almost nothing new, \"almost nothing\" spread over everything still adds up to plenty.",
+    "b": "This is the essay's closing turn on the old saying \"there's nothing new under the sun.\" It pulls the threads together. The multiplier from generality, the expected familiarity and the habit of continuing all depend on one claim: small novelty across a vast area is not small.",
+    "q": "But there's a big difference between nothing and almost nothing, when it's multiplied by the area under the sun.",
+    "p": "para. 7",
+    "k": "join",
+    "c": [
+     {
+      "t": "Some domains are nearly exhausted",
+      "l": "Graham grants that in some fields there really is almost nothing new left to find.",
+      "b": "He doesn't pretend every area is full of easy discoveries. The concession makes the next step stronger."
+     },
+     {
+      "t": "Nothing and almost nothing differ",
+      "l": "Zero times a huge number is zero, but a tiny amount times a huge number can be large.",
+      "e": "One cent is close to nothing, but one cent from every person on Earth is tens of millions of dollars."
+     },
+     {
+      "t": "So keep looking where it seems done",
+      "l": "The most picked-over, general ideas are still worth searching, because any small find there pays off widely.",
+      "b": "Some domains are close to exhausted, but \"close\" is not the same as empty, and the gap gets multiplied by the size of the territory. Put together, these turn the old saying upside down. The fields that look finished are exactly where a small discovery spreads furthest, so they are worth the patience they demand.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

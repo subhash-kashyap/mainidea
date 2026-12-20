@@ -1,0 +1,222 @@
+{
+ "slug": "pg-distraction",
+ "title": "Disconnecting Distraction",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, May 2008. No page numbers, so quotes are cited by paragraph of the essay body (counted from the paragraph after the date), and the opening note is cited as 'Author's note'.",
+  "url": "https://paulgraham.com/distraction.html"
+ },
+ "tree": {
+  "t": "Put distraction somewhere you must notice it",
+  "l": "Procrastination needs distractions to feed on, and the best defense is to make giving in to them so visible that you can't slip into it without noticing.",
+  "b": "Graham's argument runs in a line. Procrastination needs something to do instead of work. Distractions are built to be wanted, and they keep moving to wherever people sit, which by 2008 meant the work computer. Rules can't hold them back, because some part of you keeps hunting for loopholes.\n\nWhat works better is changing your surroundings so that the bad habit can't happen quietly. His fix was a second computer, the only one with internet, on the other side of the room.\n\nHe later added a note at the top saying the trick stopped working, which fits his own warning that distraction adapts.",
+  "q": "So one way to beat procrastination is to starve it of distractions.",
+  "p": "para 2",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham, who ran Y Combinator, wrote this in 2008 after noticing the internet had quietly eaten his mornings.",
+    "k": "context",
+    "b": "Graham had been careful about time sinks since he was 13, when he decided TV was addictive and stopped watching it. He also avoided games and Usenet, the discussion boards of the early internet.\n\nIn his early years with computers he was mostly offline, so the machine was only good for writing and programming. As always-on internet arrived, that changed without him deciding anything.\n\nIn an ironic detail, the laptop he set aside for browsing was the one Steve Huffman wrote Reddit on, which Graham bought at a charity auction for the Y Combinator museum."
+   },
+   {
+    "t": "Distraction hunts you down",
+    "l": "Distraction isn't a fixed obstacle you can step around once; it keeps changing and coming after you.",
+    "q": "Distraction is not a static obstacle that you avoid like you might avoid a rock in the road. Distraction seeks you out.",
+    "p": "para 2",
+    "c": [
+     {
+      "t": "Procrastination needs something else to do",
+      "l": "People rarely put off work by sitting still; they put it off by doing something more pleasant instead.",
+      "b": "Doing nothing at all feels uncomfortable, so avoiding work almost always means filling the gap with an activity. That makes distractions the fuel of procrastination. Take away the fuel and the fire has less to burn.",
+      "q": "Most people find it uncomfortable just to sit and do nothing; you avoid work by doing something else.",
+      "p": "para 1",
+      "e": "You don't stare at the wall when a hard essay is due. You tidy your desk, check your phone, or make a snack."
+     },
+     {
+      "t": "Distracting means wanted at the wrong time",
+      "l": "A distraction isn't bad in itself; it's something desirable that shows up when you should be doing something else.",
+      "b": "Graham borrows Chesterfield's line that dirt is just matter out of place. Soil in a garden is fine, and soil on your carpet is dirt. In the same way, a good show or an interesting article only becomes a distraction because of when it pulls at you.",
+      "q": "Distracting is, similarly, desirable at the wrong time.",
+      "p": "para 3",
+      "e": "A great novel is a treat on holiday and a distraction the night before an exam."
+     },
+     {
+      "t": "Distractions evolve like drug-resistant bacteria",
+      "l": "Technology keeps getting better at being desirable, so whenever you learn to resist one distraction, a stronger one replaces it.",
+      "b": "Graham's example is TV. After 50 years of refinement he calls it visual crack, and he notes the average American watched about 4 hours a day, a quarter of their life.\n\nTV was declining, but only because people had found even more addictive ways to waste time. Beating one distraction doesn't win the war. It just makes room for the next one.",
+      "q": "Which means that as we learn to avoid one class of distractions, new ones constantly appear, like drug-resistant bacteria.",
+      "p": "para 3"
+     },
+     {
+      "t": "Distractions move to where procrastinators sit",
+      "l": "Since more and more office workers sit at internet-connected computers, the newest distractions live right on the work machine.",
+      "b": "This is no accident. Distractions spread toward wherever people are trying, and failing, to work. Graham felt as if someone had snuck a television onto his desk: hit a snag in your work, and something addictive is one click away.",
+      "q": "distractions always evolve toward the procrastinators.",
+      "p": "para 5",
+      "e": "Hit a bug in your code, and before you've thought about it you've opened a news site."
+     },
+     {
+      "t": "The danger now lives in your work tool",
+      "l": "Put together, these mean the most dangerous distraction is no longer a separate thing like a TV but the same machine you need for work.",
+      "k": "join",
+      "b": "Procrastination needs something to do. Distraction is anything wanted at the wrong time. Distractions keep getting stronger, and they move to where workers sit. So the strongest distraction ends up inside the work computer itself. A thing that used to be safe, going online, slowly became one of the riskiest things he did.",
+      "q": "Now I feel as if someone snuck a television onto my desk.",
+      "p": "para 6"
+     }
+    ]
+   },
+   {
+    "t": "The new distraction hides in plain sight",
+    "l": "Internet distraction was hard to spot because it came and went, and because it looked like work.",
+    "c": [
+     {
+      "t": "A morning drifts away one check at a time",
+      "l": "No single check of news or email feels like a lot, but a chain of them can quietly eat a whole morning.",
+      "b": "Graham describes days that went: tea, news, email, news again, a few replies, and suddenly it's nearly lunch with no real work done. Each step felt small and reasonable. Only the total was the problem, and it happened more and more often."
+     },
+     {
+      "t": "It only bites between projects",
+      "l": "The problem showed up mostly when he'd finished one project and hadn't started the next, so it was easy to ignore.",
+      "b": "Graham compares it to an intermittent software bug: because it doesn't happen every time, you let yourself pretend it isn't there. In the middle of a project, momentum protected him. The weak moment was the gap of deciding what to do next.",
+      "q": "It was when I'd finished one project and was deciding what to do next that they always bit me.",
+      "p": "para 8"
+     },
+     {
+      "t": "No social alarm exists for it yet",
+      "l": "Everyone knows a morning on the sofa watching TV is wasted, but a morning browsing at your desk still looks like work.",
+      "b": "Some habits come with warning signs that society has agreed on, like drinking alone. Those signs help you catch yourself. Internet use was too new to have them, so it passed for work, both to others and to yourself.",
+      "q": "But using the Internet still looked and felt a lot like work.",
+      "p": "para 9"
+     },
+     {
+      "t": "The browser joins the list of time sinks",
+      "l": "Once he saw the pattern, Graham had to treat his web browser the way he already treated TV and games: as a known danger.",
+      "k": "join",
+      "b": "The slow drift explains how the time vanished. The between-projects timing explains why he missed it. The lack of social alarms explains why it didn't feel wrong. Together they mean he had to name the threat himself, putting an ordinary work tool in the same category as television.",
+      "q": "Basically, I had to add a new application to my list of known time sinks: Firefox.",
+      "p": "para 10"
+     }
+    ]
+   },
+   {
+    "t": "Willpower rules don't hold",
+    "l": "Promising yourself to use the internet less fails, because you can't quit it entirely and part of you is always arguing for an exception.",
+    "c": [
+     {
+      "t": "You can't simply quit it",
+      "l": "Unlike TV, the internet is needed for real work, so cutting it out completely isn't an option.",
+      "b": "Graham contrasts two kinds of habit. Too much drinking can be solved by stopping altogether. Overeating can't, because you still have to eat. The internet is like food: you need some, so you have to manage it rather than ban it.",
+      "q": "But you can't solve the problem of overeating by stopping eating.",
+      "p": "para 11"
+     },
+     {
+      "t": "Rules leak through their exceptions",
+      "l": "Limits like 'only online twice a day' break the first time something genuinely needs a third visit, and then old habits creep back.",
+      "b": "Once a real need forces you past the rule, the rule has lost its authority. From there you slide back bit by bit, without ever deciding to.",
+      "q": "But these schemes never worked for long.",
+      "p": "para 12",
+      "e": "You allow yourself email twice a day, then a client sends something urgent, and by Friday you're checking every ten minutes again."
+     },
+     {
+      "t": "Treat the habit as a scheming opponent",
+      "l": "Think of an addictive habit as a little person in your head who keeps inventing convincing reasons to give in.",
+      "b": "This is a useful way to picture it. Your cravings don't just tug at you; they argue, and they argue well. Any gap you leave in your defenses will eventually be found and used.",
+      "q": "as if there were a little man in your head always cooking up the most plausible arguments for doing whatever you're trying to stop doing. If you leave a path to it, he'll find it.",
+      "p": "para 13"
+     },
+     {
+      "t": "Any open path will be found",
+      "l": "If you must keep the internet but rules have loopholes and a clever opponent hunts for them, the fix has to block quiet slipping, not rely on promises.",
+      "k": "join",
+      "b": "Quitting outright is off the table. Rules fail because exceptions are unavoidable. And the inner opponent will exploit every exception. So the answer can't be a better promise. It has to be a change that stops you from sliding in without noticing."
+     }
+    ]
+   },
+   {
+    "t": "Visibility is the fix",
+    "l": "Make the bad habit impossible to do without noticing, and it loses most of its power.",
+    "c": [
+     {
+      "t": "Denial powers bad habits",
+      "l": "Most bad habits survive because we don't admit to ourselves we're doing them, so the habit must be made to trigger an alarm.",
+      "b": "If you can slip into something half-consciously, you can also pretend you didn't. The goal is to arrange things so that starting the habit is a noticeable act, something that sets off alarms in your own head.",
+      "q": "The biggest ingredient in most bad habits is denial.",
+      "p": "para 14"
+     },
+     {
+      "t": "A separate internet computer across the room",
+      "l": "Graham turned off wifi on his main computer and kept a second laptop on the far side of the room for email and browsing.",
+      "b": "He switched wifi on at his main machine only for narrow jobs, like moving a file or editing a web page. He guessed software that watches and limits browsing might be the long-term answer, but wanted something more drastic that worked right away."
+     },
+     {
+      "t": "No time limit, only a place limit",
+      "l": "The rule wasn't how long he could be online but where: as long as he liked, but only on the other computer.",
+      "b": "This avoids the failure of time-based rules. There's no exception to argue for, because nothing is forbidden. Being online simply has a fixed location, and going there is a visible act.",
+      "q": "My rule is that I can spend as much time online as I want, as long as I do it on that computer.",
+      "p": "para 17"
+     },
+     {
+      "t": "Awareness alone caps the time",
+      "l": "Having to physically get up and sit elsewhere made him so aware of browsing that he rarely managed more than an hour a day.",
+      "b": "Nothing stopped him from staying longer. The change in posture and place was enough to make the habit conscious, and once it was conscious it shrank on its own.",
+      "q": "it's hard to spend more than about an hour a day online.",
+      "p": "para 17"
+     },
+     {
+      "t": "Distance turns slipping into choosing",
+      "l": "Moving the distraction to a separate spot means going online is a decision you see yourself make, not a drift you fall into.",
+      "k": "join",
+      "b": "Denial needs invisibility. The separate machine removes the invisibility. The place-only rule leaves the inner opponent nothing to argue against. And the resulting awareness does the actual limiting. Together they swap a fragile promise for a physical setup.",
+      "q": "It has to set off alarms.",
+      "p": "para 14"
+     }
+    ]
+   },
+   {
+    "t": "Old habits now push you to work",
+    "l": "A computer that can only be used for work turns your habit of sitting at it for hours into a push toward working.",
+    "k": "join",
+    "b": "This is where the whole argument lands.\n\n- **Distraction hunts you down** explains why the work computer became the danger zone.\n- **The new distraction hides in plain sight** explains why that danger had to be named on purpose.\n- **Willpower rules don't hold** explains why promises can't contain it.\n- **Visibility is the fix** supplies the separate machine that moves distraction out of reach.\n\nWith distraction gone from the work machine, the same automatic habit that used to pull you into browsing has nowhere to go except into the task in front of you.",
+    "q": "That's the good part. Your old bad habits now help you to work.",
+    "p": "para 20",
+    "c": [
+     {
+      "t": "A work-only machine feels strange",
+      "l": "Sitting at a computer that can only be used for work feels oddly foreign, and that strangeness shows how much time used to leak away.",
+      "b": "Graham found the feeling alarming. If a tool built for work feels unfamiliar when it can only do work, then most of the time spent at it must have gone to something else."
+     },
+     {
+      "t": "You can't just sit there, so you work",
+      "l": "Since doing nothing is uncomfortable and nothing else is available, you end up starting the work.",
+      "b": "This closes the loop with the opening point. Procrastination needs an alternative activity. Remove every alternative from the screen, and the discomfort of sitting idle works for you instead of against you.",
+      "q": "Wow. All I can do at this computer is work. Ok, I better work then.",
+      "p": "para 19"
+     },
+     {
+      "t": "Even this trick wore off",
+      "l": "Graham later admitted the separate computer stopped working, as he slowly started using the internet on his work machine again.",
+      "b": "He added a note at the top of the essay saying the strategy worked for a while and then failed, and that he'd wait to be sure of new strategies before writing them up. It's a real-life case of the little man in your head finding a path.",
+      "q": "It would work for a while, and then I'd gradually find myself using the Internet on my work computer.",
+      "p": "Author's note"
+     },
+     {
+      "t": "Design your surroundings, then keep redesigning",
+      "l": "Shaping your environment beats willpower, but because distraction adapts, any setup has to be watched and replaced when it starts leaking.",
+      "k": "join",
+      "b": "The strange feeling of a clean machine reveals the waste. The discomfort of idleness turns into work. But the eventual failure shows the opponent never stops searching for a path. So the lasting lesson isn't one particular trick. It's treating distraction as something that evolves, and evolving your defenses to match.",
+      "e": "Someone who deletes social apps from their phone may find they drift to the browser versions a month later, and then need a new barrier."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

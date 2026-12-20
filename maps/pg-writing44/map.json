@@ -1,0 +1,249 @@
+{
+ "slug": "pg-writing44",
+ "title": "Writing, Briefly",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Story, art and craft",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay from paulgraham.com, March 2005. The text has no page or section markers, so citations name the part of the essay: the intro note, paragraph 1, or the advice list.",
+  "url": "https://paulgraham.com/writing44.html"
+ },
+ "tree": {
+  "t": "Writing well matters because writing makes ideas",
+  "l": "Writing is a way of thinking, so getting good at it means drafting fast, rewriting hard, and judging every line the way a hurried reader would.",
+  "b": "Graham opens with a strong claim. Writing well is far more important than most people think, because writing does more than pass ideas along. It produces them.\n\nThe rest of the essay is one long sentence of advice. Read as a whole, the tips fall into a few groups: treat writing as discovery, draft quickly, cut hard, sound like speech, write for a careless reader, and borrow other people's eyes. Together they describe a loop that turns more writing into more and better ideas.",
+  "q": "I think it's far more important to write well than most people realize.",
+  "p": "para 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this tiny essay by accident while answering an email, in 67 minutes instead of his usual weeks.",
+    "b": "A note at the top says that surveys of where his readers came from showed demand for short essays that didn't mention Lisp, the programming language he often wrote about.\n\nHe timed the work: 23 minutes of writing and 44 of rewriting. That split, nearly twice as much rewriting as writing, is itself a small example of the method the essay recommends.",
+    "q": "In the process of answering an email, I accidentally wrote a tiny essay about writing.",
+    "p": "intro note",
+    "k": "context"
+   },
+   {
+    "t": "Writing is discovery, not transcription",
+    "l": "You don't write down ideas you already have; most of your ideas show up while you write.",
+    "q": "Writing doesn't just communicate ideas; it generates them.",
+    "p": "para 1",
+    "c": [
+     {
+      "t": "Most ideas arrive after you start",
+      "l": "Expect most of an essay's ideas to appear mid-draft, and about half your starting ideas to turn out wrong.",
+      "b": "Graham puts numbers on it: 80% of the ideas come after you begin, and 50% of the ones you began with will be wrong. So waiting until everything is clear in your head before writing gets things backwards.",
+      "q": "expect 80% of the ideas in an essay to happen after you start writing it, and 50% of those you start with to be wrong",
+      "p": "list"
+     },
+     {
+      "t": "Let the topic move",
+      "l": "Don't lock yourself in with a detailed outline, and feel free to change the topic as you go.",
+      "b": "If writing is how you find ideas, a rigid plan made beforehand will often point the wrong way. He says don't *always* make detailed outlines, which leaves room for a rough plan.",
+      "e": "You set out to write about why meetings waste time and find halfway through that the real subject is why people fear saying no."
+     },
+     {
+      "t": "An audience makes you write more",
+      "l": "Publishing online pushes you to write more, and more writing means more ideas.",
+      "q": "publish stuff online, because an audience makes you write more, and thus generate more ideas",
+      "p": "list"
+     },
+     {
+      "t": "Write often to think often",
+      "l": "Since writing produces ideas, anything that gets you writing more, like freedom to wander or readers waiting, is a way to think more.",
+      "b": "Ideas arriving mid-draft show why you should start before you feel ready. Dropping the rigid outline lets those ideas take over. An audience keeps the whole process running by giving you reasons to sit down again.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Draft fast, then rewrite over and over",
+    "l": "Get a bad version down quickly, then improve it through many rounds of rewriting.",
+    "c": [
+     {
+      "t": "A bad first version is the goal",
+      "l": "Write a rough draft as fast as you can, because quality comes later in rewriting.",
+      "b": "A fast draft gets the discovery going. Polishing sentences you may soon delete is wasted effort."
+     },
+     {
+      "t": "Tricks for getting started",
+      "l": "If you're stuck, say your idea out loud to someone and write down what you said, or lead with the most important sentence.",
+      "b": "Normally he starts writing once the first sentence comes to him. If a deadline forces an earlier start, he says to put the most important sentence first.",
+      "q": "if you can't get started, tell someone what you plan to write about, then write down what you said",
+      "p": "list",
+      "e": "Explaining your argument to a friend over lunch, then typing it up from memory that evening."
+     },
+     {
+      "t": "Mull it over and catch stray thoughts",
+      "l": "Let an idea sit for a few days before writing, and carry a notebook to catch thoughts when they come.",
+      "e": "A sentence comes to you on the bus, and you jot it on scrap paper before it slips away."
+     },
+     {
+      "t": "Manage the work in sessions",
+      "l": "Work in fairly long stretches, reread what you have when you return, and stop at a point that's easy to pick up again.",
+      "b": "He also suggests keeping notes on topics you might cover at the bottom of the file, without feeling you have to cover any of them. These habits make it easy to restart, so the many rounds of rewriting actually happen."
+     },
+     {
+      "t": "Momentum first, quality through revision",
+      "l": "Fast drafting and easy restarts keep the words coming, and repeated rewriting turns them into something good.",
+      "b": "The bad first draft gives you something to work on. The starting tricks and mulling get you to the page. Session habits let you return to the draft again and again. His own timing, 23 minutes writing and 44 rewriting, shows the balance.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Cut everything that doesn't belong",
+    "l": "Good writing is mostly removal, so you need the nerve to delete things.",
+    "c": [
+     {
+      "t": "Be confident enough to cut",
+      "l": "Remove everything unnecessary, even parts you worked hard on.",
+      "b": "Cutting takes confidence because it feels like losing work. Graham treats it as part of the job."
+     },
+     {
+      "t": "Surprises stay, digressions go",
+      "l": "Learn the difference between a surprising turn that helps and a side trip that distracts, and put side trips in footnotes.",
+      "b": "A *surprise* is something unexpected that still serves the point. A *digression* wanders off. Footnotes let you keep a digression without letting it clog the main text."
+     },
+     {
+      "t": "Grab the ending when it comes",
+      "l": "Notice when a natural ending is near, and stop there instead of dragging on.",
+      "q": "learn to recognize the approach of an ending, and when one appears, grab it.",
+      "p": "list"
+     },
+     {
+      "t": "What survives is what matters",
+      "l": "Cutting padding, fencing off side trips, and ending on time leave only the parts that carry the idea.",
+      "b": "Confident cutting removes the dead weight. The surprise test decides which unexpected bits earn their place. A well-timed ending keeps the piece from going soft at the close.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Sound like talk, not a performance",
+    "l": "Write the way you'd speak to a friend, in plain words, about things you care about.",
+    "c": [
+     {
+      "t": "Conversational tone, simple words",
+      "l": "Use a speaking voice and short, plain words of Germanic origin instead of fancy Latin ones.",
+      "b": "English has two layers of vocabulary. Short words from Old English, like *use* or *start*, are Germanic. Longer ones like *utilize* or *commence* came through Latin and French. The short ones read faster and sound more natural."
+     },
+     {
+      "t": "Don't try to sound impressive",
+      "l": "Trying to look smart makes writing worse, so just say the thing.",
+      "e": "Writing \"this approach failed\" instead of \"this methodology proved suboptimal in practice\"."
+     },
+     {
+      "t": "Knit sentences together",
+      "l": "Repeat key words at the start of nearby sentences so the reader feels them connect.",
+      "b": "*Anaphora* means repeating a word or phrase at the start of successive sentences or clauses. Used lightly, it ties a paragraph together, the way a refrain ties a song together."
+     },
+     {
+      "t": "Write what you like, learn from who you like",
+      "l": "Pick topics you enjoy and imitate writers whose work you admire.",
+      "b": "Enjoying the topic keeps your voice natural. Imitation is how a lot of craft is learned, the way musicians learn by playing other people's songs."
+     },
+     {
+      "t": "A natural voice the reader trusts",
+      "l": "Plain words, no showing off, linked sentences and real interest add up to writing that sounds like a person talking.",
+      "b": "Conversational wording sets the voice. Dropping the urge to impress keeps it honest. Anaphora gives it rhythm. Liking the topic and copying writers you admire keep it alive.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Write for a careless reader",
+    "l": "Assume your reader will skim, and make the essay work for them anyway.",
+    "c": [
+     {
+      "t": "Design for the car radio",
+      "l": "Like pop songs mixed to sound fine on bad car speakers, essays should work for someone reading less carefully than you.",
+      "q": "write for a reader who won't read the essay as carefully as you do, just as pop songs are designed to sound ok on crappy car radios",
+      "p": "list"
+     },
+     {
+      "t": "Give them something new and useful",
+      "l": "Try to tell the reader something they didn't know and can actually use.",
+      "b": "A distracted reader stays only if there's a payoff. Novelty plus usefulness is the payoff."
+     },
+     {
+      "t": "Read it out loud",
+      "l": "Reading aloud shows you where you stumble over awkward phrasing and which parts are boring.",
+      "b": "The boring parts are easy to spot: they are the paragraphs you dread reading. If you don't want to read them, nobody else does either.",
+      "q": "which bits are boring (the paragraphs you dread reading)",
+      "p": "list"
+     },
+     {
+      "t": "Read it on paper",
+      "l": "Print drafts instead of only looking at them on screen, because paper shows you things the screen hides.",
+      "e": "Spotting a clunky sentence on a printout that you scrolled past a dozen times on your laptop."
+     },
+     {
+      "t": "Step outside your own head",
+      "l": "Reading aloud, printing, and imagining a skimmer are all ways to see your draft as a stranger would.",
+      "b": "The car radio standard sets the target. The new-and-useful rule gives the reader a reason to keep going. Reading aloud and printing are practical ways to hear and see the draft fresh, so you can meet that target.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Borrow other eyes to find flaws",
+    "l": "Trusted readers and your own trained judgment catch what you can't see in your work.",
+    "c": [
+     {
+      "t": "Friends find confusion and drag",
+      "l": "Have friends you trust read drafts and point out what is confusing or slow.",
+      "b": "You know what you meant, so you can't easily tell when the page doesn't say it. A fresh reader can."
+     },
+     {
+      "t": "Guard against regret",
+      "l": "Ask friends which sentence you'll regret most, soften harsh remarks, and fix mistakes right away.",
+      "b": "Published words stick around. Asking about regret, toning down harshness, and quickly correcting errors keep one bad line from hurting the whole piece."
+     },
+     {
+      "t": "Develop a nose for bad writing",
+      "l": "Learn to spot bad writing in general, so you can see it and fix it in your own.",
+      "e": "After noticing how much bloated corporate prose annoys you, you start catching the same bloat in your own drafts."
+     },
+     {
+      "t": "Feedback outside and in",
+      "l": "Outside readers find flaws now, and a trained eye of your own finds them next time.",
+      "b": "Friends point out confusion and drag. The regret question catches lines that could backfire. Over time, a nose for bad writing lets you do some of that checking yourself.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Better writing compounds into better thinking",
+    "l": "Because writing produces ideas, the skill pays off twice: in clearer essays and in more ideas to write about.",
+    "b": "Each part of the advice feeds one loop. Treating writing as discovery keeps you producing ideas. Fast drafts and rewriting turn them into a finished piece. Cutting keeps only what carries the idea. A conversational voice and a careless-reader standard make it land. Other people's eyes catch what you missed.\n\nThe result is an essay worth publishing, and publishing brings readers who make you write again. Each round of writing leaves you with more ideas and more skill than the last.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Bad writers lose ideas, not just style",
+      "l": "If you write badly and dislike writing, you miss most of the ideas writing would have given you.",
+      "q": "If you're bad at writing and don't like to do it, you'll miss out on most of the ideas writing would have generated.",
+      "p": "para 1"
+     },
+     {
+      "t": "Quality is made by revision, not talent",
+      "l": "Nearly all of the advice is about drafting, cutting and checking, which anyone can practice.",
+      "b": "Almost none of the advice depends on inspiration. It is a set of habits that let an ordinary first draft become a good essay."
+     },
+     {
+      "t": "Practice the loop",
+      "l": "Write fast, rewrite through a reader's eyes, publish, and the extra writing brings more ideas, which is the real reward.",
+      "b": "The cost of writing badly, lost ideas, is why the skill matters. The fact that quality comes from learnable habits means anyone can improve. Put together, each round of writing makes the next one easier and more fruitful.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

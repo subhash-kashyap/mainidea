@@ -1,0 +1,241 @@
+{
+ "slug": "pg-top",
+ "title": "The Top Idea in Your Mind",
+ "author": "Paul Graham",
+ "year": "2010",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Online essay, July 2010. It has no page numbers, so citations name the passage (opening, main text) or the endnote.",
+  "url": "https://paulgraham.com/top.html"
+ },
+ "tree": {
+  "t": "Guard the top idea in your mind",
+  "l": "The topic your mind drifts to when it is free gets your best effortless thinking, so you have to arrange your life so that topic is one worth having.",
+  "b": "Graham's claim is stronger than \"the shower is a good place for ideas.\" He says you can hardly do great work on something unless it is what your mind returns to on its own.\n\nThe mind usually holds one such idea at a time. Some topics, mainly money and quarrels, are very good at taking that slot. You can't steer drifting thoughts directly. You can only choose the situations that decide what feels urgent.",
+  "q": "it's hard to do a really good job on anything you don't think about in the shower.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Two stretches of fundraising taught it",
+    "l": "Graham saw this clearly when raising money for his startup Viaweb and later for Y Combinator, after a decade of thinking about whatever he liked.",
+    "k": "context",
+    "b": "He had noticed that startups got much less done once they started raising money, but he didn't understand why until he did it himself.\n\nFor most of the previous ten years he had been free to think about what he wanted. That made the contrast sharp once money took over his head. He also saw the same pattern in almost every startup that began raising money or talking to buyers.",
+    "q": "The reason this struck me so forcibly is that for most of the preceding 10 years I'd been able to think about what I wanted.",
+    "p": "Main text"
+   },
+   {
+    "t": "Hard problems get solved in ambient thought",
+    "l": "Answers to hard problems often come when you have stopped trying, and that kind of thinking is required, not just a bonus.",
+    "c": [
+     {
+      "t": "Answers arrive while doing something else",
+      "l": "Many people work hard on a problem, fail, and then suddenly see the answer later while busy with something unrelated.",
+      "b": "Graham calls this **ambient thought**: thinking you do without trying to. He admits it probably already has other names.",
+      "e": "You give up on a bug at midnight, and the fix pops into your head while you brush your teeth the next morning.",
+      "q": "There's a kind of thinking you do without trying to.",
+      "p": "Main text"
+     },
+     {
+      "t": "It is necessary, not merely helpful",
+      "l": "Graham grew convinced that hard problems basically can't be cracked without this background thinking.",
+      "b": "Deliberate effort loads the problem into your head. The breakthrough often comes during the unforced part that follows. Without that part, effort alone tends to stall."
+     },
+     {
+      "t": "Good work needs your idle mind",
+      "l": "If you only think about something when forced to, it misses the kind of thinking that solves hard things.",
+      "k": "join",
+      "b": "Answers arriving later (first part) show that background thinking does real work. Its being necessary (second part) means that whatever doesn't get this thinking will be done less well. So where your idle mind goes is not a side issue. It decides what you can do well."
+     }
+    ]
+   },
+   {
+    "t": "One idea at a time owns the drift",
+    "l": "Most people have a single top idea at any moment, and it soaks up nearly all of their free thinking.",
+    "c": [
+     {
+      "t": "Free thoughts drift to one idea",
+      "l": "When your mind is allowed to wander, it keeps heading toward the same topic.",
+      "q": "I think most people have one top idea in their mind at any given time.",
+      "p": "Main text"
+     },
+     {
+      "t": "Other ideas starve",
+      "l": "Because the top idea gets the background thinking, everything else gets almost none.",
+      "b": "Background thinking isn't shared out evenly among your projects. It goes almost entirely to the winner, and the rest get only the deliberate effort you can spare."
+     },
+     {
+      "t": "The wrong top idea is a disaster",
+      "l": "If something you don't care about takes the top slot, your best thinking goes to it and your real work stalls.",
+      "k": "join",
+      "b": "One idea draws the drift (first part) and the rest go hungry (second part). So the choice of top idea decides where your most powerful thinking goes. Getting it wrong costs far more than the hours it seems to take.",
+      "q": "Which means it's a disaster to let the wrong idea become the top one in your mind.",
+      "p": "Main text"
+     }
+    ]
+   },
+   {
+    "t": "Money and disputes push out better ideas",
+    "l": "Two kinds of thought act like an invasive fish, crowding out the more interesting ideas that would otherwise fill your head.",
+    "b": "Graham compares them to the Nile perch, a fish brought into a lake where it wiped out many native species. Money and disputes take the top slot because they demand attention, not because they deserve it.",
+    "c": [
+     {
+      "t": "Money must become top to happen",
+      "l": "Raising money only works if you let it take over your thinking, which is why it wrecks everything else.",
+      "c": [
+       {
+        "t": "Getting money never happens by default",
+        "l": "Money is hard to get, so it won't come unless it becomes the thing you think about in the shower.",
+        "q": "It's hard to get money. It's not the sort of thing that happens by default.",
+        "p": "Main text"
+       },
+       {
+        "t": "Attention grows with the amount",
+        "l": "The bigger the sum, the more attention it takes, even when the deal itself is easy.",
+        "b": "Neither of the funds Graham raised for Y Combinator was hard to raise, yet both dragged on for months. People never move large amounts of money casually. The attention needed rises with the size, maybe not in proportion, but it always rises."
+       },
+       {
+        "t": "Startups stall when fundraising",
+        "l": "The damage isn't the hours in investor meetings but that fundraising becomes what founders think about.",
+        "b": "Graham says almost every startup he has seen grinds to a halt when it starts raising money or talking to acquirers. He hears the same from professors, who now seem to be professional fundraisers doing a little research on the side.",
+        "e": "A team ships weekly until it starts a funding round, then barely ships for two months, though only a few days went to actual pitches."
+       },
+       {
+        "t": "Money is an attention sink by definition",
+        "l": "Getting money is a kind of task that has to swallow your attention, so it always pushes out your real work.",
+        "k": "join",
+        "b": "It won't happen by default (first part), so it must become top of mind. Its pull grows with size (second part). That explains why fundraising freezes startups and labs (third part). Taken together, money is built to capture the top slot.",
+        "q": "Getting money is almost by definition an attention sink.",
+        "p": "Main text"
+       }
+      ]
+     },
+     {
+      "t": "Disputes feel interesting but are empty",
+      "l": "Arguments grab the mind the way good ideas do, but they give nothing back.",
+      "c": [
+       {
+        "t": "Velcro shape without substance",
+        "l": "A dispute sticks in your head just like a fascinating problem, but there is nothing real inside it.",
+        "q": "they have the same velcro-like shape as genuinely interesting ideas, but without the substance.",
+        "p": "Main text"
+       },
+       {
+        "t": "Even Newton was trapped",
+        "l": "After publishing his theory of colors in 1672, Newton spent years distracted by critics and decided to stop publishing.",
+        "b": "Linus and his students at Liege were among his most stubborn critics. Newton wrote to Oldenburg that he had made himself a slave to philosophy and would quit it once free of the quarrel.",
+        "q": "For I see a man must either resolve to put out nothing new or become a slave to defend it.",
+        "p": "Newton, letter to Oldenburg (note 4)"
+       },
+       {
+        "t": "The cost is reintroduction, not pages",
+        "l": "Newton wrote only fourteen pages of replies, but the quarrel kept coming back as his top idea.",
+        "b": "His biographer Westfall thought Newton was overreacting, since his \"slavery\" was five replies over a year. Graham disagrees. The cost was not the writing time but the constant return of the fight to the front of his mind.",
+        "q": "The problem was not the 14 pages, but the pain of having this stupid controversy constantly reintroduced as the top idea in a mind that wanted so eagerly to think about other things.",
+        "p": "Main text"
+       },
+       {
+        "t": "Avoid disputes to get real work done",
+        "l": "Since quarrels hijack the top slot and give nothing back, staying out of them protects your best thinking.",
+        "k": "join",
+        "b": "Disputes stick like real ideas (first part). They can capture even a great mind (second part). Their cost is measured in captured attention, not time spent (third part). So the practical rule is to avoid them."
+       }
+      ]
+     },
+     {
+      "t": "Administrators get both at once",
+      "l": "Graham warns against becoming an administrator, since that job is mostly dealing with money and disputes.",
+      "b": "This is a corollary in his notes: an administrator's role is made of exactly the two thought types that most crowd out interesting work."
+     },
+     {
+      "t": "Some thoughts are invasive species",
+      "l": "Money and disputes take over not because they matter most but because they are built to demand attention.",
+      "k": "join",
+      "b": "Money must be top of mind to happen at all (first part). Disputes mimic good ideas without the substance (second part). A job made of both, like administration, leaves almost no room for anything else (third part). The danger is the shape of these thoughts, not their importance."
+     }
+    ]
+   },
+   {
+    "t": "You often misjudge your top idea",
+    "l": "People think their top idea is the one they would like it to be, not the one it actually is.",
+    "c": [
+     {
+      "t": "We assume the wished-for idea",
+      "l": "Graham admits he is often wrong about his own top idea and mistakes it for the one he wants.",
+      "q": "I tend to think it's the idea I'd want to be the top one, rather than the one that is.",
+      "p": "Main text"
+     },
+     {
+      "t": "The shower test reveals it",
+      "l": "Notice which topic your thoughts keep returning to when nothing demands your attention.",
+      "e": "You plan to think about your novel on a walk, but you keep rehearsing an argument with your landlord. The landlord is your top idea."
+     },
+     {
+      "t": "Check honestly before changing anything",
+      "l": "You can only fix your top idea once you see what it really is, and seeing it is easy.",
+      "k": "join",
+      "b": "Because we tend to assume the idea we'd prefer (first part), we need a simple honest check (second part). If the result isn't what you want to be thinking about, that is the signal to change something."
+     }
+    ]
+   },
+   {
+    "t": "Steer your mind by choosing your situations",
+    "l": "You can't steer drifting thoughts directly, but you can choose what becomes urgent in your life, and urgency decides the top idea.",
+    "k": "join",
+    "b": "This is what the parts add up to. Background thinking is necessary for good work. One idea gets almost all of it. Money and disputes grab it easily. And you may not even know which idea has it. The answer is indirect: shape your circumstances so the right idea wins.",
+    "c": [
+     {
+      "t": "Drift can't be steered directly",
+      "l": "If you are controlling your thoughts, they aren't drifting, so the only levers are indirect.",
+      "q": "You can't directly control where your thoughts drift. If you're controlling them, they're not drifting.",
+      "p": "Main text"
+     },
+     {
+      "t": "Be careful what becomes critical",
+      "l": "Whatever you let become vital to you will claim your free thoughts, so choose your commitments with that in mind.",
+      "b": "You don't have total control. An emergency can push everything else out of your head. But short of emergencies, the situations you agree to get into decide a lot about what becomes your top idea.",
+      "q": "be careful what you let become critical to you.",
+      "p": "Main text"
+     },
+     {
+      "t": "Ignoring injuries is selfishly smart",
+      "l": "Letting go of wrongs done to you is good for you, because it frees your mind.",
+      "c": [
+       {
+        "t": "An injury hurts twice",
+        "l": "A wrong costs you once when it happens and again in all the time you spend brooding on it.",
+        "q": "Someone who does you an injury hurts you twice: first by the injury itself, and second by taking up your time afterward thinking about it.",
+        "p": "Main text"
+       },
+       {
+        "t": "Tell yourself it doesn't deserve space",
+        "l": "Graham pushes nasty episodes out by telling himself they don't deserve room in his head.",
+        "b": "He is pleased when he finds he has forgotten the details of a dispute, because it proves he wasn't thinking about it. His wife thinks he is more forgiving than she is. He says his motives are purely selfish.",
+        "e": "Someone insults you online. Instead of drafting replies in your head all day, you tell yourself it isn't worth the space, and a week later you can't remember what they said."
+       },
+       {
+        "t": "Forgiveness frees attention",
+        "l": "Turning the other cheek lets you skip the second, self-inflicted half of every injury.",
+        "k": "join",
+        "b": "The injury's second cost is the brooding (first part). A deliberate habit of refusing it space (second part) removes that cost. So forgiveness works as a tool for protecting your top idea."
+       }
+      ]
+     },
+     {
+      "t": "Make urgent problems the ones you want",
+      "l": "The goal is to arrange life so that what presses on you most is what you actually want to be thinking about.",
+      "k": "join",
+      "b": "You can't steer the drift (first part). So you steer what becomes critical (second part), and you drop the grudges that would sneak in uninvited (third part). Together these line up urgency with desire, so your best effortless thinking goes to your real work.",
+      "q": "Try to get yourself into situations where the most urgent problems are ones you want to think about.",
+      "p": "Main text"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

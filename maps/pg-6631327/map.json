@@ -1,0 +1,178 @@
+{
+ "slug": "pg-6631327",
+ "title": "6,631,372",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Online essay (March 2006, revised August 2009). The text has no page or section markers, so quotes are cited as \"essay\".",
+  "url": "https://paulgraham.com/6631327.html"
+ },
+ "tree": {
+  "t": "A right idea can arrive before its market",
+  "l": "Graham's search ranking idea was the best way to sort shopping results, but in 1998 nobody wanted it, and years later it turned out to be a valuable patent.",
+  "b": "The essay tells how Graham found out he held a patent, number 6,631,372, for an idea his startup Viaweb worked on in 1998. The idea was **Revenue Loop**: rank shopping search results by how much a seller bids multiplied by how many people actually buy there.\n\nWhen Viaweb pitched it to Yahoo, Yahoo's founder showed no interest. Graham only understood why much later. The way the ad market worked then made a smarter system bad for Yahoo. By the 2000s the whole industry ranked ads this way, and the old patent suddenly mattered.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham ran into a former Yahoo executive who remembered Revenue Loop, and that conversation led to the discovery of a patent issued in 2003.",
+    "k": "context",
+    "b": "Viaweb, Graham's online store company, was bought by Yahoo in 1998. Graham worked at Yahoo in the late nineties and then left.\n\nWhile visiting Yahoo years later, he met a senior executive he used to argue with. The executive's first memory was Revenue Loop, not the fights. Graham said he thought they had applied for a patent. Someone looked into it and found that the application had kept moving after he left and was granted in 2003. Nobody had told him."
+   },
+   {
+    "t": "Rank results by bid times purchases",
+    "l": "Sort shopping search results by what a seller bids multiplied by how many sales its listing actually produces.",
+    "b": "In 1998 search engines either sorted by **textual relevance** (how well a page's words matched the search) or, like the company Overture, by how much advertisers paid. Revenue Loop multiplied the two signals that mattered: the bid, and the number of transactions.",
+    "c": [
+     {
+      "t": "Sorting by bids alone ruins search",
+      "l": "If the highest payer always comes first, the top results fill up with bad sites that simply spent the most.",
+      "q": "If you just order the results in order of bids, you can make the search results useless, because the first results could be dominated by lame sites that had bid the most.",
+      "p": "essay",
+      "e": "You search for running shoes, and the top result is a clumsy store that paid a lot but rarely has your size."
+     },
+     {
+      "t": "A purchase is the best sign of relevance",
+      "l": "When someone clicks a result and then buys something, that is stronger proof the result was good than any word match.",
+      "b": "Words on a page only guess at what a searcher wants. Buying is the searcher saying, with their own money, that this was the right place. Counting transactions measures satisfaction directly.",
+      "q": "What could be a better sign that someone was satisfied with a search result than going to the site and buying something?",
+      "p": "essay"
+     },
+     {
+      "t": "It spots shopping searches by itself",
+      "l": "The system works out which searches are about buying things, with no human tagging them.",
+      "b": "Searches that lead to purchases show up through the transaction counts. Searches that never lead to buying simply produce no signal. So the scheme separates shopping searches from other searches on its own.",
+      "q": "one of the features of our scheme is that it automatically detects which searches are shopping searches.",
+      "p": "essay"
+     },
+     {
+      "t": "Buying behavior fixes misspellings",
+      "l": "If people who type a misspelled search keep buying at the right stores, those stores become relevant for the misspelling too.",
+      "b": "A store's page might never contain the misspelled words. It still climbs for that search, because the people who typed it went there and spent money. The crowd's purchases teach the engine what a misspelled phrase means.",
+      "e": "People type \"compat disc player\", then buy at sites selling compact disc players, so those sites rank well for the typo."
+     },
+     {
+      "t": "Better results and more revenue coincide",
+      "l": "Ranking by bid times purchases gives searchers more useful results and also earns the search engine the most money.",
+      "k": "join",
+      "b": "Bids alone sell out the searcher, and relevance alone ignores revenue. Multiplying bids by purchases fixes both. Purchases keep bad sites from buying the top spot. Automatic detection lets this work only where it fits. The misspelling effect shows purchases capture meaning that words miss. The ranking that best serves users is also the one that pays best.",
+      "q": "And, of course, this algorithm automatically maximizes the revenue of the search engine.",
+      "p": "essay"
+     }
+    ]
+   },
+   {
+    "t": "Yahoo had reasons not to care",
+    "l": "In 1998 Yahoo profited from an inefficient ad market, so a system that priced ads accurately looked like a threat, not a gift.",
+    "c": [
+     {
+      "t": "The pitch met a blank face",
+      "l": "Graham jumped up and presented Revenue Loop to Jerry Yang, who showed no interest at all.",
+      "b": "The meeting was meant as a friendly check before an acquisition that was mostly decided. Graham treated it as a chance to show off his best idea. He took Yang's lack of curiosity for a poker face.",
+      "q": "We weren't expected to do more than chat and seem smart and reasonable.",
+      "p": "essay"
+     },
+     {
+      "t": "In 1998 everything was banner ads",
+      "l": "The web's money came from selling banner ads, and almost no one was thinking about ranking ads by results.",
+      "q": "Everyone is focused on this type of approach now, but few were in 1998. In 1998 it was all about selling banner ads.",
+      "p": "essay"
+     },
+     {
+      "t": "Advertisers were paying too much",
+      "l": "Ad buyers were paying far more for web ads than the traffic was really worth to them.",
+      "b": "Banner ads were sold without a tight link to whether they produced sales. In the boom, advertisers overpaid by a lot."
+     },
+     {
+      "t": "Fair prices would have cut Yahoo's income",
+      "l": "A system that charged advertisers what traffic was truly worth would have lowered what Yahoo earned.",
+      "k": "join",
+      "b": "Put together, the blank face makes sense. Yahoo sold banner ads, and advertisers overpaid for them. Revenue Loop would have tied price to real sales, and that would have exposed the overpayment. For a company living off a mispriced market, the more efficient system was bad news.",
+      "q": "In 1998, if advertisers paid the maximum that traffic was worth to them, Yahoo's revenues would have decreased.",
+      "p": "essay"
+     }
+    ]
+   },
+   {
+    "t": "Time reversed the verdict",
+    "l": "Years later the same approach was what everyone used, and the forgotten patent became important.",
+    "c": [
+     {
+      "t": "The idea became the industry standard",
+      "l": "By the 2000s ranking ads by bids and results was everywhere, and the executive remembered Revenue Loop first.",
+      "b": "Once advertisers stopped overpaying, search companies needed to charge what clicks were really worth. Pricing by results became the dominant model, so an idea that was ignored in 1998 now looked obviously right."
+     },
+     {
+      "t": "The patent moved on without its inventor",
+      "l": "After Graham left, the application kept moving through the system and was granted in 2003 without anyone telling him.",
+      "q": "That would be an important patent.",
+      "p": "essay"
+     },
+     {
+      "t": "The work kept value its makers forgot",
+      "l": "Something filed and forgotten during a startup's rush turned out to be worth a great deal once the world caught up.",
+      "k": "join",
+      "b": "The industry swung toward this approach, and the patent had quietly survived in the meantime. Together they turned a dismissed whiteboard pitch into a significant asset. Its value did not change. The market around it did."
+     }
+    ]
+   },
+   {
+    "t": "Lawyers blurred the clear writing",
+    "l": "In turning Graham's plain description into a formal patent, lawyers made parts of it worse and even broke an example.",
+    "c": [
+     {
+      "t": "A spell checker killed the example",
+      "l": "Someone corrected the deliberate misspelling \"compat disc player\", so the example about fixing misspellings no longer made sense.",
+      "b": "The passage was meant to show that a typo search could still find the right stores. Once the typo was fixed to \"compact disc player\", the example says the system helps a search that was never misspelled. The point disappeared.",
+      "q": "Some clever person with a spell checker reduced one section to Zen-like incomprehensibility",
+      "p": "essay"
+     },
+     {
+      "t": "Plain words became inflated words",
+      "l": "Simple phrases were swapped for stiff ones, like \"a lot of\" becoming \"considerable\".",
+      "b": "Graham points readers to the 1998 provisional application, the first rough filing, written before Viaweb could afford lawyers. He says that version reads better.",
+      "q": "back when we were still Viaweb and couldn't afford to pay lawyers to turn every a lot of into considerable",
+      "p": "essay"
+     },
+     {
+      "t": "Formal polish can erase meaning",
+      "l": "Editing that makes a text look official can destroy what it was trying to say.",
+      "k": "join",
+      "b": "The broken example and the inflated wording show the same thing. Changes made for correctness and formality, without understanding the content, can turn a clear idea into nonsense. The rough original kept the meaning that the polished version lost."
+     }
+    ]
+   },
+   {
+    "t": "Being early and right looks like being ignored",
+    "l": "When a good idea gets no response, the reason may be the incentives of the people judging it, not a flaw in the idea.",
+    "k": "join",
+    "b": "The essay's parts add up to one lesson. The mechanism was sound, since ranking by bid times purchases served users and revenue at once. Yahoo's indifference came from a mispriced market that rewarded the old way. Time showed the idea was right. Even its written form suffered from people who did not understand it.",
+    "c": [
+     {
+      "t": "Indifference can come from incentives",
+      "l": "People ignore an idea when it would hurt how they currently make money, even if the idea is good.",
+      "b": "Graham read Yang's silence as a poker face. It was really a sign that Yahoo did well under the existing system. A listener's reaction tells you about the listener's position as much as about the idea.",
+      "e": "A shop that profits from confusing prices won't be excited by a tool that makes prices easy to compare."
+     },
+     {
+      "t": "Markets drift toward honest prices",
+      "l": "Overpaying cannot last forever, and once it stops, systems that price things accurately win.",
+      "b": "The boom-era overpayment for banner ads ended. After that, the search business needed ads priced by what they produced, which is exactly what Revenue Loop did."
+     },
+     {
+      "t": "Judge the mechanism, then wait for its moment",
+      "l": "Decide if an idea is good by how it works, not by how it is received, and keep a clear record of it until its time comes.",
+      "k": "join",
+      "b": "If indifference can come from incentives, early rejection is weak evidence against an idea. If markets drift toward honest prices, a sound mechanism will eventually find its moment. Graham's idea was right in 1998 and valued after 2003. The clear first write-up, not the lawyered version, kept its meaning intact for that day."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

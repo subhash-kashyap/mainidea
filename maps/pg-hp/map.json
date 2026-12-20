@@ -1,0 +1,255 @@
+{
+ "slug": "pg-hp",
+ "title": "Hackers and Painters",
+ "author": "Paul Graham",
+ "year": "2003",
+ "kind": "essay",
+ "themes": [
+  "Design and products",
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Online essay, May 2003 (from a Harvard guest lecture). It has no page numbers, so quotes are cited by the part of the essay they come from.",
+  "url": "https://paulgraham.com/hp.html"
+ },
+ "tree": {
+  "t": "Hackers are makers, like painters",
+  "l": "Programming well is a creative craft like painting or architecture, not a science or an engineering job, so hackers should learn from other makers.",
+  "b": "Graham's central move is to put hackers in a different family. People picture hacking as cold and methodical, and painting as wild self-expression. He says both pictures are wrong. Hackers, painters, composers, architects and writers are all **makers**: people trying to make good things.\n\nOnce you see hacking this way, a lot follows. The labels \"computer science\" and \"software engineering\" start to look misleading. The best places to borrow ideas from become painting and writing, not math. And questions about how to learn, how to work, how to collaborate and what makes software great get new answers.",
+  "q": "What hackers and painters have in common is that they're both makers.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "From grad school to art school",
+    "l": "Graham studied painting right after a computer science PhD, and later built and sold a startup, which gave him a view from both sides.",
+    "k": "context",
+    "b": "People were surprised that someone into computers would also be into painting. That surprise is what the essay pushes against.\n\nHe also draws on running Viaweb, an early web store builder that Yahoo bought, and on what he found when he joined Yahoo afterward. The essay grew out of a guest lecture at Harvard that included an earlier talk at Northeastern."
+   },
+   {
+    "t": "The wrong labels mislead hackers",
+    "l": "Calling hacking \"science\" or \"engineering\" pushes hackers to judge and shape their work by standards that don't fit it.",
+    "c": [
+     {
+      "t": "Computer science is a grab bag",
+      "l": "The field lumps together mathematicians, people studying how computers behave, and hackers who build software, though these jobs have little in common.",
+      "b": "At one end are people who are really mathematicians. In the middle are people doing something like a natural history of computers, such as studying how data gets routed through networks. At the other end are hackers, for whom the computer is just a medium, the way concrete is for architects or paint for painters.\n\nOnly the middle group is doing anything like experimental science. Graham jokes that the field might one day break apart, giving independence to his \"native land\", hacking.",
+      "q": "Computer science is a grab bag of tenuously related areas thrown together by an accident of history, like Yugoslavia.",
+      "p": "On computer science",
+      "e": "It's as if mathematicians, physicists and architects all had to share one department."
+     },
+     {
+      "t": "Designers decide what, not just how",
+      "l": "Good software designers are like architects: their best work is deciding what to build, not just carrying out someone else's plan.",
+      "b": "The line between architecture and engineering falls between **what** and **how**. Engineers work out how to do a thing; architects decide what to do.\n\nThe two shouldn't be split too far apart, because you can't sensibly decide what to build without knowing how. At its best, hacking is creating the spec (the description of what the program should do), and the best way to create it turns out to be by building it.",
+      "q": "architects decide what to do, and engineers figure out how to do it.",
+      "p": "On software engineering"
+     },
+     {
+      "t": "Research papers reward ugly work",
+      "l": "Because hackers in universities are judged by papers, they drift toward awkward projects that make good papers instead of beautiful software.",
+      "b": "Research must be **original**, and the surest way to be original is to pick ground nobody else wants. Research must also be **substantial**, and clumsy systems produce meatier papers because you can write about all the obstacles. Starting from wrong assumptions creates the most to write about. Graham calls most of AI an example.\n\nBeautiful work, by contrast, often comes from small tweaks to something that exists or from combining old ideas in a slightly new way. That kind of work is hard to describe in a paper.",
+      "e": "If you assume knowledge can be stored as lists of logic statements, you'll have endless papers to write about making that work."
+     },
+     {
+      "t": "Good design is hard to measure",
+      "l": "Institutions use easy tests like publication counts because judging beautiful design takes taste, and the only real outside test is time.",
+      "b": "Universities count papers for the same reason schools use standardized tests and companies count lines of code: the tests are easy and sort of work.\n\nYou need a good sense of design to judge design, and people's confidence in their own taste doesn't track their actual taste. Over time beautiful things tend to last and ugly ones get thrown away, but that can take longer than a lifetime. So hackers must accept that luck plays a large part in their reputations. They still have it easier than painters, because fashion matters less in hacking.",
+      "q": "there is nothing so tempting as an easy test that kind of works.",
+      "p": "On judging hackers"
+     },
+     {
+      "t": "Theory envy and math envy",
+      "l": "Hackers need only a little theory, and copying mathematicians tempts people to chase problems that look formal instead of ones that matter.",
+      "b": "Working in a computer science department makes it tempting to think hacking is just applied theory. Graham felt guilty for years about forgetting his theory classes. He later decided he only needs a few basics, such as how fast and how memory hungry an algorithm is, Turing completeness, and the idea of a state machine.\n\n**Math envy** is the sciences' habit of making work look as mathematical as possible, because pages of formulas impress people. Writers and painters don't feel this pull, and if hackers saw themselves as makers they wouldn't either.",
+      "q": "Hackers need to understand the theory of computation about as much as painters need to understand paint chemistry.",
+      "p": "On theory"
+     },
+     {
+      "t": "The real danger is misunderstanding yourself",
+      "l": "Worse than being misjudged by others is when hackers believe the labels and stop doing the kind of work they're actually good at.",
+      "k": "join",
+      "b": "Each wrong label pulls hackers off course in its own way:\n\n- The grab bag name makes them feel they ought to act like scientists.\n- The engineering label shrinks them to people who carry out specs.\n- Paper counting and easy tests reward the wrong projects.\n- Theory and math envy send them to the wrong fields for ideas.\n\nTogether these point to one fix: look for ideas in fields full of makers. Graham found painting a much richer source than the theory of computation."
+     }
+    ]
+   },
+   {
+    "t": "Finding room to make things",
+    "l": "Neither universities nor big companies let hackers design freely, so hackers need startups or a day job plus their own projects.",
+    "c": [
+     {
+      "t": "Companies turn hackers into technicians",
+      "l": "Big companies have product managers design software and hackers merely build it, because that makes results more predictable.",
+      "b": "When Yahoo bought Viaweb, Graham said he just wanted to hack. At Yahoo that meant carrying out other people's designs: programmers turned product managers' visions into code.\n\nCompanies do this because few hackers can really design, and managers can't easily tell which ones. Design by committee lowers the **standard deviation** of the outcome, meaning fewer disasters. It also means fewer triumphs.",
+      "q": "Universities and research labs force hackers to be scientists, and companies force them to be engineers.",
+      "p": "On companies"
+     },
+     {
+      "t": "Startups win design wars in new markets",
+      "l": "A small team where the same people design and build can beat big companies, as long as it fights in a market nobody has fortified yet.",
+      "b": "Big companies don't need great products. They only need to be less bad than other big companies. So a startup that gets into a design war with one can outpace it.\n\nThe catch is that you can't fight a company hiding behind a monopoly, any more than you can hand to hand fight someone inside a castle. New markets are where this works, and Microsoft, Apple and Hewlett-Packard all started that way.\n\nStartups have costs, though. Graham hacked maybe a quarter of the time at Viaweb, and once found a dentist's chair restful compared to a board meeting.",
+      "q": "Big companies win by sucking less than other big companies.",
+      "p": "On startups",
+      "e": "Writing a better word processor than Microsoft Word would be easy, but Microsoft probably wouldn't even notice."
+     },
+     {
+      "t": "Fun work rarely pays",
+      "l": "People pay most to solve dull, nasty problems, so the most interesting things to build are often the least profitable.",
+      "b": "Prices follow supply and demand, and there's more demand for solving customers' everyday problems than for work that's fun. This is true for all makers, not just hackers.",
+      "e": "Acting off-Broadway pays less than wearing a gorilla suit at a trade show booth, and writing a programming language pays less than hooking a company's old database to its website."
+     },
+     {
+      "t": "The day job and open source",
+      "l": "Like musicians and writers, hackers can earn money with one kind of work and make beautiful things for love on the side, which is what open source already is.",
+      "k": "join",
+      "b": "The squeeze from each side leads here. Universities and companies won't let hackers design. Startups allow it but come with distractions, and the profitable problems are rarely the interesting ones. So you split your life: a day job for money and your real work for love.\n\nOpen source isn't a new idea, but every other kind of maker has arrived at the same model on their own. At Viaweb the main thing Graham asked candidates about was what they built in their spare time, because you can't do anything really well unless you love it.",
+      "q": "you have one kind of work you do for money, and another for love.",
+      "p": "On the day job",
+      "e": "Musicians often work in record stores, and a hacker working on a language might find a day job using it."
+     }
+    ]
+   },
+   {
+    "t": "Makers learn and build by doing",
+    "l": "Painters learn by painting and work out a picture as they go, and hackers should learn and program the same way.",
+    "c": [
+     {
+      "t": "Hackers start original, then get good",
+      "l": "Hackers learn mostly by writing their own programs from a young age, the reverse of scientists, who copy known results before doing new work.",
+      "b": "Most hackers learn by writing programs of their own at thirteen, not in college courses.\n\nIf you look at a painter's work in order, each painting builds on earlier ones, and good ideas often show up first in small form in older paintings. Graham suggests hackers could start over from scratch more often, as painters do, instead of patching one project for years.\n\nScientists learn through labs and problem sets that repeat work someone already did. Hackers do original work from day one. It's just very bad at first.",
+      "q": "So hackers start original, and get good, and scientists start good, and get original.",
+      "p": "On learning"
+     },
+     {
+      "t": "Learn by studying great examples",
+      "l": "Painters copy the masters and writers rewrite great essays, and hackers can read the source code of good programs the same way.",
+      "b": "For a painter, a museum is a library of techniques, and copying a painting forces you to look closely at how it was made. Benjamin Franklin learned to write by summarizing essays by Addison and Steele and then trying to rewrite them. Raymond Chandler did the same with detective stories.\n\nA less noticed benefit of open source is that it makes good code easy to study. When Graham learned, the one big body of code around was Unix, and most people read it in illicit photocopies of John Lions' book, written in 1977 but not allowed to be published until 1996."
+     },
+     {
+      "t": "Programming is sketching",
+      "l": "Instead of planning a whole program on paper first, good hackers write rough code and gradually beat it into shape, the way painters revise a sketch.",
+      "b": "Graham was taught to work a program out fully on paper and treat debugging as a final cleanup. He actually wrote broken code and refined it, so programming felt like nothing but debugging. He felt bad about this until he saw that painters and architects have a name for it: **sketching**.\n\nPaintings grow by gradual refinement, and X-rays show limbs moved and faces adjusted. Specs won't be perfect either, so programs should let them change along the way. Graham warns against **premature design**, deciding too early what a program should do, just as programmers already warn against premature optimization.",
+      "q": "You should figure out programs as you're writing them, just as writers and painters and architects do.",
+      "p": "On sketching"
+     },
+     {
+      "t": "A language should be a pencil",
+      "l": "If programs are worked out while writing them, the programming language must make changing your mind easy.",
+      "b": "A programming language is a tool for thinking up programs, not for writing down ones you've already thought of. Graham pictures strict **static typing** (declaring up front exactly what kind of data each thing holds) as a strict old aunt of a compiler you must sit politely with.\n\n**Dynamic typing** helps because you don't commit to data formats early. But the biggest help is a very **abstract** language, one that says a lot in little code, because the easiest program to change is a short one.",
+      "q": "It should be a pencil, not a pen.",
+      "p": "On languages",
+      "e": "Like oil paint, which lets a painter scrape off and repaint a face."
+     },
+     {
+      "t": "Leave room to change your mind",
+      "l": "Learning, building and choosing tools all come down to one rule: don't lock the design in early, let the work teach you what it should be.",
+      "k": "join",
+      "b": "Each part points the same way:\n\n- Learning by doing means you discover as you go.\n- Studying examples feeds that discovery with good models.\n- Sketching treats the first version as a draft to be reshaped.\n- A pencil-like language makes reshaping cheap.\n\nThis is also why startups have an edge here: big company structure makes changing specs on the fly hard."
+     }
+    ]
+   },
+   {
+    "t": "The habits of a craftsman",
+    "l": "Great makers care about hidden details, manage their own energy, and share work in clearly owned pieces.",
+    "c": [
+     {
+      "t": "Make unseen parts beautiful too",
+      "l": "Leonardo painted every leaf of a background bush, and great software is likewise beautiful even in code nobody is meant to see.",
+      "b": "In his portrait of Ginevra de Benci, Leonardo carefully painted each leaf of the juniper bush behind her head, though most painters would have treated it as mere framing. How hard he worked didn't depend on how closely anyone would look.\n\nAdded up, hidden details become visible. People stop at the portrait before they even see Leonardo's name. Graham says he is fanatical about badly indented code and ugly variable names for the same reason.",
+      "q": "Relentlessness wins because, in the aggregate, unseen details become visible.",
+      "p": "On relentlessness"
+     },
+     {
+      "t": "Ride the cycles of inspiration",
+      "l": "Creative energy comes and goes, so save easy tasks for low moments to keep from stalling.",
+      "b": "A mere implementer could dig through a spec like a ditch. A creator depends on inspiration, which comes in cycles: sixteen hour days on a new project, then stretches where nothing seems interesting.\n\nLike easing off the clutch on a hill so you don't stall, mixing in routine tasks keeps ambition going. For Graham that can mean saving up bugs. Debugging is a fully defined problem: the program should do x and does y, and you know you'll win.",
+      "q": "It's as relaxing as painting a wall.",
+      "p": "On work cycles"
+     },
+     {
+      "t": "Collaborate on separately owned parts",
+      "l": "Old masters' workshops split paintings into parts with one painter each, and software teams should split code into modules with clear owners.",
+      "b": "Much great art was made by several hands. Leonardo painted an angel in his master Verrocchio's Baptism of Christ. Masters did the main figures and assistants did the rest, but nobody painted over another person's work.\n\nCode that three or four people hack on, with nobody owning it, decays and fills with **cruft** (leftover junk). Graham's fix: sharp modules, each with one owner, joined by carefully designed interfaces.",
+      "q": "When a piece of code is being hacked by three or four different people, no one of whom really owns it, it will end up being like a common-room.",
+      "p": "On collaboration"
+     },
+     {
+      "t": "Care that survives no one watching",
+      "l": "The craftsman's habits all come from treating the work as something you are personally responsible for, down to the last hidden detail.",
+      "k": "join",
+      "b": "Polishing hidden parts, managing your own moods, and owning a clear piece of a shared project are three sides of one attitude: the work is yours. Detail shows care for the work itself. Managing cycles keeps the care going over time. Clear ownership keeps care from thinning out when many people share a project."
+     }
+    ]
+   },
+   {
+    "t": "Empathy makes a hacker great",
+    "l": "Software, like painting, is made for people, so the biggest difference between good and great hackers is the ability to see through users' eyes.",
+    "q": "Empathy is probably the single most important difference between a good hacker and a great one.",
+    "p": "On empathy",
+    "c": [
+     {
+      "t": "Empathy is not self-sacrifice",
+      "l": "Seeing things from someone else's view doesn't mean doing what they want; it means understanding them, even an opponent.",
+      "b": "As a child Graham heard \"see it from their point of view\" as \"do what they want\", so he avoided it. He later decided it is almost the secret of success. In war you understand the enemy precisely to act against them.",
+      "e": "At Viaweb, stuck between two options, they asked what competitors would hate most, and once copied a rival's useless feature in an afternoon just to take away its bragging point."
+     },
+     {
+      "t": "Software must explain itself to users",
+      "l": "Users arrive with no preparation and won't read the manual, so software has to do what they guess it will.",
+      "b": "A good test of empathy is watching someone explain a technical idea to a non-expert. The bad explainer answers \"what is a programming language?\" with talk of compilers and object code, words the listener can't know either.\n\nWriting good software means grasping how little users understand. Graham's best example is the original 1985 Macintosh, which just worked. Most great paintings are of people for a similar reason: people are what people care about."
+     },
+     {
+      "t": "Code must explain itself to readers",
+      "l": "Programs are read by people, including your future self, so they should be written to be understood.",
+      "b": "Graham's favorite quote about programming opens Structure and Interpretation of Computer Programs. Many hackers return to their own code after six months and can't tell how it works.\n\nHe doesn't think the answer is lots of comments. A good language should express algorithms better than English, and comments belong only where something tricky needs a warning, like arrows on a road only at the sharp curves.",
+      "q": "Programs should be written for people to read, and only incidentally for machines to execute.",
+      "p": "On readable code"
+     },
+     {
+      "t": "Smart doesn't mean unempathetic",
+      "l": "Lack of empathy has become linked with intelligence, even fashionable, but the two aren't really connected.",
+      "b": "You can do well in math and science without empathy, and those fields have many smart people, so the traits got associated. But plenty of not so smart people lack empathy too, like talk show callers whose questions hosts have to rephrase.\n\nGraham does note that hackers can skip empathy when building text editors and compilers, since they are the typical users of those."
+     },
+     {
+      "t": "Make things for people, not machines",
+      "l": "Empathy turns software from something that merely runs into something people can use and understand.",
+      "k": "join",
+      "b": "Freeing empathy from self-sacrifice makes it a tool, not a duty. Applying it to users gives software that explains itself. Applying it to readers gives code that explains itself. Separating it from intelligence means even very smart hackers have to work at it. Put together, a hacker's real audience is people, as a painter's always was."
+     }
+    ]
+   },
+   {
+    "t": "Hacking is an art in its golden age",
+    "l": "If hacking is a maker's art, it is a new medium in its first and best generation, and its future standing depends on what hackers do with it now.",
+    "k": "join",
+    "b": "Everything before feeds this. Escaping the wrong labels, finding room to work, working like a sketcher, caring like a craftsman and building for people are what it takes to do great work in a medium. The remaining question is whether hacking is as worthwhile as painting, since you only get one life.",
+    "c": [
+     {
+      "t": "Prestige arrives centuries late",
+      "l": "Painting looks grand today because of work done five hundred years ago that people at the time didn't rate so highly.",
+      "b": "Hacking doesn't seem as cool as painting now, but painting didn't seem as cool in its own glory days either.",
+      "q": "It's like light from a distant star.",
+      "p": "On prestige",
+      "e": "The Duke of Urbino would have been startled to learn he'd be remembered mainly as the man with the odd nose in a Piero della Francesca painting."
+     },
+     {
+      "t": "The great work comes early",
+      "l": "In most media the best work is done in the first couple of generations, while everything is still being explored.",
+      "b": "Paintings from 1430 to 1500 remain unsurpassed. Shakespeare arrived just as professional theater began and pushed it so far that every playwright since has lived in his shadow. Albrecht Durer did the same for engraving and Jane Austen for the novel. Hacking seems to be in that phase now.",
+      "q": "A new medium appears, and people are so excited about it that they explore most of its possibilities in the first couple generations.",
+      "p": "On new media"
+     },
+     {
+      "t": "Its worth depends on what we make",
+      "l": "Hacking's eventual standing isn't fixed; the great work of today's hackers will decide it, as Leonardo's helped decide painting's.",
+      "k": "join",
+      "b": "Because prestige lags, nobody can yet tell how cool hacking is. Because great work clusters early, now is the moment that will decide it. Painting wasn't as cool in Leonardo's time as his work helped make it, and hackers are in the same position with their medium.",
+      "q": "How cool hacking turns out to be will depend on what we can do with this new medium.",
+      "p": "Closing"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

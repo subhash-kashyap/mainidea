@@ -1,0 +1,161 @@
+{
+ "slug": "pg-control",
+ "title": "Founder Control",
+ "author": "Paul Graham",
+ "year": "2010",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, December 2010. It has no page numbers, so quotes are cited by paragraph of the essay body (para 1 begins 'Someone we funded').",
+  "url": "https://paulgraham.com/control.html"
+ },
+ "tree": {
+  "t": "Founder board control is becoming the norm",
+  "l": "Founders keeping a majority on their company's board after the first big VC round is already common, will soon be normal, and will cost VCs little.",
+  "b": "A startup's **board of directors** makes the biggest decisions, including whether to replace the CEO. For a long time, raising a **series A** (the first large round from venture capitalists, or VCs) meant the founders gave up their majority on that board.\n\nGraham argues this is changing fast. Strong founders already keep control, the best startups will make it standard, and VCs will adapt by persuading founders instead of overruling them, and by picking founders they can trust.",
+  "q": "And barring financial catastrophe, I think in the coming year it will become the norm.",
+  "p": "para 6",
+  "c": [
+   {
+    "t": "A founder was told it never happens",
+    "l": "Graham wrote this after a founder he funded said VCs told him founders almost never keep board control after a series A.",
+    "k": "context",
+    "b": "Graham ran **Y Combinator** (YC), which funds very young startups. One of its founders was talking to VCs and heard that keeping board control was unheard of.\n\nUnsure how often it really happened, Graham emailed the private mailing list of YC founders to ask. The replies became the evidence for this essay."
+   },
+   {
+    "t": "The old rule is already breaking",
+    "l": "The traditional series A setup took the founders' majority away, but many founders are now refusing that deal and getting away with it.",
+    "c": [
+     {
+      "t": "The standard board left founders outvoted",
+      "l": "The usual series A board gave founders fewer than half the seats, so the investors' side could outvote them.",
+      "b": "Ten years before the essay, the classic board had five seats: two founders, two VCs and one **independent** member (someone tied to neither side). A newer version was one founder, one VC and one independent.\n\nEither way the founders hold a minority, so whoever wins over the independent decides."
+     },
+     {
+      "t": "Famous founders kept control anyway",
+      "l": "Mark Zuckerberg at Facebook and Mark Pincus at Zynga both kept control of their boards through the series A.",
+      "b": "Zuckerberg still held that control years later. The question Graham asks is whether cases like these are just rare outliers or a sign of something wider."
+     },
+     {
+      "t": "A dozen YC startups did it too",
+      "l": "Graham's informal survey turned up about twelve YC-funded companies where founders still held a board majority after their series A.",
+      "q": "In a dozen companies we've funded, the founders still had a majority of the board seats after the series A round.",
+      "p": "para 4"
+     },
+     {
+      "t": "VCs shame founders for even asking",
+      "l": "Many VCs act as if wanting control makes you naive or a control freak, though the founders who got it were neither.",
+      "b": "This pressure is a negotiating tactic. If asking feels embarrassing, fewer founders ask.\n\nGraham's reply: if these founders are control freaks, they are the Zuckerberg kind, the kind VCs should want more of.",
+      "q": "they are, like Mark Zuckerberg, the kind of noobs and control freaks VCs should be trying to fund more of.",
+      "p": "para 5"
+     },
+     {
+      "t": "Keeping control is no longer rare",
+      "l": "With famous examples and a dozen quiet ones, founder control has passed the point of being unusual, and things are at a tipping point.",
+      "k": "join",
+      "b": "The old board recipe shows what the norm was. Zuckerberg and Pincus show it could be broken at the top. The dozen YC companies show it is happening routinely. The shaming shows VCs' talk lags behind reality. Together they say the norm is ready to flip.",
+      "q": "Founders retaining control after a series A is clearly heard-of.",
+      "p": "para 6"
+     }
+    ]
+   },
+   {
+    "t": "Board control is real but not total",
+    "l": "Holding most board seats doesn't let founders do anything they like, but it does tilt every disagreement their way.",
+    "c": [
+     {
+      "t": "Investors keep vetoes on big moves",
+      "l": "Investors usually get the right to block certain huge decisions, like selling the company, however many seats they hold.",
+      "e": "Even if founders control the board, investors with a veto could stop them from accepting a buyout offer."
+     },
+     {
+      "t": "Decisions happen before the vote",
+      "l": "Boards rarely split on a vote, because the real deciding is done in the discussion beforehand.",
+      "q": "Matters are decided in the discussion preceding the vote, not in the vote itself, which is usually unanimous.",
+      "p": "para 7"
+     },
+     {
+      "t": "The side that would lose backs off",
+      "l": "When opinions differ, whoever knows they'd lose a vote pushes less hard, so the majority's view quietly wins.",
+      "b": "This is what board control means in practice. It works through the shadow of a vote that rarely gets taken.",
+      "e": "If investors know founders have three of five seats, they argue their case but won't fight to the end on a disputed hire."
+     },
+     {
+      "t": "The board still serves the shareholders",
+      "l": "A board, even a founder-controlled one, has a duty to act in the interest of everyone who owns shares.",
+      "b": "So founders with control are not free to do whatever they want. They must still argue that their choice is best for the owners as a group."
+     },
+     {
+      "t": "Your view of the shareholders' interest prevails",
+      "l": "With a majority, founders' judgement about what's best for the company tends to win, which changes how the whole company feels.",
+      "k": "join",
+      "b": "Vetoes and shareholder duty set the limits. Pre-vote discussion and the losing side backing off show where the power really works. What's left is real influence: the founders' reading of what's good for owners usually carries.\n\nIf that becomes the norm, Graham says, it changes the feel not just of single companies but of the whole startup world.",
+      "q": "So while board control is not total control, it's not imaginary either.",
+      "p": "para 8"
+     }
+    ]
+   },
+   {
+    "t": "The switch could happen fast",
+    "l": "The new norm may spread quickly because the best startups lead it and VC resistance is more about pride than principle.",
+    "c": [
+     {
+      "t": "The best startups set the trend",
+      "l": "Only startups with strong bargaining power can keep control, and those are the ones others copy.",
+      "b": "Both other startups and VCs take their cues from the most successful companies. When the leaders keep control, it starts to look normal for everyone.",
+      "q": "the startups that can retain control tend to be the best ones.",
+      "p": "para 9"
+     },
+     {
+      "t": "VCs bargain hard to save face",
+      "l": "Many VCs don't care much about board control itself; they just don't want to look beaten in front of their partners.",
+      "b": "A VC who signs a **term sheet** (the summary of the deal) wants to report good terms back to the firm. Giving up board control reads as losing.",
+      "q": "They just don't want to seem like they had to make concessions.",
+      "p": "para 10"
+     },
+     {
+      "t": "Once it's not a concession, it spreads",
+      "l": "If letting founders keep control stops looking like a loss for the VC, the main reason to resist disappears and it becomes common quickly.",
+      "k": "join",
+      "b": "The top startups make founder control normal. Normal things aren't counted as concessions. And since VC resistance was mostly about not appearing to concede, the resistance melts once the perception changes."
+     }
+    ]
+   },
+   {
+    "t": "VCs will persuade, not compel",
+    "l": "The change costs VCs little: they can still win arguments, the companies where they'd need force aren't the winners, and it pushes them to back trustworthy founders.",
+    "k": "join",
+    "b": "This is what the other parts add up to. Founder control is already here, it gives founders real but bounded power, and it will spread fast. The remaining question is what it does to investors, and Graham's answer is that it changes their role from boss to adviser.",
+    "c": [
+     {
+      "t": "Convincing still works",
+      "l": "Without a board majority, VCs can still change founders' minds by making good arguments; they just can't force them.",
+      "b": "Graham notes this is like many changes forced on VCs: it turns out to be less of a problem than they fear.",
+      "q": "VCs will still be able to convince; they just won't be able to compel.",
+      "p": "para 11"
+     },
+     {
+      "t": "Forced cases aren't the big hits",
+      "l": "VCs earn most of their money from a few huge successes, and those are not the startups where investors had to overrule the founders.",
+      "b": "Venture returns are lopsided: one giant winner can pay for many failures. The companies where VCs needed to force decisions are rarely those winners, so losing the power to force costs little.",
+      "q": "VCs make most of their money from a few big hits, and those aren't them.",
+      "p": "para 11"
+     },
+     {
+      "t": "Choose founders you can trust",
+      "l": "If VCs can't fire the founders later, they must pick founders they trust from the start, which is what they should have done anyway.",
+      "k": "join",
+      "b": "Persuasion replaces force, and force was never what produced the big wins. So the real work moves to the moment of choosing. Founder control acts as a filter that makes VCs better at their actual job: judging people.",
+      "q": "If they know they can't fire the founders, they'll have to choose founders they can trust.",
+      "p": "para 12"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -35,6 +35,7 @@ MODELS = {
 MAX_OUT = 64000
 MAX_INPUT = 900_000   # leave room in the 1M context for the reply and the fix-up turns
 ROUNDS = 3            # fix-up turns after the first answer
+LONG = 150_000        # above this many tokens, cache the source for an hour: a long first answer can outlast the 5-minute cache
 THEME_NAMES = [t[0] for t in THEMES]
 
 
@@ -114,9 +115,11 @@ class OverBudget(Exception):
 
 def cost_of(usage, price):
     _, pin, pout, pread, pwrite = price
+    written = usage.cache_creation_input_tokens or 0
+    hour = getattr(getattr(usage, "cache_creation", None), "ephemeral_1h_input_tokens", 0) or 0
     return (usage.input_tokens * pin + usage.output_tokens * pout
             + (usage.cache_read_input_tokens or 0) * pread
-            + (usage.cache_creation_input_tokens or 0) * pwrite) / 1e6
+            + (written - hour) * pwrite + hour * pin * 2) / 1e6  # 1-hour cache writes cost twice the input price
 
 
 # ---------------------------------------------------------------- prompt
@@ -150,9 +153,10 @@ def system_prompt():
     return SYSTEM.format(method=method_text(), themes=json.dumps(THEME_NAMES))
 
 
-def first_turn(source, slug):
+def first_turn(source, slug, hour=False):
+    cache = {"type": "ephemeral", "ttl": "1h"} if hour else {"type": "ephemeral"}
     return [
-        {"type": "text", "text": f"<source>\n{source}\n</source>", "cache_control": {"type": "ephemeral"}},
+        {"type": "text", "text": f"<source>\n{source}\n</source>", "cache_control": cache},
         {"type": "text", "text": f'Read the whole source above, then write its concept map. Use "slug": "{slug}". Page numbers: the text marks "=== page N ===" (PDF index) or "=== section N ===" (EPUB file order); cite a printed page number when the text shows one, otherwise the section, and say which in source.label.'},
     ]
 
@@ -221,11 +225,14 @@ def branch_one(client, ledger, model, slug, src_dir, maps_dir, log):
     if n_in > MAX_INPUT:
         return {"slug": slug, "built": False, "problems": f"source is {n_in:,} tokens, over the {MAX_INPUT:,} limit; needs splitting"}
     log(f"{slug}: {n_in:,} input tokens, {price[0]}")
+    hour = n_in > LONG
+    if hour:
+        messages = [{"role": "user", "content": first_turn(source, slug, hour=True)}]
 
     m, last, count = None, [], 0
     for rnd in range(ROUNDS + 1):
         # worst case: the whole prompt written to cache plus a full-length reply, plus prior turns
-        worst = (n_in + 8000 * rnd) * price[4] / 1e6 + MAX_OUT * price[2] / 1e6
+        worst = (n_in + 8000 * rnd) * (price[1] * 2 if hour else price[4]) / 1e6 + MAX_OUT * price[2] / 1e6
         if not ledger.reserve(worst):
             raise OverBudget(f"{slug}: next call could pass the ${ledger.limit:.0f} limit (spent ${ledger.spent:.2f})")
         try:

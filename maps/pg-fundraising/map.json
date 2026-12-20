@@ -1,0 +1,293 @@
+{
+ "slug": "pg-fundraising",
+ "title": "A Fundraising Survival Guide",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay (paulgraham.com, August 2008). No page numbers, so quotes are cited by the essay's own section headings and note numbers.",
+  "url": "https://paulgraham.com/fundraising.html"
+ },
+ "tree": {
+  "t": "Survive fundraising by guarding morale and momentum",
+  "l": "Raising money is so brutal it can kill a startup by itself, so founders need survival habits that protect their spirits and keep the company moving.",
+  "b": "Graham ranks fundraising as the second biggest killer of startups, after failing to make something people want. It doesn't only kill when you fail to get money. **The process itself** eats attention, stalls the company and crushes morale.\n\nSo he offers techniques that have little to do with *convincing* investors. They are about *surviving* them, the way a climber needs survival skills that are separate from climbing skills.",
+  "q": "If you let the difficulty of raising money destroy your morale, it will become a self-fulfilling prophecy.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2008 as co-founder of Y Combinator, after watching many funded startups struggle to raise their next round.",
+    "k": "context",
+    "b": "Y Combinator funds batches of young startups and then introduces them to investors at Demo Day. By 2008 Graham had seen enough of these founders go through fundraising to notice a pattern: the ones who failed were often beaten less by rejection than by being surprised and worn down by it.\n\nHe also draws on his own startup, Viaweb, which made software for online stores and was later sold to Yahoo."
+   },
+   {
+    "t": "The investor market is wildly unstable",
+    "l": "Fundraising is hard because a handful of nervous, unsure investors who copy each other make up a market that swings violently.",
+    "c": [
+     {
+      "t": "Markets reward results, not effort",
+      "l": "Investors judge your startup the way customers judge a product, so trying hard earns you no credit.",
+      "b": "People coming from school or big companies are used to teachers and bosses who cut you a break for a valiant effort. Markets don't. An investor who likes you might back your *next* startup, but not the one that's failing now.",
+      "q": "Customers don't care how hard you worked, only whether you solved their problems.",
+      "p": "Introduction"
+     },
+     {
+      "t": "Too few investors for a fair market",
+      "l": "You'll rarely have more than about ten interested investors, so one person's mood can swing your whole outcome.",
+      "b": "Selling to customers works partly because there are many of them, and odd choices average out. With only a few investors, nothing averages out. The randomness of any single one of them matters a lot.",
+      "e": "If one of your eight interested investors has a bad week and drops out, you've lost an eighth of your entire market."
+     },
+     {
+      "t": "Big bets on the unknown breed indecision",
+      "l": "Investors must make large decisions about things they don't understand, which makes them hot one day and silent the next.",
+      "b": "Graham says all investors, his own firm included, are by ordinary standards incompetent: they're usually wrong about things they don't understand. Yet every check feels large to whoever writes it. That mix makes them skittish.\n\nWhen they can't decide, they often blame the startup. \"You're too early for us\" really means \"we can't figure out yet whether you'll succeed.\" Nobody would call Google too early an hour after it was founded.",
+      "q": "They're not playing games with you. They just can't make up their minds.",
+      "p": "Introduction"
+     },
+     {
+      "t": "Investors follow each other's opinions",
+      "l": "Investors all know each other, and what others think of you is the biggest factor in what each of them thinks.",
+      "b": "In most markets, fear and greed balance out: if everyone hates something, it gets cheap and someone buys it. Here the opposite happens. Interest attracts interest and doubt spreads doubt.\n\nThe influence runs two ways. **Directly**, through buzz around a hot startup. **Indirectly**, through the founders: lots of investor interest makes founders more confident, and confidence makes them more attractive to other investors.",
+      "q": "No one is interested in a startup that's a \"bargain\" because everyone else hates it.",
+      "p": "Introduction"
+     },
+     {
+      "t": "A herd that flinches all at once",
+      "l": "Few players who don't act independently form a system where one bad reaction can make the whole group pull back.",
+      "k": "join",
+      "b": "The parts combine. Markets don't forgive, and there are too few investors to smooth out each one's random swings. Each investor wavers because the stakes are high and the knowledge is thin, and they all watch each other.\n\nGraham compares the result to a primitive sea creature: irritate one extremity and the whole thing contracts violently. That instability is why founders have to plan for things to go worse than they look.",
+      "q": "where you irritate one extremity and the whole thing contracts violently.",
+      "p": "Introduction"
+     }
+    ]
+   },
+   {
+    "t": "Bootstrapping is no real escape",
+    "l": "Skipping investors by living off your own revenue almost always means years of consulting, which is a slower kind of pain.",
+    "c": [
+     {
+      "t": "You can't create instant customers",
+      "l": "Any product takes an unpredictable stretch of time to sell enough to cover costs, and founders need to eat in the meantime.",
+      "b": "Viaweb charged a lot for its software, yet it would have taken at least a year before revenue covered even its tiny costs. The founders didn't have a year of savings.\n\nIf you remove the \"bootstrapped\" companies that were really funded by savings or a day job, what's left either got lucky or started as consulting firms that slowly became product companies.",
+      "e": "A two-person team with a great app still needs months of sales before the money pays rent."
+     },
+     {
+      "t": "Consulting is slow, and slowness can be fatal",
+      "l": "Doing client work to fund your product works only if nobody else is racing to build the same thing.",
+      "b": "Consulting is the one bootstrap option you can count on, but its pain lasts years. That's fine for an idea so odd no one else will think of it: Joshua Schachter built Delicious on the side while working on Wall Street. For an obviously needed product, a part-time builder gets beaten.\n\nThe fact that bootstrapped startups become *famous* for being bootstrapped is itself a warning: if it worked well, it would be normal. One VC even said he avoids such companies because consulting leaves bad habits in the culture."
+     },
+     {
+      "t": "Tech gets cheap, living doesn't",
+      "l": "Starting a company keeps getting cheaper, but the founders' own rent and food don't, so most will still need outside money.",
+      "q": "Technology tends to get dramatically cheaper, but living expenses don't.",
+      "p": "Bootstrapping (= Consulting)"
+     },
+     {
+      "t": "Choose the short, sharp pain",
+      "l": "Since both paths hurt, raising money is usually better, because new technology is worth more now than later.",
+      "k": "join",
+      "b": "Customers don't arrive instantly, consulting drags on while rivals move, and cheaper technology doesn't cover living costs. So the choice is between a brief intense pain and a long dull ache.\n\nFor the same total pain, speed wins. But raising money is still a big evil, which is why the rest of the essay is about surviving it.",
+      "q": "you can choose your pain: either the short, sharp pain of raising money, or the chronic ache of consulting.",
+      "p": "Bootstrapping (= Consulting)"
+     }
+    ]
+   },
+   {
+    "t": "Guard your morale against the process",
+    "l": "What breaks founders is the gap between how hard they expected fundraising to be and how hard it really is.",
+    "c": [
+     {
+      "t": "Assume every deal will fall through",
+      "l": "Keep your expectations low, because the disappointment is what does the real damage.",
+      "b": "Founders are optimists, which helps in building technology but hurts in fundraising. Y Combinator has a mantra, \"Deals fall through,\" and Graham says its predictive power is amazing. It applies to acquirers too.\n\nIt's flattering when famous investors seem interested, and easy to start counting on the money. You have to resist that on purpose: \"tie yourself to the mast.\"",
+      "q": "What kills you is the disappointment.",
+      "p": "1. Have low expectations"
+     },
+     {
+      "t": "Deals don't firm up like ordinary plans",
+      "l": "Normal shared plans get more solid over time, but deals often collapse right at the end, so everyday instincts mislead you.",
+      "b": "Often the other side doesn't really work out what it wants until the last moment. So you can't read a deal's progress the way you'd read friends planning a trip. Graham says you must switch off those intuitions and become \"pathologically cynical.\"",
+      "q": "Deals often fall through at the last moment.",
+      "p": "1. Have low expectations"
+     },
+     {
+      "t": "Don't take rejection personally",
+      "l": "A rejection might mean something, so handle it with precision instead of either ignoring it or being crushed by it.",
+      "c": [
+       {
+        "t": "VCs reject almost everyone",
+        "l": "A venture capitalist does maybe one or two deals a year, so even great founders are usually turned down.",
+        "b": "David Hornik of August Capital gave Graham his numbers: 500 to 800 plans read, 50 to 100 first meetings, about 20 companies he got interested in, about 5 he worked on seriously, and 1 to 2 deals a year. That limit comes from how a VC partner's job works, not from how many good startups show up.\n\nAngels, people investing their own money, reject less often.",
+        "e": "Being turned down by a VC is a bit like not getting into a school that admits one applicant in five hundred."
+       },
+       {
+        "t": "Great startup ideas look wrong",
+        "l": "To be both good and new, an idea usually has to seem bad to most people, so ordinary judges miss it.",
+        "b": "If a good idea looked good to everyone, someone would already be doing it. So judging startups takes a contrarian mind. Most VCs are \"money guys,\" not makers, and not very imaginative. Angels, many of them former founders, are better at seeing novel ideas.\n\nGraham adds that the most successful VCs tend to be the least VC-like.",
+        "q": "great startup ideas tend to seem wrong.",
+        "p": "6. Don't take rejection personally"
+       },
+       {
+        "t": "Sort rejections into usable data",
+        "l": "When investors give specific reasons, check whether they're right, and fix real problems, but you are the expert who decides.",
+        "b": "Don't let rejections pile up into a vague heap that whispers \"no one likes us.\" Sort and analyze them. Then you know exactly how big your problem is and what to do about it.",
+        "q": "use the data that's in it, and not what's not.",
+        "p": "6. Don't take rejection personally"
+       },
+       {
+        "t": "A no grades the pitch more than the startup",
+        "l": "Since rejections are common and judges are poor, a no says little about your company but often shows where your pitch loses people.",
+        "k": "join",
+        "b": "Terrible odds and weak judgment mean a rejection isn't a verdict on your startup. Precise sorting turns what's left into something useful: a map of where investors drop off. Graham warns against simply deciding \"investors are stupid.\" Often they are, but find exactly where you lose them and change that."
+       }
+      ]
+     },
+     {
+      "t": "If no can't surprise you, it can't break you",
+      "l": "Expecting deals to fail and reading each rejection coldly keeps your spirits intact, and spirits are what keep a startup alive.",
+      "k": "join",
+      "b": "Low expectations stop the crash of disappointment. Knowing deals end late stops false hope from building up. Precise handling of rejection turns pain into information.\n\nTogether they protect morale, which matters doubly: startups live or die on it, and investors read your morale as a sign of how you'll do.",
+      "q": "Startups live or die on morale.",
+      "p": "Introduction"
+     }
+    ]
+   },
+   {
+    "t": "Keep the company moving",
+    "l": "Fundraising tends to freeze a startup, so you must protect the actual work and get the money business over with quickly.",
+    "c": [
+     {
+      "t": "Keep building while you raise",
+      "l": "Investor meetings swallow whole days, and a stalled company becomes less attractive to the very investors causing the stall.",
+      "b": "One meeting a day eats the day: travel, preparation, and brooding afterward. The best fix is to split the founders, with one handling investors while the others keep building. This works better with three founders than two, and when the leader isn't also the lead programmer. Even then the company moves at about half speed.\n\nA two-week interruption becomes four months. Investors want dynamic companies, so they lose interest in one that's done nothing new, without realizing they're reacting to damage their own indecision caused.",
+      "q": "Fit meetings with investors into the spare moments in your development schedule, rather than doing development in the spare moments between meetings with investors.",
+      "p": "2. Keep working on your startup",
+      "e": "Shipping a new feature or a traffic jump during the raise gives you something fresh to show at the next meeting."
+     },
+     {
+      "t": "Take a good offer and close fast",
+      "l": "Treat fundraising as if it's always going badly, so accept reasonable terms from a reputable investor and turn interest into money right away.",
+      "b": "Your own self-deception plus an unstable system mean things are probably worse than they look, or soon could be. Some startups turned down good offers, held out for better ones, and won. Graham calls that Russian roulette.\n\nInterest doesn't keep. You can't even tell whether an investor is truly interested (neither can they) until you try to turn it into money. So with a hot prospect, either close them now or write them off.",
+      "q": "if someone reputable offers you funding on reasonable terms, take it.",
+      "p": "3. Be conservative"
+     },
+     {
+      "t": "Downshift into consulting to survive",
+      "l": "If you can't raise money at all, doing client work with your product can keep you alive, as long as you don't get stuck there.",
+      "b": "It suits some startups more than others. A company making website-building software could build sites for clients with it; Google couldn't have done the same. It even has upsides: you learn your users closely and may land big-name clients.\n\nViaweb built merchants' sites for free to win users, but never charged for it, so customers wouldn't treat them as consultants. Only a product company scales.",
+      "q": "It's a bit like anaerobic respiration: not the optimum solution for the long term, but it can save you from an immediate threat.",
+      "p": "7. Be able to downshift into consulting (if appropriate)"
+     },
+     {
+      "t": "Funding serves the product, never the reverse",
+      "l": "Put the startup first, because companies win by making great products, not by landing great rounds.",
+      "k": "join",
+      "b": "Building during the raise keeps you attractive and cheerful. Closing quickly shortens the stall. A consulting fallback keeps you alive if money never comes. All three point the same way: the raise is a means, and the work is the point.",
+      "q": "Startups don't win by getting great funding rounds, but by making great products.",
+      "p": "3. Be conservative"
+     }
+    ]
+   },
+   {
+    "t": "Strengthen your hand with investors",
+    "l": "You can make the process less dangerous by needing investors less, picking them carefully, and forcing them toward a decision.",
+    "c": [
+     {
+      "t": "Don't fix the amount you need",
+      "l": "Tell investors what you'd do with small, medium or large amounts, because a modern tech startup succeeds at any size, just faster with more.",
+      "b": "Needing a fixed sum is a leftover from when startups built factories. Graham's example script: about $50k feeds and houses the founders for a year, a couple hundred thousand adds an office and a few hires, a couple million lets you really expand. This should be the truth, not a trick.\n\nAngel rounds can grow on the fly. A \"rolling close\" sells shares to each investor as they say yes, which breaks deadlocks because you can start with the first one. The catch is that the price is set at the start, so a sudden rush can force a hard choice, but that's a good problem.\n\nDon't answer \"Who else are you talking to?\" Clumsy attempts to hint at rivals annoy VCs more than anything.",
+      "q": "we're going to succeed no matter what. Raising more money just lets us do it faster.",
+      "p": "4. Be flexible"
+     },
+     {
+      "t": "Become ramen profitable",
+      "l": "Earning just enough to cover the founders' basic living costs changes everything, because you no longer need money this month.",
+      "b": "For a couple of founders in their early twenties that might be around $2000 a month: nothing as company revenue goes, but huge for morale and bargaining power. If a bit more sales effort would get you there, do it.\n\nInvestors love it because it shows you think about money and keep costs low, and above all that you don't need them. Y Combinator's own predictions of success lean on toughness, adaptability and determination, not raw intelligence or a great idea. Some founders, like Sam Altman, convey that through sheer deal-making; others can let the numbers speak.",
+      "q": "Investors like it when they can help a startup, but they don't like startups that would die without that help.",
+      "p": "5. Be independent"
+     },
+     {
+      "t": "Avoid inexperienced investors",
+      "l": "First-time investors seem harmless but are nervous, so a tiny check from one can take as much work as millions from a fund.",
+      "b": "Their lawyers are often new too, and can't admit mistakes in front of their client. One YC startup agreed a tiny round with an angel and then got a 70-page contract from his lawyer, who wouldn't drop the harsh terms. The deal died.\n\nSomeone has to fund new investors, but if you do, either run the process and supply the paperwork yourself, or use them only to fill out a round led by someone experienced.",
+      "q": "Raising $20,000 from a first-time angel investor can be as much work as raising $2 million from a VC fund.",
+      "p": "8. Avoid inexperienced investors"
+     },
+     {
+      "t": "Know where you stand",
+      "l": "Investors' indecision is their most dangerous trait, so keep gathering evidence about who will actually say yes.",
+      "c": [
+       {
+        "t": "The long no is the worst outcome",
+        "l": "A rejection after months of meetings costs far more than a quick one, just as a design flaw costs more when found late.",
+        "b": "Keep asking yourself how likely each investor is to offer a term sheet and what they still need to believe. Don't always ask aloud, which gets annoying, but always collect the data, with discipline. Otherwise their wish to lead you on meets your wish to be led on, and you end up with a false picture.",
+        "q": "The worst case scenario is the long no, the no that comes after months of meetings.",
+        "p": "9. Know where you stand"
+       },
+       {
+        "t": "Push investors to decide",
+        "l": "Investors gain by gathering information while deciding nothing, so make them name their open questions and then answer them.",
+        "b": "Competing investors are the best pressure. Without them, focus the conversation: what specific questions must be answered for them to decide? If you clear several hurdles and new ones keep appearing, assume they will flake.",
+        "e": "\"What would you need to see to give us a term sheet this week?\" turns vague interest into a checklist."
+       },
+       {
+        "t": "Back the likeliest yes first",
+        "l": "Rank investors mostly by how likely they are to say yes, because one yes makes the others far more interested.",
+        "k": "join",
+        "b": "Spotting the long no early and forcing decisions tells you who is really in. Then weight your effort. An investor's value is how good a yes would be times how likely it is; put most weight on likelihood, since the key quality in an investor is actually investing. Because investors follow each other, landing a hot one is the best way to win the lukewarm ones.",
+        "q": "convincing the hot investors is the best way to convince the lukewarm ones.",
+        "p": "9. Know where you stand"
+       }
+      ]
+     },
+     {
+      "t": "Need them less and make them decide",
+      "l": "A founder who could succeed without investors, avoids nervous ones, and pushes for answers turns the herd's instability in their own favor.",
+      "k": "join",
+      "b": "Flexibility on size and ramen profit both say \"we'll be fine without you,\" which is exactly what investors find most attractive. Avoiding novices cuts wasted months. Tracking where you stand converts one real yes into a cascade, using the same herd behavior that otherwise makes the market so dangerous."
+     }
+    ]
+   },
+   {
+    "t": "Forewarned founders outlast a broken market",
+    "l": "Fundraising will stay dangerous for now, but knowing in advance that it's hard removes its biggest threat.",
+    "k": "join",
+    "b": "Every piece of the essay feeds this. The unstable market explains why it's hard, the bootstrapping detour shows you mostly can't avoid it, and the survival techniques protect morale, momentum and bargaining power. What's left is the attitude: treat raising money as a real danger, and expect it to hurt.",
+    "c": [
+     {
+      "t": "Surprise is the biggest danger",
+      "l": "Founders who cruise through the early steps and then find fundraising unexpectedly hard get demoralized and quit.",
+      "b": "Graham says he can remove this danger in one sentence, simply by telling founders ahead of time that raising money is hard. Warning ahead of time is itself a survival technique.",
+      "q": "The biggest danger is surprise.",
+      "p": "Future"
+     },
+     {
+      "t": "Investors don't see their own cost",
+      "l": "Each investor thinks they just need a bit more information, unaware that ten others want the same and the startup freezes for months.",
+      "b": "Most investors would be surprised to hear that raising money from them threatens a company's survival. That blindness is part of what's broken, and part of what makes it fixable."
+     },
+     {
+      "t": "Faster investors will appear",
+      "l": "Because slow investors waste founders' time, there's room for rivals who decide quickly, and Y Combinator already does it in 20 minutes.",
+      "b": "YC's process is about 5 minutes reading an application, a 10 minute interview and 5 minutes of discussion. Bigger checks justify more time, but not months. Either existing investors will speed up or new ones will undercut them.\n\nYC is also adding investors as fast as it adds startups, hoping more players on both sides will make the market efficient. Graham's half-joke: as time goes to infinity, Demo Day becomes an auction.",
+      "q": "if we can decide in 20 minutes, should it take anyone longer than a couple days?",
+      "p": "Future"
+     },
+     {
+      "t": "Treat it as danger until the market grows up",
+      "l": "The market may one day be straightforward, but today founders should plan for a hard, risky raise and keep their spirits through it.",
+      "k": "join",
+      "b": "Surprise is the threat you can remove now. Investor blindness and the rise of faster rivals mean the process may eventually improve. Until then the right stance is the one the whole essay teaches: expect difficulty, protect the company and your morale, and get back to building.",
+      "e": "Like hikers told before setting out that the trail is brutal, founders who expect pain push on instead of turning back at the first steep stretch."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

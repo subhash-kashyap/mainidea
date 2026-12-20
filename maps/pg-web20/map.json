@@ -1,0 +1,284 @@
+{
+ "slug": "pg-web20",
+ "title": "Web 2.0",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, November 2005. It has no page numbers, so citations name the essay's own section headings (Origins, 1. Ajax, 2. Democracy, 3. Don't Maltreat Users, The Common Thread, Notes).",
+  "url": "https://paulgraham.com/web20.html"
+ },
+ "tree": {
+  "t": "Web 2.0 means using the web as intended",
+  "l": "The trends people call Web 2.0 are just the web's natural shape showing through once the Bubble's borrowed business models fell away.",
+  "b": "Graham started out thinking \"Web 2.0\" was an empty conference slogan. By late 2005 he could see it pointed at three real things: **Ajax** (web apps that work like desktop software), **democracy** (amateurs plus good filters beating professionals), and **not mistreating users**.\n\nWhat ties them together is that none of them was really invented. Each is what the web does on its own when nobody forces old-media habits onto it. That makes the term meaningful, and also a little silly, because it only names doing things right.",
+  "q": "Web 2.0 means using the web the way it's meant to be used.",
+  "p": "The Common Thread",
+  "c": [
+   {
+    "t": "A conference name in search of a meaning",
+    "l": "\"Web 2.0\" began as the title of a 2004 tech conference, and its meaning was filled in afterwards.",
+    "k": "context",
+    "b": "The phrase came out of a brainstorm between O'Reilly and a trade-show company that needed a name for a web conference. The point was only that the web mattered again. Graham calls it borrowing meaning on credit: the \"2.0\" stood for whatever new things were about to show up.\n\nThe first pitch said it meant \"the web as a platform.\" By the second conference, writers online said it meant democracy. Yet tickets cost $2800, so the room was full of venture capitalists and big-company people. A Wired story still reported \"throngs of geeks\" because an editor assumed there must be some. Graham counted about seven, and even Tim O'Reilly was wearing a suit.",
+    "q": "It was a kind of semantic deficit spending: they knew new things were coming, and the \"2.0\" referred to whatever those might turn out to be.",
+    "p": "Origins",
+    "e": "Naming a band before you have written any songs, then letting the songs decide what the name means."
+   },
+   {
+    "t": "Ajax: web apps now work like desktop apps",
+    "l": "Browsers can finally run real programs, so software can live on the web instead of on your computer.",
+    "b": "\"Ajax\" was the 2005 buzzword for a set of browser techniques. Graham strips it down to one fact: Javascript, the language that runs inside web pages, finally works reliably. Once it does, a web page can behave like a full program, updating as you click without reloading.",
+    "q": "Basically, what \"Ajax\" means is \"Javascript now works.\"",
+    "p": "1. Ajax",
+    "c": [
+     {
+      "t": "A software wave too fast for Microsoft",
+      "l": "So much new web software is being written that even Microsoft can't keep up, let alone copy it.",
+      "b": "Graham compares the flood of new web applications to the arrival of the first personal computers. Microsoft can't build fast enough to compete in-house. Its only option is to buy the best small Ajax startups, and Google is already ahead at that. Google Maps, the model Ajax app, came from a startup Google bought.",
+      "q": "There hasn't been such a wave of new applications since microcomputers first appeared.",
+      "p": "1. Ajax"
+     },
+     {
+      "t": "\"Web as platform\" was right by accident",
+      "l": "The conference's first definition turned out partly true, but only because the Ajax boom happened to follow it.",
+      "b": "The 2004 pitch talked vaguely about applications spreading across the web. That fits Ajax, but the Ajax boom only began in early 2005, when Google Maps launched and the word \"Ajax\" was coined. The organizers guessed the direction without knowing what would actually arrive.",
+      "q": "But I'm convinced they got this right by accident.",
+      "p": "1. Ajax"
+     },
+     {
+      "t": "Hackers, not PR, prove a platform",
+      "l": "A technology is the next real platform when programmers start building on it on their own, not when marketers say so.",
+      "b": "Running programs from a server is almost as old as the web. In 1996 Sun pushed Java \"applets\" as the new model of software. The plan collapsed because programmers never took it up. Microsoft helped kill it, but it would have died anyway.\n\nThe opposite case is Google Maps. Sites like Busmonster, a Seattle bus tracker, were building on top of it before Google had even meant it to be a platform.",
+      "q": "When you find PR firms promoting something as the next development platform, you can be sure it's not.",
+      "p": "The Common Thread",
+      "e": "Nobody had to advertise Google Maps as a platform. People were already sticking bus routes on it."
+     },
+     {
+      "t": "An old idea finally working",
+      "l": "Web apps are not a new invention. They are the web's oldest software idea, finally working because hackers chose to build on it.",
+      "k": "join",
+      "b": "The flood of new software shows the demand. The accidental early definition shows nobody planned it. The failure of Java applets shows that pushing from the top doesn't work. Put together, Ajax is what happens when the web's long-standing tendency finally gets tools that work and programmers who pick them up on their own.",
+      "q": "The proof that Ajax is the next hot platform is that thousands of hackers have spontaneously started building things on top of it.",
+      "p": "The Common Thread"
+     }
+    ]
+   },
+   {
+    "t": "Democracy: amateurs can beat professionals",
+    "l": "Given the right system to gather and filter their work, crowds of amateurs can outdo paid experts.",
+    "b": "The second ingredient is what Graham calls democracy. It shows up in three places: making reference works, choosing what counts as news, and writing itself. The key condition is always \"the right kind of system,\" some way to pool many people's efforts and pick out the good parts.",
+    "q": "We now have several examples to prove that amateurs can surpass professionals, when they have the right kind of system to channel their efforts.",
+    "p": "2. Democracy",
+    "c": [
+     {
+      "t": "Good enough and free beats better and paid",
+      "l": "Wikipedia wins not by being the best encyclopedia but by being good enough and free to read and link.",
+      "b": "Experts gave Wikipedia middling reviews. Graham says they missed the point. Because it is free, people actually read it. A paywalled article can't be linked to, so it drops out of the web's conversation even for readers willing to pay.",
+      "q": "On the web, articles you have to pay for might as well not exist.",
+      "p": "2. Democracy",
+      "e": "A great paywalled essay that nobody can share loses to a decent free one everybody links to."
+     },
+     {
+      "t": "Voters pick news better than editors",
+      "l": "Sites where readers vote on links do a better job of finding what matters than newspaper editors do.",
+      "b": "Graham says he reads no news site except Reddit, trusting that anything big or especially interesting will surface there. Digg and the bookmarking site del.icio.us work the same way. Wikipedia wins by being good enough. These voting sites seem to beat human editors outright. (He discloses in a note that his firm funded Reddit.)",
+      "q": "Reddit's like an RSS feed for the whole web, with a filter for quality.",
+      "p": "2. Democracy"
+     },
+     {
+      "t": "Selection beats damping",
+      "l": "Letting everyone publish and then filtering produces better top writing than having editors polish a few writers.",
+      "b": "This is the most dramatic part of web democracy: not choosing ideas but producing them. Graham noticed that individual people's sites were often better than magazines. Reddit's top links, which mostly point to personal sites, backed this up.",
+      "q": "Selection beats damping, for the same reason market economies beat centrally planned ones.",
+      "p": "2. Democracy",
+      "c": [
+       {
+        "t": "Editors smooth out the extremes",
+        "l": "Editors raise most articles a bit but drag the best ones down, because they control topics and rewrite freely.",
+        "b": "From his own magazine work, Graham says editing reliably makes writing decent. It improves about 95% of pieces and damages the rest. Wired's invented \"throngs of geeks\" is his example of the damage. In a note he adds that he isn't against editing, only against someone else rewriting your work after the fact.",
+        "q": "Editing yields 95th percentile writing, 95% of articles are improved by it, but 5% are dragged down.",
+        "p": "2. Democracy"
+       },
+       {
+        "t": "A huge undamped pool tops print",
+        "l": "Most online writing is worse than print, but so many people write that the best of it should be better.",
+        "b": "Online, anyone can publish anything, and nobody pulls the outliers back toward the middle. Nearly all of it falls short of print. But if the pool of writers is large enough, its best pieces will beat the best of a small edited group.",
+        "e": "A thousand garage bands are mostly bad, but the best of them can beat a label's carefully managed act."
+       },
+       {
+        "t": "Open production plus filters wins overall",
+        "l": "Once the web could find its best work, a huge free-for-all became better than a small, carefully edited system.",
+        "k": "join",
+        "b": "Undamped writing gives the web higher peaks. Voting sites give it a way to find those peaks. Together they beat editorial control, the way markets beat central planning: many tries plus selection outperform one authority deciding in advance."
+       }
+      ]
+     },
+     {
+      "t": "Startups changed the same way",
+      "l": "The new startups are small technical teams making something great, not Bubble-era MBAs spending to get big fast.",
+      "b": "Graham says new startups relate to Bubble startups the way bloggers relate to print media. During the Bubble, a startup meant an MBA burning millions of venture money to grow huge as quickly as possible. Now it means a smaller, younger, more technical group that just decided to build something good. They decide later whether to raise big money, and if they do, they set the terms."
+     },
+     {
+      "t": "Open pools plus good filters beat gatekeepers",
+      "l": "Wherever the web lets many people contribute and then filters the results, it beats the professionals who used to guard the gate.",
+      "k": "join",
+      "b": "Wikipedia shows free-and-good-enough beating expert-and-paid. Reddit shows voters beating editors at picking. Personal sites show undamped writers beating edited ones at producing. Small hacker teams show the same pattern in company-building. In every case, quality comes from size plus selection instead of from a gatekeeper."
+     }
+    ]
+   },
+   {
+    "t": "Don't maltreat users",
+    "l": "The third ingredient is treating users well instead of bossing them around.",
+    "b": "During the Bubble, popular sites were high-handed with users in obvious ways, like forced sign-ups and annoying ads. They also did it in the design itself: heavy branding made pages slow and told the visitor whose site it really was. Web 2.0 reverses this.",
+    "q": "The very design of the average site in the late 90s was an abuse.",
+    "p": "3. Don't Maltreat Users",
+    "c": [
+     {
+      "t": "Bubble sites treated free users as captives",
+      "l": "Because they felt they were giving something away, 90s sites thought they could make users suffer for it.",
+      "b": "Graham traces the problem to an old attitude: whoever gives something away for free gets to set harsh conditions. Some sites seemed to believe that more pain for the user meant more benefit for them. His leftover example is salon.com, which made readers sit through a video ad to read the rest of a story. He compares the branding habit to the Intel and Microsoft stickers stuck on laptops.",
+      "q": "Sometimes it reached the point of economic sadism: site owners assumed that the more pain they caused the user, the more benefit it must be to them.",
+      "p": "3. Don't Maltreat Users"
+     },
+     {
+      "t": "Never lord it over users",
+      "l": "Ask nothing of users you don't truly need, and when unsure whether to allow something, allow it.",
+      "b": "Y Combinator's advice to its startups:\n\n- Don't make users register unless you must store something for them.\n- Don't make them wait for a confirmation email, and don't ask for an email address without a reason.\n- Don't ask unnecessary questions or send email they didn't request.\n- Don't frame linked pages or open them in new windows.\n- Don't cripple the free version.\n\nThe general rule is to err on the side of generosity.",
+      "q": "And if you find yourself asking \"should we allow users to do x?\" just answer \"yes\" whenever you're unsure.",
+      "p": "3. Don't Maltreat Users",
+      "e": "A to-do app that lets you start typing right away, instead of making you fill in a form and click an email link first."
+     },
+     {
+      "t": "Give users power or a rival will",
+      "l": "If you won't let users do what they want, a competitor will, and they'll undercut you.",
+      "b": "Graham had earlier warned startups never to let anyone \"fly under\" them, meaning offer something cheaper and easier. Giving users more power is another way to fly low. Apple's iTunes did this to the record labels by selling single songs instead of whole albums, which listeners plainly wanted and the labels fought. He calls iTunes more like \"Web 1.5.\" True Web 2.0 music would be bands giving away copy-free songs.",
+      "q": "Users had been climbing in through the window for years before Apple finally moved the door.",
+      "p": "Note 4"
+     },
+     {
+      "t": "Give away what others charge for",
+      "l": "The strongest move of all is to offer free what competitors make people pay for.",
+      "b": "In the 90s people expected tiny online payments to take over. The opposite happened. The winning sites found new ways to give things away. Craigslist wiped out the old classified-ad sites, and OkCupid looked set to do the same to paid dating sites.",
+      "q": "The most successful sites are the ones that figure out new ways to give stuff away for free.",
+      "p": "3. Don't Maltreat Users",
+      "c": [
+       {
+        "t": "Pages are so cheap ads can pay",
+        "l": "Serving a web page costs almost nothing, so even tiny ad income per view makes free services profitable.",
+        "b": "If you earn even a fraction of a cent per page view, you can make money, and ad targeting keeps getting better. Graham guessed that within ten years eBay might be replaced by a free, ad-supported auction site, probably run by Google."
+       },
+       {
+        "t": "Shrink an industry and own what's left",
+        "l": "Making a market much cheaper can be a great business if you capture most of the smaller market.",
+        "b": "Turning a billion-dollar industry into a fifty-million-dollar one is fine if all fifty million go to you. And making things cheaper often ends up creating more money overall, the same way automation often ends up creating more jobs.",
+        "q": "Odd as it might sound, we tell startups that they should try to make as little money as possible.",
+        "p": "3. Don't Maltreat Users"
+       },
+       {
+        "t": "Microsoft Office is the biggest balloon",
+        "l": "The juiciest target for a free web alternative is Microsoft's expensive desktop Office suite.",
+        "b": "Graham expects someone to pop Office with a free web-based version. Google seemed slow to do it, so he bet on young hackers too naive to be scared. In a note he hints that the trick might be a shared protocol letting separate web apps use one common file space spread across many servers, rather than building every piece yourself.",
+        "q": "I suspect the pin will be wielded by a couple of 20 year old hackers who are too naive to be intimidated by the idea.",
+        "p": "3. Don't Maltreat Users"
+       },
+       {
+        "t": "Cheap serving makes free a weapon",
+        "l": "Because the web costs so little to run, giving things away is a business strategy, not charity.",
+        "k": "join",
+        "b": "Cheap pages plus ads make free sustainable. Willingness to shrink an industry makes free profitable for the one who does it. The biggest paid products, like Office, are where free will hit hardest."
+       }
+      ]
+     },
+     {
+      "t": "Generosity to users is how you win",
+      "l": "On the web, the company that asks least of users and gives them most ends up beating the rest.",
+      "k": "join",
+      "b": "Bubble sites lost because they treated users as captives. The no-lording rules remove friction. Giving users power keeps rivals from flying under you. Giving things away free is the strongest version of all. Together they turn good treatment of users from manners into a competitive strategy."
+     }
+    ]
+   },
+   {
+    "t": "The web's own nature is showing through",
+    "l": "Web 2.0's trends aren't inventions but what the web does naturally once broken models are cleared away.",
+    "b": "For a while Graham disliked the term because it seemed to label whatever happened to be new and predicted nothing. Then he saw the thread: Ajax, democracy and user-friendliness are all things the web tends toward on its own.",
+    "c": [
+     {
+      "t": "New media first copy old media",
+      "l": "Every new medium starts by borrowing the old medium's business models, which fail before better ones appear.",
+      "b": "Graham saw the pattern in an interview with Joe Kraus, cofounder of the early search portal Excite, from Jessica Livingston's book *Founders at Work*. Bubble-era sites copied print and TV: branding, captive audiences, paid content. Those models were imposed on the web, not grown from it.",
+      "q": "when a new medium comes out it adopts the practices, the content, the business models of the old medium, which fails, and then the more appropriate models get figured out.",
+      "p": "The Common Thread"
+     },
+     {
+      "t": "The quiet years were a settling",
+      "l": "After the crash it looked like nothing was happening, but the web was settling into its natural shape.",
+      "b": "An \"angle of repose\" is the slope a pile of sand settles into on its own. Graham uses it for the post-Bubble web. Democracy online, for instance, isn't an innovation anyone made happen. It is what the web naturally produces once nothing pushes against it.",
+      "q": "the web was finding its natural angle of repose.",
+      "p": "The Common Thread"
+     },
+     {
+      "t": "Real growth, not Bubble 2.0",
+      "l": "Investors are eager again because the internet matters, but without a stock-market exit a new bubble can't form.",
+      "b": "The bust overreacted just as the boom had, so fast growth afterward is normal. In the late 90s, venture investors funded silly startups hoping to sell them to naive stock buyers through public offerings. That exit is closed. Now startups usually get bought by companies, which are harder to fool. The nearest thing to Bubble prices was Rupert Murdoch paying $580 million for Myspace, which Graham reckons was only off by a factor of ten or so.",
+      "q": "The reason this won't turn into a second Bubble is that the IPO market is gone.",
+      "p": "Origins"
+     },
+     {
+      "t": "The trends were tendencies, not inventions",
+      "l": "Once the copied old-media models failed and the hype cleared, what remained was simply the web being itself.",
+      "k": "join",
+      "b": "Copied models explain why the 90s web looked wrong. The settling after the crash explains why the right shape appeared quietly. Sober investment explains why this round is grounded rather than a bubble. So \"Web 2.0\" names the moment the web's built-in tendencies finally surfaced.",
+      "q": "The \"trends\" we're seeing now are simply the inherent nature of the web emerging from under the broken models that got imposed on it during the Bubble.",
+      "p": "The Common Thread"
+     }
+    ]
+   },
+   {
+    "t": "Sail with the wind, as Google does",
+    "l": "Google wins by going along with what the web naturally does, which shows that \"Web 2.0\" just means doing things right.",
+    "k": "join",
+    "b": "Ajax, democracy and generosity all turn out to be the web's own tendencies. A company that lines up with all three moves with the current. Google is the proof. Others are stuck, either waiting for a business model like the print media, or fighting their own customers like Microsoft and the record labels.",
+    "q": "Web 2.0 means using the web as it was meant to be used, and Google does. That's their secret.",
+    "p": "The Common Thread",
+    "c": [
+     {
+      "t": "Google pioneered all three",
+      "l": "Google was early at web apps, crowd-based judgment and treating users well, years before the label existed.",
+      "b": "Graham writes a mock Web 2.0 pitch: mine the hidden \"tags\" in link text, treat links as a social network, and compute each page's reputation from it to improve search. That is just Google's PageRank. \"Don't maltreat users\" is a subset of Google's motto \"Don't be evil.\" And Google Maps set off the Ajax boom.",
+      "q": "How long do you think it would take them on average to realize that it was a description of Google?",
+      "p": "The Common Thread"
+     },
+     {
+      "t": "Stand where things are going",
+      "l": "Don't try to force events your way. Figure out what will happen and be there when it does.",
+      "b": "Graham uses a sailing picture. Google sails with the wind. Print media sit becalmed, waiting for a business model. Microsoft and the record labels try to sail upwind by suing their own customers. (In a note he says Microsoft didn't sue directly, but seemed to help SCO, a software company, sue Linux users.)",
+      "q": "They try to figure out what's going to happen, and arrange to be standing there when it does.",
+      "p": "The Common Thread",
+      "e": "A surfer reads where the wave will break and paddles there, instead of trying to push the water."
+     },
+     {
+      "t": "A special word for doing it right",
+      "l": "If you need a buzzword for simply doing things properly, that is a warning sign.",
+      "b": "Because Google already did all of it, the term is meaningful but also rather bogus. Graham compares it to \"allopathic,\" a label for ordinary medicine coined by people promoting alternatives. It just means the normal, correct way.",
+      "q": "It just means doing things right, and it's a bad sign when you have a special word for that.",
+      "p": "The Common Thread"
+     },
+     {
+      "t": "Go with technology's grain",
+      "l": "As business becomes more technological, the winning way to do business is to follow where technology naturally leads.",
+      "k": "join",
+      "b": "Google's lead shows the payoff. The stand-where-it's-going method shows the practice. The bogus label shows there is nothing exotic about it. The lesson reaches beyond the web: work out a technology's natural direction and line up with it, instead of forcing old models onto it.",
+      "q": "That's the way to approach technology, and as business includes an ever larger technological component, the right way to do business.",
+      "p": "The Common Thread"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,282 @@
+{
+ "slug": "moral-foundations-liberals-conservatives",
+ "title": "Liberals and Conservatives Rely on Different Sets of Moral Foundations",
+ "author": "Jesse Graham, Jonathan Haidt, and Brian A. Nosek",
+ "year": "2009",
+ "kind": "paper",
+ "themes": [
+  "Politics and power",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Journal of Personality and Social Psychology, 2009, Vol. 96, No. 5 (printed journal page numbers, 1029 to 1046)",
+  "url": "https://doi.org/10.1037/a0015141"
+ },
+ "tree": {
+  "t": "Left and right weigh different moral foundations",
+  "l": "Liberals build their sense of right and wrong mostly on harm and fairness, while conservatives build theirs more evenly on five moral foundations.",
+  "b": "The paper tests one hypothesis, which the authors call the **moral foundations hypothesis**. Everyone shares five built-in sources of moral feeling: harm/care, fairness/reciprocity, ingroup/loyalty, authority/respect and purity/sanctity.\n\nLiberals lean heavily on the first two. Conservatives use all five more equally. Four studies with four different methods all find this same pattern.",
+  "q": "Political liberals construct their moral systems primarily upon two psychological foundations, Harm/care and Fairness/reciprocity, whereas political conservatives construct moral systems more evenly upon five psychological foundations",
+  "p": 1029,
+  "c": [
+   {
+    "t": "Votes follow values, not just wallets",
+    "l": "The study grew out of a puzzle: people often vote against their own money interests, and the American culture war is a clash over moral visions.",
+    "k": "context",
+    "b": "Campaigns pour money into appeals to self-interest, yet self-interest predicts voting only weakly. Voters are swayed by emotion, by looks, and more and more by morality. Their political commitments are moral commitments, not just plans to get richer.\n\nThe theory was first built to explain moral differences between cultures. Here the authors turn it on differences between left and right inside the United States, on issues like parental authority, the sanctity of life and marriage, and inequality."
+   },
+   {
+    "t": "Morality is wider than harm and fairness",
+    "l": "Psychology long treated morality as only about protecting individuals, which left out much of what conservatives and most of the world care about.",
+    "c": [
+     {
+      "t": "The standard definition shrank morality",
+      "l": "The most cited definition limits morality to justice, rights and welfare, a view rooted in liberal political philosophy.",
+      "b": "Psychologist Elliot Turiel defined the moral domain as judgments about justice, rights and welfare between people. He tied it openly to the liberal tradition running from Kant through Mill to Rawls.\n\nNearly all moral psychology, from interviews to brain scans to trolley dilemmas, stayed inside those limits.",
+      "q": "When morality is equated with the protection of individuals, the central concerns of conservatives, and of people in many non-Western cultures, fall outside the moral domain.",
+      "p": 1030
+     },
+     {
+      "t": "Most cultures moralize harmless acts",
+      "l": "In India, Brazil and the US, less Westernized people treat food, sex, clothing, prayer and gender roles as moral matters even when nobody is hurt.",
+      "b": "Anthropologist Richard Shweder argued that Western elites are unusual. They keep only an **ethic of autonomy** (protect the individual). Most cultures add an **ethic of community** (duty, obedience, group cohesion) and an **ethic of divinity** (purity, sanctity, rising above carnal urges).",
+      "e": "Someone who finds it wrong to eat the family dog after it dies naturally, though no one is harmed, is judging by purity, not harm."
+     },
+     {
+      "t": "Define morality by what it does",
+      "l": "Instead of saying what counts as moral content, Haidt defines moral systems by their job: holding selfishness in check so people can live together.",
+      "q": "Moral systems are interlocking sets of values, practices, institutions, and evolved psychological mechanisms that work together to suppress or regulate selfishness and make social life possible",
+      "p": 1030
+     },
+     {
+      "t": "Two ways to tame selfishness",
+      "l": "Once morality is about restraining selfishness, two strategies appear: protect individuals directly, or bind individuals into strong groups and roles.",
+      "k": "join",
+      "b": "The narrow definition hid the second strategy. Looking at other cultures shows it exists. Defining morality by function makes room for both.\n\n- **Individualizing** systems guard each person, often through law and rights, and treat the individual as what matters morally.\n- **Binding** systems strengthen groups and institutions, tying people into duties to restrain their imperfect natures.\n\nThis matches Thomas Sowell's split between an optimistic, \"unconstrained\" vision of human nature and a pessimistic, \"constrained\" one that needs authority and tradition.",
+      "q": "This binding approach focuses on the group as the locus of moral value.",
+      "p": 1030
+     }
+    ]
+   },
+   {
+    "t": "Five foundations, wired in but editable",
+    "l": "The theory names five clusters of moral intuition that evolution prepared and that each culture shapes into its own virtues.",
+    "c": [
+     {
+      "t": "Found by matching cultures to evolution",
+      "l": "The foundations were chosen where virtues common across many cultures lined up with a published evolutionary story for the underlying mental machinery.",
+      "b": "Other value researchers measured many values and grouped them by statistics. Haidt and Joseph started from the other end. They surveyed virtue lists from many eras and cultures, plus anthropology, psychology and primate research, and kept the clusters that fit both culture and evolution.\n\nThey prefer the word *virtues* to *values* because it points more clearly at morality and at cultural learning."
+     },
+     {
+      "t": "Individualizing foundations protect persons",
+      "l": "Harm/care and fairness/reciprocity are the two foundations behind the liberal focus on each person's rights and welfare.",
+      "c": [
+       {
+        "t": "Harm/care grows from empathy",
+        "l": "Concern for caring for and protecting the vulnerable fits evolutionary work on empathy and the attachment bond between parent and child.",
+        "e": "Feeling outrage when you see a mother slap her child."
+       },
+       {
+        "t": "Fairness grows from reciprocal altruism",
+        "l": "The widespread obsession with fairness, reciprocity and justice fits the evolutionary theory that cooperation pays when favors are returned.",
+        "e": "Feeling uncomfortable when a friend wants to cut into a long line ahead of others."
+       },
+       {
+        "t": "The roots of the liberal tradition",
+        "l": "Together these two make liberal philosophy feel natural and compelling, and they match the ethics of justice and care that psychologists already studied.",
+        "k": "join",
+        "b": "Harm/care corresponds to Carol Gilligan's \"ethic of care\" and fairness to Lawrence Kohlberg's \"ethic of justice\". Both map onto Shweder's ethic of autonomy. That is why older moral psychology, built on these two, looked complete to liberal researchers."
+       }
+      ]
+     },
+     {
+      "t": "Binding foundations hold groups together",
+      "l": "Ingroup/loyalty, authority/respect and purity/sanctity bind people into groups, duties and self-control, and power many conservative and religious moralities.",
+      "c": [
+       {
+        "t": "Ingroup/loyalty from coalition psychology",
+        "l": "Loyalty, patriotism, self-sacrifice for the group and a sharp eye for traitors fit research on how humans evolved to form coalitions.",
+        "e": "Refusing to burn your country's flag even in private, where nobody would see."
+       },
+       {
+        "t": "Authority/respect from primate hierarchy",
+        "l": "Obedience and respect from below, paired with leadership and protection from above, fit the evolution of hierarchy in primates and humans.",
+        "b": "Human hierarchy came to depend more on the consent of those below. So the authority foundation covers duties running both ways: subordinates owe respect, and leaders owe protection."
+       },
+       {
+        "t": "Purity/sanctity from disgust",
+        "l": "Purity and sanctity rules fit the evolution of disgust, but they also mark group boundaries and lift people above lust, hunger and greed.",
+        "b": "Purity practices are more than hygiene. They signal who belongs to the group, and they suppress the selfishness tied to the body by cultivating a more spiritual frame of mind."
+       },
+       {
+        "t": "Morality centered on the group",
+        "l": "These three together make the group, not just the individual, the thing to be protected, which is the heart of Shweder's ethics of community and divinity.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Innate means a first draft",
+      "l": "The foundations come built in, like a first draft of the mind, but experience edits them, so people and cultures end up different.",
+      "b": "The authors borrow Gary Marcus's metaphor: genes write the first draft of the brain, and experience revises it. People also differ genetically, and traits linked to the foundations, like harm avoidance and authoritarianism, are partly heritable.",
+      "q": "does not mean unmalleable; it means organized in advance of experience.",
+      "p": 1031
+     },
+     {
+      "t": "Shared foundations, different moral buildings",
+      "l": "Everyone gets the same five starting points, and each culture or political camp builds its own virtues on a different mix of them.",
+      "k": "join",
+      "b": "The foundations are not values. They are the systems that make some stories, practices and arguments feel right to a child and others feel wrong. Parents and communities then build local virtues on top. This explains how liberals and conservatives can share one human nature yet disagree deeply: they lean on different foundations."
+     }
+    ]
+   },
+   {
+    "t": "Four methods, one pattern",
+    "l": "Four studies, running from abstract self-report to gut reactions to real sermons, all found the same liberal and conservative moral profiles.",
+    "c": [
+     {
+      "t": "Study 1: what people say matters",
+      "l": "About 1,600 adults rated how relevant concerns like suffering, unfairness, betrayal, disrespect and disgust are when they judge right and wrong.",
+      "b": "Items avoided hot topics like guns or gay rights so people couldn't guess the political angle. An item about believing in astrology caught careless responders.\n\nConservatives rated harm and fairness as less relevant and the three binding concerns as more relevant. Politics, not age, gender, income or education, was the key predictor. The pattern held in the US, the UK and other countries alike.\n\nSuch ratings show people's *theories* about their own morality, not necessarily how they actually judge."
+     },
+     {
+      "t": "Study 2: judgments and hidden identity",
+      "l": "Over 2,200 Americans judged concrete statements and scenarios, and a reaction-time test measured how much they automatically link themselves with left or right.",
+      "b": "Each foundation got a principle, a policy, a scenario and a virtue, such as obeying an officer's order you disagree with, or chastity for teenagers.\n\nThe pattern repeated. The **Implicit Association Test** (a timed sorting task that reveals automatic associations) measured unconscious political identity. It added predictive power for actual judgments beyond self-report, suggesting judgments run on more than conscious self-theories.",
+      "e": "Agreeing that \"people should not do things that are revolting to others, even if no one is harmed\" tracks conservatism."
+     },
+     {
+      "t": "Study 3: what you won't do for money",
+      "l": "Over 8,000 people said how much money it would take them to violate each foundation, a way to measure what they treat as sacred.",
+      "b": "Following Philip Tetlock's work on **taboo trade-offs**, people find it polluting even to price a sacred value. Actions ranged from kicking a dog to cursing your parents to getting a blood transfusion from a child molester.\n\nFairness violations were most taboo for everyone. Conservatives demanded far more money to violate loyalty, authority and purity, even after accounting for church attendance.",
+      "q": "any value that a moral community explicitly or implicitly treats as possessing infinite or transcendental significance that precludes comparisons, trade-offs, or indeed any other mingling with bounded or secular values.",
+      "p": 1036
+     },
+     {
+      "t": "Study 4: sermons in real churches",
+      "l": "Word counts from 69 Unitarian and 34 Southern Baptist sermons showed liberal preachers stressing harm and fairness and conservative preachers stressing authority and purity.",
+      "b": "Sermons are moral teaching written by the speaker for a tight community, unlike convention speeches aimed at the center. The authors built a dictionary of 295 foundation words.\n\nRaw counts got ingroup backwards: Unitarians said \"community\", \"group\" and \"individual\" more. But blind raters reading each word in context found Unitarians often used them to *reject* group loyalty and praise independence. Once context was checked, all five foundations fit the prediction.",
+      "q": "If words do the work of politics, then liberal and conservative religious leaders are using different words to do different work.",
+      "p": 1040,
+      "e": "Unitarians said \"war\" mostly about Iraq; Baptists said it about the war between heaven and hell."
+     },
+     {
+      "t": "The pattern survives every method",
+      "l": "Because the same profile shows up in self-theories, judgments, gut refusals and real speech, it is not a quirk of one questionnaire.",
+      "k": "join",
+      "b": "The studies were ordered to move steadily away from conscious opinion: from abstract ratings, to concrete judgments, to visceral sacredness reactions, to unprompted public talk. Each step removes a reason to doubt the last. The sermon study in particular shows the difference exists in the real world, outside hypothetical surveys."
+     }
+    ]
+   },
+   {
+    "t": "Different, not more or less moral",
+    "l": "The gap between left and right is about which concerns count, not about one side caring more about morality.",
+    "c": [
+     {
+      "t": "Everyone ranks harm and fairness first",
+      "l": "People across the whole spectrum rated harm and fairness as highly relevant, and fairness violations were the most taboo for everyone.",
+      "q": "The moral thinking of liberals and conservatives may not be a matter of more versus less but of different opinions about what considerations are relevant to moral judgment.",
+      "p": 1033
+     },
+     {
+      "t": "Liberals split, conservatives balance",
+      "l": "Liberals separate individualizing and binding concerns sharply, while strong conservatives weigh both kinds about equally.",
+      "b": "In every study, the more liberal the person, the bigger the gap between harm/fairness scores and loyalty/authority/purity scores. On the graphs, five lines that spread wide on the left converge on the right."
+     },
+     {
+      "t": "Graded, and sharpest at the extremes",
+      "l": "The differences were neither yes-or-no nor absolute, and the strongest evidence came from people at the far ends of the spectrum.",
+      "b": "Liberals did not say binding concerns were never relevant. Moderates fell in between.",
+      "q": "As is the case with politics in general, the most dramatic evidence for our hypotheses came from partisans at the extremes.",
+      "p": 1033
+     },
+     {
+      "t": "Liberals trade off, conservatives hold rules",
+      "l": "In the money study conservatives refused even harm and fairness violations a little more, because they resist trading off moral rules at all.",
+      "b": "This seemed to contradict Studies 1 and 2. The authors explain it as a general difference in style. Liberals justify rules by their consequences and are used to balancing interests, the **utilitarian** way. Conservatives more often follow rules handed down by God or earlier generations, the **deontological** way: don't break the rule even if breaking it would turn out better.",
+      "q": "It is no coincidence that John Stuart Mill (1859/2003) is a founder of both liberalism and utilitarianism.",
+      "p": 1037
+     },
+     {
+      "t": "Two moral maps, not one ruler",
+      "l": "Left and right share the same moral ground but draw different maps of it, one narrow and deep, the other broad and even.",
+      "k": "join",
+      "b": "Shared high regard for harm and fairness, the liberal gap versus the conservative balance, the gradual slope across the spectrum, and the different attitudes to trade-offs all point the same way. Measuring morality only by harm and fairness would wrongly make liberals look more moral. Including all five shows a difference in shape, not in amount."
+     }
+    ]
+   },
+   {
+    "t": "What the findings can't yet say",
+    "l": "The authors flag limits in their samples, their list of foundations, their one-line political scale and their ability to show cause and effect.",
+    "c": [
+     {
+      "t": "Volunteers aren't the population",
+      "l": "The samples were large and varied but self-selected online, so comparisons within them hold while exact national numbers don't.",
+      "b": "An early report from one nationally representative US dataset did reproduce the patterns for relevance and judgments."
+     },
+     {
+      "t": "Five foundations aren't the whole list",
+      "l": "Other systems probably feed moral judgment too, and some kinds of fairness or purity may matter more to the other side than found here.",
+      "b": "Candidates include Fiske's \"market pricing\" and Schwartz's values of achievement and pleasure, which might underpin moralities like Ayn Rand's libertarianism.",
+      "q": "There may well be kinds of fairness that conservatives care more about than do liberals, or kinds of purity that liberals care more about than do conservatives.",
+      "p": 1041
+     },
+     {
+      "t": "Politics isn't one line",
+      "l": "Libertarians had the lowest sacredness scores of all and look morally more like liberals, which a single left-right scale can't capture.",
+      "b": "Libertarians may back the Republican Party for economic reasons, but their moral profile sits closer to liberals than to conservatives. The individualizing and binding split doesn't always map onto left and right either. Communism put the group over individual liberty, and free-market conservatives prize individual liberty. Scoring people on all five foundations may explain why they accept or reject political labels.",
+      "q": "libertarians had the lowest sacredness scores on all five foundations.",
+      "p": 1037
+     },
+     {
+      "t": "Which comes first is unknown",
+      "l": "The studies show links, not causes: people may pick a side and adopt its morals, or their morals may pick the side, or both.",
+      "b": "Experiments are needed, along with implicit measures of the foundations themselves, since moral judgment runs largely on automatic processes. The link may also vary across cultures."
+     },
+     {
+      "t": "A first map, open to revision",
+      "l": "Together these limits frame the results as a strong starting pattern that needs wider samples, more foundations, more dimensions and experiments.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Different foundations make the culture war hard",
+    "l": "Because each side's morality rests on a different mix of foundations, each struggles to see how a decent person could hold the other side's views.",
+    "k": "join",
+    "b": "The wider definition of morality, the five foundations, the four converging studies and the difference-not-deficit pattern add up to this: political fights are partly fights between moral systems. The limits keep the claim modest. The authors draw two lessons, one about the culture war and one about how moral psychology itself must change.",
+    "q": "Liberals and conservatives base their moral values, judgments, and arguments on different configurations of the five foundations.",
+    "p": 1040,
+    "c": [
+     {
+      "t": "Each side's morality looks alien",
+      "l": "A liberal who counts only harm and fairness can't find any moral reason in a loyalty or purity argument, so it looks like bigotry or nonsense.",
+      "e": "A debate over flag burning: one side sees no victim, the other sees a betrayal of the group."
+     },
+     {
+      "t": "Binding foundations cut both ways",
+      "l": "Research has mostly studied loyalty, authority and purity as sources of racism, blind obedience and stigma, but they also do moral good.",
+      "b": "Moral mechanisms are often two-edged swords. The same machinery that produces horrors also holds communities together.",
+      "q": "Reciprocity, for example, underlies both justice and blood feuds",
+      "p": 1040
+     },
+     {
+      "t": "One taxonomy that links the others",
+      "l": "The five foundations fit neatly with earlier schemes from anthropology and values research, and a five-factor model fit the data best.",
+      "b": "- Shweder's three ethics: autonomy comes from harm and fairness, community from ingroup and authority, divinity from purity.\n- Fiske's relationship models: equality matching and authority ranking match fairness and authority.\n- Schwartz's value map: one quadrant holds harm and fairness values, the next holds ingroup, authority and purity values.\n\nIn statistical tests, five related factors beat one general morality factor, a two-factor individualizing/binding model, and Shweder's three-factor model."
+     },
+     {
+      "t": "Moral psychology must cover both sides",
+      "l": "A full science of morality has to study whatever either liberals or conservatives count as moral, not only the concerns of liberal researchers.",
+      "k": "join",
+      "b": "Seeing how the other side's morality works, seeing the good and bad in the binding foundations, and having a tested map of five foundations together point to one demand. As Western societies grow more diverse, with different ideals for taming selfishness and living together, understanding politics requires understanding all the moral foundations people actually use.",
+      "q": "A complete moral psychology should include within its purview the major topics, virtues, and phenomena that either liberals or conservatives believe are part of their morality.",
+      "p": 1040
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Journal of Personality and Social Psychology",
+ "sub": "Why we disagree"
+}

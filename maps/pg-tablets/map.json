@@ -1,0 +1,175 @@
+{
+ "slug": "pg-tablets",
+ "title": "Tablets",
+ "author": "Paul Graham",
+ "year": "2010",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay published on paulgraham.com, December 2010. The text has no page numbers, so quotes are cited by paragraph of the essay (para. 1 is the opening paragraph).",
+  "url": "https://paulgraham.com/tablets.html"
+ },
+ "tree": {
+  "t": "Tablet apps will swallow everyday objects",
+  "l": "iPhones and iPads are really general-purpose tablets, and because physical gadgets keep turning into software, apps on tablets will replace a huge number of the objects around us.",
+  "b": "Graham starts from a naming puzzle and ends with a prediction. The devices we call phones and tablets are one kind of thing: a general-purpose screen that runs software.\n\nThat matters because of a long historical trend he borrows from Buckminster Fuller, called **ephemeralization**: physical machines keep being replaced by something lighter, which today we would call software. Tablets are the opening through which that trend pours into daily life. The practical upshot is advice for two groups. Startups should hunt for objects a tablet can make unnecessary, and companies that make tablets should compete by being the best platform for this change.",
+  "q": "Many if not most of the special-purpose objects around us are going to be replaced by apps running on tablets.",
+  "p": "para. 3",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "In late 2010, Graham went looking for a single word covering iPhones, iPads and Android devices, and found a bigger idea behind the word.",
+    "k": "context",
+    "b": "Graham ran Y Combinator, a firm that funds very young startups, so he watched new products closely. The iPhone had come out in 2007 and the iPad in 2010. People still lacked a good shared name for this whole family of devices.\n\nThe essay grew out of that small annoyance. He thanks Sam Altman, Paul Buchheit, Jessica Livingston and Robert Morris for reading drafts. A note at the end says an earlier version used the word \"etherealization\", but Fuller himself preferred \"ephemeralization\"."
+   },
+   {
+    "t": "The iPhone is a small tablet",
+    "l": "Phones and iPads belong to one category, tablets, and we only miss this because the phone-sized one happened to arrive first.",
+    "c": [
+     {
+      "t": "\"Mobile devices\" is the wrong name",
+      "l": "The usual term fails because it covers every mobile phone and says nothing about what makes an iPad special.",
+      "b": "Graham gives two reasons. First, \"mobile device\" applies to any cell phone, including old flip phones that could only make calls. Second, it misses what is distinctive about the iPad, which isn't really about being mobile at all.\n\nA good category name should pick out the thing that matters. Here that is a general-purpose touchscreen computer, not portability.",
+      "e": "Calling an iPad a \"mobile device\" lumps it in with a 2003 Nokia, which is like calling a car a \"thing with wheels\"."
+     },
+     {
+      "t": "Arrival order hid the real category",
+      "l": "Had the iPad come first, we'd see the iPhone as a tablet small enough to hold to your ear.",
+      "b": "History shaped our labels. Because the small device came out first and could make calls, it got filed under \"phone\". When the big one came later, it looked like an odd extra.\n\nReverse the order and the picture flips. The big screen defines the category, and the phone becomes a pocket-sized version of it.",
+      "q": "If the iPad had come first, we wouldn't think of the iPhone as a phone; we'd think of it as a tablet small enough to hold up to your ear.",
+      "p": "para. 2"
+     },
+     {
+      "t": "A replacement for a phone, not a phone",
+      "l": "The iPhone does what a phone did, but it is a different kind of object that has taken over the phone's job.",
+      "b": "This is the key distinction. A phone is a single-purpose object built to make calls. The iPhone is a general computer that runs a calling app among many others.\n\nSo the phone didn't get better. It got replaced by software running on a general device.",
+      "q": "The iPhone isn't so much a phone as a replacement for a phone.",
+      "p": "para. 3"
+     },
+     {
+      "t": "The phone was the first object swallowed",
+      "l": "Seeing the iPhone as a tablet that replaced a phone shows the first case of a pattern that will repeat with many other objects.",
+      "k": "join",
+      "b": "The parts add up to a shift in view. The wrong name hid the category. The arrival order explains why we picked that name. Seeing the iPhone as a replacement tells us what is really going on.\n\nPut together, the phone stops looking like a special case. It is just the first of many single-purpose objects to dissolve into an app."
+     }
+    ]
+   },
+   {
+    "t": "Apps will replace single-purpose objects",
+    "l": "Many gadgets we own for one job will turn into apps on a tablet, including some that will surprise people.",
+    "c": [
+     {
+      "t": "The obvious cases already happened",
+      "l": "GPS units, music players and cameras were already being absorbed into tablets and phones by 2010.",
+      "b": "These were the easy ones. Each was a separate box with a screen or a sensor and some built-in software. Once a phone had GPS, storage and a decent camera, carrying a separate device stopped making sense for most people.",
+      "e": "Few people today buy a separate car GPS or MP3 player, because their phone already does both."
+     },
+     {
+      "t": "The surprising cases are coming",
+      "l": "Even things that don't look like electronics, such as keys, reading glasses and maybe bathroom scales, can be replaced.",
+      "b": "Graham's examples stretch the idea:\n\n- **Keys.** Y Combinator funded a startup replacing physical keys.\n- **Reading glasses.** If you can enlarge the text on an iPad, you may not need glasses to read it.\n- **Bathroom scale.** He guesses that clever use of the accelerometer, the sensor that detects motion and tilt, might even measure weight.\n\nThe point is that the list of replaceable objects is much longer than people expect.",
+      "e": "Hotel rooms and offices that unlock with a phone app instead of a metal key."
+     },
+     {
+      "t": "Everything that can become software will",
+      "l": "Doing things as software on one device has such big advantages that anything that can be turned into software eventually will be.",
+      "k": "join",
+      "b": "The obvious cases show the pattern works. The surprising cases show how far it reaches. Behind both sits one reason: software on a single device is cheaper, always with you, easy to update and needs no extra thing to carry or buy.\n\nWhen those advantages are this large, they don't stop at a few gadgets. They push into every object that software can stand in for.",
+      "q": "The advantages of doing things in software on a single device are so great that everything that can get turned into software will.",
+      "p": "para. 5"
+     }
+    ]
+   },
+   {
+    "t": "Ephemeralization drives the takeover",
+    "l": "Tablets are winning because they carry a long historical force: machines turning into something lighter, like software.",
+    "c": [
+     {
+      "t": "Fuller's word for machines becoming software",
+      "l": "In 1938 Buckminster Fuller named the trend of physical machinery being replaced by lighter, less material means: ephemeralization.",
+      "b": "Buckminster Fuller was an American inventor and designer. He noticed that technology tends to do more with less: less metal, less weight, fewer parts.\n\nGraham reads this as the same thing we now see with software. A function that once needed a dedicated machine ends up as code. \"Ephemeral\" means short-lived or insubstantial, and that is the direction things move in: from solid objects toward something you can't touch."
+     },
+     {
+      "t": "More than design wizardry",
+      "l": "Apple's skill at making beautiful devices is not the main reason tablets will spread.",
+      "b": "It would be easy to credit the iPhone's success to Steve Jobs and his team's talent for industrial design. Graham grants that talent but says it is not the deep cause.\n\nGood design rides on top of the force. It doesn't create it. That distinction matters later, because it means a competitor doesn't have to out-design Apple to win."
+     },
+     {
+      "t": "The iPhone drilled a hole",
+      "l": "The iPhone and iPad opened a channel that lets ephemeralization pour into many areas it couldn't reach before.",
+      "b": "Before these devices, there was no single general-purpose object that people carried everywhere with the right screen, sensors and app store. Ephemeralization had nowhere to flow in daily life.\n\nTablets changed that. Graham's image is a hole drilled in a dam: the pressure was always there, and now it has an outlet.",
+      "q": "The iPhone and the iPad have effectively drilled a hole that will allow ephemeralization to flow into a lot of new areas.",
+      "p": "para. 6"
+     },
+     {
+      "t": "A force history says not to bet against",
+      "l": "Because tablets channel one of technology's most powerful long-term trends, their spread is close to unstoppable.",
+      "k": "join",
+      "b": "Fuller's idea names the trend. Setting design aside shows the trend, not style, is the real engine. The drilled hole explains why the trend is speeding up now.\n\nTogether they make the prediction strong. Graham isn't betting on one company's taste. He is betting on a force that has kept winning across the history of technology.",
+      "q": "No one who has studied the history of technology would want to underestimate the power of that force.",
+      "p": "para. 6"
+     }
+    ]
+   },
+   {
+    "t": "Win by serving the force",
+    "l": "If ephemeralization drives tablets, the winners are those who find what it will replace next or build the best channel for it.",
+    "k": "join",
+    "b": "This is where the whole argument lands. The naming branch shows tablets are one general category. The replacement branch shows they will absorb object after object. The force branch explains why this is unstoppable.\n\nIf you take all three seriously, the strategy follows. You don't fight the trend, you position yourself on it. Graham gives advice to two groups: people starting companies, and companies making the tablets themselves.",
+    "c": [
+     {
+      "t": "Startups: hunt for unneeded objects",
+      "l": "A good startup idea is to look around for things people haven't yet realized a tablet app could make unnecessary.",
+      "b": "If everything that can become software will, then every object around you is a possible startup. The trick is to spot one before others notice it can be replaced.\n\nGraham frames this as a recipe for \"the next couple years\". It is a time-limited opening, while most such objects are still unclaimed.",
+      "e": "Someone looks at a tape measure on their desk and asks whether a phone's camera could measure rooms instead."
+     },
+     {
+      "t": "Tablet makers: be the better platform",
+      "l": "The way to compete with Apple is not to copy its design but to make a device that lets ephemeralization flow even better.",
+      "c": [
+       {
+        "t": "The danger of a new monoculture",
+        "l": "Graham worries Apple could dominate the way Microsoft dominated personal computers in the 1980s and 90s.",
+        "b": "A **client monoculture** is when almost everyone uses the same software or device on their end, the \"client\" side. With Microsoft Windows, one company controlled what most people's computers could do.\n\nWith a force as strong as ephemeralization behind it, Apple could gain similar power. That is why it matters to find a real way to compete.",
+        "q": "I don't want to see another era of client monoculture like the Microsoft one in the 80s and 90s.",
+        "p": "para. 7"
+       },
+       {
+        "t": "The accelerometer surprised everyone",
+        "l": "Developers used the motion sensor in Apple's devices for things Apple never imagined.",
+        "b": "Apple included an accelerometer, a sensor that detects movement and tilt, probably for simple jobs like rotating the screen. Outside developers then built games steered by tilting, step counters, levels and much more.\n\nNone of that came from Apple's plans. It came from giving many people access to a capability and letting them experiment.",
+        "e": "Tilting your phone to steer a ball through a maze game."
+       },
+       {
+        "t": "Versatile tools can't be predicted",
+        "l": "The more general a tool is, the less its maker can foresee how it will be used.",
+        "b": "This is the nature of a **platform**: a base that other people build on. A narrow tool gets used for its one purpose. A general tool invites uses its designer never thought of.\n\nSo a platform's value doesn't come mainly from what its maker plans. It comes from what it lets others discover.",
+        "q": "The more versatile the tool, the less you can predict how people will use it.",
+        "p": "para. 8"
+       },
+       {
+        "t": "Give developers more to build with",
+        "l": "Tablet makers should keep asking what extra hardware and software they can open up to developers.",
+        "k": "join",
+        "b": "The monoculture worry says why competition matters. The accelerometer story and the point about versatile tools show where a platform's power comes from: unplanned uses by outside builders.\n\nPut together, the way to beat Apple is to hand developers more sensors, more hardware features and more software access than Apple does. Each new capability is another channel for ephemeralization, and hackers will find uses nobody predicted.",
+        "q": "Give hackers an inch and they'll take you a mile.",
+        "p": "para. 8"
+       }
+      ]
+     },
+     {
+      "t": "The force decides, not the brand",
+      "l": "Whoever helps the most objects turn into software, by finding them or by enabling them, will shape the tablet era.",
+      "k": "join",
+      "b": "The startup advice and the platform advice are two sides of one idea. Startups find the next objects to replace. Platforms give those startups the tools to replace them.\n\nNeither depends on having Apple's brand or design talent. Both depend on lining up with ephemeralization, which is the real thing deciding who wins."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

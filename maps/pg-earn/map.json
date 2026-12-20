@@ -1,0 +1,224 @@
+{
+ "slug": "pg-earn",
+ "title": "How to Earn a Billion Dollars",
+ "author": "Paul Graham",
+ "year": "2026",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Online essay based on an Oxford Union talk. It has no page numbers, so quotes are cited by the part of the essay they come from.",
+  "url": "https://paulgraham.com/earn.html"
+ },
+ "tree": {
+  "t": "Billions come from growth, not cheating",
+  "l": "Startup founders get very rich honestly, because making something people love can grow a company exponentially for years.",
+  "b": "A politician claimed that nobody can earn a billion dollars without doing something bad. Graham argues the opposite. The most common route to a billion is a startup, and a startup's value depends on only two things: how fast it grows and how long it keeps growing.\n\nFast growth comes from users loving the product enough to tell their friends. Long growth comes from a big market. Neither one requires cheating. Both depend on understanding what people want and giving it to them.",
+  "q": "If you grow exponentially into a big market, your startup will become valuable, and you, as a shareholder, will become rich.",
+  "p": "Summary",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this after a US politician said earning a billion is impossible without cheating, and after 21 years of training founders.",
+    "k": "context",
+    "b": "In 2005 Graham and Jessica Livingston started Y Combinator, which he describes as a cross between an investment firm and a school for startup founders. It has funded about 6500 companies, and about 30 of their founders have become billionaires.\n\nThe essay began as a talk at the Oxford Union, a famous student debating society that has produced many British prime ministers. That is why it keeps addressing future politicians.",
+    "q": "I felt like a skating coach hearing someone say that it's impossible to do a triple axel.",
+    "p": "Opening"
+   },
+   {
+    "t": "Exponential growth makes the impossible routine",
+    "l": "A company that grows by a fixed percentage every month ends up shockingly big, and gut feeling badly underestimates how big.",
+    "q": "Exponential growth is like magic. It generates outcomes that seem impossible.",
+    "p": "Growth math",
+    "c": [
+     {
+      "t": "A few million is months from a billion",
+      "l": "At 93% monthly growth, a founder worth 2 million becomes a billionaire in about nine and a half months.",
+      "b": "Graham met a founder whose company had grown 93% in a month. Someone online said a few million growing that fast was nothing like a billion. Graham asks the audience to check: growing 500 times at 93% a month takes about 9.45 months.\n\nShe got there by working hard to make users happy, who then told their friends. She was not exploiting anyone.",
+      "q": "A couple million and 93% growth are not, in fact, radically different from a billion. They're nine and a half months apart.",
+      "p": "Growth math",
+      "e": "Folding a sheet of paper in half over and over: each fold only doubles it, but the stack soon gets absurdly thick."
+     },
+     {
+      "t": "Even 15% a month gets there in five years",
+      "l": "A common growth rate of 15% a month makes revenue about 4384 times bigger over five years.",
+      "b": "Graham often sees startups growing 15% a month. Sixty months of that multiplies revenue by about 4384. A company making ten thousand a month would be making about 44 million a month, or 526 million a year. A founder owning a typical share would then be a billionaire."
+     },
+     {
+      "t": "Real growth slows but lands in the same place",
+      "l": "Successful startups usually grow faster at first and slower later, but end up about where steady 15% would take them.",
+      "b": "Someone who starts a startup in their early twenties can realistically be a billionaire by thirty. Graham keeps stressing that this is hard, but not impossible."
+     },
+     {
+      "t": "People who skip the math suspect fraud",
+      "l": "Politicians who never do the calculation see huge fortunes and assume the money must have been stolen.",
+      "q": "They don't understand the math of exponential growth, so when they see people becoming what seems to them impossibly rich, they assume they must have cheated.",
+      "p": "Growth math"
+     },
+     {
+      "t": "Intuition underestimates compounding",
+      "l": "Taken together, the numbers show that huge fortunes are the normal result of steady fast growth, so no wrongdoing is needed to explain them.",
+      "k": "join",
+      "b": "The 93% case shows how close a big fortune can be. The 15% case shows that even ordinary fast growth gets there. Real-world slowdowns barely change the result. The politician's mistake comes from never feeling this math, which is why Graham makes his audience work it out on their phones."
+     }
+    ]
+   },
+   {
+    "t": "Only two numbers decide the outcome",
+    "l": "How big a startup gets depends only on its growth rate and how long that growth lasts, and neither can be faked.",
+    "c": [
+     {
+      "t": "High growth rates are common and honest",
+      "l": "Growing 15% a month without cheating is something startups do all the time.",
+      "b": "If a billion were impossible without cheating, one of the two numbers would have to be impossible to reach honestly. The growth rate clearly isn't."
+     },
+     {
+      "t": "How long growth lasts depends on the market",
+      "l": "To grow 4000 times bigger you need 4000 times more demand, and you can't cheat your way into more demand.",
+      "q": "And how could you possibly cheat to increase the market size?",
+      "p": "Two numbers"
+     },
+     {
+      "t": "Proof that a billion can be earned honestly",
+      "l": "Since one number is routinely reached honestly and the other can't be touched by cheating, an honest billion is possible.",
+      "k": "join",
+      "b": "The growth rate is often reached honestly. The market size is out of reach of fraud. So the claim that billions require cheating fails on the math alone. Graham tells the future prime ministers they can stop listening here, because the case is proved."
+     }
+    ]
+   },
+   {
+    "t": "Growth comes from users telling friends",
+    "l": "You only keep growing month after month if people like what you made enough to recommend it.",
+    "c": [
+     {
+      "t": "Word of mouth drives steady growth",
+      "l": "Consistent monthly growth means users spread the product themselves because it is so good.",
+      "e": "A new app that your friends keep insisting you try, without any adverts."
+     },
+     {
+      "t": "Growth rate tests whether you built the right thing",
+      "l": "Graham asks founders their growth rate first because it shows whether users actually want what they made.",
+      "q": "It shows whether they've built the right thing.",
+      "p": "Two numbers"
+     },
+     {
+      "t": "You need a need nobody has spotted",
+      "l": "In a market economy, known needs get filled fast, so a new company must find a want others haven't noticed.",
+      "b": "Graham calls this both the problem and the great thing about market economies: it's hard to make something customers want that they don't already have.",
+      "q": "As soon as a new, satisfiable need is discovered, people rush to satisfy it.",
+      "p": "Finding a need"
+     },
+     {
+      "t": "Growth is a measure of usefulness",
+      "l": "Together these show that fast growth is not a trick but a signal that you are meeting a real, unmet need.",
+      "k": "join",
+      "b": "Word of mouth is the engine. The growth rate is the gauge that shows the engine is running. And since obvious needs are already taken, the engine only runs when you have found a need others missed."
+     }
+    ]
+   },
+   {
+    "t": "Find the need by feeling it yourself",
+    "l": "The surest way to find an unmet need, especially when young, is to build what you and your friends want.",
+    "c": [
+     {
+      "t": "Young people's needs predict future demand",
+      "l": "Young people adopt new things first, so what they use now is what everyone uses later.",
+      "b": "Young founders lack the experience to guess what other people need, so those guesses are a weak signal. Their own needs are a strong one.",
+      "q": "Whatever you and your friends start using now, everyone is going to be using in ten years.",
+      "p": "Finding a need"
+     },
+     {
+      "t": "It only has to appeal to your circle",
+      "l": "The idea needn't be a consumer product or have wide appeal, as long as you and your friends genuinely want it.",
+      "e": "A group of molecular biologists spotting something cool to do with DNA that everyone else has overlooked, or friends who are into drones."
+     },
+     {
+      "t": "The market grows from a beachhead",
+      "l": "Don't worry about market size at first, because the market grows and you can expand into nearby markets.",
+      "b": "A beachhead is a military term for the first small patch of shore an army seizes before pushing inland. Here it means a first group of users with an unmet need.",
+      "q": "All you need is a beachhead in the territory of unsatisfied need that you can expand from.",
+      "p": "Finding a need"
+     },
+     {
+      "t": "The best ideas come from not looking",
+      "l": "Hunting for startup ideas makes you too cautious, so the best ones come from building cool things for fun.",
+      "q": "But the way to get the very best startup ideas is not to look for startup ideas.",
+      "p": "Finding ideas",
+      "c": [
+       {
+        "t": "Searching consciously cuts off the outliers",
+        "l": "The best ideas sound lame at first, so a deliberate idea-hunter throws them away.",
+        "b": "That is exactly why they stayed undiscovered. Who would want a personal computer? How could undergrads looking each other up online make money? Who would pay to sleep on an airbed on a stranger's floor? Apple, Facebook and Airbnb all sounded like that.",
+        "q": "We funded Airbnb, and we thought the idea was bad.",
+        "p": "Finding ideas"
+       },
+       {
+        "t": "Great startups begin as side projects with friends",
+        "l": "Apple, Google and Facebook all started as things people built because they seemed cool, not as companies."
+       },
+       {
+        "t": "Your gut knows more than your reasoning",
+        "l": "Anything that genuinely seems cool to build has a good chance of being a great idea, however silly it sounds.",
+        "b": "Because you predict future demand, building random stuff you think is cool isn't really random.",
+        "q": "This is one of those cases where your unconscious mind knows more than your conscious mind does.",
+        "p": "Finding ideas",
+        "e": "Justin.TV was one man live streaming his whole life from a camera on his head. It became Twitch."
+       },
+       {
+        "t": "Trust what seems cool over what seems sensible",
+        "l": "Together these show that the odd projects you build for fun are a better source of ideas than any deliberate search.",
+        "k": "join",
+        "b": "Searching filters out the strange ideas that win. Side projects let those ideas survive. Your instinct for what's cool is what picks them."
+       }
+      ]
+     },
+     {
+      "t": "Your own wants lead you to future demand",
+      "l": "Building for yourself is how a young founder finds an unmet need that will grow into a big market.",
+      "k": "join",
+      "b": "Your needs point to where demand is heading. They need only appeal to your circle. The market expands from there. And following what seems cool, rather than searching, keeps the best odd ideas alive."
+     }
+    ]
+   },
+   {
+    "t": "Empathy, not exploitation, makes founders rich",
+    "l": "The real key to startup wealth is understanding users so deeply that you can make exactly what they want.",
+    "k": "join",
+    "b": "This is where the parts meet. The two numbers decide the size of a fortune. Word of mouth drives the first number. Finding a real unmet need, often your own, makes word of mouth happen. All of it rests on understanding people and making their lives better.",
+    "q": "if you want to start a successful startup, the key is not exploitation but empathy.",
+    "p": "Empathy",
+    "c": [
+     {
+      "t": "Making things for yourself is a special case",
+      "l": "Building for yourself works because you understand yourself, and that is one example of the wider rule of knowing your users.",
+      "b": "Only deep understanding of some group of users lets you make something they love enough to tell friends about. Only that produces the growth a startup needs."
+     },
+     {
+      "t": "Some routes to wealth do exploit people",
+      "l": "Graham admits other ways of getting rich can involve exploitation, but startups, the most common route, run on serving users.",
+      "b": "Y Combinator looks for this empathy in founders and tries to grow it in the ones it accepts: what do users really want, and what would make their lives dramatically better?"
+     },
+     {
+      "t": "Judge wealth by how it's made today",
+      "l": "Beliefs about how people get rich should come from looking at the real world, not ideology, films or old history.",
+      "b": "Graham calls how people get rich one of the most important things to understand about any society. Founders will learn it by doing. He worries about politicians, who may not.",
+      "q": "You must look at the world around you and see how it's actually done.",
+      "p": "Summary"
+     },
+     {
+      "t": "Wealth follows from keeping customers happy",
+      "l": "If you keep making users happy in a big market, getting rich happens on its own, with no cheating needed.",
+      "k": "join",
+      "b": "Understanding users is the cause. Serving rather than exploiting them is the method. Seeing this clearly is the lesson for anyone, politician or founder, who wants to understand where fortunes come from.",
+      "q": "You not only don't have to cheat to make this happen, it will happen automatically if you just keep making customers happy.",
+      "p": "Summary"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

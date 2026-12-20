@@ -1,0 +1,178 @@
+{
+ "slug": "pg-winc",
+ "title": "How to Convert Between Wealth and Income Tax",
+ "author": "Paul Graham",
+ "year": "2026",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, May 2026. No page numbers; quotes are cited by paragraph number or endnote.",
+  "url": "https://paulgraham.com/winc.html"
+ },
+ "tree": {
+  "t": "A 1% wealth tax is a 20% income tax",
+  "l": "Taxing 1% of what you own each year takes as much as taxing 20% of what that wealth earns, so a \"small\" wealth tax is actually a huge tax.",
+  "b": "Graham's whole essay rests on one piece of arithmetic. A **wealth tax** charges a percentage of everything you own, every year. An **income tax** charges a percentage of what you earn. Because wealth only earns a small return each year, a tiny slice of the wealth equals a big slice of the earnings.\n\nHis point is that most politicians proposing wealth taxes have never asked how the two compare, and so badly underestimate what they are proposing.",
+  "q": "In fact the conversion rate between them is about 20. A wealth tax of 1% is equivalent to an income tax of 20%.",
+  "p": "para. 3",
+  "c": [
+   {
+    "t": "Convert by dividing by the return",
+    "l": "To turn a wealth tax rate into an income tax rate, divide it by the yearly rate of return on capital.",
+    "b": "Capital (money that is invested) earns a return each year. An income tax takes a share of only that return. A wealth tax takes a share of the whole pile. So the two line up once you scale by how big the return is compared with the pile.",
+    "q": "To convert between wealth and income tax rates, you have to divide by the rate of return on capital.",
+    "p": "para. 4",
+    "c": [
+     {
+      "t": "Wealth tax hits the pile, income tax the yield",
+      "l": "One tax charges you on all you own, the other only on what it earned this year, and the yield is much smaller than the pile.",
+      "e": "A $100 savings pot earning 5% makes $5 a year. 1% of the pot is $1, and $1 is 20% of the $5 it earned."
+     },
+     {
+      "t": "Use the risk-free return, about 5%",
+      "l": "The right return to divide by is the safe one, and Graham takes 5%, which gives the multiple of 20.",
+      "c": [
+       {
+        "t": "A wealth tax is a risk-free anti-investment",
+        "l": "You will certainly owe the wealth tax, so it should be compared with a return you can count on, not a risky one.",
+        "b": "You can earn more than 5% if you gamble with your capital. But the tax bill is not a gamble. Like a guaranteed loss, it should be matched against a guaranteed gain, the **risk-free rate**: what you earn with almost no chance of losing the money.",
+        "q": "considered as an anti-investment, a wealth tax is absolutely risk-free: you will absolutely owe the government that money.",
+        "p": "Note 1"
+       },
+       {
+        "t": "Real safe returns are often lower",
+        "l": "Historically 4% is more realistic than 5%, which would make the wealth tax look even heavier.",
+        "b": "Graham calls 5% optimistic. A lower return means a bigger multiple: at 4%, a 1% wealth tax equals a 25% income tax. So 20 is a generous estimate, not an exaggeration.",
+        "q": "Historically that's an optimistic assumption. 4% might be more realistic. But 5% will do.",
+        "p": "para. 4"
+       },
+       {
+        "t": "Risks big enough to matter end everything",
+        "l": "The only risks to \"risk-free\" returns are near-apocalyptic ones, and in that world tax rates no longer matter.",
+        "p": "Note 1",
+        "q": "the kind of risks you're talking about now are the almost apocalyptic kind that would make tax rates a moot point."
+       },
+       {
+        "t": "A safe 5% sets the multiple at 20",
+        "l": "Taking the safe return as 5% means each point of wealth tax counts as twenty points of income tax.",
+        "k": "join",
+        "b": "The certainty of the tax picks the risk-free rate. History says that rate is 5% or less. The only threats to it would make the question pointless. Together these fix the multiple at 20 at the very least."
+       }
+      ]
+     },
+     {
+      "t": "Both roads end at $104",
+      "l": "With $100 earning 5%, a 20% income tax and a 1% wealth tax each leave you with exactly $104 at year's end.",
+      "b": "**Income tax route:** the $100 earns $5. You pay 20% of the $5, which is $1, and keep $4. You end with $104.\n\n**Wealth tax route:** the $100 earns $5. You pay 1% of the $100, which is $1. You end with $99 + $5 = $104.\n\nSame dollar, same result. Only the label on the rate differs.",
+      "q": "So at the end of the year you have $99 + $5 = $104.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Yearly versus once is the source",
+      "l": "The multiple comes from taxing the money every year instead of just once, the same math used to value any asset that pays income.",
+      "b": "Capital gains taxes convert the same way. Whatever taxes the stock of wealth year after year can be compared with a tax on the flow of income by dividing by the return. It is the same calculation investors use to price a rental flat or a bond from the income it produces.",
+      "q": "The source of the multiple is whether the money is taxed every year or just once.",
+      "p": "Note 2"
+     },
+     {
+      "t": "Each wealth point is twenty income points",
+      "l": "Any wealth tax rate can be read as an income tax rate twenty times larger.",
+      "k": "join",
+      "b": "The pile is about twenty times the yield, the safe yield is about 5%, the worked example checks out, and the rule is general. So it becomes a usable translation: 1% means 20%, 2% means 40%.",
+      "q": "Each 1% of wealth tax is equivalent to 20% of income tax.",
+      "p": "para. 7"
+     }
+    ]
+   },
+   {
+    "t": "Politicians don't know the question exists",
+    "l": "The way politicians talk shows they have never thought to compare a wealth tax with an income tax.",
+    "q": "they not only don't know the answer, but don't even realize there's such a question.",
+    "p": "para. 2",
+    "c": [
+     {
+      "t": "The tell is \"a mere 1%\"",
+      "l": "Politicians call a 1% wealth tax small, but none would call a 20% income tax rise small, though they are the same.",
+      "q": "None of them would speak of adding a \"mere 20%\" to the income tax rate, even though that's mathematically the same thing.",
+      "p": "para. 8"
+     },
+     {
+      "t": "They already know 20% is a lot",
+      "l": "Politicians have good instincts about income tax, and they rightly see a 20-point rise as enormous.",
+      "q": "Politicians understand that an additional 20% income tax would be a lot.",
+      "p": "para. 9"
+     },
+     {
+      "t": "Small numbers hide big taxes",
+      "l": "Because the wealth tax is quoted on a much bigger base, its small-looking rate fools people whose instincts are tuned to income tax.",
+      "k": "join",
+      "b": "Their judgement is fine in the units they know. The mistake is in the units: a rate on the whole pile looks tiny next to a rate on the yield. Translate it and the same politicians would balk."
+     }
+    ]
+   },
+   {
+    "t": "A state wealth tax tops the world",
+    "l": "For a typical US state, adding a 1% wealth tax would give its richest residents the highest tax rate on earth.",
+    "c": [
+     {
+      "t": "Denmark sets the record at 60.5%",
+      "l": "The highest top income tax rate of any country today is Denmark's 60.5%.",
+      "p": "para. 10",
+      "q": "Currently the country with the highest marginal income tax rate is Denmark, at 60.5%."
+     },
+     {
+      "t": "The median state lands at 61.75%",
+      "l": "The 37% federal top rate, plus the median state's 4.75%, plus 20 points from the wealth tax, comes to 61.75%.",
+      "b": "A **marginal** rate is the rate on your next dollar of income. The median state income tax belongs to Oklahoma at 4.75%. Add the federal top rate of 37% and the 20 points a 1% wealth tax adds, and you pass Denmark.",
+      "e": "Of each extra $100 that a wealthy Oklahoman's investments earned, about $62 would go in tax."
+     },
+     {
+      "t": "Capped deductions mean the rates simply add",
+      "l": "You can deduct some state tax from federal tax, but only up to a cap, so for the richest the rates stack fully.",
+      "p": "Note 3",
+      "q": "there's a cap on how much you can deduct, which means in the marginal case we simply add the two rates."
+     },
+     {
+      "t": "\"Mere 1%\" means world's highest taxes",
+      "l": "A state politician proposing a small wealth tax is really proposing to tax residents more than any country does.",
+      "k": "join",
+      "q": "That's not the sort of decision you make lightly.",
+      "p": "para. 11",
+      "b": "Denmark gives the benchmark, the median state gives the starting point, and the deduction cap means nothing softens the sum. Put together, the casual proposal turns out to be a record-breaking one."
+     }
+    ]
+   },
+   {
+    "t": "Teach the conversion, then decide",
+    "l": "Once politicians learn the simple translation, they can see how big a wealth tax really is before they impose one.",
+    "k": "join",
+    "b": "The math shows a 1% wealth tax equals a 20% income tax. The politicians' own words show they don't know this. The real-world numbers show what is at stake. Together they make Graham's conclusion: the problem is ignorance of a question, not a hard answer, so it can be fixed by teaching.",
+    "c": [
+     {
+      "t": "The stakes are hidden, not small",
+      "l": "Proposers don't grasp how momentous their plans are, because the unit makes the plan look modest.",
+      "q": "they don't understand the momentousness of what they're proposing.",
+      "p": "para. 12"
+     },
+     {
+      "t": "Seeing the question is the hard part",
+      "l": "The answer is easy arithmetic; what's missing is the realization that the two taxes need converting at all.",
+      "q": "The answer's not hard to understand, once you realize the question exists.",
+      "p": "para. 12"
+     },
+     {
+      "t": "Grounds for optimism",
+      "l": "Because the gap is one missing question with an easy answer, politicians can be taught to judge wealth taxes honestly.",
+      "k": "join",
+      "b": "If the size of the tax is hidden only by its unit, and the unit is easy to translate once noticed, then a single lesson closes the gap. Graham ends hopeful for that reason: better decisions only need the multiple of 20 to become common knowledge."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,288 @@
+{
+ "slug": "pg-growth",
+ "title": "Startup = Growth",
+ "author": "Paul Graham",
+ "year": "2012",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Paul Graham's online essay, September 2012. It has no page numbers, so citations name the essay's section headings (Opening, Redwoods, Ideas, Rate, Compass, Value, Deals, Understand) or its numbered notes.",
+  "url": "https://paulgraham.com/growth.html"
+ },
+ "tree": {
+  "t": "A startup is a company built to grow fast",
+  "l": "What makes a company a startup is not being new, techy or venture funded, but being designed for rapid growth, and everything else follows from that.",
+  "b": "Graham strips the word *startup* down to one essential feature. A startup doesn't have to be young, work on technology, raise venture money or plan an \"exit\" (a sale or stock market listing). The only thing it must do is grow fast.\n\nHe claims that the fundraising, the acquisitions, the high failure rate and the focus on technology can all be explained by growth. So growth can work like a compass for nearly every decision a founder faces.",
+  "q": "A startup is a company designed to grow fast.",
+  "p": "Opening",
+  "e": "A new bakery and a new search engine are both newly founded companies, but only the search engine is built to reach millions of people quickly.",
+  "c": [
+   {
+    "t": "Written to correct his own definition",
+    "l": "Graham, cofounder of the startup school Y Combinator, wrote this in 2012 partly to fix an earlier, narrower definition he had given.",
+    "k": "context",
+    "b": "Graham ran Y Combinator (YC), which funds very early startups in batches that end in a \"Demo Day\" for investors. Much of the essay's advice, like weekly growth targets, comes from that program.\n\nIn an earlier essay, \"How to Make Wealth\", he had defined a startup as a small company tackling a hard technical problem. Here he says that was only the most common recipe, not the essence.",
+    "q": "I got it wrong in \"How to Make Wealth\" when I said that a startup was a small company that takes on a hard technical problem.",
+    "p": "Note 4"
+   },
+   {
+    "t": "Startups differ by nature, like redwoods",
+    "l": "A startup is not just a lucky ordinary business; it has a different kind of design from the start, the way a redwood seedling differs from a bean sprout.",
+    "b": "Graham means *designed* in two senses. Partly it means intended, since most startups fail. But it also means built differently, with a different destiny.\n\nIf fast growth were only luck, we wouldn't need a special word. We'd just talk about more and less successful companies.",
+    "q": "Google is not just a barbershop whose founders were unusually lucky and hard-working. Google was different from the beginning.",
+    "p": "Redwoods",
+    "c": [
+     {
+      "t": "Most new companies are not startups",
+      "l": "Restaurants, barbershops and plumbers are newly founded companies, but they aren't built to grow fast.",
+      "b": "Millions of companies start every year, and only a tiny fraction are startups. Most are service businesses that serve a local area. Being new is not the same as being a startup.",
+      "e": "The new barbershop on your street opened the same month as some app company, but only the app is aiming to serve the whole country."
+     },
+     {
+      "t": "Getting big takes demand and reach",
+      "l": "To grow really big, a company must make something lots of people want and also be able to reach and serve all of them.",
+      "b": "Graham calls these (a) and (b). A barbershop is fine on (a), since almost everyone needs haircuts. It fails on (b): it serves people in person, few travel far for a haircut, and it couldn't fit them anyway.\n\nStrictly, what matters is a big market, meaning number of customers times what they pay. But a few huge customers can gain so much power over you that you turn into a consulting firm, so it's usually better to build the broadest product for your market.",
+      "q": "For a company to grow really big, it must (a) make something lots of people want, and (b) reach and serve all those people.",
+      "p": "Redwoods"
+     },
+     {
+      "t": "Software solves reach but not demand",
+      "l": "Software can reach almost anyone, but that only helps if many people actually want what it does.",
+      "b": "Writing software fixes the reach problem. But you can still be stuck with a small audience.",
+      "e": "An app teaching Tibetan to Hungarian speakers can reach nearly everyone who wants it, but there are few of them. An app teaching English to Chinese speakers is in startup territory."
+     },
+     {
+      "t": "Startups escape both limits at once",
+      "l": "What sets successful startups apart is that they aren't tightly limited in either how many people want their product or how many they can reach.",
+      "k": "join",
+      "b": "Ordinary new businesses are usually boxed in by local reach, like the barbershop, or by narrow demand, like the niche software. Lifting the reach limit with software isn't enough on its own; demand must be large too.\n\nA company free of both limits has what Graham calls different DNA, and that is why it gets its own word."
+     }
+    ]
+   },
+   {
+    "t": "Big ideas are rare and hidden",
+    "l": "Ideas that can serve huge markets are so valuable that the obvious ones are taken, so startups must find ideas others have missed.",
+    "b": "It might seem you should always start a startup rather than an ordinary business. But the market for ideas is fairly efficient. The bigger the prize, the fiercer the competition.",
+    "c": [
+     {
+      "t": "Limits also protect and define",
+      "l": "The same limits that cap an ordinary business shield it from competition and hand it a ready-made idea.",
+      "b": "A barbershop competes only with local barbers, while a search engine competes with the whole world. More importantly, a niche spares you from inventing something new. \"Bar plus this neighborhood\" is a complete enough idea for a small business.\n\nGraham agrees with the advice that most people should start businesses that are limited like a restaurant. Most people should not try to start startups.",
+      "q": "The constraints that limit ordinary companies also protect them.",
+      "p": "Ideas"
+     },
+     {
+      "t": "The obvious big ideas are taken",
+      "l": "Because ideas for big markets are so valuable, people have already picked over the obvious ones, so a startup usually needs something everyone else overlooked.",
+      "q": "ideas of that type are so valuable that all the obvious ones are already taken.",
+      "p": "Ideas"
+     },
+     {
+      "t": "Founders see problems others don't",
+      "l": "Successful founders usually don't hunt for blind spots on purpose; they're different enough that ideas others miss seem obvious to them.",
+      "b": "Much of the original innovation is unconscious. Founders often notice only later that they've found something in everyone else's blind spot, and then work to stay there. Helping founders step back and see what they've found is part of what YC does.\n\nThe best mix is being good at technology and also having problems technology can solve.",
+      "q": "What's different about successful founders is that they can see different problems.",
+      "p": "Ideas",
+      "e": "In 1975 Steve Wozniak wanted his own computer, a rare wish then. He could build one, and that personal problem became one Apple solved for millions."
+     },
+     {
+      "t": "Change makes problems solvable or big",
+      "l": "Fast change in technology can quietly turn a bad idea into a good one, either by making a problem solvable or by making it widespread.",
+      "b": "There are two kinds of shift:\n\n- **Solubility:** better chips let Wozniak design a computer he could afford.\n- **Bigness:** the web grew until you didn't need to be a search expert to notice old search engines were bad. Larry Page and Sergey Brin saw it early.\n\nIn both cases, by the time everyone noticed the market, the startup was already established.",
+      "q": "Rapid change in one area uncovers big, soluble problems in other areas.",
+      "p": "Ideas"
+     },
+     {
+      "t": "Technology is the best source of new ideas",
+      "l": "Startups tend to work on technology because rapid tech change keeps exposing fresh, unclaimed ideas for fast-growing companies.",
+      "k": "join",
+      "b": "Big ideas must be ones others overlooked, since the obvious ones are taken. Ordinary businesses avoid this hunt because their limits define them. Founders with unusual vision spot the openings, and technological change keeps creating them.\n\nGraham keeps two links apart. One: change *exposes* ideas. Two: any new way of doing things is technology in the broad sense. A startup could in principle be neither driven by tech change nor sell high tech. Technology is common, not required."
+     }
+    ]
+   },
+   {
+    "t": "The growth rate is the measure",
+    "l": "The one number every founder must know is how fast the company is growing, because that shows whether it's on the right path.",
+    "c": [
+     {
+      "t": "Startup is a direction, not a line",
+      "l": "There's no exact growth rate that makes a company a startup; starting one is first a commitment to try for fast growth.",
+      "b": "Graham calls \"startup\" a pole rather than a threshold. Like an actor who waits tables and goes to auditions, you are a founder before you succeed. So the useful question is not what rate qualifies, but what rate successful startups tend to have.",
+      "q": "Starting one is at first no more than a declaration of one's ambitions.",
+      "p": "Rate"
+     },
+     {
+      "t": "Growth follows an S-curve",
+      "l": "A successful startup grows slowly at first, then very fast, then slows as it becomes a big company.",
+      "b": "The three phases:\n\n- slow or no growth while it figures out what it's doing\n- rapid growth once it knows what people want and how to reach them\n- slowing as it hits internal limits and the edges of its markets\n\nThe middle phase, the ascent, defines the startup. Its length and steepness set how big the company gets. Graham suspects market limits are really internal limits in disguise, since big companies struggle to expand into new markets."
+     },
+     {
+      "t": "A rate is a ratio, not a count",
+      "l": "Growth rate means new customers compared to existing ones, so adding the same number each month actually means you're slowing down.",
+      "q": "What matters is not the absolute number of new customers, but the ratio of new customers to existing ones.",
+      "p": "Rate",
+      "e": "Adding 100 customers to a base of 100 is doubling. Adding the same 100 to a base of 1,000 is only 10 percent."
+     },
+     {
+      "t": "Aim for several percent a week",
+      "l": "At YC a good rate is 5 to 7 percent growth a week, ideally measured in revenue, or in active users if the startup isn't charging yet.",
+      "b": "Measuring weekly gives quick feedback. 10 percent a week is exceptional, and 1 percent suggests the team hasn't figured things out.\n\nActive users work as a stand-in for revenue because revenue will likely be a fixed multiple of them later. Two warnings: companies with no plan for money yet need even higher growth, and fast spread with high dropout can look great until you run out of new people, then stop dead."
+     },
+     {
+      "t": "Know the slope or you're flying blind",
+      "l": "Without knowing your growth rate, you can't even tell if you're doing well or badly.",
+      "k": "join",
+      "b": "Since \"startup\" is a direction rather than a bar, you need a reading of where you are. The S-curve says the slope of the ascent is what counts. Measuring it as a ratio, and checking it against known good rates, tells a founder if they're on the path successful startups take.",
+      "q": "If there's one number every founder should always know, it's the company's growth rate.",
+      "p": "Rate"
+     }
+    ]
+   },
+   {
+    "t": "Growth works as a compass",
+    "l": "Picking a target growth rate and trying to hit it every week turns the messy job of running a startup into one clear problem.",
+    "c": [
+     {
+      "t": "Just hit the number each week",
+      "l": "Choose a growth rate you think you can reach, and count each week as a success if you hit it and a failure if you don't.",
+      "b": "Graham compares this to optimizing code: you don't ask what the program should do, you just make it faster. That narrow focus turns a bewildering job into a satisfying puzzle, often solved surprisingly fast."
+     },
+     {
+      "t": "Whatever brings growth is right",
+      "l": "Every choice, from going to a conference to adding a feature, can be decided by asking whether it helps hit the growth target.",
+      "b": "Graham adds a limit: no tricks. Buying users for more than they're worth, counting inactive users as active, or faking a smooth curve might fool investors, but it breaks your own compass.",
+      "q": "anything that gets you the growth you need is ipso facto right.",
+      "p": "Compass"
+     },
+     {
+      "t": "Look ahead only as far as needed",
+      "l": "Weekly targets don't mean ignoring the future; missing a week makes you care about anything that keeps future weeks on track.",
+      "b": "After the pain of a missed week, you might hire a programmer who won't help this week but could add a feature next month. You do it only if hiring won't make you miss the short-term number, and you're worried enough about later weeks.",
+      "q": "It's not that you don't think about the future, just that you think about it no more than necessary.",
+      "p": "Compass"
+     },
+     {
+      "t": "Climbing the nearest hill rarely traps you",
+      "l": "Chasing weekly growth could in theory leave you stuck on a small peak, but in practice it forces action, and good ideas sit next to better ones.",
+      "b": "\"Hill-climbing\" means always taking the step that improves things now, which risks a *local maximum*: a small peak you can't leave without going down first. Graham says this almost never happens. Acting beats not acting, founders' instincts about which hill to climb are better than they think, and good startup ideas cluster rather than standing alone as isolated spikes.",
+      "q": "Nine times out of ten, sitting around strategizing is just a form of procrastination.",
+      "p": "Compass"
+     },
+     {
+      "t": "Growth pressure discovers the idea",
+      "l": "If you keep reshaping your plan to hit a growth target, you can end up with a better company than the one you set out to build.",
+      "k": "join",
+      "b": "Weekly targets, growth as the test for every decision, just enough foresight and constant action add up to evolutionary pressure on the idea itself. Just as a neighborhood helps define a bar, a growth rate helps define a startup.\n\nGraham compares it to science. Richard Feynman said nature's imagination exceeds ours, so following truth leads somewhere cooler than invention. Growth plays the role of truth. So you aren't looking for a great idea at first, but one that could evolve into a great one, and early versions can be different in kind.",
+      "q": "Every successful startup is at least partly a product of the imagination of growth.",
+      "p": "Compass",
+      "e": "The idea that grew into Facebook was not a small Facebook. It was a site for Harvard undergraduates."
+     }
+    ]
+   },
+   {
+    "t": "Small rate gaps make huge value gaps",
+    "l": "Because growth compounds, a few extra percent a week turns a tiny business into an enormous one, which explains both the big wins and the frequent failures.",
+    "c": [
+     {
+      "t": "Weekly growth compounds dramatically",
+      "l": "Growing 1 percent a week makes a company 1.7 times bigger in a year, while 5 percent makes it 12.6 times bigger and 10 percent about 142 times.",
+      "b": "Graham's projection: a company earning $1,000 a month at 1 percent weekly earns about $7,900 a month after four years, less than a good programmer's salary. At 5 percent weekly it earns $25 million a month.\n\nA slow grower could in principle get just as big given enough years. But in technology, companies that grow slowly tend not to grow as big."
+     },
+     {
+      "t": "Our instincts can't grasp exponentials",
+      "l": "People rarely met exponential growth in our evolutionary past, so fast-growing startups surprise even their own founders.",
+      "q": "Our ancestors must rarely have encountered cases of exponential growth, because our intuitions are no guide here.",
+      "p": "Value"
+     },
+     {
+      "t": "Huge wins imply many failures",
+      "l": "When success pays so much, it's rational to try even with long odds, so in an efficient market failures should be as plentiful as the wins are large.",
+      "b": "*Expected value* is the payoff times its chance. If success could make a founder $100 million and the chance were only 1 percent, the expected value is still $1 million. For the right people the chance may be 20 or 50 percent.\n\nHow much money is worth differs by person, since the first million matters more than later ones. Younger, more ambitious founders care less about that drop, which may be why top founders skew young."
+     },
+     {
+      "t": "Judge by the average, not the median",
+      "l": "Most startups go nowhere, but judging by the typical case instead of the average outcome makes the whole idea look like a fraud.",
+      "b": "The *median* is the middle case; the *average* includes the giant winners. In a field with huge variation, like acting or novel writing, the median misleads. Owners of ordinary businesses who resent startup hype are reasoning from anecdotes, which show them the median.",
+      "q": "it's a mistake to use the median in a domain with so much variation.",
+      "p": "Value"
+     },
+     {
+      "t": "Startups are a rational long shot",
+      "l": "Given how much fast growth is worth, starting a startup is a sensible bet for people who aren't typical, even though most attempts fail.",
+      "k": "join",
+      "b": "Compounding makes a few percent a week decisive. Our intuitions underrate that, so the outcomes shock people. The size of the wins makes high failure the expected price, and looking at the average rather than the median shows the bet is sound. Most startups at any moment are doomed, yet trying can still be the rational choice."
+     }
+    ]
+   },
+   {
+    "t": "Investors, founders and buyers all chase growth",
+    "l": "The money-raising and buyouts around startups aren't a mystery or a scam; each player is reacting to the value of fast growth.",
+    "c": [
+     {
+      "t": "Investors want gains that are easy to police",
+      "l": "Venture capitalists back fast growers because they profit when the company is sold or goes public, and founders can't get rich without making investors rich too.",
+      "b": "A slow, steady business might offer just as good a ratio of return to risk. But investing for a share of profits, called *dividends*, is hard to oversee: owners of a private company can quietly drain profits, for instance by buying overpriced parts from their own supplier. Profiting from a rise in share value avoids that, at least in the big winners where all the returns come from.",
+      "q": "The founders can't enrich themselves without also enriching the investors.",
+      "p": "Deals"
+     },
+     {
+      "t": "Founders raise money to set their speed",
+      "l": "Even profitable startups take investment because extra money lets them grow faster, and growing too slowly lets competitors win.",
+      "b": "If you have a scalable idea but grow slowly, someone else will grow instead, especially where *network effects* apply: the product gets better as more people use it. Selling stock below its future value is like buying insurance.\n\nThe best startups can always get money on good terms because VCs need them more than they need VCs.",
+      "q": "Raising money lets you choose your growth rate.",
+      "p": "Deals"
+     },
+     {
+      "t": "Buyers fear growth as much as want it",
+      "l": "Big companies pay a premium for fast-growing startups because such startups are both valuable and a threat that could invade their turf.",
+      "b": "Fear drives many product acquisitions: the startup might grow into the buyer's territory, or a rival might buy it. So buyers often pay more than an ordinary investor would. Some deals are really just for hiring the staff.\n\nGraham notes that paying rivals rather than eliminating them depends on the rule of law, so incumbents using regulation or patent suits to crush competitors should worry us.",
+      "q": "A rapidly growing company is not merely valuable, but dangerous.",
+      "p": "Deals",
+      "e": "eBay bought PayPal, which later brought in 43 percent of eBay's sales."
+     },
+     {
+      "t": "A natural ecosystem, no secret cabal",
+      "l": "Founders, investors and buyers fit together so neatly through growth that outsiders invent conspiracy theories to explain it.",
+      "k": "join",
+      "b": "Investors want growth because capital gains are easy to oversee. Founders take money to pick their growth rate. Buyers pay for growth that is both valuable and dangerous. Put together, these form a self-running system.\n\nIf you wrongly assume Instagram was worthless, you need a hidden boss to make Mark Zuckerberg buy it. The simpler truth is that growth made it valuable and dangerous.",
+      "q": "But there is no secret cabal making it all work.",
+      "p": "Understand"
+     }
+    ]
+   },
+   {
+    "t": "Founders are economic research scientists",
+    "l": "Starting a startup means committing to search for one of the rare ideas that can drive rapid growth, much like a scientist commits to discovering something new.",
+    "k": "join",
+    "b": "This is where the essay's parts meet. Startups differ by nature, so they need rare ideas; those ideas hide in blind spots exposed by change; growth rate measures progress; growth as a compass reshapes the idea; compounding makes the prize huge; and the ecosystem pays for it. Understanding growth is not just useful background for founders. It is what starting a startup consists of.",
+    "q": "A startup founder is in effect an economic research scientist.",
+    "p": "Understand",
+    "c": [
+     {
+      "t": "You commit to a search, not a problem",
+      "l": "Like a scientist, a founder doesn't know in advance which problem is solvable, only that they'll try to find something no one knew.",
+      "b": "Starting a startup is choosing a harder type of problem than ordinary businesses face. That is all you're really doing, to the dismay of some observers. Because the ideas are so valuable, finding one is hard."
+     },
+     {
+      "t": "The company is its findings so far",
+      "l": "At any moment, a startup is just the embodiment of what its founders have discovered up to that point.",
+      "b": "This ties back to growth as evolutionary pressure. The company keeps changing as each discovery about what people want and how to reach them gets built in. It's a work in progress, not the fixed form of a first idea."
+     },
+     {
+      "t": "Most find little, some find relativity",
+      "l": "Most founders, like most researchers, discover nothing remarkable, but a few make discoveries that change everything.",
+      "k": "join",
+      "b": "Committing to an open search and letting the company record each finding means outcomes vary hugely. That links back to the value of growth: the field is defined by its rare giant successes, so judging it by typical results misses the point.",
+      "q": "Most don't discover anything that remarkable, but some discover relativity.",
+      "p": "Understand"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

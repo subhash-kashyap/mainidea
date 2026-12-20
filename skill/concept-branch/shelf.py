@@ -12,11 +12,11 @@ links straight to it, filters by theme, and shows how much of each map the reade
 Optional top-level fields in map.json that the shelf uses:
   "year": "1989"                                   shown under the title
   "themes": ["Mind and consciousness", ...]         first one is the main theme
-  "kind": "paper"                                   puts it under Research papers
+  "kind": "paper"                                   puts it under Research papers ("article"/"essay": Essays and blogs)
   "venue": "JMIR Mental Health"                     shown on a paper's cover
   "sub": "Indian origins"                           a subcategory row inside its theme
 """
-import html, json, re, sys
+import html, json, os, re, sys
 from pathlib import Path
 
 THEMES = [  # name, colour (light), colour (dark)
@@ -35,7 +35,8 @@ THEMES = [  # name, colour (light), colour (dark)
     ("Space and engineering", "#3b3f8f", "#9ea3e6"),
     ("Humans and cultures", "#7d5a3c", "#c9a07a"),
 ]
-PAPER_KINDS = {"paper"}  # shown under "Research papers"; everything else sits on the book shelf
+PAPER_KINDS = {"paper"}             # shown under "Research papers"
+ESSAY_KINDS = {"article", "essay"}  # shown under "Essays and blogs"; everything else sits on the book shelf
 OTHER = ("Other", "#8c8478", "#857c6f")
 
 
@@ -71,7 +72,7 @@ def entry(slug, m):
     themes = [t for t in (m.get("themes") or []) if any(t == x[0] for x in THEMES)] or [OTHER[0]]
     return {
         "s": slug, "t": m["title"], "a": byline(m), "y": str(m.get("year", "") or ""),
-        "th": themes, "k": "paper" if m.get("kind") in PAPER_KINDS else "book", "v": m.get("venue", ""), "sb": m.get("sub", ""),
+        "th": themes, "k": "paper" if m.get("kind") in PAPER_KINDS else "essay" if m.get("kind") in ESSAY_KINDS else "book", "v": m.get("venue", ""), "sb": m.get("sub", ""),
         "r": tree["t"], "rl": tree.get("l", ""),
         "p": [[c["t"], 1 if c.get("k") == "join" else 0] for c in parts],
         "n": len(ideas), "d": max(d for _, _, d in ideas),
@@ -98,10 +99,10 @@ def write_shelf(root):
     data = json.dumps(maps, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     themes = json.dumps([list(t) for t in THEMES + [OTHER]], ensure_ascii=False)
     page = PAGE.replace("/*__MAPS__*/[]", data, 1).replace("/*__THEMES__*/[]", themes, 1)
-    st = root / ".search.json.tmp"
+    st = root / f".search.json.{os.getpid()}.tmp"
     st.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     st.replace(root / "search.json")
-    tmp = root / ".index.html.tmp"
+    tmp = root / f".index.html.{os.getpid()}.tmp"
     tmp.write_text(page)
     tmp.replace(root / "index.html")  # atomic, so a half-written shelf is never served
     return len(maps)
@@ -282,19 +283,20 @@ function shade(hex, amt) {
 }
 
 const params = new URLSearchParams(location.search);
-let theme = params.get("theme") || "", kind = ["book", "paper"].includes(params.get("kind")) ? params.get("kind") : "";
-const present = THEMES.map(t => t[0]).filter(t => MAPS.some(m => m.k !== "paper" && m.th[0] === t));
-const KINDS = [["", "Everything"], ["book", "Books"], ["paper", "Research papers"]].filter(([k]) => !k || MAPS.some(m => m.k === k));
+let theme = params.get("theme") || "", kind = ["book", "paper", "essay"].includes(params.get("kind")) ? params.get("kind") : "";
+const present = THEMES.map(t => t[0]).filter(t => MAPS.some(m => m.k === "book" && m.th[0] === t));
+const KINDS = [["", "Everything"], ["book", "Books"], ["paper", "Research papers"], ["essay", "Essays and blogs"]].filter(([k]) => !k || MAPS.some(m => m.k === k));
+const KIND_NAME = { book: "Books", paper: "Papers", essay: "Essays" };
 
 function book(m, i) {
   const h = hash(m.s), base = theme_(m.th[0])[1], c = shade(base, ((h % 7) - 3) * 0.025), c2 = shade(base, -0.16 - (h >> 3) % 5 * 0.02);
   const o = Math.min(opened(m), m.n), p = Math.round(100 * o / m.n);
   const len = m.t.length, fs = len > 60 ? 19 : len > 40 ? 22 : len > 24 ? 25 : 29;
   const parts = m.p.filter(x => !x[1]), shown = parts.slice(0, 3), rest = m.p.length - shown.length;
-  const paper = m.k === "paper";
+  const paper = m.k !== "book";  /* papers and essays share the sheet look */
   return `<a class="book${paper ? " paper" : ""}" href="${m.s}/" style="--c:${colour(m.th[0])};--i:${i}" aria-label="${esc(m.t)} by ${esc(m.a)}">
     <div class="cover" style="filter:hue-rotate(${(h % 9 - 4) * 6}deg);--c:${c};--c2:${c2};--gx:${20 + h % 60}%;--mark:${MARKS[h % MARKS.length]};--fs:${fs}px">
-      ${paper ? `<span class="tag">Paper</span>` : ""}<h3>${esc(m.t)}</h3><span class="au">${esc(paper ? short(m.a) : m.a)}${m.y || m.v ? `<em>${esc([paper ? m.v : "", m.y].filter(Boolean).join(", "))}</em>` : ""}</span>
+      ${paper ? `<span class="tag">${m.k === "essay" ? "Essay" : "Paper"}</span>` : ""}<h3>${esc(m.t)}</h3><span class="au">${esc(paper ? short(m.a) : m.a)}${m.y || m.v ? `<em>${esc([paper ? m.v : "", m.y].filter(Boolean).join(", "))}</em>` : ""}</span>
       ${o ? `<span class="meter" title="${o} of ${m.n} ideas opened" style="--p:${p}%"><i></i></span>` : ""}
     </div>
     <div class="meta">
@@ -325,9 +327,11 @@ function shelf() {
     $("#shelf").innerHTML = THEMES.map(t => t[0]).map(t => row(t, MAPS.filter(m => inKind(m) && m.th[0] === t))).join("");
     return;
   }
-  const papers = MAPS.filter(m => m.k === "paper");
-  $("#shelf").innerHTML = row("Research papers", papers, papers.length ? `<a href="?kind=paper" data-kind="paper">See by topic</a>` : "") +
-    present.map(t => row(t, MAPS.filter(m => m.k !== "paper" && m.th[0] === t))).join("");
+  /* everything: one row each for papers and essays (newest first), then the books by theme */
+  const latest = k => MAPS.filter(m => m.k === k).sort((a, b) => (b.y || "").localeCompare(a.y || "")).slice(0, 24);
+  const top = (k, name) => { const ms = latest(k); return ms.length ? `<section><h2>${name}<a href="?kind=${k}" data-kind="${k}">See all ${MAPS.filter(m => m.k === k).length} by topic</a></h2><div class="shelf">${ms.map(m => book(m, i++)).join("")}</div></section>` : ""; };
+  $("#shelf").innerHTML = top("paper", "Research papers") + top("essay", "Essays and blogs") +
+    present.map(t => row(t, MAPS.filter(m => m.k === "book" && m.th[0] === t))).join("");
 }
 
 /* filter: the categories stay tucked away until asked for */
@@ -338,7 +342,7 @@ function chips() {
     here.map(t => `<button class="chip ${theme === t ? "on" : ""}" data-t="${esc(t)}" style="--c:${colour(t)}"><i></i>${esc(t)}</button>`).join("");
   const f = $("#filter");
   f.classList.toggle("set", !!theme); f.style.setProperty("--c", theme ? colour(theme) : "transparent");
-  $("#flabel").textContent = [kind === "paper" ? "Papers" : kind === "book" ? "Books" : "", theme].filter(Boolean).join(": ") || "Filter";
+  $("#flabel").textContent = [KIND_NAME[kind] || "", theme].filter(Boolean).join(": ") || "Filter";
 }
 function setUrl() {
   const p = new URLSearchParams(); if (kind) p.set("kind", kind); if (theme) p.set("theme", theme);
@@ -388,9 +392,9 @@ function search() {
   if (!hits.length) { $("#results").innerHTML = `<p class="empty">No idea matches “${esc($("#q").value)}” yet.</p>`; return; }
   const by = new Map();
   hits.forEach(h => { if (!by.has(h.m)) by.set(h.m, []); by.get(h.m).push(h); });
-  $("#results").innerHTML = `<p style="color:var(--ink-3);font-size:14px;margin:8px 0 0">${hits.length} ${hits.length === 1 ? "idea" : "ideas"} in ${by.size} ${kind === "paper" ? (by.size === 1 ? "paper" : "papers") : by.size === 1 ? "source" : "sources"}</p>` +
+  $("#results").innerHTML = `<p style="color:var(--ink-3);font-size:14px;margin:8px 0 0">${hits.length} ${hits.length === 1 ? "idea" : "ideas"} in ${by.size} ${by.size === 1 ? "source" : "sources"}</p>` +
     [...by].slice(0, 30).map(([m, hs]) => `<div class="res-book" style="--c:${colour(m.th[0])}"><h3><i></i><a href="${m.s}/">${esc(m.t)}</a> <small>${esc(m.a)}</small></h3>` +
-      hs.slice(0, 6).map(h => `<a class="hit" href="${m.s}/${h.id ? "#" + h.id : ""}"><b>${mark(h.t, words)}</b>${h.l ? `<span>${mark(h.l, words)}</span>` : ""}<div class="lvl">${h.d < 0 ? (m.k === "paper" ? "The whole paper" : "The whole book") : h.d === 0 ? "Main idea" : "Level " + h.d}</div></a>`).join("") +
+      hs.slice(0, 6).map(h => `<a class="hit" href="${m.s}/${h.id ? "#" + h.id : ""}"><b>${mark(h.t, words)}</b>${h.l ? `<span>${mark(h.l, words)}</span>` : ""}<div class="lvl">${h.d < 0 ? (m.k === "paper" ? "The whole paper" : m.k === "essay" ? "The whole essay" : "The whole book") : h.d === 0 ? "Main idea" : "Level " + h.d}</div></a>`).join("") +
       (hs.length > 6 ? `<p style="color:var(--ink-3);font-size:13px;margin:4px 0 0">and ${hs.length - 6} more in this book</p>` : "") + `</div>`).join("");
 }
 let timer;

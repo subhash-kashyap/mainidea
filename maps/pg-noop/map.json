@@ -1,0 +1,184 @@
+{
+ "slug": "pg-noop",
+ "title": "Why Arc Isn't Especially Object-Oriented",
+ "author": "Paul Graham",
+ "kind": "essay",
+ "themes": [
+  "Design and products",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay at paulgraham.com. It has no page numbers, so quotes are cited by paragraph (para 1 is the opening paragraph).",
+  "url": "https://paulgraham.com/noop.html"
+ },
+ "tree": {
+  "t": "Objects should be optional, not mandatory",
+  "l": "Object-oriented programming is a handy tool for some jobs, but a language shouldn't force every program to be built out of it.",
+  "b": "**Object-oriented programming** (OOP) means organizing code around *objects*: bundles of data plus the functions (called *methods*) that act on them, grouped into *classes*, or types.\n\nGraham is designing a new language, Arc, and explains why it won't be built around objects. His position is not that objects are bad. They are useful sometimes. He objects to treating them as the one right way to write every program.",
+  "q": "object-oriented programming is a useful technique in some cases, but it isn't something that has to pervade every program you write.",
+  "p": "para 2",
+  "c": [
+   {
+    "t": "Written against a programming fashion",
+    "l": "Graham wrote this while designing Arc, at a time when OOP was treated as the obvious future of all programming.",
+    "k": "context",
+    "b": "Arc is a dialect of Lisp, an old family of languages known for flexibility. Around the turn of the millennium, languages like Java and C++ had made objects the industry default. Graham notes that the excitement was not shared by the best programmers he knew, and that gap is what prompts the essay.",
+    "q": "There is a kind of mania for object-oriented programming at the moment, but some of the smartest programmers I know are some of the least excited about it.",
+    "p": "para 1"
+   },
+   {
+    "t": "Most of OOP's appeal is for bad reasons",
+    "l": "Of five reasons people like OOP, Graham counts three and a half as bad, because they reflect weak tools, weak teams or a wish to look busy.",
+    "q": "I think there are five reasons people like object-oriented programming, and three and a half of them are bad",
+    "p": "para 3",
+    "c": [
+     {
+      "t": "It patches holes in weak languages",
+      "l": "OOP feels exciting mainly in languages that lack more powerful features, because it partly makes up for what's missing.",
+      "b": "Graham names three missing features:\n\n- **Static typing**: every variable's type must be fixed in advance, which makes code rigid.\n- **Lexical closures**: functions that carry their surrounding variables with them, so a function can hold state.\n- **Macros**: code that writes code, letting programmers add new constructs to the language.\n\nIf you have none of these, objects give you a partial substitute. He points to **Greenspun's Tenth Rule**, the joke that any big enough program in a weaker language ends up rebuilding a clumsy half of Lisp.",
+      "q": "To some degree, it offers a way around these limitations.",
+      "p": "para 4",
+      "e": "A plumber who only owns a wrench will be thrilled by a wrench attachment that half works as a screwdriver. Someone with a real screwdriver won't care."
+     },
+     {
+      "t": "It keeps big mediocre teams safe",
+      "l": "Large companies like OOP because its rules stop any single average programmer from breaking too much, even though the code gets bloated.",
+      "b": "Big companies write software with large, frequently changing teams. OOP forces everyone through fixed *protocols*, set ways for pieces of code to talk to each other. That limits damage. The cost is bloated, repetitive code, but Graham argues the company's code would be bloated and repetitive anyway, so the trade looks cheap to them.",
+      "q": "Object-oriented programming imposes a discipline on these programmers that prevents any one of them from doing too much damage.",
+      "p": "para 5",
+      "e": "A fast-food kitchen uses rigid step-by-step procedures. That stops new staff from ruining meals, but no chef would cook that way at home."
+     },
+     {
+      "t": "It produces things that look like work",
+      "l": "OOP lets programmers fill files with structure and ceremony, which makes a small task look like a big achievement.",
+      "b": "Graham recalls programmers in the days of **fanfold** (continuous printer paper) who wrote a few lines of code under twenty lines of decorated comments. OOP lets that same urge live inside the code itself, as classes and methods wrapped around very little actual work.",
+      "q": "Something that a Lisp hacker might handle by pushing a symbol onto a list becomes a whole file of classes and methods.",
+      "p": "para 6",
+      "e": "Writing a three-page report with a cover sheet, table of contents and glossary when the actual finding fits in one sentence."
+     },
+     {
+      "t": "The appeal comes from circumstances, not merit",
+      "l": "Each bad reason describes a weakness in the language, the team or the incentives, not something good about objects themselves.",
+      "k": "join",
+      "b": "The first reason is about poor languages, the second about poor teams, the third about wanting to seem productive. Put together, they suggest much of OOP's popularity would vanish for a skilled programmer using a powerful language who only cares about results."
+     }
+    ]
+   },
+   {
+    "t": "The good reasons are real but narrow",
+    "l": "OOP does have genuine strengths, but they apply to particular situations, not to programming in general.",
+    "c": [
+     {
+      "t": "Object-built languages can be extended",
+      "l": "If a language is itself written as objects, users can extend it, though Graham only half accepts this reason.",
+      "b": "This is the half reason. The idea is that users can add to such a language by making new objects that fit the same patterns as the built-in ones. Graham's reply is a shrug: maybe, but there may be a better way to get the same benefit.",
+      "q": "If a language is itself an object-oriented program, it can be extended by users. Well, maybe.",
+      "p": "para 7"
+     },
+     {
+      "t": "Some domains really are made of objects",
+      "l": "Programs that model physical things, like simulations and design software, fit the object style naturally.",
+      "b": "**CAD** means computer-aided design, software for drawing machines, buildings and parts. In a simulation or a CAD tool, the program really is a collection of things with properties and behaviors, so objects map onto the problem cleanly.",
+      "q": "Object-oriented abstractions map neatly onto the domains of certain specific kinds of programs, like simulations and CAD systems.",
+      "p": "para 8",
+      "e": "In a traffic simulation, each car naturally becomes an object with a position, a speed and a way to brake."
+     },
+     {
+      "t": "Good for some programs, not a default",
+      "l": "The honest case for OOP is local: use it where the problem looks like objects, instead of reshaping every problem to fit it.",
+      "k": "join",
+      "b": "The extensibility argument is uncertain and the domain argument covers only certain kinds of software. Neither justifies making objects the foundation of every program. Together they support keeping OOP available as an option."
+     }
+    ]
+   },
+   {
+    "t": "A strong language rarely needs objects",
+    "l": "Graham, writing in Lisp, has done everything he needed without ever using its object system.",
+    "c": [
+     {
+      "t": "He never used Lisp's object system",
+      "l": "Common Lisp ships with a very powerful object system, and Graham never once found a reason to use it.",
+      "b": "**CLOS** is the Common Lisp Object System. It is considered one of the most capable object systems ever built, so his not using it is not a case of avoiding a weak tool.",
+      "q": "Common Lisp has an enormously powerful object system and I've never used it once.",
+      "p": "para 9"
+     },
+     {
+      "t": "Closures do the job objects would",
+      "l": "Things that need objects in weaker languages he handles with simpler tools, like tables of functions.",
+      "b": "His example is a **hash table full of closures**: a lookup table where each entry is a function that remembers its own data. That gives you bundles of behavior and state, which is most of what an object provides, without classes or methods.",
+      "e": "Instead of building a class for each button in an app, you keep a table mapping each button's name to the small function it should run."
+     },
+     {
+      "t": "Objects become one technique among many",
+      "l": "With closures and macros on hand, OOP stops being special and turns into just another way to organize code.",
+      "k": "join",
+      "b": "Never needing CLOS shows the object system was redundant for his work. Closures show why: a powerful language already contains the pieces objects are built from. This matches the first bad reason from the other side. Objects excite people who lack these tools and bore people who have them."
+     }
+    ]
+   },
+   {
+    "t": "Only add what you've actually needed",
+    "l": "When designing a language, leaving out a fashionable feature you've never needed is safer than adding it because others praise it.",
+    "q": "But it seems more dangerous to put stuff in that you've never needed because it's thought to be a good idea.",
+    "p": "para 10",
+    "c": [
+     {
+      "t": "Your own experience can mislead you",
+      "l": "Graham admits he may have worked on a narrow range of programs, so his experience might not represent everyone's.",
+      "b": "He even allows that he might simply be wrong. Designing a language around what one person has needed risks missing what others need.",
+      "q": "There is a danger in designing a language based on one's own experience of programming.",
+      "p": "para 10"
+     },
+     {
+      "t": "Received wisdom misleads you more",
+      "l": "Adding a feature only because it is thought to be good is a bigger risk than trusting real experience.",
+      "b": "A feature added on reputation is one nobody in the room has tested against real work. It adds weight to the language and pushes users toward it, with no evidence it helps.",
+      "e": "Buying a home gym because everyone says you should, when you've always gotten fit by running, usually ends with a very expensive clothes rack."
+     },
+     {
+      "t": "Features must earn their place",
+      "l": "Arc includes things because practice has shown they're needed, not because they are in fashion.",
+      "k": "join",
+      "b": "Both risks are real, but Graham weighs them unequally. Being limited by your own experience costs you something you can add later. Building in a fad shapes every program and is hard to take back. So the default is to leave it out."
+     }
+    ]
+   },
+   {
+    "t": "Types when you want them, never forced",
+    "l": "Arc lets you define new kinds of data when it helps, but never makes you write a program as a pile of type definitions.",
+    "k": "join",
+    "b": "This is where the four parts land. Most of OOP's appeal is circumstantial, its real value is narrow, a strong language covers the same ground, and features should be earned. So Arc keeps the useful core of objects and drops the obligation.",
+    "q": "You should be able to define new types, but you shouldn't have to express every program as the definition of new types.",
+    "p": "para 2",
+    "c": [
+     {
+      "t": "Defining new types stays possible",
+      "l": "When a problem calls for a new kind of thing, like a shape in a drawing program, Arc still lets you make one.",
+      "b": "This keeps the real benefit from the simulation and CAD cases. Nobody using Arc is locked out of the object style when the problem fits it."
+     },
+     {
+      "t": "No program must be a class hierarchy",
+      "l": "You can write a whole program as plain functions and data without wrapping it in classes first.",
+      "b": "This removes the ceremony that produces bloat and fake work. A small task stays small in the code."
+     },
+     {
+      "t": "OOP's pieces offered separately",
+      "l": "Useful parts of OOP, like overloading, can be given to programmers on their own, without the whole class system.",
+      "b": "**Overloading** means one function name doing different things depending on the kind of data it receives, the way + adds numbers but joins text. OOP usually ties this to classes, but it doesn't have to be. Offering such features *a la carte* (one at a time, like dishes off a menu) may also deliver the extensibility benefit better than making the language an object program.",
+      "q": "Overloading, for example, is not intrinsically tied to classes.",
+      "p": "para 7",
+      "e": "Ordering just the side dish you want instead of being forced to buy the whole set meal."
+     },
+     {
+      "t": "Objects as a tool, not a worldview",
+      "l": "Arc treats OOP as a set of optional techniques to pick from, rather than a philosophy every program must follow.",
+      "k": "join",
+      "b": "Defining types covers the cases where objects fit. Not requiring them avoids the costs where they don't. Splitting OOP into separate features lets programmers take exactly what helps. The result is Graham's opening claim made concrete: objects are useful sometimes, but they shouldn't pervade everything."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

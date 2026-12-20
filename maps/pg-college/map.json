@@ -1,0 +1,240 @@
+{
+ "slug": "pg-college",
+ "title": "Undergraduation",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Learning and memory",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay from paulgraham.com, March 2005. No page numbers; citations name the essay's section headings (Hacking, Math, Everything, Jobs, Grad School, Notes).",
+  "url": "https://paulgraham.com/college.html"
+ },
+ "tree": {
+  "t": "In college, only real interest works",
+  "l": "Whatever you want from college, the way to get it is to find hard problems you truly love and work on them honestly, because faking no longer works.",
+  "b": "Graham answers a practical question: what should a computer science student do in college? His advice covers programming, which subjects to take, jobs, and grad school.\n\nThe same idea sits under all of it. Hard problems only give way to people who are really engaged with them, and the people worth impressing can tell who is.",
+  "q": "College is where faking stops working.",
+  "p": "Grad School",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay grew out of Graham's email replies to computer science students who asked him what to do in college.",
+    "b": "Graham admits he is an odd source of advice: he majored in philosophy. But he took so many CS classes that most CS majors assumed he was one of them, and he was a hacker throughout.\n\nHe later went to grad school in computer science, and many of his friends became CS professors. That is where his inside view of admissions comes from.",
+    "k": "context"
+   },
+   {
+    "t": "Engaging projects make good hackers",
+    "l": "You get good at programming by working a lot on hard problems, and an engaging project is what makes you do that.",
+    "b": "Graham names two things to do: get very good at programming, and learn a lot about specific, cool problems. They turn out to be the same thing, because each pushes you toward the other.",
+    "q": "The way to be good at programming is to work (a) a lot (b) on hard problems.",
+    "p": "Hacking",
+    "c": [
+     {
+      "t": "The best project is rarely homework",
+      "l": "The project that teaches you most will probably be one you chose yourself, not a class assignment.",
+      "b": "Graham's friend Robert reconnected Harvard to the Arpanet as an undergrad. He neglected his classes so badly that he was kicked out for a year, and later became an MIT professor.\n\nGraham doesn't recommend going that far, since it caused Robert a lot of worry. But when Graham became an employer he ignored GPAs and even went looking for students who had flunked out because of their own projects.",
+      "e": "Graham taught himself to program by trying to reverse-engineer SHRDLU, an early AI program, and was as obsessed with it as a mother with a new baby."
+     },
+     {
+      "t": "Learn from the smartest people near you",
+      "l": "Notice what the smart programmers and professors are working on, and get close enough to learn from them.",
+      "b": "Programmers sort themselves into tribes by the work they do and the tools they use, and some tribes are smarter than others. When the smart people cluster around something, there is usually a reason.\n\nOne way in is to volunteer as a professor's research assistant. Offer to take tedious system-administration chores off their hands. If they say no, try the next one, because rejection is less personal than it feels. Also steer clear of professors whose papers are \"new\" only because nobody else cares about the topic.",
+      "q": "It's all too common for an assistant to result in a net increase in work. So you have to make it clear you'll mean a net decrease.",
+      "p": "Hacking"
+     },
+     {
+      "t": "Technical difficulty, not seriousness, matters",
+      "l": "In your own project, all that counts is how hard it is technically, and that has nothing to do with how serious the application sounds.",
+      "b": "Professors have to worry about novelty and businesses about profit. Your own project has to worry about neither, and you never need anyone's permission to try a new idea.\n\nSerious-sounding things like databases are often dull technically, while frivolous-sounding things like games can be very sophisticated. If Graham were in college now he would probably work on graphics, such as a network game or a 3D animation tool.",
+      "q": "All that matters is how hard the project is technically, and that has no correlation to the nature of the application.",
+      "p": "Hacking"
+     },
+     {
+      "t": "Obsession is the engine of skill",
+      "l": "Choosing a hard project you can't stop thinking about, near people who know more than you, is what turns effort into skill.",
+      "b": "An engaging project supplies the hours and the hard problems. Smart people show you which problems are worth it and what they already know. Judging a project by its technical depth keeps you from wasting that obsession on something dull.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Study fields where work is honest and hard",
+    "l": "The subjects worth taking are the ones where people work honestly on hard problems with methods that actually work.",
+    "b": "Graham quotes Thomas Huxley: learn something about everything and everything about something. Then he asks what \"everything\" should mean.",
+    "q": "To me it means, all that people learn in the course of working honestly on hard problems.",
+    "p": "Everything",
+    "c": [
+     {
+      "t": "Math matters, but not for formulas",
+      "l": "Hackers need little math to do their jobs, but learning what math really is pays off anyway.",
+      "c": [
+       {
+        "t": "Hackers need surprisingly little math",
+        "l": "Most programming needs little more than high school math plus a few ideas from the theory of computation.",
+        "b": "Many professors of Graham's day wished computer science were a branch of math. Harvard didn't even have a CS major until the 1980s.\n\nIn practice you need to know things like what an n-squared algorithm is, so you can avoid writing one. The exceptions are math-heavy fields: robotics, for example, is all math."
+       },
+       {
+        "t": "Math is a source of metaphors",
+        "l": "Math is worth studying for its own sake, because its ideas give you useful ways of thinking about almost any kind of work.",
+        "b": "Graham wishes he had studied more math in college for this reason alone. In a note, Eric Raymond says the best metaphors for hackers come from set theory, combinatorics and graph theory. Trevor Blackwell adds a warning: take the classes meant for math majors, because \"math for engineers\" classes are bad.",
+        "q": "math is very much worth studying for its own sake. It's a valuable source of metaphors for almost any kind of work.",
+        "p": "Math"
+       },
+       {
+        "t": "Unlearn math as memorized formulas",
+        "l": "Many people were taught math as ugly formulas to memorize for tests, and college is a chance to learn what it is really about.",
+        "b": "Graham says he was \"mathematically abused as a child\": the formulas seemed neither beautiful nor connected to his life. Finding the real thing is hard, because many good mathematicians are bad teachers and few popular math books are good.\n\nHe recommends W. W. Sawyer, Euclid, Courant and Robbins' *What is Mathematics?*, and Hilbert and Cohn-Vossen's *Geometry and the Imagination*."
+       },
+       {
+        "t": "Math as a way of seeing",
+        "l": "You study math not as a job tool but as a beautiful way of thinking that spills into everything else you do.",
+        "b": "Since hackers need little math for the job itself, the real reason to study it is the metaphors it gives. Getting those means seeing past the memorize-for-the-test version you were taught.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Hard problems need sound methods",
+      "l": "Working on something hard is not enough: if the approach is bogus, there is little to learn from it.",
+      "b": "Medieval alchemists worked on a hard problem with a bogus approach, so all you learn from them is how people fool themselves. Graham says the AI he studied in college had the same flaw.\n\nHe calls the social sciences fairly bogus too, because intellectual fashion drives them. Philosophy talks about important things, such as what we owe one another, but you would learn more from a wise grandmother or E. B. White. Graham himself took about five classes on what the meaning of \"is\" is.",
+      "q": "If a physicist met a colleague from 100 years ago, he could teach him some new things; if a psychologist met a colleague from 100 years ago, they'd just get into an ideological argument.",
+      "p": "Everything"
+     },
+     {
+      "t": "The dropout graph ranks subjects",
+      "l": "Watch which way students switch majors: people flee hard subjects for easier ones, never the reverse, which shows where the real content is.",
+      "b": "Many people switch from math to computer science because math is too hard, and almost nobody goes the other way. Nobody takes on a harder problem unless it pays off more, so math is probably more worth studying.\n\nDo this for every department and the subjects with the least intellectual content end up at the bottom. Graham's list of worthwhile ones: math, the hard sciences, engineering, history (especially economic, social and scientific history), architecture and the classics. Maybe add an art history survey. For modern literature, just read it.",
+      "q": "People don't do hard things gratuitously; no one will work on a harder problem unless it is proportionately (or at least log(n)) more rewarding.",
+      "p": "Everything"
+     },
+     {
+      "t": "Languages, art and writing are wildcards",
+      "l": "Language classes work best as hobbies, while art and writing classes are worth it because they are honest hard problems.",
+      "b": "Graham calls language courses an anomaly, more like pottery class, and much more useful if you also live where the language is spoken. His freshman Arabic left him only an odd skill at spotting Semitic roots and some insight into how people recognize words.\n\nStudio art and creative writing classes often teach little: you work on whatever you like and then trade critiques. But writing and art are very hard problems that some people work at honestly, so they are worth doing, above all with a good teacher."
+     },
+     {
+      "t": "Honest hard work transplants across fields",
+      "l": "Fields with honest hard work are worth learning because their ideas and techniques carry over, even to fields that seem far away.",
+      "b": "Math supplies metaphors. Sound methods are what make hard work worth learning from. The dropout graph and the wildcards help you find where that kind of work happens. What you pick up there travels.",
+      "e": "Graham writes essays the way he writes software: he blows out a lame version 1 as fast as he can type, then spends weeks rewriting it.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Prepare for jobs by aiming high",
+    "l": "College won't map directly onto a job, so stretch past what jobs require and practice the skills real programming needs.",
+    "b": "A liberal education is supposedly not job training, but everyone knows that is a bit of a fib. Hackers at every college learn practical skills on purpose.",
+    "c": [
+     {
+      "t": "Your tools depend on your goal",
+      "l": "What to learn depends on the job you want: big company, small cool company, or your own startup.",
+      "b": "For a big company, learn an ordinary mainstream language (Graham's word is \"Blub\") on Windows. For a cool little company or research lab, Ruby on Linux. For your own startup, which Graham expects to become more common, master the most powerful tools you can find.",
+      "q": "you're going to be in a race against your competitors, and they'll be your horse.",
+      "p": "Jobs"
+     },
+     {
+      "t": "Lift weights with your brain",
+      "l": "Hard material that goes beyond what a job needs works like strength training: it makes the real work easier.",
+      "b": "A football player may bench press 300 pounds in workouts without ever needing that much force in a game. Professors who push advanced material may not be out of touch with the real world. They may be training you.",
+      "q": "They may be trying to make you lift weights with your brain.",
+      "p": "Jobs"
+     },
+     {
+      "t": "Real programs are big, old and vague",
+      "l": "Real-world programs are large, built on existing code, and you have to work out what the problem is, unlike class assignments.",
+      "b": "Class programs are small, start from scratch, and solve an artificial problem chosen for you. You can practice the real-world versions before you graduate:\n\n- Contribute to open-source projects to learn to work with existing code.\n- Start projects of your own to learn to decide which problems to solve. Good employers are even more impressed by that."
+     },
+     {
+      "t": "Solve problems you have as a user",
+      "l": "A good way to choose a problem is to build what you yourself need.",
+      "b": "Graham found a good spam-filtering algorithm because he wanted to stop getting spam. Now he wishes for a mail reader that keeps his inbox from filling up, since he uses his inbox as a to-do list. That is like opening bottles with a screwdriver when what you want is a bottle opener."
+     },
+     {
+      "t": "Real projects are the best job training",
+      "l": "Stretching yourself and building things you actually need trains you for work better than grades do.",
+      "b": "Your goal tells you which tools to learn. Aiming high builds strength. Knowing how real programs differ from homework shows what to practice. Your own needs supply real problems. Together they give employers what impresses them most: work you chose and finished yourself.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Grad school is paradise plus a dissertation",
+    "l": "Grad school is a great place to keep learning among smart people, except for the dissertation, which nearly everyone hates.",
+    "b": "In principle grad school trains researchers, yet half of CS PhDs don't go into research. Graham went because he wanted to learn more, not to become a professor.",
+    "c": [
+     {
+      "t": "Computer science is uneasy in its skin",
+      "l": "Nobody is sure what CS research is supposed to be, so a hacker in grad school is no more out of place than anyone else.",
+      "b": "If half the people around you are out of their element in the same way you are, you aren't really out of your element. Being mostly interested in hacking shouldn't stop you from going.",
+      "q": "A lot of research is hacking that had to be crammed into the form of an academic paper to yield one more quantum of publication.",
+      "p": "Grad School"
+     },
+     {
+      "t": "The dissertation is the hidden trap",
+      "l": "PhDs open with years of pleasant classes, so by the time the dreaded dissertation comes you are too far in to quit easily.",
+      "b": "Almost everyone hates their dissertation by the end. Quitting at that point makes you a grad-school dropout, which few people want to be. When Robert was expelled from grad school for writing the 1988 Internet worm, Graham envied him for escaping without the stigma of failure.\n\nIn a note, Graham describes the perfect plan: write the dissertation secretly in your first year or two, then enjoy the rest. He knows of no one disciplined enough to pull it off.",
+      "q": "like a cake made out of whole wheat flour and baked for twelve hours.",
+      "p": "Grad School"
+     },
+     {
+      "t": "A PhD gives baseline confidence",
+      "l": "Besides being academia's union card, a PhD lets you blame bad design instead of yourself.",
+      "e": "Graham's mother spent a day reading the manual for a confusing Honeywell thermostat, assuming she was the problem. Graham, with the same model, concluded the thermostat was badly designed.",
+      "q": "If someone with a PhD in computer science can't understand this thermostat, it must be badly designed.",
+      "p": "Grad School"
+     },
+     {
+      "t": "Only recommendations get you in",
+      "l": "At top PhD programs, professors decide who gets in, and they trust almost nothing except recommendations from people they know.",
+      "b": "Test scores count for nothing and grades for little. The essay is mostly a chance to disqualify yourself by saying something stupid.\n\nOne professor said 15 to 20% of admits are \"long shots\": applicants who are perfect except that nobody on the committee knows their recommenders. So you need to attend a college with real research professors, which Graham thinks dooms small liberal arts colleges.",
+      "q": "The only thing professors trust is recommendations, preferably from people they know.",
+      "p": "Grad School"
+     },
+     {
+      "t": "Probably better than the alternatives",
+      "l": "Despite the dissertation, grad school is likely worth it for the people, the learning and the degree, if you go in knowing the costs.",
+      "b": "Grad school is a fine home for hackers because CS itself is confused about research. The dissertation is the price you pay. Confidence and the degree are the reward. Getting in depends on professors who already know and trust you, which leads straight to the essay's final point.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Faking stops working, so do what you love",
+    "l": "Neither professors nor problems can be tricked, so after college the only way forward is genuine interest.",
+    "b": "Every branch points here. Good hacking needs engaging projects. Good subjects are the ones people work at honestly. Real projects beat grades. Grad school admission rests on professors who know you. In each case the shortcut fails and real interest wins.",
+    "q": "It's hard to trick professors into letting you into grad school, and impossible to trick problems into letting you solve them.",
+    "p": "Grad School",
+    "k": "join",
+    "c": [
+     {
+      "t": "Professors can tell real interest",
+      "l": "Professors aren't impressed by students angling for a recommendation, only by ones who truly care about the topic.",
+      "b": "Two students can both have good grades and both want to be research assistants. The one doing it to get into grad school doesn't stand out. The one doing it out of real interest in the subject does. Trying to impress them is exactly what fails to impress them."
+     },
+     {
+      "t": "Problems can't be tricked at all",
+      "l": "A hard problem only gives way to someone engaged enough to put in the work, no matter how good they look on paper.",
+      "b": "This is why Graham valued hackers who had flunked out over their own projects. One of them, hired during a year off from Harvard, had more fun than in school, earned more from stock options than his professors did in salary, and took a second year off."
+     },
+     {
+      "t": "Big companies let you revert",
+      "l": "The one place faking still works is a big company, which Graham likens to going back to high school.",
+      "b": "Like high school, a big company rewards looking the part. Everywhere else past college, results depend on the real thing."
+     },
+     {
+      "t": "Figure out what you truly like",
+      "l": "The best thing to do in college, for grad school or for hacking, is to discover what you genuinely love working on.",
+      "b": "If professors reward real interest, problems yield only to real engagement, and only big companies still reward appearances, then the deepest task of college is self-knowledge: finding the hard problems you would chase anyway. That single choice drives the projects, the subjects, the job skills and the recommendations.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

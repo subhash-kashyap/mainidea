@@ -1,0 +1,306 @@
+{
+ "slug": "pg-useful",
+ "title": "How to Write Usefully",
+ "author": "Paul Graham",
+ "year": "2020",
+ "kind": "essay",
+ "themes": [
+  "Story, art and craft",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay published on paulgraham.com, February 2020. It has no page numbers, so p cites the essay's own five parts, which are separated by rule lines (Part 1 to Part 5), plus its Notes.",
+  "url": "https://paulgraham.com/useful.html"
+ },
+ "tree": {
+  "t": "Essays should be useful, not just persuasive",
+  "l": "A good essay tells people something true, important and new to them, and says it as plainly and strongly as the truth allows.",
+  "b": "Most of us were taught that an essay should persuade. Graham sets a higher bar: an essay should be **useful**.\n\nHe breaks usefulness into four parts: correctness, importance, novelty and strength. He then gives a trick for reaching each one, warns that the recipe tends to make people angry, explains how a beginner can start, and ends with the claim that most essays, and the ideas only essays can find, are still waiting to be written.",
+  "q": "Useful writing tells people something true and important that they didn't already know, and tells them as unequivocally as possible.",
+  "p": "Part 1",
+  "c": [
+   {
+    "t": "Usefulness has four parts that multiply",
+    "l": "Correctness, strength, importance and novelty each add to usefulness, and together they work like a product, not a checklist.",
+    "b": "Graham names four qualities. Two of them, correctness and strength, pull against each other. The other two, importance and novelty, are about the reader: does this matter to them, and did they know it already?\n\nNone of these is all or nothing. Each is a dial you can turn up or down.",
+    "c": [
+     {
+      "t": "Precision and correctness pull against each other",
+      "l": "It is easy to be correct by being vague, or bold by being wrong. Useful writing is bold and still true.",
+      "b": "Vague academic writing is never wrong because it never commits: \"the issue is complex, there are many factors.\" The opposite failure is the demagogue, who says bold things that are false.\n\nThe goal is the strongest claim you can make before it tips over into falsehood. Graham calls that quality **strength**.",
+      "q": "Useful writing makes claims that are as strong as they can be made without becoming false.",
+      "p": "Part 1",
+      "e": "Saying Pike's Peak is \"somewhere in Colorado\" is true but weak. \"Near the middle of Colorado\" is better. \"In the exact middle\" goes too far, because it is a bit east of the middle."
+     },
+     {
+      "t": "Importance is reach times depth",
+      "l": "How important something is depends on how many people it matters to and how much it matters to each of them.",
+      "b": "Graham notes that importance is not a neat rectangle of \"people times amount.\" Different people care different amounts, so the real shape is a ragged comb, like a Riemann sum in calculus, which adds up many thin bars of different heights.",
+      "p": "Part 2"
+     },
+     {
+      "t": "New can mean finally put into words",
+      "l": "Telling people something they didn't know can mean naming something they half knew but never said out loud.",
+      "b": "Novelty doesn't have to mean surprise. Some of the most valuable insights are things readers already sensed without words. Graham thinks these tend to be more fundamental than true surprises.",
+      "q": "Sometimes it means telling them something they knew unconsciously but had never put into words.",
+      "p": "Part 1"
+     },
+     {
+      "t": "Each part is a matter of degree",
+      "l": "No idea is new to everyone or perfectly certain, so each quality is a score, not a yes or no.",
+      "b": "Among seven billion people, someone has probably had your insight already. That doesn't matter. It is enough if the idea is new to a lot of your readers. The same goes for correctness, importance and strength.",
+      "q": "In effect the four components are like numbers you can multiply together to get a score for usefulness.",
+      "p": "Part 1"
+     },
+     {
+      "t": "Usefulness is a score you can raise",
+      "l": "Because the four parts multiply, a writer improves an essay by pushing each one higher, and a near zero on any one sinks the whole.",
+      "b": "Precision and correctness set the limit on strength. Importance says how much the idea matters. Novelty says whether readers gain anything. Seeing them as degrees means you can work on each separately. Graham admits this is \"almost awkwardly reductive, but nonetheless true.\"",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Each quality has its own trick",
+    "l": "There are practical methods for making an essay correct, important, new and strong.",
+    "b": "The methods sound almost too simple: delete what isn't good, trust your own sense of what matters, and get skilled at hedging.",
+    "c": [
+     {
+      "t": "Publish only what survives the filter",
+      "l": "You can't make every idea good, but you can delete every bad one before anyone sees it.",
+      "b": "Graham learned this from his friend Robert Morris, who has a horror of saying anything dumb. Morris won't say something unless he is sure it's worth hearing. That makes his opinions hard to get, but they are usually right.\n\nIn writing, it means that if a sentence is bad, you cut it and try again. Sometimes whole branches of four or five paragraphs go. Sometimes the whole essay goes.",
+      "p": "Part 2",
+      "c": [
+       {
+        "t": "Publication bias is good for essays",
+        "l": "Science should report failed results too, but an essayist should show only what worked.",
+        "b": "In science, **publication bias** means only printing the results that came out well. It is considered a flaw, because other people need to know about the dead ends. An essay isn't a lab report, though. Its readers want the good ideas, not the drafts.",
+        "q": "But with essay writing, publication bias is the way to go.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Write loose, then rewrite tight",
+        "l": "Draft fast with every idea, then reread for days until no sentence snags.",
+        "b": "Graham's first drafts are quick and exploratory. Then he rewrites carefully and rereads some sentences around 100 times. Passages that are clumsy or possibly untrue start to irritate him, first without his noticing and later openly. He won't publish until he can read straight through without anything catching.\n\nHe may let a clumsy sentence through, but never one that seems incorrect. When a sentence feels wrong, asking *why* it's wrong usually puts the right version in your head.",
+        "q": "They become like briars that catch your sleeve as you walk past.",
+        "p": "Part 2"
+       },
+       {
+        "t": "No deadline gives the essayist an edge",
+        "l": "Unlike a journalist, an essayist can take as long as needed, or not publish at all.",
+        "b": "Without a deadline, you can refuse to stop until it's right. What really changes is what you expect of yourself. Graham compares it to a parent who says \"we can sit here all night till you eat your vegetables,\" except you are also the child.\n\nSome mistakes still slip through. Readers once pointed out a missing condition in one of his essays. In practice, though, you can catch nearly all of them.",
+        "q": "Mistakes seem to lose courage in the face of an enemy with unlimited resources.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Every published idea can be good",
+        "l": "Cutting harshly and rewriting with no deadline means what reaches readers is only what passed every test.",
+        "b": "Publication bias gives you permission to throw things away. Loose then tight gives you the method. Having no deadline gives you the time. Together they make correctness something you can actually achieve.",
+        "q": "You can't ensure that every idea you have is good, but you can ensure that every one you publish is, by simply not publishing the ones that aren't.",
+        "p": "Part 2",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Use yourself as a stand-in reader",
+      "l": "Your readers aren't so different from you, so what matters to you and surprises you will probably matter to and surprise them.",
+      "b": "This is the same advice Graham gives startup founders looking for ideas: make something you yourself want.",
+      "q": "You can use yourself as a proxy for the reader.",
+      "p": "Part 2",
+      "c": [
+       {
+        "t": "Write about what matters to you",
+        "l": "Topics that seem important to you will likely seem important to many readers too.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Write where you've thought the most",
+        "l": "If something surprises you after long thought about a topic, it will probably surprise many readers.",
+        "b": "Deep familiarity makes your own surprise a reliable signal. The Morris filter applies here too: if writing the essay taught you nothing, cut it.",
+        "q": "If you don't learn anything from writing an essay, don't publish it.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Expertise lets you admit what you didn't know",
+        "l": "Spotting a new idea means admitting you didn't know it before, and confidence in your expertise makes that easy.",
+        "b": "If you know you're an expert, you can freely admit you learned something, because you can trust that most others didn't know it either. Here confidence makes humility possible.",
+        "q": "Confidence and humility are often seen as opposites, but in this case, as in many others, confidence helps you to be humble.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Your own learning is the test",
+        "l": "An essay matters and is new when you, a well-informed reader who cares, find it important and learn from writing it.",
+        "b": "Writing what matters to you covers importance. Writing where you know the most makes your surprise meaningful. The humility of the expert lets you notice that surprise honestly. So the writer's own mind becomes the test for both importance and novelty.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Strength comes from thinking plus qualification",
+      "l": "Strong claims come from thinking an idea through well and hedging it exactly as much as needed.",
+      "b": "A **qualification** is any word or phrase that limits a claim: \"perhaps,\" \"usually,\" \"I think,\" \"in most cases.\"",
+      "p": "Part 2",
+      "c": [
+       {
+        "t": "Thinking and hedging balance each other",
+        "l": "As you sharpen an idea you can drop hedges, but you can rarely drop all of them.",
+        "b": "Graham compares the two to the accelerator and clutch of a manual car. What you're sure of, you state baldly. What seems dubious you hold \"at arm's length with perhapses.\" Refining pushes toward fewer qualifications. Sometimes you don't want zero, because a fully refined side point would take too long to write.",
+        "p": "Part 2"
+       },
+       {
+        "t": "\"I think\" does real work",
+        "l": "A hedge like \"I think\" is weaker than a flat claim, and that's exactly its job.",
+        "b": "Some writing advice says never to start with \"I think,\" since of course you think it. Graham answers that the weakening is the point. It tells readers how sure you are.",
+        "q": "You need it to express your degree of certainty.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Qualifications say far more than doubt",
+        "l": "Hedges can express how widely something applies, how you know it, how you feel about it, and even how it could be proven wrong.",
+        "b": "Qualifications aren't a single dial of uncertainty, like error bars in an experiment. There may be 50 kinds. Graham thinks the structure of qualification may be more complex than the whole topic of useful writing, so his advice is to learn its full range.",
+        "q": "It's an important skill in its own right, not just a sort of tax you have to pay in order to avoid saying things that are false.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Say exactly as much as you know",
+        "l": "Good thinking and skilled hedging together let each claim carry precisely the confidence it deserves.",
+        "b": "Balancing thought against hedging sets the strength. Treating \"I think\" as information, not weakness, keeps it honest. A wide range of qualifications lets you mark *how* a claim is limited, not just *that* it is. Graham says this may not be half of having good ideas, but it is part of having them.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Hold every sentence to your own judgment",
+      "l": "All three tricks make the writer the first and strictest reader, so only claims that pass that test reach anyone else.",
+      "b": "The filter handles correctness by deletion. The stand-in reader handles importance and novelty. Qualification handles strength. In each case the writer's own honest reaction is the instrument for measuring quality.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Write as simply as you can",
+    "l": "Plain words aren't part of usefulness, but they help readers, expose mistakes, and are more elegant.",
+    "b": "Graham separates simplicity from the four components. It's a courtesy to the reader, and it helps you get things right, because a mistake is easier to see in plain language. He admits his main reason is aesthetic: using more or fancier words than needed bothers him.\n\nFlorid writing works for some people. Unless you're sure you're one of them, write simply.",
+    "q": "It seems inelegant, like a program that's too long.",
+    "p": "Part 2"
+   },
+   {
+    "t": "The recipe also makes people angry",
+    "l": "The qualities that make an essay useful are the same ones that provoke and invite attack.",
+    "b": "Graham warns that importance, novelty, correctness and strength, plus simplicity, are a recipe for a good essay and also a recipe for making people mad.",
+    "p": "Part 3",
+    "c": [
+     {
+      "t": "Novelty collides with cherished beliefs",
+      "l": "People sometimes don't know something because they don't want to know it.",
+      "b": "New ideas often contradict beliefs people love. That is also where new ideas are easiest to find. Ideas that clash with a popular mistake go unexplored, because people avoid them.",
+      "q": "Every popular mistaken belief creates a dead zone of ideas around it that are relatively unexplored because they contradict it.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Strength, confidence and brevity sound rude",
+      "l": "Flat, confident, short statements feel like commands to people who disagree.",
+      "b": "Being contradicted is bad. Being *flatly* contradicted is worse. The Morris filter makes you sound confident because you are: you admitted your mistakes before publishing instead of after. Short sentences add to the effect. People delivering bad news from a weaker position use lots of words to soften it.\n\nYou can phrase things more weakly than you mean, with a wink, but Graham finds an ironic tone across a whole essay cheesy. Elegance and curtness, he concludes, are two names for the same thing.",
+      "q": "Brevity is the diction of command.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Strong claims are easy to misrepresent",
+      "l": "If a claim is as strong as it can be while still true, exaggerating it slightly makes it false.",
+      "b": "Critics often argue against something you never said, frequently without meaning to. One countermove is to ask them to quote the exact sentence they think is false and explain why. Graham says they never do, which shows the discussion was never on track to begin with.",
+      "q": "people who disagree with you rarely disagree with what you've actually written.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Guard against honest misreadings only",
+      "l": "Head off mistakes a smart, fair reader might make, but don't fill the essay with defenses against bad-faith ones.",
+      "b": "For honest misreadings, it can even help to say something slightly misleading and then correct it. That can be efficient, and it mirrors how the idea would actually be discovered.\n\nDefenses against deliberate twisting belong in end-notes, if anywhere. Even then you can't predict them all. Graham suspects that misrepresenting unwelcome ideas uses the same skill as rationalizing things people want to do. His footnote sums it up: put railings on the balconies, but don't put bars on the windows.",
+      "q": "An essay is a place to meet honest readers.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Correct is not the same as safe",
+      "l": "A carefully true essay can't be validly attacked, but it will still be attacked.",
+      "b": "Novelty threatens beliefs. Strength, confidence and brevity sharpen the offense. Strength also makes small distortions easy. Protecting only against honest misreadings means accepting the rest. The cost of usefulness is some unavoidable hostility, which correctness reduces but can't remove.",
+      "q": "It will be invulnerable to valid attacks.",
+      "p": "Part 3",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Start narrow and unpublished",
+    "l": "A beginner can relax two demands: how many people care, and whether anything gets published at all.",
+    "b": "You get better by practicing. The four-part structure tells you which constraint to loosen first.",
+    "p": "Part 4",
+    "c": [
+     {
+      "t": "Relax how many people care",
+      "l": "Pick a topic narrow enough that you're an expert, even if only ten people care.",
+      "b": "This loosens the first factor of importance, the number of readers. You're still helping someone, and you're still writing. You can widen your topics later.",
+      "q": "If you only have ten readers who care, that's fine.",
+      "p": "Part 4"
+     },
+     {
+      "t": "Relax publishing",
+      "l": "Essays can be written just to figure things out, with no plan to publish them.",
+      "b": "Graham wrote what amounted to essays in notebooks for about 15 years and never expected anyone to read them. He still sometimes writes private ones. Several helped him work out what Y Combinator should do.",
+      "q": "I wrote them as a way of figuring things out.",
+      "p": "Part 4"
+     },
+     {
+      "t": "Practice in private, ready when the door opens",
+      "l": "Low-stakes practice builds the skill, so you're prepared when a new opportunity suddenly appears.",
+      "b": "Narrow topics and private notebooks remove the pressure but keep the practice. When the web arrived, Graham had years of practice behind him.",
+      "e": "In high school, Steve Wozniak designed computers on paper because he couldn't afford the parts. When cheap memory chips arrived, he could build right away.",
+      "q": "But when Intel launched 4K DRAMs in 1975, he was ready.",
+      "p": "Part 4",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Nearly all essays are still unwritten",
+    "l": "Because the essay was neglected for centuries, most essays, and the ideas only essays uncover, are still waiting.",
+    "b": "This is what ties the essay together. The four-part recipe says what to aim for. The tricks say how to get there. The warnings say what it costs. Starting small says how to begin. And the open field says why it's worth doing: there is a huge amount left to find. Graham calls this the most exciting thing he has learned about essay writing.",
+    "q": "Nearly all of them are left to write.",
+    "p": "Part 5",
+    "k": "join",
+    "c": [
+     {
+      "t": "Print kept essays rare and narrow",
+      "l": "Publishing was expensive, so only people already famous for something else got to write essays.",
+      "b": "Novelists could publish essays. Others could hijack book reviews to say what they thought. There was no direct route to becoming an essayist, so few essays were written, on a narrow range of subjects.",
+      "q": "But there was not really a direct path to becoming an essayist.",
+      "p": "Part 5"
+     },
+     {
+      "t": "The internet opened the path",
+      "l": "Anyone can now publish essays online without permission, so a long-quiet form can suddenly explode.",
+      "b": "You may start in obscurity, but you can start. Graham compares this to how cryptography suddenly made the quiet field of number theory matter.",
+      "q": "You don't need anyone's permission.",
+      "p": "Part 5"
+     },
+     {
+      "t": "Essays are a way to discover ideas",
+      "l": "Some ideas are best found by the act of writing an essay, not by any other method.",
+      "b": "This connects back to the private notebooks and to Graham's rule that you should learn something from each essay you write. Writing isn't just reporting what you already think. It's a way of finding things out.",
+      "q": "There's a certain kind of idea that's best discovered by writing essays.",
+      "p": "Part 5"
+     },
+     {
+      "t": "Most essay-shaped ideas are undiscovered",
+      "l": "The real excitement isn't the writing left to do but the ideas left to find.",
+      "b": "Centuries of neglect left the field nearly empty. The internet opened access. Essays are a tool for discovery. Put together, this means most of the ideas that essays are suited to finding haven't been found yet.",
+      "q": "If most essays are still unwritten, most such ideas are still undiscovered.",
+      "p": "Part 5",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

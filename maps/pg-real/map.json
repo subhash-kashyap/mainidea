@@ -1,0 +1,182 @@
+{
+ "slug": "pg-real",
+ "title": "The Real Reason to End the Death Penalty",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Online essay, April 2021 (paulgraham.com). No page numbers, so citations give the paragraph number in the essay.",
+  "url": "https://paulgraham.com/real.html"
+ },
+ "tree": {
+  "t": "In practice, the death penalty kills innocent people",
+  "l": "So many people on death row turn out to be innocent that the real question isn't whether killing murderers is right, but whether killing innocent people is.",
+  "b": "Graham argues that the usual debate about capital punishment is aimed at the wrong target. Philosophers and policy experts argue about rights, deterrence and fairness between groups. Those questions assume the people being executed are guilty.\n\nThey often aren't. At least 4% of people on death row are innocent, and the justice system that convicts them is full of pressure, bad incentives and outright dishonesty. Once you see that, the theoretical arguments stop mattering.",
+  "q": "Whatever it means in theory, in practice capital punishment means killing innocent people.",
+  "p": "para. 12",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham grew up assuming wrongful murder convictions were very rare, and steady news of exonerations changed his mind.",
+    "k": "context",
+    "b": "As a child he pictured the courts as mostly accurate, especially in murder cases where the stakes are highest. Groups like the **Innocence Project**, which uses DNA and other new evidence to reopen old cases, now produce a constant stream of overturned convictions. That stream is what convinced him the problem is common, not exceptional.",
+    "q": "When I was a kid I imagined that it was unusual for people to be convicted of crimes they hadn't committed",
+    "p": "para. 2"
+   },
+   {
+    "t": "The intellectual debate asks the wrong question",
+    "l": "Experts argue about whether the state may kill, whether it deters crime, and whether it is applied unfairly, but all of that assumes the convicted are guilty.",
+    "b": "The three classic debates are:\n\n- **Permissibility**: is it ever acceptable for a government to take a life?\n- **Deterrence**: does the threat of execution actually stop murders?\n- **Disparity**: are some groups sentenced to death more often than others?\n\nGraham doesn't say these are silly questions. He says they are about killing murderers, and the real practice involves killing people who did nothing.",
+    "q": "in practice the debate about the death penalty is not about whether it's ok to kill murderers. It's about whether it's ok to kill innocent people",
+    "p": "para. 1",
+    "e": "Arguing about the best speed limit is beside the point if the car's brakes fail one time in twenty-five."
+   },
+   {
+    "t": "Wrongful murder convictions are common",
+    "l": "At least 4% of death row prisoners are innocent, and hundreds of exonerations show this is a pattern, not a fluke.",
+    "b": "Graham backs the 4% figure with a run of real cases, then notes there are hundreds more. In Florida alone, 29 death row prisoners have been exonerated so far. Each case shows a different part of the system breaking down.",
+    "q": "Far from being rare, wrongful murder convictions are very common.",
+    "p": "para. 11",
+    "c": [
+     {
+      "t": "Police ignore leads that point elsewhere",
+      "l": "Kenneth Adams and three other men served 18 years for a murder because police never followed up a tip about the real killers.",
+      "b": "Officers were told early on about three other men. DNA testing later pointed to exactly those men, and two of them confessed. The lead had been sitting there all along.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Bogus experts dress guesses as science",
+      "l": "Keith Harward spent 33 years in prison because so-called experts claimed his teeth matched bite marks on a victim.",
+      "b": "Bite mark matching sounded scientific to the jury. DNA later showed another man, Jerry Crotty, committed the murder. Graham puts \"experts\" in quotation marks to show how little the label was worth.",
+      "p": "para. 4"
+     },
+     {
+      "t": "Witnesses can be coerced into lying",
+      "l": "Ricky Jackson and two others served 39 years on the word of a 12 year old boy who later said police had pressured him.",
+      "b": "Several people confirmed the boy was somewhere else when the crime happened. In the end the county prosecutor simply dropped the charges.",
+      "q": "The state is conceding the obvious.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Prosecutors hide evidence of innocence",
+      "l": "Alfred Brown spent 10 years on death row while an assistant district attorney concealed phone records proving he couldn't have done it.",
+      "b": "This wasn't a mistake. Someone whose job was to seek justice knew the proof existed and kept it hidden in order to win.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Defense lawyers are often unequipped",
+      "l": "Glenn Ford spent 29 years on death row, defended by court-appointed attorneys who had never tried a jury case before.",
+      "b": "New evidence later proved Ford was not even at the scene. People who can't afford a lawyer get whoever the court assigns, and in a capital case that can be a beginner.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Failure can enter at every step",
+      "l": "Each case breaks at a different point, so an innocent person can be convicted through any one of many weak links.",
+      "k": "join",
+      "b": "Investigation, forensics, witnesses, prosecution and defense each failed in at least one case. The system doesn't have one leak you could patch. It has many, which is why the error rate is so high."
+     }
+    ]
+   },
+   {
+    "t": "The system's incentives push toward conviction",
+    "l": "Almost everyone in a murder case has a reason to want a guilty verdict, whether or not the suspect actually did it.",
+    "c": [
+     {
+      "t": "Police want the case closed",
+      "l": "Under pressure to solve a high-profile crime, police come to believe their suspect is guilty and brush aside contrary evidence.",
+      "b": "Once they have a suspect, they *want* him to be the one. Graham says they will ignore, or even destroy, evidence suggesting otherwise.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Prosecutors want to look tough",
+      "l": "District attorneys build careers on winning, so some manipulate witnesses and withhold evidence to get convictions.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Public defenders are overstretched",
+      "l": "Court-appointed defense attorneys carry too many cases and are often not good enough to catch what police and prosecutors got wrong.",
+      "p": "para. 11"
+     },
+     {
+      "t": "False testimony is easy to find",
+      "l": "Criminals trade lies for lighter sentences, suggestible witnesses repeat what police want, and fake experts claim science proves guilt.",
+      "b": "Graham lists three ready supplies:\n\n- **Informants** who will testify falsely in exchange for a deal.\n- **Suggestible witnesses** who can be steered into saying what investigators expect.\n- **Bogus experts** eager to lend scientific authority to a weak case.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Juries want someone to blame",
+      "l": "Jurors lean toward believing the prosecution, because acquittal means a terrible crime stays unsolved.",
+      "q": "And juries want to believe them, since otherwise some terrible crime remains unsolved.",
+      "p": "para. 11"
+     },
+     {
+      "t": "A circus of incompetence and dishonesty",
+      "l": "Put together, these pressures make wrongful murder convictions a predictable output of the system, not rare accidents.",
+      "k": "join",
+      "b": "Pressured police, ambitious prosecutors and weak defense supply a guilty verdict. Liars and fake experts supply the evidence, and a jury hungry for closure accepts it. Nobody has to be a villain for the whole machine to convict the wrong person, though sometimes people are.",
+      "q": "This circus of incompetence and dishonesty is the real issue with the death penalty.",
+      "p": "para. 12"
+     }
+    ]
+   },
+   {
+    "t": "Innocent people really are executed",
+    "l": "This isn't hypothetical: Texas executed a man whose conviction rested on discredited science, and others come within minutes of it.",
+    "c": [
+     {
+      "t": "Cameron Willingham was put to death",
+      "l": "Texas executed Willingham in 2004 for setting a deadly house fire, but the arson expert who convicted him has since been discredited.",
+      "b": "A review ordered by Texas itself in 2009 found the core claim of his trial didn't hold up. By then he was already dead.",
+      "q": "a finding of arson could not be sustained.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Richard Glossip nearly was, and may still be",
+      "l": "Glossip was convicted on the word of the actual killer, who got a life sentence for naming him, and Oklahoma still plans to execute him.",
+      "b": "In 2015 he came within minutes of execution, saved only because the state had planned to use an illegal combination of drugs. Despite new evidence pointing to his innocence, the execution was still scheduled at the time Graham wrote.",
+      "p": "para. 9"
+     },
+     {
+      "t": "Error turns into death, not just lost years",
+      "l": "Wrongly imprisoned people can at least be freed, but when the sentence is death, the same mistakes end a life.",
+      "k": "join",
+      "b": "Willingham shows the mistake being carried out. Glossip shows how close and how routine it can be. Together they connect the common errors above to the specific stakes of capital punishment."
+     }
+    ]
+   },
+   {
+    "t": "Practice settles the debate before theory starts",
+    "l": "Because so many people sentenced to death are innocent, the death penalty fails on facts before any moral or practical theory gets a say.",
+    "k": "join",
+    "b": "The intellectual debate imagines a guilty prisoner. The cases and the incentives show that many prisoners aren't, and the executions show the cost is real. That combination moves the question from philosophy to plain fact.",
+    "q": "We don't even reach the point where theoretical questions about the moral justification or effectiveness of capital punishment start to matter",
+    "p": "para. 12",
+    "c": [
+     {
+      "t": "The real question changes",
+      "l": "Once innocents are on death row, the issue is no longer whether murderers deserve death but whether the state may kill people who did nothing.",
+      "b": "Almost nobody defends killing innocent people. So reframing the question this way makes the answer obvious, without anyone having to win the old arguments about retribution or deterrence."
+     },
+     {
+      "t": "Theory needs a reliable system",
+      "l": "Arguments for executing the guilty only work if courts reliably tell the guilty from the innocent, and they don't.",
+      "b": "Even someone who believes murderers deserve death has to trust the process that labels people murderers. A 4% error rate means that trust is misplaced.",
+      "e": "You might think a cliff-edge shortcut is fine for skilled hikers, but if one in twenty-five people on it isn't a skilled hiker, the trail is still dangerous."
+     },
+     {
+      "t": "End it because of what it does",
+      "l": "The strongest case against capital punishment is its actual record: it kills innocent people, whatever it means on paper.",
+      "k": "join",
+      "b": "Graham's conclusion rests on how the policy works in the real world, not on any principle about the value of life or the limits of state power. Judged by its results, the death penalty is a machine that sometimes executes the wrong person, and that is reason enough to end it."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

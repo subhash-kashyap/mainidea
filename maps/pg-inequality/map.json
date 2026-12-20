@@ -1,0 +1,269 @@
+{
+ "slug": "pg-inequality",
+ "title": "Inequality and Risk",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Web essay, August 2005 (no page numbers; citations name the essay's section headings: Opening, Investors, Founders, Growth, Wealth and Power, Notes)",
+  "url": "https://paulgraham.com/inequality.html"
+ },
+ "tree": {
+  "t": "Attacking wealth kills risk, so attack corruption",
+  "l": "Reducing economic inequality means taking money from the rich, which kills the risk-taking that drives startups and growth, so a fairer world should target the point where wealth turns into power.",
+  "b": "Graham rewrites the friendly-sounding goal \"reduce inequality\" in a blunter form, \"take money from the rich\", and follows the consequences step by step.\n\nThe chain runs: capping rewards lowers people's appetite for risk. Startups are risky. Their founders and investors need a big possible payoff. Fewer startups means slower growth, and a slow country falls behind and becomes vulnerable.\n\nHis alternative is to leave wealth alone and go after its corrupt alliance with power, mainly through transparency.",
+  "q": "If you try to attack wealth, you end up nailing risk as well, and with it growth.",
+  "p": "Wealth and Power",
+  "c": [
+   {
+    "t": "A Defcon talk by a startup founder",
+    "l": "The essay began as a 2005 talk at Defcon, written by someone who got rich from his own startup and only later saw the equation behind his choices.",
+    "b": "Graham co-founded a startup whose first outside investors got back 36 times their money. He says he had always known that if the startup failed, his fallback was a cozy research job, but he had not understood that risk was the hidden variable linking the two.\n\nHe also points to history: countries that stop people from getting rich, like Diocletian's Rome or Harold Wilson's Britain, head for trouble. What he lacked until recently was an explanation of *why*.",
+    "k": "context"
+   },
+   {
+    "t": "Less inequality means taking from the rich",
+    "l": "Every practical way to shrink the gap between rich and poor comes down to taking money from people at the top.",
+    "c": [
+     {
+      "t": "Giving to the poor needs a source",
+      "l": "Money handed to the poor has to come from somewhere, and taking it from the poor gets you nowhere, so it comes from the rich.",
+      "b": "The two classic options, give to the poor or take from the rich, are really one option seen from two ends."
+     },
+     {
+      "t": "Raising the poor raises the rich too",
+      "l": "Making poor people more productive, for example through education, also creates new chances for the rich, so the gap stays.",
+      "b": "Turning would-be checkout clerks into engineers is a great way to make the poor richer. But more engineers means more people to hire and more people to sell things to, and some of the new engineers will become very rich themselves.\n\nGraham says two centuries of evidence show living standards rising without inequality shrinking.",
+      "q": "Henry Ford couldn't have made a fortune building cars in a society in which most people were still subsistence farmers; he would have had neither workers nor customers.",
+      "p": "Opening"
+     },
+     {
+      "t": "Pushing down the top means confiscation",
+      "l": "Since you can't make top earners worse at their work, the only practical way to lower the top is to tax or cap what they earn.",
+      "b": "Graham jokes about making the best surgeons operate left-handed or forcing popular actors to overeat. Since that is absurd, what remains is letting people work as well as they can and then taking whatever you judge to be surplus, by taxation or by limiting what they may charge.",
+      "e": "A rule that no doctor may bill more than a fixed amount per operation, however skilled they are."
+     },
+     {
+      "t": "Rewording the goal reveals hidden costs",
+      "l": "Once \"reducing inequality\" is restated as \"taking money from the rich\", consequences appear that the gentler wording hid.",
+      "b": "Graham compares this to rewriting a mathematical expression in another form: the two forms are equal, but the new one lets you notice things the old one concealed. The thing it reveals is the link to risk.",
+      "q": "So let's be clear what reducing economic inequality means. It is identical with taking money from the rich.",
+      "p": "Opening",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Risk and reward must stay proportionate",
+    "l": "People only take long-shot bets if the payoff is big enough, so capping rewards makes people take fewer risks.",
+    "c": [
+     {
+      "t": "Long shots must pay more",
+      "l": "A bet that rarely wins has to pay out more than a likely one, or nobody will make it.",
+      "q": "A bet with only a 10% chance of winning has to pay more than one with a 50% chance of winning, or no one will take it.",
+      "p": "Opening",
+      "e": "A lottery ticket with a one-in-a-million chance only sells because the jackpot is huge."
+     },
+     {
+      "t": "Capping the top kills whole classes of bets",
+      "l": "If the largest possible reward is cut, some risky projects are simply no longer worth attempting.",
+      "b": "Graham says this is one reason very high tax rates are disastrous. Among the bets that stop making sense is starting a new company."
+     },
+     {
+      "t": "The effect scales with the cut",
+      "l": "It isn't all or nothing: every step toward less inequality removes a matching share of risk-taking.",
+      "b": "Raise taxes a little and willingness to take risks falls a little. Graham notes one exception: in a truly feudal economy you might redistribute successfully, because there are no startups there to kill.",
+      "q": "To the extent you reduce economic inequality, you decrease the number of startups.",
+      "p": "Growth"
+     },
+     {
+      "t": "Less inequality means less risk taken",
+      "l": "Substituted back into the original goal, the rule gives: reducing economic inequality means reducing the risks people are willing to take.",
+      "q": "Transposing into our original expression, we get: decreasing economic inequality means decreasing the risk people are willing to take.",
+      "p": "Opening",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Startups run on people betting big",
+    "l": "Startups are extremely risky, so both the people who fund them and the people who found them need the chance of a large payoff.",
+    "c": [
+     {
+      "t": "Startups are small boats at sea",
+      "l": "Any one of many ordinary setbacks can sink a startup overnight, and only about 1 in 10 succeeds.",
+      "b": "Threats include a competing product, a recession, slow funding or regulatory approval, a patent suit, shifting technical standards, losing a key employee or losing a big customer.\n\nIn a note Graham defines success from the investors' view: a public stock offering, or a sale for more than the last funding round valued the company. The 1 in 10 figure is suspiciously neat, he admits, but venture capitalists say it is roughly right.",
+      "q": "A startup is like a small boat in the open sea. One big wave and you're sunk.",
+      "p": "Investors"
+     },
+     {
+      "t": "Venture investors need the upside",
+      "l": "The people who fund startups only take their huge risks because a few winners pay off enormously.",
+      "c": [
+       {
+        "t": "Big wins justify long odds",
+        "l": "A startup that repays investors many times over makes it sensible to back companies with poor odds.",
+        "b": "Graham's own startup paid its first investors 36 times their stake. Under the US tax rates of the time, that made backing his company sensible if it had better than a 1 in 24 chance of success, which he thinks is about how two nerds with no business experience working from an apartment looked.",
+        "e": "If a winner returns 36 times the money, an investor can lose on twenty bets and still come out ahead on the twenty-fourth."
+       },
+       {
+        "t": "Bureaucrats can't take risks",
+        "l": "Government-run investing wouldn't work, because officials pick the option they can defend later, not the bold one.",
+        "b": "Someone might suggest letting the government, or a near-government body like Fannie Mae, fund new companies. Graham says that asks officials to do the one thing they are worst at. Venture investing means making terribly risky choices when the upside looks good enough, and a bureaucrat always prefers the safe one.",
+        "q": "the important thing is not to make the right choices, but to make choices that can be justified later if they fail.",
+        "p": "Investors"
+       },
+       {
+        "t": "Without gain, investors turn timid",
+        "l": "Venture capitalists who couldn't get rich would act like bureaucrats and back safe-looking people over promising odd ones.",
+        "b": "VCs earn a share of their fund's gains, which pushes them to focus on the upside and overcome their fear of backing founders who look like college students. Take that away and they would choose the smooth-talking MBA in a suit, because that choice is easier to excuse if it fails.",
+        "q": "Without hope of gain, they'd have only fear of loss.",
+        "p": "Investors"
+       },
+       {
+        "t": "Venture funding runs on hope of riches",
+        "l": "The whole system of funding startups depends on investors being allowed to win big, because only that outweighs their fear of losing.",
+        "b": "Long odds need big wins (the 36x example). Replacing private investors with officials fails because officials avoid risk. And private investors with no upside would behave just like officials. So if this kind of risk doesn't pay, venture investing as we know it doesn't happen.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Founders are irreplaceable risk-takers",
+      "l": "Even if funding could be rearranged, nothing can replace founders, and they also need a big possible payoff.",
+      "c": [
+       {
+        "t": "Time and ideas are an investment",
+        "l": "Founders and early employees invest their time and ideas, which work just like money in a risky bet.",
+        "b": "Investors prove the point by treating \"sweat equity\", ownership earned through work, the same as ownership bought with cash. Investing time doesn't change the math: a small chance of success needs a large payoff.\n\nGraham adds that founders don't actually calculate after-tax returns. They are inspired by people who succeeded before them, and those examples already reflect after-tax results."
+       },
+       {
+        "t": "Founders seek security, not luxury",
+        "l": "Graham started a startup to get rich so he would never have to worry about money, not to buy expensive things.",
+        "b": "Had a startup been unable to give him that, he would have looked for security another way: a low-stress job at a big research lab, or tenure at a university.",
+        "q": "What I wanted was security. I wanted to make enough money that I didn't have to worry about money.",
+        "p": "Founders"
+       },
+       {
+        "t": "Without payoff, people nest in seniority",
+        "l": "Where risk isn't rewarded, ambitious people hide in big organizations where status comes from time served.",
+        "b": "In a note Graham offers a conjecture: in a non-corrupt country or organization, the spread of wealth is inversely related to how much seniority systems matter. Suppress one and the other grows. Very corrupt places may have both at once.",
+        "q": "If you can't ensure your own security, the next best thing is to make a nest for yourself in some large organization where your status depends mostly on seniority.",
+        "p": "Founders"
+       },
+       {
+        "t": "Ideas can't be sourced elsewhere",
+        "l": "Money is the same whoever supplies it, but founders supply ideas, and no substitute can provide those.",
+        "b": "Founders put in time and ideas. They want the big payoff for the security it buys. Without it they take the safe seniority path instead. And unlike investors' money, what founders bring can't be swapped for another supply.",
+        "q": "But the founders contribute ideas. You can't replace those.",
+        "p": "Founders",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Inequality is what drives startups",
+      "l": "People start companies hoping to become much richer than before, so a society that forbids big gaps also forbids startups.",
+      "b": "The boat image shows how big the risk is. Investors need the upside to fund that risk. Founders, who can't be replaced, need it to give up a safe career. So the chance of becoming far richer than others is the fuel, not a side effect.\n\nA society that stops anyone becoming much richer than anyone else also stops one person becoming much richer later than they were earlier.",
+      "q": "Economic inequality is not just a consequence of startups. It's the engine that drives them, in the same way a fall of water drives a water mill.",
+      "p": "Founders",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Losing startups costs growth and safety",
+    "l": "Fewer startups means less new technology and fewer jobs, and a slow country ends up at the mercy of faster ones.",
+    "c": [
+     {
+      "t": "New companies make tomorrow's economy",
+      "l": "New technology and new jobs come mostly from new companies, which grow into the established companies of the future.",
+      "q": "if you don't have startups, pretty soon you won't have established companies either, just as, if you stop having kids, pretty soon you won't have any adults.",
+      "p": "Growth"
+     },
+     {
+      "t": "The riskiest startups may matter most",
+      "l": "If the riskiest startups also produce the most growth, then cutting risk-taking kills the most valuable ones first.",
+      "b": "Startups grow faster than established firms but at greater risk. Graham suspects the same holds among startups themselves, which he calls a chilling thought.",
+      "q": "if you cut investors' appetite for risk, the most beneficial startups are the first to go.",
+      "p": "Growth"
+     },
+     {
+      "t": "Exempting startups changes little",
+      "l": "Letting people get rich only through startups wouldn't shrink inequality, because everyone wanting wealth would just start startups or fake them.",
+      "b": "People who want to get rich will do whatever it takes. If startups were the only legal route, you would get far more startups, which might be good, but the spread of wealth would barely change. More likely, Graham adds, you'd get lots of schemes dressed up on paper as startups."
+     },
+     {
+      "t": "Big companies can't replace startups",
+      "l": "Doing without startups means accepting slower technological progress, since large firms don't innovate as fast.",
+      "b": "Graham challenges anyone who disagrees to explain how a big company could match startup speed, and jokes that a plausible answer would earn a fortune in business books and consulting. In a note he adds that startups pay so well partly because they compress a lifetime of work into a few years."
+     },
+     {
+      "t": "Slow countries lose their independence",
+      "l": "A country that innovates more slowly than others ends up inventing nothing and selling only raw materials and cheap labor.",
+      "b": "Whatever it might discover has already been found elsewhere. Then stronger countries can do as they like with it: install puppet governments, take its best workers, dump waste on its land. The only defense is isolation, as communist countries tried in the twentieth century, which in turn requires a police state.",
+      "q": "If you're content to develop new technologies at a slower rate than the rest of the world, what happens is that you don't invent anything at all.",
+      "p": "Growth"
+     },
+     {
+      "t": "A kind-sounding goal hides a harmful one",
+      "l": "\"Reduce inequality\" sounds benevolent, but it is the same as \"found fewer new companies\", with all the lost growth that follows.",
+      "b": "Fewer startups means fewer future companies and jobs. The first to go are the most valuable. Loopholes for startups don't rescue the goal. Big firms can't fill the gap. And a slowed-down country becomes prey to others. Put together, the gentle wording hides a real cost.",
+      "q": "It sounds a good deal less benevolent to say we ought to reduce the rate at which new companies are founded. And yet the one implies the other.",
+      "p": "Growth",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Break the link between wealth and power",
+    "l": "Instead of attacking wealth itself, a fairer society should stop wealth from turning into power, mainly by making everything transparent.",
+    "b": "Each earlier branch closes off the direct route. Reducing inequality turns out to mean taking from the rich. Taking from the rich lowers the appetite for risk. Risk is what powers startups, through both investors and founders. And losing startups costs a country its growth and, in the end, its independence.\n\nSo if the goal is fairness, the attack has to land somewhere else: on the corrupt step where money buys influence, which can be weakened without touching risk or growth.",
+    "k": "join",
+    "c": [
+     {
+      "t": "The real target is corruption",
+      "l": "What critics of inequality really hate is wealth that keeps itself going by allying with power, and that is corruption, not wealth.",
+      "b": "Graham's examples: construction firms funding politicians in return for government contracts, and rich parents buying their children's way into good colleges through expensive prep schools. Economic policy aimed at this kind of wealth can't hit it without destroying startups as collateral damage.",
+      "q": "The problem here is not wealth, but corruption.",
+      "p": "Wealth and Power"
+     },
+     {
+      "t": "Wealth's power has already shrunk",
+      "l": "Over the last century the rich have lost much of their ability to escape the law, even though wealth gaps haven't narrowed.",
+      "b": "Reggie Vanderbilt, a wastrel heir who died in 1925, ran down pedestrians five times and killed two. By Ted Kennedy's crash at Chappaquiddick in 1969, the limit seemed to be one. Today it may be zero.",
+      "q": "But what's changed is not variation in wealth. What's changed is the ability to translate wealth into power.",
+      "p": "Wealth and Power"
+     },
+     {
+      "t": "Demand an account of decisions",
+      "l": "Watch closely how power is used and insist on explanations for how decisions are made.",
+      "b": "Graham's pointed questions: Why aren't all police interrogations videotaped? Why did 36% of Princeton's class of 2007 come from prep schools when only 1.7% of American kids attend them? Why did the US really invade Iraq? Why don't officials disclose more about their finances, and for longer than their term?"
+     },
+     {
+      "t": "Log everything",
+      "l": "Like a computer system, a society protects itself best by recording every transaction, because wrongdoers fear leaving a trail.",
+      "b": "A security expert friend told Graham that logging everything is the single most important step. As a teenage hacker, what worried him most was leaving a trail, more than any barrier deliberately put in his way.",
+      "q": "Like all illicit connections, the connection between wealth and power flourishes in secret.",
+      "p": "Wealth and Power",
+      "e": "Publishing every campaign donation alongside every government contract awarded."
+     },
+     {
+      "t": "Attack one step downstream",
+      "l": "Fight unfairness where wealth becomes power, which works and doesn't make the whole country poor.",
+      "b": "The real enemy is corruption. History shows the link between wealth and power can be weakened without touching wealth gaps. Transparency and logging are the tools for weakening it further. Unlike taxing wealth away, this leaves risk-taking, startups and growth intact.",
+      "q": "If we want a fairer world, I think we're better off attacking one step downstream, where wealth turns into power.",
+      "p": "Wealth and Power",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

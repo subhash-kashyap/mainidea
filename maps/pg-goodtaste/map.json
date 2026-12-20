@@ -1,0 +1,196 @@
+{
+ "slug": "pg-goodtaste",
+ "title": "Is There Such a Thing as Good Taste?",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Story, art and craft",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Online essay, November 2021, adapted from a talk at the Cambridge Union. It has no page numbers, so quotes are cited by paragraph.",
+  "url": "https://paulgraham.com/goodtaste.html"
+ },
+ "tree": {
+  "t": "Good taste is real because good art is real",
+  "l": "If some art really is better than other art, then people who prefer the better art really do have better taste.",
+  "b": "Graham argues against the common view that taste is just personal preference. His route is indirect. He shows that denying good taste forces you to deny good art, good artists and skill itself, which nobody actually believes.\n\nHe then explains why the opposite view feels so convincing, and how goodness can be a real property of art even though it only shows up in people's reactions.",
+  "q": "And if they could be good, then art could be good, and there was such a thing as good taste after all.",
+  "p": "para. 7",
+  "c": [
+   {
+    "t": "A father's shrug, tested in a talk",
+    "l": "Graham grew up believing his father, who said taste is just what each person happens to like.",
+    "k": "context",
+    "b": "The essay comes from a talk at the Cambridge Union. Graham opens with the view he once held: some people like one thing, others like another, and nobody can say who is right.\n\nThat view seemed so obvious to him that only indirect evidence changed his mind. So he chose an indirect proof, a *reductio ad absurdum*: assume the premise, follow it to absurd conclusions, and reject the premise.",
+    "q": "Some people like some things, and other people like other things, and who's to say who's right?",
+    "p": "para. 1"
+   },
+   {
+    "t": "Denying taste means denying good art",
+    "l": "If there's no good taste, there can be no good art, no good artists, and no skill in art at all.",
+    "b": "This is the core of the reductio. Graham links taste to art quality, then art quality to artistic skill, and follows the chain until it reaches something no one accepts.",
+    "c": [
+     {
+      "t": "Taste means liking better art",
+      "l": "You have better taste than someone if the art you like is better than the art they like.",
+      "b": "Taste can mean any kind of preference, or more narrowly judgement about beauty and art. Graham picks the narrow sense on purpose. Art is where taste looks most like pure opinion, so proving it exists there is the strongest result.",
+      "q": "You have better taste than me if the art you like is better than the art I like.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Good art would make taste testable",
+      "l": "If good art exists, you can find out who has better taste by having people pick from unfamiliar works.",
+      "b": "Showing people works by artists they have never seen removes the pull of reputation. Whoever reliably picks the better works has the better taste. So good art and good taste stand or fall together.",
+      "q": "Show them a lot of works by artists they've never seen before and ask them to choose the best, and whoever chooses the better art has better taste.",
+      "p": "para. 4",
+      "e": "A blind tasting, where wine experts judge unlabeled bottles, works the same way."
+     },
+     {
+      "t": "No good art means no good artists",
+      "l": "Without good art, nobody can be good at making it, so no actor, novelist, composer or dancer is ever good at the job.",
+      "b": "This applies to anyone who is in any sense an artist. The only ranking left would be popularity, which counts how many people like something and says nothing about how well it is made.",
+      "q": "You can have popular novelists, but not good ones.",
+      "p": "para. 5"
+     },
+     {
+      "t": "No painter beats a random child",
+      "l": "Taken seriously, the denial means no painter is better than a randomly chosen eight year old.",
+      "b": "People rarely notice how far the denial reaches, because the obvious cases never come up in debate. Arguing over which of two famous painters is better feels like opinion. Saying a master is no better than a child is plainly false.",
+      "q": "It means we can't say that any painter is better than a randomly chosen eight year old.",
+      "p": "para. 6"
+     },
+     {
+      "t": "The premise collapses into absurdity",
+      "l": "Since these conclusions are obviously false, the starting idea that there's no good taste must be wrong.",
+      "k": "join",
+      "b": "Each part above adds a link. Taste is defined by art quality. Art quality makes taste testable. Removing art quality removes artistic skill. Removing skill puts masters level with children. Because the last link is absurd, the first one fails.",
+      "q": "If we start from the premise that there's no such thing as good taste, we end up with conclusions that are obviously false, and therefore the premise must be wrong.",
+      "p": "para. 2"
+     }
+    ]
+   },
+   {
+    "t": "Doing the craft reveals the gap",
+    "l": "Graham became convinced by trying to paint himself and seeing how far short he fell of the masters.",
+    "c": [
+     {
+      "t": "Painting is work you can improve at",
+      "l": "Painting turned out to be like any other job: you can do it well or badly, and get better by trying hard.",
+      "b": "Once painting looked like a skill rather than a mystery, the question changed. Skills have levels, and levels mean some results are better than others.",
+      "e": "Like learning to cook, where early attempts are clearly worse than later ones, whatever anyone's personal preferences."
+     },
+     {
+      "t": "The masters were really better",
+      "l": "Compared with his own attempts, Leonardo and Bellini were plainly far better, and that gap was not imaginary.",
+      "q": "That gap between us was not imaginary.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Real skill implies real quality",
+      "l": "If artists can truly be better at painting, then paintings can truly be better, and so can taste.",
+      "k": "join",
+      "b": "Practice showed that skill in painting exists. Comparing himself with the masters showed that the skill differences are large and real. Together they give direct evidence for the claim the reductio reached indirectly."
+     }
+    ]
+   },
+   {
+    "t": "Disagreement hides a real signal",
+    "l": "People doubt taste because judgements of art vary so wildly, but most of that variation is noise.",
+    "c": [
+     {
+      "t": "Reactions are tangled with irrelevant cues",
+      "l": "Most people's response to art is driven by things like the artist's fame or the museum it hangs in.",
+      "b": "Graham lists the unexamined questions behind most reactions. Is the artist famous? Is the subject attractive? Is this what I'm supposed to like? Is it in a big museum or an expensive book? None of these is about how good the work is.",
+      "q": "In practice most people's response to art is dominated by such extraneous factors.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Experts keep changing their minds",
+      "l": "The paintings admired by experts in one generation often look very different from those admired a few generations later.",
+      "b": "If the people who claim good taste keep reversing themselves, it is tempting to decide there is nothing to be right about.",
+      "q": "It's easy to conclude there's nothing real there at all.",
+      "p": "para. 9"
+     },
+     {
+      "t": "Isolate the force to see it",
+      "l": "Quality is hard to see through the noise, but it becomes obvious when you isolate it, for example by comparing your own painting to Bellini's.",
+      "k": "join",
+      "b": "Irrelevant cues and shifting fashion make the signal look random. That doesn't mean no signal exists. A controlled comparison strips away fame and fashion and shows the quality difference clearly."
+     }
+    ]
+   },
+   {
+    "t": "Goodness lives in shared human responses",
+    "l": "Art's quality is real because it acts on people, and people respond in similar enough ways.",
+    "c": [
+     {
+      "t": "Goodness seems to be only in heads",
+      "l": "The second doubt is that goodness doesn't seem to be in the artwork at all, only in each viewer's mind.",
+      "b": "If being good is a property of the object, it should be found in the object. But judging seems to happen separately in each observer, and when observers disagree there seems no way to choose between them.",
+      "q": "If being good art really is a property of objects, it should be in the object somehow.",
+      "p": "para. 10"
+     },
+     {
+      "t": "Objective versus subjective is a matter of degree",
+      "l": "Properties are about how things act on what they meet, so how objective a property is depends on how alike the responders are.",
+      "b": "A particle's mass is just how everything it interacts with behaves toward it. Particles respond identically, so mass looks fully objective. People respond less uniformly, but they share a great deal, so their reactions to art are far from random.\n\nArt sits somewhere in between, closer to the objective end than the skeptic thinks.",
+      "q": "So the distinction between \"objective\" and \"subjective\" is not binary, but a matter of degree, depending on how much the subjects have in common.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Art works like a vaccine",
+      "l": "Immunity happens inside each person's body, yet we still sensibly call a vaccine effective or not.",
+      "b": "Immune systems vary, and a vaccine may work on one person and fail on another. Nobody concludes that vaccine effectiveness is meaningless. Art works on minds the way a vaccine works on bodies.",
+      "e": "A joke works the same way. Laughter happens in each listener, but some jokes reliably land and others reliably fall flat."
+     },
+     {
+      "t": "Art can be designed to work on people",
+      "l": "Because human responses aren't random, art can be built to affect people, and it is good or bad by how well it does that.",
+      "k": "join",
+      "b": "The puzzle asked where goodness could live. The degree view answers that it lives in the reliable effect on shared human nature. The vaccine shows this kind of property is perfectly ordinary. Together they make art's goodness a matter of effectiveness, which can be real without being located in the paint.",
+      "q": "Because people's responses to art aren't random, art can be designed to operate on people, and be good or bad depending on how effectively it does so.",
+      "p": "para. 12"
+     }
+    ]
+   },
+   {
+    "t": "Some judge better, none judge perfectly",
+    "l": "Works of art and the people judging them can be ranked in part, though never completely.",
+    "k": "join",
+    "b": "This is where the whole argument lands. The reductio and the painting lesson show quality is real. The disagreement point explains away the noise. The vaccine view shows where quality lives. What remains is a modest but firm conclusion: real rankings exist, with fuzzy edges.",
+    "c": [
+     {
+      "t": "Judge by an ideal audience",
+      "l": "Art's effectiveness is measured by imagining viewers with deep knowledge of art who can ignore things like the artist's fame.",
+      "b": "Unlike a vaccine trial, you can't just count votes, because ordinary reactions are full of the irrelevant cues described earlier. The standard is what clear-headed, knowledgeable viewers would respond to."
+     },
+     {
+      "t": "Some disagreement always remains",
+      "l": "Even ideal judges would still differ somewhat, because people vary and judging art, especially recent art, is hard.",
+      "b": "Recent art is harder because time hasn't yet sorted out which reactions were fashion and which were lasting."
+     },
+     {
+      "t": "A partial order, not a total one",
+      "l": "You can't rank every work or every judge in a single line, but you can definitely rank many pairs.",
+      "b": "A *total order* would mean any two items can be compared. A *partial order* means some pairs have a clear winner while others don't. Leonardo clearly beats a random child, even if two great painters can't be cleanly ranked.",
+      "q": "There is definitely not a total order either of works or of people's ability to judge them. But there is equally definitely a partial order of both.",
+      "p": "para. 13",
+      "e": "In chess, a grandmaster clearly beats a beginner, even when two grandmasters are too close to call."
+     },
+     {
+      "t": "Good taste without perfect taste",
+      "l": "Because judges can be partly ranked, some people really do have better taste, even though nobody's taste is flawless.",
+      "k": "join",
+      "b": "The ideal audience gives a standard. Remaining disagreement rules out perfection. The partial order still lets many comparisons be settled. So good taste is real and can be had, and the father's shrug was wrong.",
+      "q": "So while it's not possible to have perfect taste, it is possible to have good taste.",
+      "p": "para. 13"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

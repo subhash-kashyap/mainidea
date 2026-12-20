@@ -1,0 +1,233 @@
+{
+ "slug": "pg-conformism",
+ "title": "The Four Quadrants of Conformism",
+ "author": "Paul Graham",
+ "year": "2020",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Online essay, July 2020. No page numbers, so quotes are cited as main text or by the essay's numbered notes.",
+  "url": "https://paulgraham.com/conformism.html"
+ },
+ "tree": {
+  "t": "Societies thrive by shielding the independent-minded",
+  "l": "People differ in how much they conform and how hard they push it on others, and a society does well only if it protects its free thinkers from its aggressive enforcers.",
+  "b": "Graham sorts people on two scales: how conventional or independent their thinking is, and how passive or aggressive they are about it. That gives four types.\n\nHis argument runs from there. Your type comes from your personality, not your era. New ideas come from the independent-minded. The aggressively conventional-minded keep trying to punish ideas they dislike. So free inquiry has to be guarded on purpose.",
+  "q": "One of the most revealing ways to classify people is by the degree and aggressiveness of their conformism.",
+  "p": "main text",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in July 2020, when many people felt the customs protecting free inquiry had weakened.",
+    "b": "He opens his case by admitting he is biased. As a founder of Y Combinator, a startup investor, he spent years among aggressively independent-minded people, and he says openly that he sides with them.\n\nThe essay answers people who said worries about shrinking free debate were overblown.",
+    "k": "context"
+   },
+   {
+    "t": "Two axes make four types",
+    "l": "Cross conventional versus independent thinking with passive versus aggressive behavior, and you get four kinds of people.",
+    "b": "The horizontal scale runs from **conventional-minded** (believes what others believe) to **independent-minded** (thinks for themselves). The vertical scale runs from **passive** (keeps to themselves) to **aggressive** (acts on others).\n\nThe four quadrants are aggressively conventional, passively conventional, passively independent and aggressively independent.",
+    "c": [
+     {
+      "t": "The axes are truly separate",
+      "l": "The model only matters because how independent you are and how pushy you are vary on their own, apart from each other.",
+      "b": "Graham admits you can make four boxes out of any two traits. His real claim is that these two traits don't track each other, and that people spread widely along both.",
+      "q": "So what I'm really claiming is that the axes are orthogonal and that there's significant variation in both.",
+      "p": "Note 1"
+     },
+     {
+      "t": "The schoolyard shows all four",
+      "l": "In any primary school you can see tattletales, sheep, dreamers and the naughty kids.",
+      "b": "- **Tattletales** (aggressive, conventional): rules must be obeyed, and rule breakers must be punished.\n- **Sheep** (passive, conventional): they obey, and when others break rules they worry for them rather than report them.\n- **Dreamy ones** (passive, independent): they barely know what the rules are.\n- **Naughty ones** (aggressive, independent): a rule makes them want to question it, and an order makes them want to do the opposite.",
+      "q": "When they see a rule, their first impulse is to question it.",
+      "p": "main text",
+      "e": "When a classmate sneaks a phone into class, one kid tells the teacher, one frets, one doesn't notice, and one asks why phones are banned at all."
+     },
+     {
+      "t": "Each adult type has its call",
+      "l": "Grown-ups can be spotted by the phrase that sums up their stance, like birds by their song.",
+      "b": "- Aggressively conventional: \"Crush <outgroup>!\", meaning whichever group is currently the enemy.\n- Passively conventional: \"What will the neighbors think?\"\n- Passively independent: \"To each his own.\"\n- Aggressively independent: \"Eppur si muove\", Italian for \"and yet it moves\", the line said to have been muttered by Galileo after he was forced to deny that the Earth moves.\n\nThe first call is the joke. The target is a blank to be filled in, because to this type the cause matters less than the crushing.",
+      "q": "It's rather alarming to see an exclamation point after a variable, but that's the whole problem with the aggressively conventional-minded.",
+      "p": "main text"
+     },
+     {
+      "t": "The types are unequal in size",
+      "l": "Passive people outnumber aggressive ones, and conventional people far outnumber independent ones.",
+      "b": "So the biggest group is the passively conventional-minded, and the smallest is the aggressively independent-minded. The people who produce the most new ideas are a small minority."
+     },
+     {
+      "t": "A temperament, not an opinion",
+      "l": "Taken together, the four types describe how people relate to rules in general, whatever the rules happen to say.",
+      "b": "Two separate axes, visible already in children, recognizable in adults by their calls, and spread unevenly across the population. Together these describe a lasting trait of temperament, not a stance on any particular issue. That sets up the next claim, that the trait stays put even when the rules change.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Your quadrant comes from you, not your society",
+    "l": "Which type you are depends more on your personality than on the beliefs around you, so you'd likely be the same type anywhere.",
+    "c": [
+     {
+      "t": "Arbitrary school rules prove it",
+      "l": "School rules are so random that kids' reactions to them must come from the kids themselves.",
+      "b": "If tattletales would report a broken rule about hats as eagerly as one about hitting, what drives them isn't the content of the rule. It's how they feel about rules.",
+      "q": "the fact that school rules are so arbitrary is strong evidence that which quadrant people fall into depends more on them than the rules.",
+      "p": "main text"
+     },
+     {
+      "t": "Conformism is always relative to someone",
+      "l": "To measure conformism you have to ask whose rules are being followed, and that changes as kids grow up.",
+      "b": "Young children conform to adults' rules. Teenagers conform to their peers. So teenagers who all break school rules the same way are conforming, just to a different authority.",
+      "q": "So a pack of teenagers who all flout school rules in the same way are not independent-minded; rather the opposite.",
+      "p": "main text",
+      "e": "A whole friend group that wears the same rebellious style to school is following the group, not thinking for itself."
+     },
+     {
+      "t": "You wouldn't have been the hero",
+      "l": "Students who say they'd have fought slavery are mostly wrong, because people keep their type across eras.",
+      "b": "Princeton professor Robert George asks students what they'd have done as white Southerners before abolition, and they all say they'd have been brave abolitionists. Graham says of course they wouldn't. On average they'd have acted like people did back then.",
+      "q": "He's too polite to say so, but of course they wouldn't.",
+      "p": "main text"
+     },
+     {
+      "t": "Today's enforcers would have defended yesterday's wrongs",
+      "l": "The people most eager to punish dissent now would, in another century, have been the fiercest defenders of that century's injustices.",
+      "b": "This is where the parts lead. Arbitrary rules show the type comes first. Shifting authorities show conformism follows whoever holds power over you. The slavery question applies this to history. Put together: the aggressively conventional-minded aren't loyal to a cause, they are loyal to whatever is orthodox, and they would have enforced the old orthodoxy as hard as the new one.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Enforcers cause trouble, independents bring progress",
+    "l": "The two aggressive types matter most: one causes outsized harm, the other produces the new ideas a society needs.",
+    "c": [
+     {
+      "t": "Aggressive conformists cause outsized trouble",
+      "l": "Graham thinks the aggressively conventional-minded cause much more than their share of the world's harm.",
+      "b": "He admits he is biased. He also notes they aren't the only source of trouble. They become far more dangerous when a charismatic leader rises by appealing to them and gives their urge to punish a direction."
+     },
+     {
+      "t": "New ideas need being right alone",
+      "l": "Breakthroughs come from people willing to be right when everyone around them is wrong, which conventional people can't do.",
+      "b": "A conventional thinker can only be right when the crowd is right, and then there is nothing new to discover. The same holds in business. Graham says every successful startup founder is aggressively independent-minded, not merely independent.\n\nAt Y Combinator he never minded offending conventional people. If YC sold cookies that would be a cost, since they eat cookies too. But they don't start successful startups, so scaring them off only saved time reading applications.",
+      "q": "To be a successful scientist, for example, it's not enough just to be right. You have to be right when everyone else is wrong.",
+      "p": "main text",
+      "e": "Early on, nearly everyone thought a stranger renting out their spare room to travellers was a silly idea, until it turned into a giant business."
+     },
+     {
+      "t": "The Enlightenment retired heresy",
+      "l": "Many modern customs exist to protect everyone else from the enforcers, above all the freedom to debate unpopular ideas without punishment.",
+      "b": "**Heresy** was the idea that some beliefs are forbidden and holding them deserves punishment. It was replaced by the principle that you can try out any idea, even one considered unacceptable, to see whether it works, without being punished for it."
+     },
+     {
+      "t": "Prosperity depends on keeping enforcers at bay",
+      "l": "Since new ideas come from the independent-minded and the enforcers attack them, a society does well only as far as it restrains the enforcers.",
+      "b": "The enforcers cause harm, the independent-minded supply the new ideas, and Enlightenment customs stand between the two. So how well a society does depends on how strong those customs are. That is why weakening them matters so much.",
+      "q": "So it's no coincidence that societies prosper only to the extent that they have customs for keeping the conventional-minded at bay.",
+      "p": "main text",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Banning bad ideas backfires",
+    "l": "Every claim that only the bad ideas will be shut down falls apart, because the banning goes too far and spreads.",
+    "c": [
+     {
+      "t": "The greater good always changes",
+      "l": "Enforcers always say they act for a greater good, but it's a different and clashing greater good every time.",
+      "b": "Graham dismisses this justification at once. If every wave of enforcers claims a noble cause and the causes contradict each other, the claim tells you nothing.",
+      "q": "It just happens to be a different, incompatible greater good each time.",
+      "p": "main text"
+     },
+     {
+      "t": "Only independents can measure the loss",
+      "l": "You can't tell how much free thought is being lost unless you have the unusual ideas that are being cut off.",
+      "b": "People say the independent-minded are overreacting. But only people with ideas at the edges notice when the edges get trimmed. That is why they are so sensitive to it: like canaries carried into coal mines, they react first to a danger others can't sense.",
+      "q": "They're the canaries in this coalmine.",
+      "p": "main text"
+     },
+     {
+      "t": "Banning becomes a race to the bottom",
+      "l": "Deciding which ideas to ban is error-prone, and enforcers compete in a way that makes them ban far too much.",
+      "c": [
+       {
+        "t": "Any ban process makes mistakes",
+        "l": "Judging which ideas to forbid will get things wrong, so you need a margin for error and should ban less than you'd like.",
+        "b": "Graham adds that intelligent people don't want this job, so it falls to the stupid, which means even more mistakes."
+       },
+       {
+        "t": "Enforcers compete on purity",
+        "l": "Enforcers enjoy punishing and try to outdo one another, so none of them can leave a borderline idea alone.",
+        "b": "If one enforcer tolerates a borderline idea, another can look purer by attacking it, and might even turn on the first enforcer for allowing it. Like the tattletales they were as kids, they also simply like seeing people punished."
+       },
+       {
+        "t": "Everything bannable gets banned",
+        "l": "Instead of the margin for error we need, we get the reverse: anything that looks remotely bannable ends up banned.",
+        "b": "Mistakes call for caution, but competition between enforcers removes it. The two forces push the same way, and the result overshoots.\n\nOne thing has improved. Punishments are milder than in the past. In rich countries people are rarely killed for an idea. The enforcers mostly settle for getting people fired.",
+        "q": "a race to the bottom in which any idea that seems at all bannable ends up being banned.",
+        "p": "main text",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Ideas are more connected than they look",
+      "l": "Banning one topic also chills every topic whose conclusions might reach into it.",
+      "b": "The best ideas have consequences far from where they started, so this is the normal case, not a rare one. Graham compares it to playing soccer on a pitch with a minefield in one corner. You don't just play the same game on a smaller field. You play timidly everywhere.",
+      "q": "You play a much more subdued game even on the ground that's safe.",
+      "p": "main text",
+      "e": "A biologist who avoids any finding that might touch a forbidden subject may also drop nearby questions that are perfectly safe."
+     },
+     {
+      "t": "Censorship shrinks the whole field of thought",
+      "l": "Banning a few bad ideas ends up costing far more of the space of ideas than anyone meant, and the people who could warn us are the ones being silenced.",
+      "b": "The greater-good excuse can't be trusted. The losses are invisible except to the independent-minded. Bans overshoot through error and competition. And they spread through connected ideas. So a narrow ban turns into a broad chill, falling hardest on the edge thinkers who produce new ideas.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Free inquiry needs a refuge, old or new",
+    "l": "Independent thinkers have always gathered in protected places, and if those fail, they will build new ones.",
+    "b": "Bans overshoot and the enforcers keep pushing. So the practical question is where the independent-minded can still think freely. Graham traces their refuges, shows why the current one is shaky, and ends on hope.",
+    "c": [
+     {
+      "t": "Courts, then universities, sheltered thinkers",
+      "l": "The independent-minded protected themselves by gathering in places where they could partly make their own rules.",
+      "b": "First royal courts, later universities. Places that work with ideas tend to protect free inquiry because they need to, just as other specialized workplaces need protection from whatever would spoil their work. For a couple of centuries, universities were the safest place to be when enforcers were on the rampage.",
+      "q": "for the same reason wafer fabs have powerful air filters, or recording studios good sound insulation.",
+      "p": "main text"
+     },
+     {
+      "t": "This wave started inside universities",
+      "l": "The latest surge of intolerance began on campuses, so the usual refuge may not work this time.",
+      "b": "It began in the mid 1980s, seemed to fade by 2000, then flared again with social media. Graham calls that an own goal by Silicon Valley: its leaders are mostly independent-minded, yet they built the enforcers' dream tool.",
+      "q": "they've handed the aggressively conventional-minded a tool such as they could only have dreamed of.",
+      "p": "main text"
+     },
+     {
+      "t": "Maybe the free thinkers left first",
+      "l": "Universities may be declining partly because independent people who once became professors now become quants or start companies.",
+      "b": "A **quant** is a mathematician who builds trading models in finance. Both paths reward independent thinking. Had these people stayed in academia, they would have fought harder for academic freedom.\n\nThere's also a split inside universities. Many professors, especially in math, hard sciences and engineering, are independent-minded because their fields demand it. Students mirror the general population and are mostly conventional-minded. So professor-student clashes are partly clashes between types of people, not just between generations.",
+      "q": "Perhaps the universities are declining because so many have already left.",
+      "p": "main text"
+     },
+     {
+      "t": "Independents will build new institutions",
+      "l": "Graham can't predict what happens to universities, but he trusts the independent-minded to create new safe places if the old ones fail.",
+      "b": "The old refuges worked. The current one is under attack from within, and its strongest defenders may already have gone. Graham worries about what would be lost if universities were abandoned. But the same trait that makes the independent-minded a target, inventing what doesn't exist yet, is also what lets them make a new home for free inquiry.",
+      "q": "If existing institutions are compromised, they'll create new ones. That may require some imagination. But imagination is, after all, their specialty.",
+      "p": "main text",
+      "k": "join"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

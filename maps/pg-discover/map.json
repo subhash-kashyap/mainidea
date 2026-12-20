@@ -1,0 +1,214 @@
+{
+ "slug": "pg-discover",
+ "title": "Persuade xor Discover",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, September 2009. Unpaginated, so quotes are cited as main text or by note number.",
+  "url": "https://paulgraham.com/discover.html"
+ },
+ "tree": {
+  "t": "Writing to persuade blocks writing to discover",
+  "l": "An essay can sell ideas to the readers it has or chase surprising truths, and the more it does one, the less it can do the other.",
+  "b": "Graham separates two reasons to write an essay. One is to **persuade**: get the people actually reading to agree with you. The other is to **discover**: work out something true that you didn't know before.\n\nHis claim is that these pull in opposite directions. Persuading means adding comfort and padding for readers. That padding mixes into the ideas and also dulls the writer's own thinking.",
+  "q": "So writing to persuade and writing to discover are diametrically opposed.",
+  "p": "Main text",
+  "c": [
+   {
+    "t": "Born from an essay that offended people",
+    "l": "Graham wrote this after an earlier essay of his on labor unions upset readers who like unions.",
+    "k": "context",
+    "b": "The essay grew out of reader reactions to bluntly worded writing. An earlier draft opened by asking why people dislike the tech blogger Michael Arrington. Graham later dropped that opening. He decided most people dislike Arrington simply because he writes about controversial things, and not for the reason Graham first had in mind."
+   },
+   {
+    "t": "Politeness in print shades into real lies",
+    "l": "The friendly habits of persuasive writing are not harmless, because they get mixed into the ideas themselves.",
+    "c": [
+     {
+      "t": "Social lies are harmless",
+      "l": "Saying \"pleased to meet you\" is fine, because nobody takes it literally.",
+      "b": "Some conventions are understood by everyone as ritual. They carry no false claim, so they deceive no one.",
+      "q": "Everyone knows that these little social lies aren't meant to be taken literally",
+      "p": "Main text",
+      "e": "\"Can you pass the salt?\" is a question only in its grammar. Everyone hears it as a request."
+     },
+     {
+      "t": "Persuasion needs sugar",
+      "l": "To win people over, you can't just state the facts bluntly. You have to sweeten them.",
+      "q": "You have to add a spoonful of sugar to make the medicine go down.",
+      "p": "Main text",
+      "e": "A politician cancelling a government program spends most of the speech praising the noble efforts of the people who worked on it."
+     },
+     {
+      "t": "Spin is woven in, not tacked on",
+      "l": "A greeting sits in front of a conversation, but persuasive spin runs through the argument itself.",
+      "b": "This is the key difference. A pleasantry can be peeled off and the content stays the same. Spin changes how each claim is framed, so you can't remove it cleanly.",
+      "q": "Saying \"pleased to meet you\" is just something you prepend to a conversation, but the sort of spin added by politicians is woven through it.",
+      "p": "Main text"
+     },
+     {
+      "t": "From social lies to real lies",
+      "l": "Once sweetening is woven into the claims, it stops being a courtesy and starts to distort what is being said.",
+      "k": "join",
+      "b": "Harmless ritual sets the baseline. The need for sugar explains why writers add more. The weaving shows why that addition is dangerous. Put together, the polite habit of persuasive prose turns into a quiet bending of the truth.",
+      "q": "We're starting to move from social lies to real lies.",
+      "p": "Main text"
+     }
+    ]
+   },
+   {
+    "t": "Controversy forces you to offend or pander",
+    "l": "Graham's unions example shows that one point can be written to sting or to soothe, and soothing always takes padding.",
+    "c": [
+     {
+      "t": "The blunt version insults a cherished story",
+      "l": "If heroic organizers built the unions, then their decline would mean today's workers lack courage, and that implication mocks the hero story.",
+      "b": "Graham's original paragraph challenges people who credit the labor movement to brave early organizers. It says their only way to explain shrinking unions is the story of a fallen civilization, where our ancestors were giants. Pro-union readers took that as an attack."
+     },
+     {
+      "t": "The pleasing version defends the present",
+      "l": "Rewritten, the same logic sounds like praise for today's union leaders, so union fans accept it.",
+      "b": "The rewrite praises early organizers and insists that current leaders would be just as brave if tested. It ends at the same conclusion: the cause of decline must be external.\n\nGraham believes every sentence of it. He is skeptical of the idea of \"the greatest generation\", because people tend to rise to the occasion. The rewrite isn't false. It is just padded and aimed at a particular audience."
+     },
+     {
+      "t": "Pleasing writing is method acting",
+      "l": "Writing the friendly version reminded Graham of high school, where you wrote what was expected while faking conviction.",
+      "b": "To get good grades, he says, you had to produce the pious material teachers wanted and also seem to mean it. Slipping back into that mode felt revoltingly familiar.",
+      "q": "The solution was a kind of method acting.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Only the sameness matters",
+      "l": "The argument needs only that past and present leaders are alike in courage. How brave they actually are is beside the point.",
+      "b": "This is why the padding is pure overhead. All the talk about heroism adds no logical weight. It is there only to make the conclusion go down easier.",
+      "q": "The degree of courage of past or present union leaders is beside the point; all that matters for the argument is that they're the same.",
+      "p": "Main text"
+     },
+     {
+      "t": "Padding shields readers' misconceptions",
+      "l": "To please mistaken readers you can't just tell the truth. You must pad it so their errors never collide with reality, so on controversial topics you must choose between offending and pandering.",
+      "k": "join",
+      "b": "The blunt version offends. The pleasing version needs padding that the logic never required, and writing it feels like faking. So the only honest choice left is to accept giving offense. Graham makes that choice.",
+      "q": "Because I'd rather offend people than pander to them, and if you write about controversial topics you have to choose one or the other.",
+      "p": "Main text"
+     }
+    ]
+   },
+   {
+    "t": "Write for an unbiased reader",
+    "l": "Graham aims his essays at an imagined, perfectly fair reader rather than at the people actually reading them.",
+    "q": "But I don't write to persuade; I write to figure out. I write to persuade a hypothetical perfectly unbiased reader.",
+    "p": "Main text",
+    "c": [
+     {
+      "t": "Most writers persuade by habit",
+      "l": "Most essays try to win over their real readers, often just out of habit or politeness.",
+      "b": "Because nearly everyone writes this way, readers come to expect it. Any essay that doesn't do it stands out."
+     },
+     {
+      "t": "Bluntness reads as arrogance",
+      "l": "Readers expect a writer to court them, so one who doesn't seems arrogant.",
+      "b": "Skipping the friendly framing feels to readers like a sign of contempt, even when it only reflects a focus on getting the idea right."
+     },
+     {
+      "t": "Contradiction looks like partisanship",
+      "l": "An essay that displeases one side seems to be pandering to the other side, even when it isn't.",
+      "b": "To many pro-union readers, Graham's blunt paragraph sounded like a right-wing radio host stirring up his audience. A curt correction and a partisan attack can land in the same place, but they start from different motives.",
+      "q": "Something that curtly contradicts one's beliefs can be hard to distinguish from a partisan attack on them, but though they can end up in the same place they come from different sources.",
+      "p": "Main text"
+     },
+     {
+      "t": "Honest bluntness pays a social price",
+      "l": "Writing for a fair, imagined reader is the right aim, but real readers will misread you as hostile, and Graham accepts that cost.",
+      "k": "join",
+      "b": "Since most writers persuade, any writer who doesn't seems arrogant, and seems to be taking sides. Those misreadings are the price of writing to figure things out, and Graham judges the price worth paying."
+     }
+    ]
+   },
+   {
+    "t": "The fewest words reveal the idea",
+    "l": "Cutting everything inessential is how you find out what you actually think.",
+    "c": [
+     {
+      "t": "Pass after pass of cutting",
+      "l": "Graham edits essays the way he edits code, going over them again and again looking for anything to remove.",
+      "b": "He admits he may be overly attached to conciseness. But he says there is a real reason for it: compression is a test of understanding.",
+      "q": "You don't know what the ideas are until you get them down to the fewest words.",
+      "p": "Main text"
+     },
+     {
+      "t": "Padding makes you lie to yourself",
+      "l": "Extra words don't just lengthen a text. The spin blends with the idea until the writer can't tell them apart.",
+      "b": "The danger of the pleasing union paragraph is not its length. Once you add framing to get past readers' misconceptions, the framing starts to feel like part of what you believe.",
+      "q": "It's that you start to lie to yourself.",
+      "p": "Main text"
+     },
+     {
+      "t": "The one pandering he allows",
+      "l": "Graham flatters readers in one way: he switches between \"I\" and \"you\", because it costs no extra words.",
+      "b": "He puts flaws in the first person and virtues in the second, a flattering distinction most readers never notice. The footnote shows the trick by doing it openly in mid-sentence. The rule behind the exception is that flattery is tolerable only if it adds no padding.",
+      "q": "I switch person.",
+      "p": "Note 3"
+     },
+     {
+      "t": "Concision protects your own thinking",
+      "l": "Keeping padding out keeps the idea clean in the writer's head, not just on the page.",
+      "k": "join",
+      "b": "Cutting reveals the idea. Padding hides it, even from its author. The one allowed exception is the kind that adds nothing. Together these make brevity a discipline for thinking, not a matter of style."
+     }
+    ]
+   },
+   {
+    "t": "Surprise needs an unobstructed mind",
+    "l": "The point of an essay is to discover surprising things, and any worry about selling ideas gets in the way of noticing them.",
+    "k": "join",
+    "b": "Each earlier part feeds this one. Spin turns into real lies. Padding exists only to protect misconceptions. Writing for a fair reader is the alternative. Concision keeps the writer's own head clear. All of it serves the goal of discovery, and discovery is exactly what persuasion undermines.",
+    "c": [
+     {
+      "t": "Surprising means unpopular",
+      "l": "The most surprising ideas are the ones furthest from what people currently believe.",
+      "b": "This is what makes the conflict unavoidable. The better a discovery is, the harder it will be to sell.",
+      "q": "And most surprising means most different from what people currently believe.",
+      "p": "Main text"
+     },
+     {
+      "t": "Selling creates drag",
+      "l": "The further your conclusions stray from readers' beliefs, the more effort goes into selling ideas instead of having them, until selling eats all your energy.",
+      "b": "Graham compares it to air resistance. The faster you go, the harder it pushes back, until you hit a top speed you can't pass.",
+      "q": "As you accelerate, this drag increases, till eventually you reach a point where 100% of your energy is devoted to overcoming it and you can't go any faster.",
+      "p": "Main text"
+     },
+     {
+      "t": "Fear of selling bends thinking",
+      "l": "A writer who aims to persuade may start to avoid hard-to-sell ideas without even noticing.",
+      "b": "The harm isn't only wasted effort on the page. The habit could quietly steer which ideas a writer is willing to follow in the first place.",
+      "q": "I worry that if I wrote to persuade, I'd start to shy away unconsciously from ideas I knew would be hard to sell.",
+      "p": "Main text"
+     },
+     {
+      "t": "Discovery begins as faint discomfort",
+      "l": "A new insight usually starts as a slight, easy-to-miss feeling that something doesn't fit.",
+      "q": "When I notice something surprising, it's usually very faint at first. There's nothing more than a slight stirring of discomfort.",
+      "p": "Main text",
+      "e": "Reading a familiar explanation and feeling a small itch that it doesn't quite add up, before you can say why."
+     },
+     {
+      "t": "Keep the faint signal clear",
+      "l": "Overcoming your own misconceptions is hard enough, and also managing other people's would drown out the quiet signal that leads to discovery.",
+      "k": "join",
+      "b": "Surprising ideas are the unpopular ones. Selling them costs ever more effort. Fear of that cost bends what you let yourself think. And the first sign of a discovery is barely noticeable. So a writer who wants to discover has to drop the job of persuading, and leave nothing between themselves and that faint stirring.",
+      "q": "It's hard enough to overcome one's own misconceptions without having to think about how to get the resulting ideas past other people's.",
+      "p": "Main text"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

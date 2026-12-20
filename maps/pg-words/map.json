@@ -1,0 +1,215 @@
+{
+ "slug": "pg-words",
+ "title": "Putting Ideas into Words",
+ "author": "Paul Graham",
+ "year": "2022",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, February 2022. No page numbers; cited by paragraph number of the main text (para 1 to 11) and by endnote number.",
+  "url": "https://paulgraham.com/words.html"
+ },
+ "tree": {
+  "t": "Unwritten ideas are never fully formed",
+  "l": "Until you try to put an idea into words, it is vaguer and more incomplete than it feels, so anyone who never writes has no fully formed ideas about anything hard.",
+  "b": "Graham spends most of the essay on a point he thinks nobody will dispute: writing about something always shows you that you understood it less well than you thought.\n\nThen he draws the conclusion he expects to shock people. If writing always sharpens and completes ideas, then ideas that were never written down were never finished.",
+  "q": "If writing down your ideas always makes them more precise and more complete, then no one who hasn't written about a topic has fully formed ideas about it.",
+  "p": "para 9",
+  "c": [
+   {
+    "t": "An essayist who writes to find ideas",
+    "l": "Graham writes essays mainly because writing is where he discovers what he thinks.",
+    "k": "context",
+    "b": "He says half the ideas in an essay come to him while writing it, and that this is exactly why he writes. He thought of one of this essay's sentences while walking down a street in Palo Alto, and friends read drafts before he published.",
+    "q": "Half the ideas that end up in an essay will be ones you thought of while you were writing it. Indeed, that's why I write them.",
+    "p": "para 1"
+   },
+   {
+    "t": "Writing changes the ideas it records",
+    "l": "Putting an idea into words is a test that reshapes it, adds to it, or kills it.",
+    "c": [
+     {
+      "t": "First words are usually wrong",
+      "l": "Your ideas turn out to be imprecise, so you rewrite sentences again and again to get them exactly right.",
+      "b": "Committing to specific words forces you to decide what you actually mean. The fuzziness that was invisible in your head shows up as sentences that don't quite say it."
+     },
+     {
+      "t": "Ideas turn out to be incomplete",
+      "l": "Beyond being fuzzy, your ideas have gaps, and many of the pieces only appear while you write.",
+      "e": "You start an essay with three points in mind and finish with six, two of which you'd never thought of before you sat down."
+     },
+     {
+      "t": "Publishing hides the change",
+      "l": "Convention pretends a published piece shows what you thought beforehand, but the writer knows writing altered it.",
+      "b": "Readers assume the essay simply expresses ideas the author already had. In fact the ideas were changed in the writing, and some were so broken that they were thrown out and never appear at all.",
+      "q": "You know that putting your ideas into words changed them.",
+      "p": "para 2"
+     },
+     {
+      "t": "Writing is discovery, not transcription",
+      "l": "Because words sharpen, fill in and filter your ideas, writing is where thinking gets finished, not a record of thinking already done.",
+      "k": "join",
+      "b": "Rewriting fixes imprecision, new ideas fill the gaps, and the ideas that can't survive are dropped. Together that means the thought on the page is a different, better thought than the one you started with, whatever convention says."
+     }
+    ]
+   },
+   {
+    "t": "The real test is the stranger",
+    "l": "The hardest part of writing is rereading your work as a neutral stranger who knows only what's on the page.",
+    "c": [
+     {
+      "t": "Read as if you know nothing",
+      "l": "You pretend you can't see inside your own head and ask whether the text alone seems correct and complete.",
+      "b": "Your own knowledge silently fills in what the page leaves out. The imagined stranger has no such help, so he catches every gap and leap.",
+      "q": "If you make an effort, you can read your writing as if you were a complete stranger, and when you do the news is usually bad.",
+      "p": "para 3"
+     },
+     {
+      "t": "The stranger can always be satisfied",
+      "l": "He is rational, so if you ask what he needs, a missing point or a qualification, you can give it to him.",
+      "e": "The stranger objects that a claim is too sweeping, so you add 'usually' and mention the exception. Happy now?"
+     },
+     {
+      "t": "Good sentences may have to go",
+      "l": "Satisfying the stranger sometimes means sacrificing lines you love, and you have to accept that.",
+      "q": "It may cost you some nice sentences, but you have to resign yourself to that.",
+      "p": "para 3"
+     },
+     {
+      "t": "Many cycles until it holds up",
+      "l": "Writing becomes a loop of rereading, finding what the stranger lacks and fixing it, repeated until nothing is missing.",
+      "k": "join",
+      "b": "Reading as a stranger exposes the flaws. His rationality guarantees each flaw can be fixed, and accepting the loss of nice sentences removes the last excuse. Graham says it takes him many such cycles per essay."
+     }
+    ]
+   },
+   {
+    "t": "\"It's all up here\" is a warning sign",
+    "l": "Someone who claims their ideas flow perfectly formed from their head is showing a limitation, not a gift.",
+    "c": [
+     {
+      "t": "The movie trope everyone gets",
+      "l": "When a character taps his head and says the plan is all up there, viewers know the plan is vague or secretly flawed.",
+      "q": "At best it's a plan for a plan.",
+      "p": "para 4"
+     },
+     {
+      "t": "Formal domains are the exception",
+      "l": "In precisely defined areas like chess or some math, people can form complete ideas in their heads.",
+      "b": "This works only for ideas you can express in a formal language, one with exact rules. Even mathematicians don't feel sure of a long proof until they write it down. Graham counts machinery and circuits as formal languages too.",
+      "q": "Machinery and circuits are formal languages.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Writing in your head is still writing",
+      "l": "When a paragraph comes to you fully formed on a walk, you were doing the mental part of writing.",
+      "q": "I'm doing the mental part of writing; my fingers just aren't moving as I do it.",
+      "p": "para 5"
+     },
+     {
+      "t": "Complete ideas always pass through a language",
+      "l": "Whenever someone seems to hold finished ideas in their head, they are really putting them into words, or symbols, silently.",
+      "k": "join",
+      "b": "The trope shows that unspoken plans are usually half-baked. Chess and math show that completeness in the head needs a formal language. Graham's own walking paragraphs show that 'thinking it through' is just writing without fingers. So there is no route to a complete idea that skips putting it into words."
+     }
+    ]
+   },
+   {
+    "t": "Even experts learn from explaining",
+    "l": "No matter how much you know about something, trying to explain it in writing teaches you more.",
+    "c": [
+     {
+      "t": "Much expertise is unconscious",
+      "l": "Experts know lots of things they've never consciously noticed, more so than beginners.",
+      "q": "A great deal of knowledge is unconscious, and experts have if anything a higher proportion of unconscious knowledge than beginners.",
+      "p": "para 6"
+     },
+     {
+      "t": "Graham's own Lisp and startups",
+      "l": "Writing about two subjects he knew deeply, Lisp programming and startups, still showed him things he hadn't realized.",
+      "b": "In both cases there were things he only became aware of when he had to explain them, and he doubts his experience is unusual."
+     },
+     {
+      "t": "Other ways of exploring don't replace it",
+      "l": "Some ideas are best explored by doing, like architecture by building, but writing still adds something.",
+      "e": "An architect learns most by putting up buildings, yet writing about her ideas would still surface things the buildings never made her spell out."
+     },
+     {
+      "t": "Explaining brings hidden knowledge to the surface",
+      "l": "Writing turns what you know without knowing it into knowledge you can see and test, which is why it always teaches you something.",
+      "k": "join",
+      "b": "Because expertise is largely unconscious, as Graham's own cases show, and because doing doesn't force you to articulate, writing has something left to teach even the most experienced practitioner."
+     }
+    ]
+   },
+   {
+    "t": "Writing is stricter than talking",
+    "l": "You can also put ideas into words by speaking, but writing is the more demanding test.",
+    "c": [
+     {
+      "t": "One single best sequence",
+      "l": "In writing you have to commit to one optimal order of words instead of circling and correcting as you go."
+     },
+     {
+      "t": "No tone of voice to lean on",
+      "l": "Without tone and gesture to carry meaning, less can stay unsaid, so the words must do all the work."
+     },
+     {
+      "t": "Obsessive focus is normal in writing",
+      "l": "You can spend two weeks and fifty rereads on an essay, a level of focus that would seem mad in conversation."
+     },
+     {
+      "t": "Conversation can become writing",
+      "l": "In a broad sense letters are conversations too, and taken far enough, as in Seneca's letters, they become essays.",
+      "b": "Graham notes that talking with people while you write can help a lot. But a spoken conversation is never more exacting than when it's about something you're writing."
+     },
+     {
+      "t": "The steeper hill for those who want it",
+      "l": "If you want to push yourself to get things right, writing demands more than talking does, though neither helps if you're lazy.",
+      "k": "join",
+      "b": "Fixed word order, no tone to hide behind and room for extreme focus all make writing harsher. Even good conversation is at its sharpest when it serves a piece of writing.",
+      "q": "If you're lazy, of course, writing and talking are equally useless.",
+      "p": "para 8"
+     }
+    ]
+   },
+   {
+    "t": "Writing is necessary, not sufficient",
+    "l": "Putting ideas into words won't make them right, but you can't have fully formed ideas without doing it.",
+    "k": "join",
+    "b": "Each part feeds this conclusion. Writing reshapes ideas, the stranger test finishes them, the head-only exceptions turn out to be silent writing, experts still learn from it, and writing is the strictest form of putting ideas into words. So the unwritten is unfinished.",
+    "q": "But though it's not a sufficient condition, it is a necessary one.",
+    "p": "para 11",
+    "c": [
+     {
+      "t": "Ideas feel complete when they aren't",
+      "l": "From the inside, an untested idea gives no sign that it has gaps.",
+      "q": "Ideas can feel complete. It's only when you try to put them into words that you discover they're not.",
+      "p": "para 10"
+     },
+     {
+      "t": "Non-writers can't see what they lack",
+      "l": "If you never put your ideas to the test, you never get fully formed ideas and never find out that you don't have them.",
+      "b": "This is the shocking part. People who don't habitually examine their own thinking will feel sure they have finished ideas, and nothing will ever tell them otherwise."
+     },
+     {
+      "t": "Words are no guarantee of truth",
+      "l": "A carefully written idea can still be wrong; writing makes ideas complete and precise, not correct.",
+      "e": "A well-argued essay predicting a market crash can be clear, thorough and still mistaken."
+     },
+     {
+      "t": "The unwritten is unfinished",
+      "l": "Writing is the gate every fully formed idea passes through, even though passing it proves nothing about whether the idea is true.",
+      "k": "join",
+      "b": "Because untested ideas feel finished, the only way to know is to write. Because non-writers never test, they stay unaware. And because writing doesn't make ideas true, it is a minimum, not a finish line."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

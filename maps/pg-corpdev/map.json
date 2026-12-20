@@ -1,0 +1,216 @@
+{
+ "slug": "pg-corpdev",
+ "title": "Don't Talk to Corp Dev",
+ "author": "Paul Graham",
+ "year": "2015",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, January 2015. No page numbers; quotes are cited by paragraph of the main text (para N) or by endnote (Note N).",
+  "url": "https://paulgraham.com/corpdev.html"
+ },
+ "tree": {
+  "t": "Don't meet corp dev unless selling now",
+  "l": "A young startup that isn't ready to sell today should simply decline to meet the people whose job is buying companies.",
+  "b": "**Corp dev** (corporate development) is the team inside a big company that acquires other companies. Graham argues that just taking a meeting with them is a trap for promising young startups. The talks are long and draining, they weaken founders' resolve, and they are run by professionals trained to get the lowest price.\n\nHis advice comes down to one question: do we want to sell the company *right now*? If the answer is no, don't take the first meeting.",
+  "q": "So if you remember only the title of this essay, you already know most of what you need to know about M&A in the first year.",
+  "p": "para 20",
+  "c": [
+   {
+    "t": "Written from watching YC startups get burned",
+    "l": "Graham wrote this as head of Y Combinator, after seeing many startups he funded hurt by acquisition talks.",
+    "k": "context",
+    "b": "Y Combinator funds batches of young startups, so Graham saw the same mistake repeated across many companies. He mentions complaining to a friend at Google about a nasty trick its corp dev team pulled on a YC startup, even though Google's motto was \"Don't be evil\".\n\nDrafts were read by Marc Andreessen, Jessica Livingston, Geoff Ralston and Qasar Younis, all people who have seen many startup deals.",
+    "q": "\"I don't think corp dev got the memo,\" he replied.",
+    "p": "para 15"
+   },
+   {
+    "t": "A corp dev meeting is a sale talk",
+    "l": "Whatever the meeting is called, corp dev people contact you because they are thinking about buying you.",
+    "b": "Founders often tell themselves they'll just \"find out what they want\". Graham says there is nothing to find out, because the job title already answers the question. Buying companies is all corp dev does, so any meeting with them is the opening move of an acquisition.",
+    "q": "Well, I'll tell you what they want. They want to talk about buying you. That's what the title \"corp dev\" means.",
+    "p": "para 5",
+    "e": "When a recruiter from another firm asks you for coffee \"just to chat\", you both know it's about a job offer."
+   },
+   {
+    "t": "Only the extremes can talk safely",
+    "l": "Talking to corp dev is reasonable only for startups doing really badly or really well, and risky for everyone in between.",
+    "c": [
+     {
+      "t": "Dying startups have nothing to lose",
+      "l": "If the company is about to fail anyway, a sale is a reasonable way out and the distraction costs little.",
+      "q": "If you're doing really badly, meaning the company is about to die, you may as well talk to them, because you have nothing to lose.",
+      "p": "para 2"
+     },
+     {
+      "t": "Thriving startups hold the power",
+      "l": "A company doing very well can talk freely, because both sides know the price must be high and the founders can walk away.",
+      "b": "Strength protects you in two ways. The buyer can't pretend a low price is fair, and you feel secure enough to tell them to get lost the moment they start wasting your time."
+     },
+     {
+      "t": "Young, fast-growing startups are most exposed",
+      "l": "A company that is growing fast but is still small has the most to lose and the least confidence to resist.",
+      "b": "These startups are promising, but they haven't been growing long enough to be big. They are tempting targets and still fragile, so a buyer can make an early, cheap sale feel like a safe bet.",
+      "q": "It's usually a mistake for a promising company less than a year old even to talk to corp dev.",
+      "p": "para 3"
+     },
+     {
+      "t": "The danger zone is the promising first year",
+      "l": "Whether talking is safe depends on whether you have leverage and nothing to lose, and the promising middle has neither.",
+      "k": "join",
+      "b": "The dying startup has nothing to lose. The thriving startup has leverage. The young, fast-growing startup has a lot to lose and little leverage. That makes the first year of a promising company exactly the time to stay away."
+     }
+    ]
+   },
+   {
+    "t": "Founders take the meeting from wishful thinking",
+    "l": "Even founders who know what corp dev wants say yes, out of flattery, hope and politeness.",
+    "c": [
+     {
+      "t": "Being wanted is flattering",
+      "l": "It feels good to have a big company interested in buying what you built.",
+      "q": "It's flattering to talk to someone who wants to buy you.",
+      "p": "para 6"
+     },
+     {
+      "t": "The dream of a surprisingly high offer",
+      "l": "Founders imagine the price might be amazing and feel they should at least see it.",
+      "b": "This would make sense if an offer arrived by email and cost nothing to open. But corp dev doesn't work that way. Any offer comes only after a long process, and if it surprises you, it will be by being low.",
+      "q": "And if the offer is surprising, it will be surprisingly low.",
+      "p": "para 7"
+     },
+     {
+      "t": "Fear of offending the big company",
+      "l": "Founders worry that saying no will upset an important company, but Graham says it won't.",
+      "b": "A polite refusal offends nobody. The founders of the big company will probably respect you more for it, because they didn't sell early either. That is why they are now big enough to buy others.",
+      "q": "They didn't sell either; that's why they're in a position now to buy other companies.",
+      "p": "para 5"
+     },
+     {
+      "t": "Denial dressed up as curiosity",
+      "l": "The urge to \"just find out\" is the same denial and wishful thinking behind most founder mistakes.",
+      "k": "join",
+      "b": "Flattery makes the meeting feel deserved. The imagined price makes it feel rational. Fear of offending makes it feel necessary. Together they let founders do something they already know is a bad idea while telling themselves it's only research.",
+      "q": "The same mix of denial and wishful thinking that underlies most mistakes founders make.",
+      "p": "para 6"
+     }
+    ]
+   },
+   {
+    "t": "The process itself does the damage",
+    "l": "Even if no deal happens, acquisition talks drain the attention and morale a startup needs to survive.",
+    "c": [
+     {
+      "t": "Long and unbelievably distracting",
+      "l": "Acquisition talks drag on for a long time and eat up founders' focus, which a startup can least afford to lose.",
+      "q": "If you get an offer at all, it will be at the end of a long and unbelievably distracting process.",
+      "p": "para 7"
+     },
+     {
+      "t": "Founders survive by not feeling tired",
+      "l": "Running a startup is grueling, and founders keep going partly because they are too busy to notice how exhausted they are.",
+      "b": "Graham compares it to competitive sport. During the game, the task carries you along in a kind of flow. Only at the final whistle does the fatigue hit you like a wave.",
+      "q": "To talk to corp dev is to let yourself feel it mid-game.",
+      "p": "Note 2"
+     },
+     {
+      "t": "The offer to stop at mile 20",
+      "l": "A buyer's interest works like someone urging a tired marathoner to rest, made worse by the dream of a big payout.",
+      "q": "Imagine what it would do to you if at mile 20 of a marathon, someone ran up beside you and said \"You must feel really tired. Would you like to stop and take a rest?\"",
+      "p": "para 8",
+      "e": "A student halfway through a hard exam season gets a message: \"Why not take a gap year? Here's a paid trip.\" Suddenly every study session feels heavier."
+     },
+     {
+      "t": "Talks attack focus and morale together",
+      "l": "Corp dev talks are the worst kind of distraction because they take your attention and also weaken your will to keep going.",
+      "k": "join",
+      "b": "The long process takes your time. The suggestion of stopping breaks the flow that keeps you from feeling tired. The imagined high price makes stopping look attractive. The combined result is a team half-committed to its own company, whether or not the deal ever closes."
+     }
+    ]
+   },
+   {
+    "t": "Corp dev plays rough",
+    "l": "The people across the table are skilled professionals paid to buy you as cheaply as possible, and they use harsh tactics.",
+    "c": [
+     {
+      "t": "Paid only to buy cheaply",
+      "l": "Corp dev people don't choose which companies to buy, so the only measure of their success is a low price.",
+      "q": "The only way their performance is measured is by how cheaply they can buy you, and the more ambitious ones will stop at nothing to achieve that.",
+      "p": "para 11"
+     },
+     {
+      "t": "The lowball opener",
+      "l": "They usually start with a low offer, partly in case you accept and partly to deflate you.",
+      "b": "Even if you refuse, a low first number lowers your sense of what you're worth, which makes you easier to manipulate later."
+     },
+     {
+      "t": "The retrade after a handshake",
+      "l": "After a price is agreed, they may come back saying the boss vetoed it and will pay only half.",
+      "b": "Graham calls this the cruelest common trick and says it happens all the time. By then founders have mentally sold the company, so walking away feels much harder. He adds that this happens even at companies that are otherwise benevolent."
+     },
+     {
+      "t": "Turning the tables",
+      "l": "Their goal is to get you persuading them to buy, rather than them persuading you to sell.",
+      "q": "They like to get you to the point where you're trying to convince them to buy instead of them trying to convince you to sell.",
+      "p": "para 9"
+     },
+     {
+      "t": "Big-company flakiness looks like lying",
+      "l": "To be fair, acquirers often don't know their own minds, and their indecision feels like dishonesty from the outside.",
+      "b": "Corp dev people are the face of a large organization that changes its mind about deals. Some of their apparent bad faith is really that indecision being passed down to you. For the startup, the effect is the same.",
+      "q": "their flakiness is indistinguishable from dishonesty by the time it filters down to you.",
+      "p": "Note 3"
+     },
+     {
+      "t": "A greased slope with a professional pusher",
+      "l": "Founders' own hopes and a skilled buyer's tactics combine into a slide toward a cheap sale that is hard to stop once begun.",
+      "k": "join",
+      "b": "Incentives to buy cheap, a demoralizing first offer, broken agreements, reversed roles and corporate flakiness all push in one direction. Graham calls it robber baron business practice inside the comparatively upstanding world of Silicon Valley.",
+      "q": "This is a very slippery slope, greased with some of the most powerful forces that can work on founders' minds",
+      "p": "para 10"
+     }
+    ]
+   },
+   {
+    "t": "Never take the first drink",
+    "l": "The simplest protection is to refuse the first meeting, the way Rockefeller avoided alcoholism by never starting.",
+    "k": "join",
+    "b": "Once talks begin, flattery, fatigue, hope and skilled pressure all work against you. Graham concludes that you can't reliably win the fight once you are in it, so the only reliable defense is not to start. That one decision spares you one of the worst experiences a startup can have.",
+    "q": "Boys, do you know why I never became a drunkard? Because I never took the first drink.",
+    "p": "para 18",
+    "c": [
+     {
+      "t": "Ask: do we want to sell right now?",
+      "l": "Before any meeting, founders should ask whether they want to sell today, not someday.",
+      "q": "Do you want to sell your company right now? Not eventually, right now. If not, just don't take the first meeting.",
+      "p": "para 19"
+     },
+     {
+      "t": "A polite one-line no",
+      "l": "If the answer is no, decline briefly by saying you're focused on growing the company.",
+      "q": "Sorry, but we're focusing on growing the company.",
+      "p": "para 5",
+      "e": "A founder gets an email from a big tech firm's corp dev team and replies in one line. No call, no coffee, back to work."
+     },
+     {
+      "t": "Not against ever selling",
+      "l": "Graham isn't saying never sell, only that the decision should be yours and not pushed early by manipulation.",
+      "b": "Selling can be the right move. If you really do want to sell, there's a separate set of techniques for doing it well. Graham says the bigger mistake is talking to corp dev before you're ready, not doing a poor job once you are.",
+      "q": "I'm not saying you should never sell.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Knowing your own mind is the defense",
+      "l": "Being clear about whether you want to sell lets you avoid the whole trap with one honest answer.",
+      "k": "join",
+      "b": "The question exposes what you really want. The one-line reply acts on that answer without any risk. Leaving the door open to a later sale keeps the rule from being dogma. Together they replace a long, manipulable negotiation with one clear decision made on your own terms."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

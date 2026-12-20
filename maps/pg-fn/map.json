@@ -1,0 +1,249 @@
+{
+ "slug": "pg-fn",
+ "title": "Fierce Nerds",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Online essay, May 2021. No page numbers: citations give the paragraph number in the main text, or the note number for the endnotes.",
+  "url": "https://paulgraham.com/fn.html"
+ },
+ "tree": {
+  "t": "Fierceness is a sharp knife, so use it",
+  "l": "Some nerds are intensely driven, and that drive solves hard problems if aimed at ambitious work, but it sours into bitterness if left idle.",
+  "b": "Graham describes a type he calls the **fierce nerd**: smart, competitive, overconfident, rule-defying and impatient. People rarely notice them, because nerds are usually observed in social settings where they look meek.\n\nHis message to young fierce nerds has two sides. The good news is that fierceness wins, in science and now in business. The bad news is that unused fierceness turns into bitterness. The fix is to keep the edge and point it at hard projects.",
+  "q": "If you're given a sharp knife, it seems to me better to use it than to blunt its edge to avoid cutting yourself.",
+  "p": "para 13",
+  "c": [
+   {
+    "t": "A letter to young nerds",
+    "l": "Graham wrote this in 2021 for young nerds who might read the description and realize it fits them.",
+    "b": "The essay starts as a portrait and then turns into direct advice: \"it is to you, young fierce nerd, that I now turn.\" Its main exhibit is James Watson's memoir *The Double Helix*, about the race to find the structure of DNA.",
+    "k": "context"
+   },
+   {
+    "t": "Nerds look meek only out of their element",
+    "l": "Nerds seem quiet because we mostly watch them at parties and in small talk, not doing the work they are good at.",
+    "c": [
+     {
+      "t": "Fish out of water",
+      "l": "A nerd at a party is as lost as a star athlete would be at a physics conference.",
+      "b": "Graham's point is that shyness depends on the setting. Anyone looks diffident (timid, unsure) in a world whose rules they don't play by.",
+      "q": "they are fish out of water",
+      "p": "para 1",
+      "e": "A quarterback dropped into a physics symposium would sit quietly in the back row too."
+     },
+     {
+      "t": "Young nerds misjudge themselves",
+      "l": "Early in life nerds spend more time in social situations than doing real work, so they see their weakness far more often than their strength.",
+      "q": "they get a lot more evidence of their awkwardness than their power",
+      "p": "para 8"
+     },
+     {
+      "t": "Playing a different game",
+      "l": "Some awkward people play the normal social game badly, while smart nerds are playing a different game altogether.",
+      "q": "to be playing the same game as everyone else, but badly, and to be playing a different game",
+      "p": "note 1"
+     },
+     {
+      "t": "The meekness is an illusion of setting",
+      "l": "Out of the social arena and into real problems, some nerds turn out to be intensely fierce.",
+      "b": "Seeing nerds only in social settings, a different social game, and a mostly social youth all hide the same fact: the timidity belongs to the context, not to the person.",
+      "q": "In fact some nerds are quite fierce.",
+      "p": "para 1",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The traits of a fierce nerd",
+    "l": "Fierce nerds tend to be competitive, overconfident, smart, rule-defying and impatient, all at once.",
+    "c": [
+     {
+      "t": "Competition is personal",
+      "l": "Fierce nerds take winning and losing more personally than even very competitive non-nerds.",
+      "b": "Part of it may be immaturity. But nerdy contests, like solving a problem correctly, involve less luck than most, so the result really does say more about you.",
+      "q": "there's less randomness in the kinds of competition they engage in, and they are thus more justified in taking the results personally.",
+      "p": "para 2"
+     },
+     {
+      "t": "Overconfidence that pays off",
+      "l": "Fierce nerds overrate themselves, especially when young, and this tends to help them rather than hurt them.",
+      "b": "Believing you can do something makes you try harder and longer, which makes it more likely you will.",
+      "q": "Up to a point, confidence is a self-fulfilling prophecy.",
+      "p": "para 3"
+     },
+     {
+      "t": "Intelligence underwrites the fierceness",
+      "l": "Not every nerd is smart, but fierce ones always are at least moderately, because otherwise they wouldn't dare to be fierce.",
+      "q": "If they weren't, they wouldn't have the confidence to be fierce.",
+      "p": "para 4"
+     },
+     {
+      "t": "Aggressively independent minds",
+      "l": "Fierce nerds reject conventional beliefs on purpose and are irritated by rules, instead of simply not noticing them.",
+      "b": "Common beliefs are often wrong or arbitrary, so thinking for yourself tends to make you a bit socially awkward. Someone ambitious won't spend effort fitting in.",
+      "q": "they'll be annoyed by rules, rather than dreamily unaware of them.",
+      "p": "para 5"
+     },
+     {
+      "t": "Impatience",
+      "l": "Fierce nerds are impatient, which shows up as interrupting people and, in the best of them, as a hurry to solve problems.",
+      "q": "You notice it first in conversation, where they tend to interrupt you.",
+      "p": "para 6"
+     },
+     {
+      "t": "One drive, a formidable mix",
+      "l": "These traits may all grow from a single inner drivenness, and together they make a formidable person.",
+      "b": "Competitiveness supplies the motive, intelligence makes confidence possible, confidence lets them attempt big things, independence points them away from the crowd, and impatience makes them move fast.",
+      "q": "Perhaps the competitiveness and impatience of fierce nerds are not separate qualities, but two manifestations of a single underlying drivenness.",
+      "p": "para 6",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Watson and Crick show fierceness winning",
+    "l": "The discovery of DNA's structure is the clearest real example of fierce nerds succeeding because of their fierceness.",
+    "c": [
+     {
+      "t": "The Double Helix as portrait",
+      "l": "Watson's memoir paints Crick, and without meaning to, Watson himself, as brilliant, awkward, competitive and overconfident.",
+      "b": "Watson's own lack of social polish makes the book more believable: he states openly motives and opinions that a smoother writer would hide.",
+      "q": "I have never seen Francis Crick in a modest mood,",
+      "p": "para 7"
+     },
+     {
+      "t": "Each trait did real work",
+      "l": "Independence led them to ignored approaches, overconfidence let them tackle problems they half understood, and impatience got them there first.",
+      "b": "An eminent insider called them \"clowns\". They still beat two other groups that would likely have found the answer within months.",
+      "q": "their overconfidence allowed them to work on problems they only half understood",
+      "p": "para 7"
+     },
+     {
+      "t": "Fierceness is also annoying",
+      "l": "The same traits that make fierce nerds effective make them hard to work with, so they should rein it in and choose their settings well.",
+      "p": "note 2"
+     },
+     {
+      "t": "The fierceness was the success",
+      "l": "Watson and Crick won not despite their fierce nerdiness but because of it.",
+      "b": "The portrait shows the traits, the race shows each trait paying off, and the annoyance is the price, worth paying where right answers matter most.",
+      "q": "it's clear from the story that Crick and Watson's fierce nerdiness was integral to their success",
+      "p": "para 7",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The arena for fierce nerds keeps growing",
+    "l": "More and more of life can be won by getting the right answer, which favors fierce nerds.",
+    "c": [
+     {
+      "t": "More games won by being right",
+      "l": "Beyond science, getting rich has become something you can win by solving problems correctly.",
+      "b": "Graham notes that 7 of the 8 richest people in America were fierce nerds when he wrote this.",
+      "q": "As the world progresses, the number of things you can win at by getting the right answer increases.",
+      "p": "para 9"
+     },
+     {
+      "t": "Business demands fierceness",
+      "l": "In science fierceness is optional, but you can't run a large company without it.",
+      "e": "Darwin made a huge scientific contribution without seeming especially fierce. A big company CEO has no such option.",
+      "q": "it's impossible to be the CEO of a company over a certain size without being fierce",
+      "p": "para 10"
+     },
+     {
+      "t": "Power is shifting to the competent",
+      "l": "For a century, power has been moving from smooth dealmakers to people who actually know how to build things.",
+      "b": "Graham sees nothing ending this trend, so a fierce nerd who goes for ambitious work has a tailwind.",
+      "q": "from the charismatic to the competent",
+      "p": "para 14"
+     },
+     {
+      "t": "Fierce nerds will take the biggest wins",
+      "l": "Now that nerds can win at business, and business rewards fierceness, fierce nerds will claim more of the largest successes.",
+      "b": "More games reward right answers, the biggest game requires fierceness, and the long trend favors the competent. Put together, the top prizes drift toward fierce nerds.",
+      "q": "fierce nerds will increasingly monopolize the really big successes.",
+      "p": "para 10",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Idle fierceness turns bitter",
+    "l": "If a fierce nerd's drive has nothing worthwhile to push against, it curdles into bitterness.",
+    "q": "your fierceness will turn to bitterness",
+    "p": "para 11",
+    "c": [
+     {
+      "t": "The intellectual playground bully",
+      "l": "Bitter fierce nerds become the grumpy sysadmin, the forum troll, the hater who shoots down every new idea.",
+      "q": "you will become an intellectual playground bully",
+      "p": "para 11"
+     },
+     {
+      "t": "Bitterness depends on temperament and ambition",
+      "l": "How much success it takes to cancel bitterness depends on how bitter you are by nature and how big your ambitions are.",
+      "b": "A naturally bitter person still has bitterness left after success removes some. A very ambitious person needs more success to feel satisfied. That's why some successful people are still sour.",
+      "q": "the worst-case scenario is someone who's both naturally bitter and extremely ambitious, and yet only moderately successful.",
+      "p": "note 3"
+     },
+     {
+      "t": "Ambition unmet by achievement is the danger",
+      "l": "Bitterness is what is left when strong drive and ambition aren't matched by worthwhile work or success.",
+      "b": "The bully is what this looks like from outside. The note on temperament and ambition explains why some people need much more achievement than others to avoid it.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Point the edge at ambitious work",
+    "l": "The way to avoid bitterness is to work on hard, ambitious projects, not to dull your fierceness.",
+    "b": "This is where the essay lands. The traits give fierce nerds their power, Watson and Crick show it winning, the widening arena shows where it can win next, and the threat of bitterness shows why it must be used. Ambitious work is the answer to all four.",
+    "q": "Work on ambitious projects.",
+    "p": "para 12",
+    "k": "join",
+    "c": [
+     {
+      "t": "Success neutralizes bitterness",
+      "l": "Succeeding at something ambitious brings a satisfaction that cancels out bitterness.",
+      "q": "it will bring you a kind of satisfaction that neutralizes bitterness",
+      "p": "para 12"
+     },
+     {
+      "t": "Trying is enough for most",
+      "l": "You don't have to succeed: just working on hard problems satisfies most fierce nerds, and keeps the rest busy.",
+      "q": "merely working on hard projects gives most fierce nerds some feeling of satisfaction",
+      "p": "para 12"
+     },
+     {
+      "t": "Choose where right answers beat harmony",
+      "l": "Fierce nerds do best in small groups on hard problems, where being right matters more than keeping everyone comfortable.",
+      "q": "small groups working on hard problems. Which fortunately is the most fun kind of environment anyway.",
+      "p": "note 2"
+     },
+     {
+      "t": "Don't blunt the blade",
+      "l": "Calming your fierceness away with meditation or therapy might suit some people, but Graham doubts it's the best choice.",
+      "b": "He admits he doesn't know for sure. His instinct is that a rare, sharp ability is better used carefully than dulled for safety.",
+      "q": "Another solution may be to somehow turn off your fierceness, by devoting yourself to meditation or psychotherapy or something like that.",
+      "p": "para 13"
+     },
+     {
+      "t": "A used edge stays sharp, not sour",
+      "l": "Fierceness aimed at hard problems in the right setting becomes an engine for achievement instead of a source of bitterness.",
+      "b": "Success removes bitterness, effort alone mostly does too, the right setting limits the social cost, and keeping the edge preserves the power that makes fierce nerds formidable. Together they turn a risky trait into an asset.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

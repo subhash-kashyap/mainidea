@@ -1,0 +1,206 @@
+{
+ "slug": "pg-randomness",
+ "title": "See Randomness",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Online essay, April 2006, revised August 2009. No page numbers; quotes are cited by paragraph, counted from the top.",
+  "url": "https://paulgraham.com/randomness.html"
+ },
+ "tree": {
+  "t": "See randomness, not purpose",
+  "l": "Our deepest habit is assuming things happen for us or because of us, and clear thinking means dropping that habit and seeing chance instead.",
+  "b": "Graham starts from an old question, what is the purpose of human life, and answers it by refusing its premise. Why assume there is a purpose at all?\n\nHe then shows that the history of ideas has been one long retreat from the belief that it's all about us. That belief is our biggest blind spot, so it is a good place to look for new discoveries. The same rule settles small daily puzzles. When two explanations compete, pick the one that doesn't put you at the center.",
+  "q": "Don't see purpose where there isn't.",
+  "p": "para. 13",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay answers Socrates, who held that thinking is the proper job of humans, just as poking into anthills is the proper job of anteaters.",
+    "k": "context",
+    "b": "Plato reports Socrates saying the unexamined life is not worth living. Graham reads part of this as a claim about purpose: humans are set apart by reason, so reasoning is what we are *for*.\n\nHe compares much ancient philosophy, without meaning it as an insult, to the late-night talks students have in common rooms: confident, sweeping, and built on assumptions nobody stops to check.",
+    "q": "Part of what he meant was that the proper role of humans is to think, just as the proper role of anteaters is to poke their noses into anthills.",
+    "p": "para. 1"
+   },
+   {
+    "t": "Assuming a purpose is the real mistake",
+    "l": "The Greek argument fails at its first step, because it takes for granted that humans have a purpose at all.",
+    "c": [
+     {
+      "t": "The Greeks reasoned from difference to duty",
+      "l": "Their argument ran: humans differ from animals by reasoning, so reasoning is what we should do, and anyone who doesn't is a failed human.",
+      "b": "The logic sounds neat. Find a creature's standout feature, call that feature its job, then judge the creature by how well it does the job. A human who doesn't reason ends up 'no better than an animal.'",
+      "p": "para. 3"
+     },
+     {
+      "t": "Fitting a task is not having a purpose",
+      "l": "We may be better built for some things and happier doing them, but that is not the same as being made for them.",
+      "b": "Graham grants the softer claims. Some activities suit us better, and doing them may make us happier. What he refuses is the jump from 'well suited' to 'meant for.' The second claim smuggles in a designer or a plan that nothing in the evidence requires.",
+      "q": "We may be better adapted for some things than others; we may be happier doing things we're adapted for; but why assume purpose?",
+      "p": "para. 4",
+      "e": "A rock is well shaped for propping open a door, but nobody thinks the rock exists to prop doors."
+     },
+     {
+      "t": "Purpose is something we read into the world",
+      "l": "Once you see the hidden assumption, purpose looks like a story we tell rather than a fact we find.",
+      "k": "join",
+      "b": "The Greek argument shows how easily a fact about difference turns into a claim about duty. Separating adaptation from purpose shows the gap between them. Put together, they make purpose look like a projection, and that raises the question of where else we project it."
+     }
+    ]
+   },
+   {
+    "t": "Ideas advance by decentering us",
+    "l": "The big shifts in human thought have mostly been discoveries that we are less central than we believed.",
+    "q": "The history of ideas is a history of gradually discarding the assumption that it's all about us.",
+    "p": "para. 5",
+    "c": [
+     {
+      "t": "Earth is not the center",
+      "l": "Earth turned out to be neither the center of the universe nor even of the solar system.",
+      "b": "This is the classic first step. People felt sure the heavens circled around them, and that feeling was simply wrong."
+     },
+     {
+      "t": "Humans are one species among many",
+      "l": "We were not specially made in God's image; we descend from apes and, further back, from microorganisms.",
+      "b": "Darwin's theory of evolution by natural selection, meaning the slow filtering of living things by which ones survive and reproduce, put humans inside the tree of life rather than above it."
+     },
+     {
+      "t": "Even the self is fuzzy",
+      "l": "Look closely at the idea of 'me' and its edges blur.",
+      "b": "Graham only gestures at this, but the point fits the pattern. The one thing that seems most surely at the center, the self, turns out not to be a sharp, solid object."
+     },
+     {
+      "t": "We are vehicles for our genes",
+      "l": "Dawkins's 'selfish gene' idea says we are not even the main characters, just machines our genes build to carry themselves.",
+      "c": [
+       {
+        "t": "Genes are the protagonists",
+        "l": "In this view the genes are the real actors and our bodies are their latest model of transport.",
+        "b": "Richard Dawkins's book *The Selfish Gene* looks at evolution from the gene's point of view. Genes that build bodies good at passing them on spread, and the bodies are just the means.",
+        "q": "we're not even the protagonists: we're just the latest model vehicle our genes have constructed to travel around in.",
+        "p": "para. 6"
+       },
+       {
+        "t": "Having children is a lifeboat",
+        "l": "Seen from the genes' side, having kids is the genes escaping a body that will eventually sink.",
+        "e": "A parent thinks they are choosing to start a family; from the gene's view, it is copying itself into a fresh vehicle before the old one wears out."
+       },
+       {
+        "t": "A shift strong enough to rewire thinking",
+        "l": "Graham says reading Dawkins snapped his mind out of its old way of thinking, the way Darwin must have for his first readers.",
+        "k": "join",
+        "b": "Making genes the main characters and seeing children as lifeboats together take away a centrality most people never question. That is why the idea lands as a jolt rather than as one more fact."
+       }
+      ]
+     },
+     {
+      "t": "Big shifts hit hardest when first met as adults",
+      "l": "Few people today can feel what Darwin's readers felt, because everyone now grows up either assuming evolution or rejecting it.",
+      "b": "An idea that topples your worldview has its full force only if you meet it after the worldview has set. Children absorb evolution, or a rejection of it, before they have anything to topple.",
+      "q": "No one encounters the idea of natural selection for the first time as an adult.",
+      "p": "para. 7"
+     },
+     {
+      "t": "The retreat from the center isn't finished",
+      "l": "Each step is so hard to take that there are probably more steps still waiting.",
+      "k": "join",
+      "b": "Earth, species, self and genes each pushed us further from the center, and each push met resistance. Since the belief is that stubborn, and since the most recent step came only decades ago, Graham infers that more of it is probably still left to discard.",
+      "p": "para. 6"
+     }
+    ]
+   },
+   {
+    "t": "Our self-centeredness is where discoveries hide",
+    "l": "The naive belief that it's all about us is a blind spot, and blind spots are where overlooked truths sit.",
+    "c": [
+     {
+      "t": "Look where everyone's bias points away",
+      "l": "If you want to find something nobody has noticed, check where our natural self-centeredness keeps people from looking.",
+      "b": "A blind spot is a region you can't see without realizing you can't. Because nearly everyone shares the bias toward thinking things revolve around us, the truths it hides are hidden from nearly everyone at once.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Expect fierce pushback",
+      "l": "Ideas that move us off center threaten something people care about deeply, so they get attacked.",
+      "b": "Galileo and Darwin both drew outrage, not just disagreement. The heat of the resistance comes from the same place as the blind spot: people want to matter.",
+      "q": "And expect to encounter ferocious opposition if you do.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Resistance can mark the right spot",
+      "l": "The blind spot and the backlash come together, so strong emotional resistance to a decentering idea is a hint you may be onto something.",
+      "k": "join",
+      "b": "Where the bias hides things, it also defends them. Knowing both lets a thinker treat opposition of this specific kind as a signpost rather than a stop sign."
+     }
+    ]
+   },
+   {
+    "t": "Prefer the theory that doesn't center on you",
+    "l": "When two explanations compete, choose the one in which you are not the point.",
+    "q": "if you have to choose between two theories, prefer the one that doesn't center on you.",
+    "p": "para. 9",
+    "c": [
+     {
+      "t": "The missing cake",
+      "l": "If your housemate ate the cake you were saving, he was probably hungry, not out to upset you.",
+      "b": "Graham offers two theories. In one, the housemate knew you were saving it and ate it to hurt you. In the other, he was hungry. The first makes you the target of a plan; the second doesn't involve you at all. Pick the second.",
+      "p": "paras. 10 to 13",
+      "e": "A friend doesn't reply to your message for a day. 'They're ignoring me' centers you; 'they're busy' doesn't, and it's usually true."
+     },
+     {
+      "t": "Don't blame malice when clumsiness will do",
+      "l": "An old saying of unknown origin warns against explaining by ill will what plain incompetence explains.",
+      "b": "Malice is a purpose aimed at you. Incompetence and hunger are just things that happen. The saying is a small, practical case of the larger rule.",
+      "q": "never attribute to malice what can be explained by incompetence",
+      "p": "para. 13"
+     },
+     {
+      "t": "The same rule works at every scale",
+      "l": "The bias that put Earth at the center also makes us feel targeted by housemates, so one correction fixes both.",
+      "k": "join",
+      "b": "The cake case and the malice saying show that the cosmic-scale mistake has an everyday twin. Recognizing it in small moments trains the same habit that big discoveries need."
+     }
+    ]
+   },
+   {
+    "t": "The answer to the Greeks: see randomness",
+    "l": "The general lesson, both cosmic and everyday, is to stop reading purpose into events and to expect chance instead.",
+    "k": "join",
+    "b": "Rejecting assumed purpose, tracing the history of decentering, mining the blind spot, and choosing the non-self-centered theory all point the same way. Socrates asked what we are for. Graham's reply is that the question itself is the error, and the cure is a habit of mind.",
+    "c": [
+     {
+      "t": "The malice rule, generalized",
+      "l": "Graham widens the saying about malice into a rule about all purpose, and calls that rule the answer to the Greeks.",
+      "b": "Malice is just one kind of purpose. Swap it for purpose in general and the small saying becomes a reply to the ancient question about why humans exist.",
+      "p": "para. 13"
+     },
+     {
+      "t": "Negative form: don't see purpose",
+      "l": "The first version is a warning: don't find intention where there is none.",
+      "b": "This version tells you what to avoid. It works as a check you run after you notice yourself explaining something by someone's or something's intent."
+     },
+     {
+      "t": "Positive form: see randomness",
+      "l": "The better version is a positive habit: actively look for chance as the explanation.",
+      "b": "Graham prefers this form because it gives you something to do rather than something to resist. Instead of policing your instinct, you start from the expectation that much of what happens is accidental.",
+      "q": "Or better still, the positive version: See randomness.",
+      "p": "para. 14"
+     },
+     {
+      "t": "A habit that guards against our oldest bias",
+      "l": "Expecting randomness by default protects against the instinct that the world is arranged around us.",
+      "k": "join",
+      "b": "Generalizing the malice rule gives the principle its reach; the negative form names the error; the positive form turns avoiding it into a default way of seeing. Together they make one portable habit, useful for science and for getting along with housemates."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

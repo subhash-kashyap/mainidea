@@ -1,0 +1,212 @@
+{
+ "slug": "pg-kids",
+ "title": "Having Kids",
+ "author": "Paul Graham",
+ "year": "2019",
+ "kind": "essay",
+ "themes": [
+  "Humans and cultures",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, December 2019. No page numbers, so quotes are cited by paragraph number in the essay.",
+  "url": "https://paulgraham.com/kids.html"
+ },
+ "tree": {
+  "t": "Kids turned out far better than feared",
+  "l": "Paul Graham dreaded having children, and found that the fear came from bad evidence, the costs were real but smaller, and the happiness was larger than he could have guessed.",
+  "b": "The essay is a before-and-after report. Before kids, Graham saw parents as dull, harried and joyless. After kids, he finds himself with more happy moments than ever.\n\nHe is careful about why. Some of the change is biology rewiring him, which he admits makes him an unreliable witness. But much of it is that his earlier picture was simply wrong, and he can show exactly where. He also lists what he really did lose: time, focus and some ambition.",
+  "q": "Something I dreaded turned out to be wonderful.",
+  "p": "para 5",
+  "c": [
+   {
+    "t": "A young man who found parents uncool",
+    "l": "Before kids, Graham wanted children someday but not now, because parents looked dull and their kids looked like terrors.",
+    "k": "context",
+    "b": "He compares himself to the young Augustine, who wanted to be virtuous, just not yet. He would have been sad never to have children, but he had no wish for them now.\n\nWhen friends had babies he congratulated them warmly because that was the custom, while privately feeling relief that it wasn't him.",
+    "q": "\"Better you than me,\" I was thinking.",
+    "p": "para 3"
+   },
+   {
+    "t": "The fear rested on biased evidence",
+    "l": "Graham's bad opinion of parenthood came from a skewed sample of what parenting actually looks like.",
+    "c": [
+     {
+      "t": "He only noticed kids when they were noisy",
+      "l": "He saw children mostly in crowded shared places like planes, and only when something was going wrong.",
+      "b": "This is **selection bias**: judging a whole group from a slice of it that was picked out for an unusual reason. Graham rarely went where kids were, so he met them in bottlenecks like airplanes, and only paid attention when they cried.\n\nFlying with a toddler is something almost no parent enjoys, so his sample was close to the worst case.",
+      "q": "Of course the times I noticed kids were when things were going wrong. I only noticed them when they made noise.",
+      "p": "para 9",
+      "e": "Judging restaurants only by the meals that gave you food poisoning."
+     },
+     {
+      "t": "His own childhood made parenting look like policing",
+      "l": "Because he was a troublesome kid, his memory of being parented was mostly of being caught and punished.",
+      "b": "His second source of data was his own upbringing. Always in trouble for something, he concluded that parenting was basically enforcing rules, and missed that his parents were also having good times.\n\nWhen his mother told him, around age 30, that she had really enjoyed raising him and his sister, he thought she must be a saint. Later he realized she was just telling the truth.",
+      "q": "So it seemed to me that parenthood was essentially law enforcement.",
+      "p": "para 12"
+     },
+     {
+      "t": "The good moments are quiet and unspoken",
+      "l": "The best parts of parenting make no noise and parents rarely describe them, so outsiders never hear about them.",
+      "b": "Graham says the magic is hard to put into words, and other parents already know about it, so there is little reason to talk about it. The result is that the public record of parenthood is mostly the loud, bad bits."
+     },
+     {
+      "t": "His dread was a sampling error",
+      "l": "Combine noisy public moments, a troublemaker's memories and silence about the good parts, and you get a picture of parenting that is systematically too dark.",
+      "k": "join",
+      "b": "Each source pushed the same way. The airplane sightings showed only the failures. His childhood showed only the discipline. The silence about good moments hid the rest. None of this needed lying, only an unrepresentative view."
+     }
+    ]
+   },
+   {
+    "t": "Partly a chemical switch, partly real",
+    "l": "Graham admits biology rewired him at his son's birth, but argues his old beliefs were also factually wrong.",
+    "c": [
+     {
+      "t": "Birth flipped a protective switch",
+      "l": "Almost instantly after his first child was born, Graham felt protective not only of his son but of all children.",
+      "b": "Driving his wife and newborn home from the hospital, he came to a crosswalk full of people and found himself thinking he had to be extra careful, because each of them was somebody's child.",
+      "q": "Every one of them is someone's child!",
+      "p": "para 6"
+     },
+     {
+      "t": "So he is like a cult member recruiting",
+      "l": "If having kids changes your mind so that you like having kids, his praise is partly suspect.",
+      "b": "He makes the comparison himself: a cultist who promises you will be happy in the cult, but only because joining will alter your mind to make you happy there. He doesn't dodge this. It is a real reason to discount part of his testimony.",
+      "q": "To some extent I'm like a religious cultist telling you that you'll be happy if you join the cult too",
+      "p": "para 7"
+     },
+     {
+      "t": "His mistakes were about facts, not feelings",
+      "l": "The biology explains some of his new joy, but his earlier errors, like the biased sample, would be errors even without any chemical change.",
+      "k": "join",
+      "b": "The switch is a reason to be careful with his enthusiasm. The selection bias is a different kind of evidence: things he got wrong before he had kids, which anyone could check. That is why he says you can't trust him, but not entirely."
+     }
+    ]
+   },
+   {
+    "t": "Kids bring rewards he didn't foresee",
+    "l": "Having children gave Graham peace, friendship and fun that he had no way to picture beforehand.",
+    "c": [
+     {
+      "t": "Frequent moments of complete peace",
+      "l": "Parents often feel there is nowhere else they'd rather be, even while doing nothing special.",
+      "b": "These moments come from ordinary things: going somewhere together, putting the kids to bed, pushing them on a swing. Graham says people don't connect kids with peace, but that is the feeling.\n\nHe had such moments before kids too, but rarely. With kids they can come several times a day.",
+      "q": "there are so many times when you feel there is nowhere else you'd rather be, and nothing else you'd rather be doing.",
+      "p": "para 10",
+      "e": "Pushing a child on the swings at the park and not wanting to be anywhere else."
+     },
+     {
+      "t": "Your kids become your friends",
+      "l": "Children turn out to be genuinely interesting people to talk to, not just people you love.",
+      "b": "His mother said one reason she liked raising her children was that they were interesting to talk to. That surprised Graham until it happened to him.",
+      "q": "You don't just love them. They become your friends too.",
+      "p": "para 14"
+     },
+     {
+      "t": "Playing with toddlers becomes fun again",
+      "l": "Playing with a 2 year old is fun at age 2, boring at age 6, and surprisingly fun again as an adult.",
+      "b": "Small children love repetition, and anything worth doing once is worth doing fifty times. Still, play is often truly fun.\n\nGraham's guess at why: adults can see 2 year olds as the complex characters they are, while to a 6 year old a 2 year old is just a broken version of themselves.",
+      "q": "to most 6 year olds, 2 year olds are just defective 6 year olds.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Drudgery and terror are real too",
+      "l": "Parenting includes stretches of boredom and fear, and its intensity is hard to imagine unless you've lived it.",
+      "b": "Graham doesn't pretend it is all joy. His point is narrower: parenthood is not the grim duty he had pictured, a sacrifice made only so your genes survive.",
+      "q": "But it is not, as I implicitly believed before having kids, simply your DNA heading for the lifeboats.",
+      "p": "para 15"
+     },
+     {
+      "t": "Parenthood is rich, not just a burden",
+      "l": "Peace, friendship and play together make parenting a full, intense experience instead of a sacrifice.",
+      "k": "join",
+      "b": "The peace gives calm, the friendship gives companionship, and the play gives fun. The hard parts don't cancel them. Together they replace his old picture of parenting as pure duty with one of a demanding but deeply good life."
+     }
+    ]
+   },
+   {
+    "t": "The real costs: time and ambition",
+    "l": "Some of his worries were right: kids make you less productive and probably somewhat less ambitious.",
+    "c": [
+     {
+      "t": "You work on the kids' schedule",
+      "l": "With kids, work happens at set times each day, whether or not inspiration is flowing.",
+      "b": "Before kids, Graham let work spill through his whole life. Now he has fixed chunks of time. He must start when the slot begins even if uninspired, and stop when it ends even if he is on a roll.\n\nHe isn't sure if kids need schedules by nature or because that's the only way to fit them into adult lives, but either way you live by them.",
+      "q": "Kids have schedules.",
+      "p": "para 16"
+     },
+     {
+      "t": "Work finds a way into the gaps",
+      "l": "When work can only happen at certain times, it happens at those times, so he gets enough done.",
+      "b": "Kids may help disorganized people get their act together, but if yours was already together you just have less time. Graham adapted: he gets less done than before, but enough.",
+      "q": "Work, like love, finds a way.",
+      "p": "para 18"
+     },
+     {
+      "t": "Attention is zero-sum, so ambition dims",
+      "l": "Only one thing can be the top idea in your mind, and with kids that is often the kids instead of your project.",
+      "b": "**Zero-sum** means one side's gain is the other's loss. Since you come to care about your kids more than yourself, they win the competition for your mind more often.\n\nGraham says writing this hurts because ambition is part of who he is. But the fact that he squirms is a sign there is something real in it.",
+      "q": "And attention is a zero-sum game.",
+      "p": "para 19"
+     },
+     {
+      "t": "Kids can be turned into motivation",
+      "l": "Graham uses tricks that make his kids a reason to finish work instead of a distraction from it.",
+      "b": "When writing essays, he asks what he'd want his kids to know, which pushes him to get things right. While writing his programming language Bel, he promised his kids a trip to Africa once it was done. Little kids treat that as a binding promise, so quitting would mean taking their trip away.\n\nHe hopes such tricks might even put him ahead, but admits the headwind is still there.",
+      "e": "Promising your kids a trip once you finish a big project, so you can't let it slide."
+     },
+     {
+      "t": "Strong ambition should survive kids",
+      "l": "If your ambition can't survive having children, it was weak to begin with.",
+      "b": "This is Graham's counterpunch to his own worry. Real ambition should have plenty to spare.",
+      "q": "On the other hand, what kind of wimpy ambition do you have if it won't survive having kids?",
+      "p": "para 21"
+     },
+     {
+      "t": "The cost is real but survivable",
+      "l": "Kids take time and focus, but adaptation, clever motivation and genuine ambition keep the loss manageable.",
+      "k": "join",
+      "b": "The schedule and the zero-sum attention are the losses. Work fitting into its slots, the kid-based hacks and robust ambition are the offsets. The net is less output than before, but not a wrecked working life."
+     }
+    ]
+   },
+   {
+    "t": "Actual happy moments beat potential freedom",
+    "l": "Counting real happy moments, not options he might have used, Graham has more happiness after kids than before.",
+    "k": "join",
+    "b": "This is where the essay lands. The biased fear, the partly real joy, the hidden rewards and the manageable costs all come down to one test: how many actually happy moments do you have? By that measure kids win.",
+    "c": [
+     {
+      "t": "The lost freedom was mostly unused",
+      "l": "He misses being able to fly off to another country on a whim, then realizes he almost never did it.",
+      "b": "Having kids may warp his present judgement, but it hasn't erased his memory of life before. He catches himself missing spontaneous travel, then notices the trick: that freedom was nearly all theory. Meanwhile he paid for it in loneliness.",
+      "q": "The fact is, most of the freedom I had before kids, I never used. I paid for it in loneliness, but I never used it.",
+      "p": "para 23"
+     },
+     {
+      "t": "Happiness is now on tap at bedtime",
+      "l": "He had plenty of happy times before, but now he can count on them almost every evening.",
+      "b": "The distinction he draws is between potential happiness, the things you could do, and actual happy moments, the ones you really have. Before kids he had more of the first. After kids he has more of the second.",
+      "q": "Now I practically have it on tap, almost any bedtime.",
+      "p": "para 24"
+     },
+     {
+      "t": "He was lucky, but this is common",
+      "l": "Parents' experiences vary and Graham knows he was fortunate, yet both his worries and his joy seem widely shared.",
+      "b": "He doesn't claim everyone will feel what he felt. But he guesses his fears were typical, and the look on other parents' faces when they see their kids suggests the happiness is typical too."
+     },
+     {
+      "t": "The common dread is worth facing",
+      "l": "If the usual fears rest on bad evidence and the usual joy is real, then dreading kids is a poor guide to whether you'll be glad you had them.",
+      "k": "join",
+      "b": "Unused freedom shows the loss is smaller than it looks. Happiness on tap shows the gain is larger. Common experience suggests this isn't just his luck. Together they turn the essay into quiet advice to people who feel the way he once did."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

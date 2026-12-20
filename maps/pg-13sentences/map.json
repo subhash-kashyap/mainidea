@@ -1,0 +1,213 @@
+{
+ "slug": "pg-13sentences",
+ "title": "Startups in 13 Sentences",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Paul Graham's essay, February 2009 (paulgraham.com). No page numbers: quotes are cited by the essay's numbered sentence, its opening or closing, or its notes.",
+  "url": "https://paulgraham.com/13sentences.html"
+ },
+ "tree": {
+  "t": "Understanding users is the key to startups",
+  "l": "Of thirteen pieces of startup advice, the one that matters most, and that half the others serve, is understanding what your users really lack.",
+  "b": "Graham boils everything he tells founders down to thirteen short rules. Then he asks which one he would keep if he could keep only one.\n\nHis answer is **understand your users**. A startup exists to create value for people. The hard part is not building things but knowing what to build. Most of the other rules turn out to be ways of finding that out, or of surviving long enough to find it out.",
+  "q": "Understand your users. That's the key.",
+  "p": "Closing",
+  "c": [
+   {
+    "t": "A list that grew from one rule",
+    "l": "The essay began with one borrowed principle and grew into thirteen when Graham asked himself what else belonged beside it.",
+    "b": "Graham often repeated a lesson from Paul Buchheit: it is better to make a few people very happy than many people mildly happy. While telling a reporter it would be one of his top ten rules, he wondered what the other nine were. The list came out at thirteen. At the end he shrinks it again, down to one.",
+    "q": "it's better to make a few people really happy than to make a lot of people semi-happy.",
+    "p": "Opening",
+    "k": "context"
+   },
+   {
+    "t": "Cofounders are the one thing you can't change",
+    "l": "Choose cofounders with great care, because you can easily change your idea later but not the people you started with.",
+    "b": "Graham compares cofounders to a house's location. You can renovate everything about a house except where it stands. In the same way, a startup can swap its idea, its product and its plans, but replacing its founders is painful. A footnote adds that strictly speaking you can't change who founded it at all.\n\nSince a startup's success depends almost entirely on its founders, this is the choice that sets the ceiling for everything else.",
+    "q": "Cofounders are for a startup what location is for real estate.",
+    "p": "Sentence 1",
+    "e": "Two friends can drop a food-delivery app and build a budgeting tool instead in a week, but if one of them stops pulling their weight, the company may not survive the split."
+   },
+   {
+    "t": "Launch early so the learning can start",
+    "l": "Get something in front of users quickly, because the real work only begins once real people react to it.",
+    "c": [
+     {
+      "t": "You haven't started until you launch",
+      "l": "Before launch you are guessing, so the first version's main job is to get users talking to you.",
+      "b": "The point of launching fast is not to beat competitors to market. Until people use your product, you don't know what you should have been building, and the time you spend before that is partly wasted. The first release is mostly an excuse to start engaging users.",
+      "q": "you haven't really started working on it till you've launched.",
+      "p": "Sentence 2"
+     },
+     {
+      "t": "Ideas appear in the implementing",
+      "l": "A startup isn't the execution of one brilliant starting idea; the good ideas show up while you build.",
+      "b": "Graham calls this the second half of launching fast: launch, then keep changing. He compares it to writing an essay. You rarely know your best points before you start. They come from the act of working the thing out.",
+      "q": "As in an essay, most of the ideas appear in the implementing.",
+      "p": "Sentence 3",
+      "e": "A photo-filter app notices people mostly use its sharing feature and turns itself into a social network."
+     },
+     {
+      "t": "Launch, listen, and keep reshaping",
+      "l": "Launching and evolving together form a loop where every release teaches you what the next one should be.",
+      "b": "Launching fast gives you contact with users. Letting the idea evolve is what you do with what they teach you. Neither works without the other: a fast launch you never change is just a guess, and an idea that evolves without users has nothing to learn from.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Win a few users completely first",
+    "l": "Early on, it's better to make a small group love you than a big crowd feel lukewarm about you.",
+    "c": [
+     {
+      "t": "Satisfy all needs of a few",
+      "l": "Serving every need of a small group beats serving a few needs of everyone, because it's easier to grow outward later.",
+      "b": "At the start you have to pick: meet all the needs of some potential users, or some of the needs of all of them. Graham says take the first. Once a small group is fully satisfied, you can add more people like them. Making a crowd of half-satisfied users deeply satisfied is much harder.",
+      "q": "It's easier to expand userwise than satisfactionwise.",
+      "p": "Sentence 5"
+     },
+     {
+      "t": "User counts don't let you lie to yourself",
+      "l": "You can fool yourself about how good your product is, but not about how many people are using it.",
+      "b": "If you feel you are most of the way to a great product, you have no reliable way to check. You might be far behind where you think. The number of users who truly love it is a hard fact, so aiming for that keeps you honest.",
+      "q": "If you think you're 85% of the way to a great product, how do you know it's not 70%? Or 10%?",
+      "p": "Sentence 5"
+     },
+     {
+      "t": "Customer service that surprises",
+      "l": "Treat customers far better than they expect, even in ways that won't scale, because it shows you who they are.",
+      "b": "Most companies people deal with are near-monopolies that get away with poor service. That has quietly lowered everyone's sense of what is possible, founders included. Graham says to go well beyond good, to surprisingly good. People will be overwhelmed.\n\nIn the earliest days this kind of personal attention is worth it even though it can't last at scale, because every conversation teaches you about your users.",
+      "q": "Customers are used to being maltreated.",
+      "p": "Sentence 6",
+      "e": "A founder personally emails each early customer who hits a bug, fixes it that afternoon, and asks what else annoys them."
+     },
+     {
+      "t": "A small group that loves you",
+      "l": "Depth, honesty and closeness add up to a core of users who love the product and show you what to build next.",
+      "b": "Serving a few people completely gives you room to grow. Counting real fans keeps you honest about progress. Surprising service brings you close enough to learn from them. Together they produce the thing Graham values most early on: a handful of people who really love what you made.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Stay alive long enough to get it right",
+    "l": "Since most startups die before finding what people want, protect your money, time and focus so you can keep iterating.",
+    "c": [
+     {
+      "t": "Cheapness buys more tries",
+      "l": "Most startups fail by running out of money, so spending little is almost the same as getting more chances to improve.",
+      "b": "Most startups fail before they make something people want, usually because the money runs out. Every month of runway is another round of launching and adjusting. So being cheap is nearly the same as iterating fast. A note adds that speed still matters more, because markets move: working twice as fast beats having twice as much time.\n\nCheapness also shapes culture. A frugal company stays nimble and hungry.",
+      "q": "A culture of cheapness keeps companies young in something like the way exercise keeps people young.",
+      "p": "Sentence 8"
+     },
+     {
+      "t": "Ramen profitable changes the game",
+      "l": "Earning just enough to cover the founders' basic living costs frees you from needing investors.",
+      "b": "\"Ramen profitable\" means the startup makes just enough to pay the founders' living expenses, cheap noodles included. Graham sees it less as testing a business model and more as a way to hack fundraising. Once you don't need investors to survive, you talk to them from strength. It also lifts morale.",
+      "q": "Once you cross over into ramen profitable, it completely changes your relationship with investors.",
+      "p": "Sentence 9"
+     },
+     {
+      "t": "Paid distractions are the deadliest",
+      "l": "Day jobs, consulting and side projects pull you away because someone pays you now, and fundraising does the same.",
+      "b": "Nothing kills startups like distractions. The worst are the ones that pay. The startup may be worth more in the long run, but you will keep stopping to answer the people paying you today. Raising money falls into the same trap, so keep it to a minimum.",
+      "q": "Paradoxically, fundraising is this type of distraction, so try to minimize that too.",
+      "p": "Sentence 10"
+     },
+     {
+      "t": "You make what you measure",
+      "l": "Simply tracking a number every day tends to push it up, so choose carefully what you track.",
+      "b": "Graham got this from Joe Kraus, who thought a Hewlett Packard founder said it first. Plot your user count on a big sheet on the wall every day. You will feel pleased when it rises and let down when it falls, and soon you will notice what moves it and do more of that. The catch: whatever you measure is what you'll end up optimizing.",
+      "q": "Merely measuring something has an uncanny tendency to improve it.",
+      "p": "Sentence 7",
+      "e": "A team that charts daily signups starts noticing that signups jump after they post tutorials, so they post more tutorials."
+     },
+     {
+      "t": "Runway and focus keep the loop turning",
+      "l": "Low costs, basic self-sufficiency, few distractions and the right number on the wall all buy time and attention for learning from users.",
+      "b": "Spending little stretches the runway. Ramen profitability removes the clock entirely. Avoiding distractions keeps the founders' hours on the product. Measuring the right thing points those hours in a useful direction. Each one protects the same process: trying, learning and trying again until you make something people want.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Guard morale through the grind",
+    "l": "Startups usually die because tired founders lose focus, so protecting your spirit is a real part of the job.",
+    "c": [
+     {
+      "t": "A startup is a heavy moral weight",
+      "l": "Running out of money is how startups die, but losing heart is usually why.",
+      "b": "Graham says the immediate cause of death is often money, but the underlying cause is usually lack of focus. Either the people aren't smart, which advice can't fix, or they are smart but got worn down. Knowing the weight is there lets you carry it carefully, the way you bend your knees to lift a heavy box.",
+      "q": "Starting a startup is a huge moral weight.",
+      "p": "Sentence 11"
+     },
+     {
+      "t": "In startups, persistence actually works",
+      "l": "Unlike fields such as mathematics, startups reward plain stubborn effort, as long as you keep changing the idea.",
+      "b": "Even when you feel demoralized, don't quit. Some fields have a talent ceiling: many people could never become good mathematicians however long they tried. Startups aren't like that. Sheer effort usually gets you there, provided you keep reshaping what you are building.",
+      "q": "You can get surprisingly far by just not giving up.",
+      "p": "Sentence 12"
+     },
+     {
+      "t": "Treat deals as background processes",
+      "l": "Don't count on deals closing, because most fall through and depending on them even makes them less likely.",
+      "b": "At Viaweb, Graham's first startup, about twenty deals of various kinds collapsed. After the first ten or so, the founders learned to ignore pending deals until they finished, like a computer task running in the background. Pinning your hopes on a deal is bad for morale, and the eagerness tends to make it fail.",
+      "q": "After the first 10 or so we learned to treat deals as background processes that we should ignore till they terminated.",
+      "p": "Sentence 13"
+     },
+     {
+      "t": "Steady spirits keep you iterating",
+      "l": "Carrying the weight carefully, refusing to quit and not betting on deals together keep founders working long enough to succeed.",
+      "b": "Knowing the load is heavy helps you avoid being crushed by it. Refusing to quit turns effort into progress. Ignoring deals until they close spares you the crashes that drain energy. The result is founders who stay focused, which is the real cure for the most common way startups die.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Every rule bends back to the users",
+    "l": "Most of the thirteen rules are really ways of understanding users, which is why that one rule beats all the others.",
+    "b": "Picking cofounders sets who will do the learning. Launching early and evolving are how you learn. Winning a few users completely is what you learn toward. Staying alive and guarding morale buy the time to keep learning. All of it serves one task: finding out what people need and making their lives better.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Wealth is users times improvement",
+      "l": "Picture the value a startup creates as a rectangle: how many users it has, times how much it improves their lives.",
+      "b": "One side of the rectangle is the number of users. The other is how much better you make each one's life. A note admits the real shape is more like a ragged comb, since people benefit unevenly.\n\nYou control the second side much more directly than the first. Growth in users mostly follows from how much you improve their lives.",
+      "p": "Sentence 4",
+      "e": "A tool that saves a thousand accountants ten hours a week can create more value than one that saves a million people a few seconds."
+     },
+     {
+      "t": "Seeing what users lack is the hard part",
+      "l": "As in science, the difficulty is not finding answers but asking the right question: noticing something new people need.",
+      "b": "The better you understand users, the better your odds of spotting a gap no one else has seen. That is why so many successful startups build something the founders themselves needed. They were their own first users, so they already understood them.",
+      "q": "the hard part is seeing something new that users lack.",
+      "p": "Sentence 4"
+     },
+     {
+      "t": "Half the list serves this one rule",
+      "l": "Launching early, evolving, delighting a few, great service and even morale are all forms of understanding users.",
+      "b": "Graham traces the links:\n\n- You launch early in order to understand users.\n- Evolving the idea *is* understanding users, put into action.\n- Understanding users pushes you toward making a few people deeply happy.\n- The main reason for surprising service is what it teaches you about users.",
+      "q": "Understanding your users is part of half the principles in this list.",
+      "p": "Closing"
+     },
+     {
+      "t": "Know what to make, then just make it",
+      "l": "Once you know what users need, building it is mere effort, and ten users who love you will carry you through the rest.",
+      "b": "The rectangle shows that improving lives is where value comes from. The question of what users lack is the hardest step in doing that. The rest of the list shows that most of the other rules are ways of answering it. Once that question is answered, Graham says, building is something most decent programmers can manage.\n\nUnderstanding users even protects morale. When everything else is falling apart, a small group of people who love what you made is reason enough to keep going.",
+      "q": "having just ten users who love you will keep you going.",
+      "p": "Closing",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

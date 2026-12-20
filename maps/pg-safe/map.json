@@ -1,0 +1,183 @@
+{
+ "slug": "pg-safe",
+ "title": "Why It's Safe for Founders to Be Nice",
+ "author": "Paul Graham",
+ "year": "2015",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, August 2015. No page numbers; quotes are cited by paragraph or endnote.",
+  "url": "https://paulgraham.com/safe.html"
+ },
+ "tree": {
+  "t": "Great things compound, rapacity doesn't",
+  "l": "Startup founders can afford to be generous, because the thing that wins (fast growth from a great product) multiplies over time, while squeezing customers only adds a fixed amount.",
+  "b": "Graham's whole argument fits in one line of math. A startup that people love grows by a percentage every week, so its revenue curve bends sharply upward. Charging less shrinks that curve by a fixed fraction, but it doesn't make the curve any less steep.\n\nSo niceness costs a short, fixed delay. Growth rate decides the race. Since growth usually comes from people recommending the product, being grasping probably hurts more than it helps.",
+  "q": "The reason startup founders can safely be nice is that making great things is compounded, and rapacity isn't.",
+  "p": "para 9",
+  "c": [
+   {
+    "t": "A soft-hearted founder's worried email",
+    "l": "The essay began when a founder wrote to Graham fearing he was too kind and gave too much away for free.",
+    "b": "The founder wondered whether he needed to toughen up and become a bit ruthless to succeed. Graham already knew from experience that most top founders aren't ruthless, but the email made him see the math behind why.",
+    "q": "He thought perhaps he needed \"a little dose of sociopath-ness.\"",
+    "p": "para 3",
+    "k": "context"
+   },
+   {
+    "t": "Charging less only shrinks the curve",
+    "l": "Taking less money from users multiplies your revenue by a number below one, which lowers the curve but keeps its shape.",
+    "c": [
+     {
+      "t": "A scaled curve keeps its steepness",
+      "l": "If you multiply a fast-growing curve by one half, every point is half as high, but it climbs at exactly the same rate.",
+      "b": "Growth that comes from word of mouth is *superlinear*: it speeds up as it goes, like interest on interest. Shrinking such a curve by a constant changes the numbers on the vertical axis, not how steeply the line rises.",
+      "q": "But a constant multiple of any curve is exactly the same shape.",
+      "p": "para 4",
+      "e": "A photo of a mountain printed at half size still shows a peak just as steep."
+     },
+     {
+      "t": "Half the money means 15 weeks behind",
+      "l": "A company growing 5% a week that charges half as much is only about 15 weeks behind the one that charges full price.",
+      "b": "Graham's example: start at $1000 a month and grow 5% a week. After two years you make about $160k a month. Charge half, and you make $80k instead.\n\nBut at 5% a week, revenue doubles roughly every 15 weeks, so the nice founder reaches $160k just 15 weeks later. Because the gap is a fixed ratio, the delay stays 15 weeks forever.",
+      "q": "After two years, the un-rapacious founder is only 3.5 months behind the rapacious one.",
+      "p": "para 6"
+     },
+     {
+      "t": "Niceness costs a fixed delay, not the race",
+      "l": "Being generous with users puts you a constant few months behind, which hardly matters when the curve is shooting upward.",
+      "b": "The shrunken curve tells you the cost is bounded: half the revenue becomes 15 weeks of lag. The doubling math tells you that lag never grows. For a company multiplying in size every year, a few months is small.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Growth rate is the number to optimize",
+    "l": "A slightly higher weekly growth rate beats charging twice as much, and the lead keeps widening.",
+    "c": [
+     {
+      "t": "One more percent beats double charging",
+      "l": "Charging half but growing 6% a week instead of 5% already puts you ahead after two years.",
+      "b": "Same start, half the price, but 6% weekly growth: after two years you make about $214k a month against the greedy founder's $160k.",
+      "q": "If you're going to optimize a number, the one to choose is your growth rate .",
+      "p": "para 7"
+     },
+     {
+      "t": "The gap keeps widening",
+      "l": "Because the faster grower compounds on a steeper curve, a year later it makes more than double what the slower one does.",
+      "b": "Three years in, Graham's numbers give the generous, faster grower about $4.4 million a month against the rapacious founder's $2 million. A difference in rate grows without limit. A difference in price stays the same size.",
+      "e": "Two savings accounts, one at 6% and one at 5%: the gap between them is bigger every year, even if the 6% one started smaller."
+     },
+     {
+      "t": "Steepness beats height",
+      "l": "What decides who wins is how fast the curve climbs, not where it starts, so effort belongs on growth, not extraction.",
+      "b": "Extra growth overtakes even a big price advantage, and the gap only widens after that. Together these show that rate swamps level. Price sets the starting height. Growth sets the slope, and slope wins.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Startups grow by being recommended",
+    "l": "Startups usually grow because users love the product and tell friends, and greed does nothing for that.",
+    "c": [
+     {
+      "t": "Word of mouth drives growth",
+      "l": "The usual engine of a winning startup is a product so good that people tell their friends about it.",
+      "q": "Startups usually win by making something so great that people recommend it to their friends.",
+      "p": "para 8"
+     },
+     {
+      "t": "Greed probably hurts recommendations",
+      "l": "Squeezing users doesn't make them recommend you, and it likely makes them less eager to.",
+      "b": "People happily pass on something that feels generous and great. They are slower to push friends toward a product that nickel-and-dimes them. So rapacity can quietly lower the growth rate, the one number that matters most.",
+      "e": "You tell friends about the café that gave you a free refill, not the one that charged for tap water."
+     },
+     {
+      "t": "The exception: growth that needs rapacity",
+      "l": "Being grasping helps only in the rare case where growth itself depends on it, and startups are usually not that case.",
+      "b": "Graham allows that some businesses grow by being aggressive about money. What makes startups different is that their growth usually comes from the product, not from extraction."
+     },
+     {
+      "t": "Startups die of slow growth, not low prices",
+      "l": "Startups that run out of money usually failed because they grew slowly or spent too much, not because they charged too little.",
+      "b": "There is one more reason to squeeze: startups lose money early, and earning more per customer could help reach profit before the funding runs out. Graham grants that startups often die this way. But the real cause is usually slow growth or overspending, not too little effort to get money out of existing customers.",
+      "p": "note 3"
+     },
+     {
+      "t": "Rapacity rarely pays in startups",
+      "l": "Since growth comes from recommendations and greed can damage them, being ruthless with money seldom helps a startup win.",
+      "b": "Word of mouth is the engine, and greed tends to slow it. The one exception is uncommon for startups. The runway worry turns out to be about growth and spending too. Every road leads back to building something people love.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Top founders aren't driven by money",
+    "l": "The most successful founders are not ruthless money-chasers. They are people absorbed in building something.",
+    "c": [
+     {
+      "t": "The cigar-chomping tycoon is rare",
+      "l": "The cartoon image of a successful businessman as a table-thumping power player doesn't fit most top startup founders.",
+      "b": "Graham grew up picturing success as a rapacious, cigar-smoking man in his fifties who wins by power and doesn't care how. What surprised him about startups is how few of the most successful founders are like that.",
+      "p": "para 2"
+     },
+     {
+      "t": "They turn down buyout offers",
+      "l": "If money were the goal, founders would sell when fast-growing startups get acquisition offers, but the best ones keep going.",
+      "b": "Every fast-growing startup gets offers to be bought on the way up. Taking one would be the money-maximizing move. The founders who end up most successful are the ones who say no.",
+      "q": "In fact the secret weapon of the most successful founders is that they aren't.",
+      "p": "note 1"
+     },
+     {
+      "t": "The company is their project",
+      "l": "What drives the best founders is what drives most makers: they care about the thing they are building.",
+      "q": "What drives the most successful founders is the same thing that drives most people who make things: the company is their project.",
+      "p": "note 1",
+      "e": "A woodworker who keeps refining a chair long after it would sell is moved by the chair, not the price tag."
+     },
+     {
+      "t": "Builders outlast money-chasers",
+      "l": "Because they care about the work rather than the cash, the best founders keep growing the company instead of cashing out.",
+      "b": "The ruthless tycoon is mostly a myth among founders. Refusing buyouts shows money isn't the goal. Caring about the project explains why. A builder's motive points straight at making the product better, which is exactly what compounds.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Be as nice as you like, then grow faster",
+    "l": "Founders can strike a deal with themselves: be as generous as they want, as long as they work hard on growth to make up for it.",
+    "b": "This is where the argument lands. Generosity costs only a fixed delay. Growth rate decides the outcome. Startups grow through recommendations, which greed harms. The best founders are builders, not extractors. So kindness and success aren't in conflict, provided growth gets the effort.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Kindness is allowed",
+      "l": "You don't need to become ruthless, because the cost of being generous is small and fixed.",
+      "q": "Tell yourself you can be as nice as you want, so long as you work hard on your growth rate to compensate.",
+      "p": "para 10"
+     },
+     {
+      "t": "Pay for it with growth",
+      "l": "The price of niceness is to push harder on making the product spread, which more than repays a lower price.",
+      "e": "Give away a generous free tier, then spend the energy you'd have spent on upsells making the product good enough that users bring their friends."
+     },
+     {
+      "t": "Make the trade on purpose",
+      "l": "Most successful startups already trade niceness for growth without noticing, and doing it deliberately may work even better.",
+      "q": "Most successful startups make that tradeoff unconsciously.",
+      "p": "para 10"
+     },
+     {
+      "t": "A happy founder and a winning company",
+      "l": "Making this trade on purpose lets a founder stay a decent person and still build a company that succeeds.",
+      "b": "Permission to be kind removes the fear of having to become someone else. Effort on growth covers the cost and more. Doing it consciously sharpens what good founders already do. The result is the one Graham promises: a deal that makes you happy and your company successful.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

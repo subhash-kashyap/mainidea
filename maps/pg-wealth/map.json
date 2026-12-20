@@ -1,0 +1,317 @@
+{
+ "slug": "pg-wealth",
+ "title": "How to Make Wealth",
+ "author": "Paul Graham",
+ "year": "2004",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Online essay (May 2004, first published in Hackers & Painters). It has no page numbers, so quotes cite the essay's section headings or its numbered notes.",
+  "url": "https://paulgraham.com/wealth.html"
+ },
+ "tree": {
+  "t": "Startups compress wealth creation into a few years",
+  "l": "The surest way to get rich is to make things people want, and a startup lets a small team do decades of that work in a few years and get paid for it.",
+  "b": "Graham asks why startups are small, why they work on new technology, and why nobody starts one to sell laundry detergent. His answer rests on what wealth is, why big companies can't pay for extra effort, and what kind of situation lets effort turn into money.\n\nThe argument then widens. The recipe that makes a founder rich is the same one that made Florence, the Dutch and later Europe rich and powerful.",
+  "q": "Economically, you can think of a startup as a way to compress your whole working life into a few years.",
+  "p": "The Proposition",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham cofounded Viaweb, a small software startup that Yahoo bought, and wrote this essay from that experience for his book Hackers & Painters.",
+    "k": "context",
+    "b": "Many of the examples are from Viaweb: a programmer who added hundreds of thousands of dollars of value in a single day, the team's habit of picking the harder feature, and a near collapse while they were negotiating with Yahoo.\n\nGraham also points out that the idea is old. The word \"startup\" dates from the 1960s, but a venture-backed trading voyage in the Middle Ages worked in much the same way."
+   },
+   {
+    "t": "Wealth is made, not divided",
+    "l": "Wealth is the stuff people want, and anyone can make more of it without taking it from someone else.",
+    "q": "Wealth is the fundamental thing. Wealth is stuff we want",
+    "p": "Money Is Not Wealth",
+    "c": [
+     {
+      "t": "Money only moves wealth around",
+      "l": "Money is a go-between that people invented because, once everyone specializes, they can't easily swap their goods directly.",
+      "b": "A violin maker can't eat violins, and the local farmers may not want one. So societies made trade a two-step process: violins for silver, then silver for potatoes. Any medium of exchange works if it is rare and portable. The dollar's rarity is guaranteed by the government.\n\nThe trouble is that money hides what trade really is. Some governments once tried to stay \"wealthy\" by banning the export of gold. But extra money chasing the same goods only pushes prices up.",
+      "e": "In the middle of Antarctica, where there is nothing to buy, a suitcase of cash makes you no richer."
+     },
+     {
+      "t": "The pie is not fixed",
+      "l": "Restoring an old car makes you richer without making anyone else poorer, so the world's total wealth can grow.",
+      "b": "Many adults keep a childhood belief that there is a fixed amount of wealth, so one person's gain must be another's loss. That is true of one family's money this month or one year's tax revenue. It is not true of wealth, which has been created and destroyed all through history, with creation winning on balance.\n\nGraham notes that restoring a car does a tiny bit of environmental damage. That cost is real, but it doesn't turn wealth into a zero-sum game.",
+      "q": "If you plan to start a startup, then whether you realize it or not, you're planning to disprove the Pie Fallacy.",
+      "p": "The Pie Fallacy",
+      "e": "Spend a summer fixing up a beat-up car and it will sell for more. You made that value."
+     },
+     {
+      "t": "Makers see wealth being made",
+      "l": "Craftsmen and programmers build the product with their own hands, so they can see that wealth comes from work, and that some people make far more of it than others.",
+      "b": "Software involves no factory to blur the picture: the code you type is the finished product. Graham saw one Viaweb programmer add several hundred thousand dollars to the company's value in a single day. A mediocre programmer can produce zero or even negative wealth by adding bugs.\n\nThat is why a programmer who hears that the top 5% hold half the wealth might think \"is that all?\" The top 5% of programmers probably write 99% of the good software.\n\nWealth doesn't even have to be sold. Penicillin and free software like FreeBSD made everyone richer.",
+      "q": "A great programmer, on a roll, could create a million dollars worth of wealth in a couple weeks.",
+      "p": "Craftsmen"
+     },
+     {
+      "t": "Business means doing something people want",
+      "l": "Because wealth is made rather than handed out, the honest route to riches is simply to make what others want, and the money follows.",
+      "k": "join",
+      "b": "Seeing money as a stand-in shows that a business's real job is to produce wanted things. The pie point shows there is no ceiling on how much it can make. The makers' view shows how unevenly different people create it.\n\nThere are many other ways to get money: inheritance, marriage, speculation, theft, fraud, monopoly, lobbying. Creating wealth is not only more legitimate. It is more straightforward."
+     }
+    ]
+   },
+   {
+    "t": "A job averages you into the crowd",
+    "l": "In a company your work is blended with everyone else's, so doing much more rarely gets you paid much more.",
+    "c": [
+     {
+      "t": "A job is doing what people want, in a group",
+      "l": "Getting a job feels like joining another school, but it really means producing value worth at least your salary.",
+      "b": "After years in schools, graduates treat a job as membership in a new institution. Underneath, a company must earn money, and most companies do it by creating wealth. Moving things to where people need them counts too.\n\nIf a company pays you a certain amount a year, you must on average be producing at least that much, or the company goes under. Graham adds that leaving college is a shift from guest to servant, which is why many people in their early twenties feel lost.",
+      "q": "It's doing something people want that matters, not joining the group.",
+      "p": "What a Job Is"
+     },
+     {
+      "t": "Tangled work can't be measured",
+      "l": "When engineers, designers and marketers all shape a product's sales, nobody can say who earned what, so everyone gets a predictable salary.",
+      "b": "You can't ask your boss to pay you ten times as much for working ten times as hard. The official story is that you already work as hard as you can, and the company has no way to measure your value anyway.\n\nThe exceptions prove the rule. Salespeople are paid a share of the revenue they bring in, and top managers are judged by the whole company's results. Graham suggests a company would be most profitable if it paid each employee in proportion to the wealth they generate.",
+      "e": "If a gadget sells well, is that thanks to the engineers, the case designers, the ads, or the brand's old reputation?"
+     },
+     {
+      "t": "Big companies interrupt deep work",
+      "l": "Programming needs long unbroken stretches of thought, and big companies are full of people and forms that break them.",
+      "b": "Some work, like proofreading, can be interrupted every fifteen minutes at little cost. Hacking can take an hour just to load a problem into your head. Just knowing an interruption might come puts people off starting hard projects, which is why hackers work late at night. A startup has no personnel department to call you about a form.",
+      "q": "Inside their heads a giant house of cards is tottering.",
+      "p": "Note 1"
+     },
+     {
+      "t": "In a crowd you can't go faster",
+      "l": "A big group both hides your extra effort and slows you down to its own pace.",
+      "k": "join",
+      "b": "Because a job is shared work, your value is blended with everyone else's. Because the work is tangled, no one can separate your part and pay you for it. Because the place is busy and bureaucratic, your best hours get broken up. The result is a cap on how much faster, and how much richer, you can get.",
+      "q": "In a large group, your performance is not separately measurable, and the rest of the group slows you down.",
+      "p": "Working Harder"
+     }
+    ]
+   },
+   {
+    "t": "Measurement and leverage are the recipe",
+    "l": "To get rich by your own effort, your results must be measurable and your decisions must have big effects.",
+    "q": "To get rich you need to get yourself in a situation with two things, measurement and leverage.",
+    "p": "Measurement and Leverage",
+    "c": [
+     {
+      "t": "Measured work lets more effort pay more",
+      "l": "If no one can measure what you produce, there is no way to be paid more for producing more, but measurement on its own is not enough.",
+      "b": "Sweatshop piecework is fully measured, yet the only choice a worker controls is speed, which might raise earnings two or three times at most. Measurement needs a second ingredient before effort can pay off big."
+     },
+     {
+      "t": "Leverage shows up as danger",
+      "l": "Where your choices can bring huge gains they can also bring huge losses, so a job that feels safe has no leverage.",
+      "b": "Lead actors, CEOs, fund managers and pro athletes have both measurement and leverage, and they all live with a sword over their heads. The moment they start to fail, they are out. The possibility of failure is the telltale sign that leverage is present.",
+      "q": "If you're in a job that feels safe, you are not going to get rich, because if there is no danger there is almost certainly no leverage.",
+      "p": "Measurement and Leverage"
+     },
+     {
+      "t": "Smallness gives measurement",
+      "l": "In a ten-person company, the company's results come within a factor of ten of measuring each person's effort.",
+      "b": "A startup is as close as most people can get to telling their boss they'll work ten times as hard for ten times the pay. You say it to the customers, for whom a boss was only ever a stand-in, and you say it together with a small group. Except in rare work like acting or writing books, you can't be a company of one.",
+      "c": [
+       {
+        "t": "The galley versus the ten-man boat",
+        "l": "In a small boat each rower can see their effect on the speed, and the others notice anyone who slacks off.",
+        "b": "Graham pictures a big company as a galley with a thousand rowers. Two things keep it slow: no single rower sees any result from pulling harder, and in a crowd that big the average rower is average. Ten people pulled out at random and put in their own boat already have both carrot and stick."
+       },
+       {
+        "t": "Small means all-star, not village",
+        "l": "The real gain from being small is that you can be selective: the ten best rowers, all in the top 1%, rowing together.",
+        "b": "Startups are usually founded by ambitious people who already know each other, at least by reputation, so they pick one another. Steve Jobs said a startup's fate depends on its first ten employees. Graham thinks it is more like the first five.",
+        "q": "A startup is not merely ten people, but ten people like you.",
+        "p": "Smallness = Measurement"
+       },
+       {
+        "t": "Able people should team up with peers",
+        "l": "The bigger a group, the closer it sits to the average, so a very able person who cares about money does better in a small team of equals.",
+        "k": "join",
+        "b": "The ten-man boat shows that small groups reward effort. The all-star team shows that small groups can also be chosen. Put together, a gifted person in a big company is usually getting a bad deal, unless they value stability or don't care much about money."
+       }
+      ]
+     },
+     {
+      "t": "Technology gives leverage",
+      "l": "A new way of doing things pays off once for every person who uses it, so one solution can help millions.",
+      "c": [
+       {
+        "t": "Technique multiplies across users",
+        "l": "A barber or a cook serves one customer at a time, but a solved technical problem helps everyone who adopts it.",
+        "b": "Technology simply means technique, the way we do things. Find a better way and its value is multiplied by everyone who uses it. You just can't fry eggs or cut hair fast enough to get rich.",
+        "q": "It is the proverbial fishing rod, rather than the fish.",
+        "p": "Technology = Leverage"
+       },
+       {
+        "t": "Great fortunes came from new techniques",
+        "l": "History's self-made fortunes mostly came from better methods, even in businesses that don't look technical.",
+        "b": "Florence grew rich around 1200 from new ways of weaving fine cloth, the high-tech product of its day. The Dutch grew rich around 1600 from shipbuilding and navigation. McDonald's grew by designing a franchise run by rules so precise it is practically software: write once, run everywhere. Sam Walton got rich by designing a new kind of store."
+       },
+       {
+        "t": "Small firms fit fast, odd technology",
+        "l": "Technology moves fast and often comes from unconventional ideas, which suits small companies without layers of bureaucracy.",
+        "k": "join",
+        "b": "Leverage comes from new technique, and new technique comes fastest from small, unorthodox groups. Big companies can develop technology, just slowly, and they can't reward the extraordinary effort it takes. So they mostly win where huge capital keeps startups out, such as microprocessors, power plants and passenger jets, and even there they lean on startups for parts and ideas."
+       }
+      ]
+     },
+     {
+      "t": "Take the harder path",
+      "l": "Choose hard problems on purpose, because what is hard for a small team is impossible for big, slow rivals.",
+      "b": "At Viaweb the rule was \"run upstairs\". A small, nimble kid chased by a big bully should run up the stairs, where the bully's bulk hurts him most. Given two equally valuable features, they took the harder one, like guerrillas who keep to the mountains where the army can't follow.\n\nVenture capitalists call this a barrier to entry, and they always ask how hard your idea would be to copy. Patents protect less than you'd think. Philo Farnsworth invented television, yet RCA made the money and Farnsworth got a decade of lawsuits. Graham also offers it as life advice: given two choices, pick the harder one, because laziness is usually the only reason you're weighing the easier one.",
+      "q": "And I'd be delighted, because something that was hard for us would be impossible for our competitors.",
+      "p": "Technology = Leverage"
+     },
+     {
+      "t": "A small group on a hard problem",
+      "l": "You don't need to be a CEO or a movie star to have measurement and leverage. You just need to join a small team tackling a hard technical problem.",
+      "k": "join",
+      "b": "Measured work alone gives piecework, and leverage always comes with danger. Smallness supplies the measurement, especially when the group is hand-picked. New technology supplies the leverage. Choosing hard problems keeps rivals away. Together they explain why startups are small and why they sell software and new drugs rather than corn oil.",
+      "q": "All you need to do is be part of a small group working on a hard problem.",
+      "p": "Measurement and Leverage"
+     }
+    ]
+   },
+   {
+    "t": "The pay matches the pain",
+    "l": "A startup earns far more per year because you squeeze far more work, and far more strain, into each year.",
+    "c": [
+     {
+      "t": "The 36x back-of-the-envelope",
+      "l": "Stack up the gains from more hours, more focus, no manager and being smarter than the job expects, and a $80,000 hacker could do about $3 million of work a year.",
+      "b": "The multipliers: twice the hours, three times as much done per hour, twice again with no pointy-haired middle manager, and three times again for being smarter than the job description assumes. Graham won't defend the exact numbers, only the structure. The real multiplier is surely above 10 and rarely as high as 100. And $3 million is the limit case: zero leisure and work hard enough to endanger your health."
+     },
+     {
+      "t": "Pain is conserved",
+      "l": "Making a million dollars costs about a million dollars' worth of pain, so a startup packs fifty years of strain into three or four.",
+      "b": "You could also make a million by working at the Post Office for fifty years and saving every penny. A startup compresses that stress. You get a bit of a bulk discount for buying the economy-size pain, but you can't escape the trade. If it were easy, everyone would do it.",
+      "q": "if you want to make a million dollars, you have to endure a million dollars' worth of pain.",
+      "p": "The Proposition"
+     },
+     {
+      "t": "Startups sit at the far end of the curve",
+      "l": "Startups don't break the rules of wealth creation. They just put you at the extreme end: maximum effort for maximum pay.",
+      "k": "join",
+      "b": "The multiplier shows how much more a person can produce, and conservation of pain shows what it costs. Together they make a startup an ordinary deal pushed to its limit. It pays best in technology, where working fast earns a premium.",
+      "q": "Startups are not magic. They don't change the laws of wealth creation.",
+      "p": "The Proposition"
+     }
+    ]
+   },
+   {
+    "t": "The catches: a forced pace and a lottery",
+    "l": "You can't pick how hard to work, and the payoff is only proportional to your effort on average, with a big element of luck.",
+    "c": [
+     {
+      "t": "Competitors set your pace",
+      "l": "You can't choose to work just twice as hard for twice the pay, because rivals push you to work as hard as you possibly can.",
+      "b": "If it were only a matter of working harder and getting paid in proportion, a startup would be an obvious deal, and more fun than meetings and clueless managers. But in a startup the competition decides your workload, and it almost always decides on the maximum."
+     },
+     {
+      "t": "The payoff is a lottery",
+      "l": "Being 30 times as productive gets you paid anywhere from nothing to a thousand times as much, and most startups die.",
+      "b": "A good product that takes slightly too long can run out of money and shut down. Viaweb's path was a sine wave. While visiting Yahoo to talk about selling, they had to borrow a conference room to calm an investor who was about to pull out of a funding round they needed to survive.\n\nFamous fortunes add even more luck. Bill Gates is smart and driven, but IBM's licensing deal for DOS handed Microsoft control of the PC standard. That is why the press, which only covers the very richest, gives a distorted picture.",
+      "q": "If the mean is 30x, the median is probably zero.",
+      "p": "The Catch(es)"
+     },
+     {
+      "t": "Selling early is hard",
+      "l": "Graham's risk-averse team wanted to cash out early, but cautious buyers would rather overpay for a startup that is already established.",
+      "b": "Graham's team would have taken a sure $1 million over a 20% chance of $10 million, even though the gamble is worth twice as much on paper. No such deal exists in business. The closest thing is selling early. Viaweb missed one chance and then for a year tried to sell to anyone who showed interest, with no takers. The people who run acquisitions at big companies tend to be conservative and prefer to overpay for a safe choice."
+     },
+     {
+      "t": "Startups are all-or-nothing mosquitoes",
+      "l": "A startup spends nothing on defense and bets everything on one hit, and you rarely know which way it will go until the very end.",
+      "k": "join",
+      "b": "Rivals force the top speed, luck spreads the outcomes from zero to huge, and early exits are scarce. So the startup is built like a mosquito: all attack, no armor. As a species, mosquitoes survive because there are so many of them, which is little comfort to any single one.",
+      "q": "a mosquito is designed for one thing: to score. No energy is wasted on defense.",
+      "p": "The Catch(es)"
+     }
+    ]
+   },
+   {
+    "t": "Users prove you made wealth",
+    "l": "The number of people using your product is the best test of whether you've made something people want.",
+    "c": [
+     {
+      "t": "Fear makes buyers act",
+      "l": "Getting bought lets you spread your risk, and buyers act fastest when they fear a rival will buy you first or that you'll cost more later.",
+      "b": "Running a business is different from growing one, so it makes sense to hand off once you reach cruising altitude. Selling also means you're no longer like an adviser who put a client's whole savings into one volatile stock. Buyers always stall if they can. The fear of losing out is what makes CEOs catch red-eye flights."
+     },
+     {
+      "t": "Acquirers count users",
+      "l": "Buyers don't study your technology; they count your users, assuming customers know who has the best product.",
+      "b": "That is less silly than it sounds. If people aren't using your software, maybe it isn't bad marketing. Maybe you haven't made what they want. VCs likewise distrust founders obsessed with interesting technical puzzles instead of happy users.",
+      "q": "Users are the only real proof that you've created wealth.",
+      "p": "Get Users"
+     },
+     {
+      "t": "Optimize for users and ship early",
+      "l": "Treat the startup as an optimization problem scored by number of users, and release a first version fast, because until then you're guessing.",
+      "b": "Programmers know that when you guess where a program is slow, you almost always guess wrong; measurement is the key. Spending years building before launch is premature optimization. User numbers aren't perfect, but they drive revenue, impress reporters and new users, and annoy competitors.",
+      "q": "Until you have some users to measure, you're optimizing based on guesses.",
+      "p": "Get Users"
+     },
+     {
+      "t": "What people want depends on them, not you",
+      "l": "Be wary of business ideas built around what you enjoy, because that is where your taste is least likely to match what others will pay for.",
+      "b": "During the Internet Bubble Graham met a woman starting an \"outdoor portal\" because she liked the outdoors. His reply: if you like the outdoors, start a company that recovers data from crashed hard disks. The two have no connection at all, which is exactly his point.",
+      "q": "what people will give you money for depends on them, not you.",
+      "p": "Note 4"
+     },
+     {
+      "t": "Get as close as possible to what people want",
+      "l": "In technology everyone gets the same product, so every gap between what people want and what you deliver is multiplied, and closing it creates the most wealth.",
+      "k": "join",
+      "b": "Buyers' fear, their habit of counting users, fast releases and humility about your own tastes all point to one thing: watch real users. A restaurant can survive the odd burnt dinner, but in tech you cook one dish and everyone eats it. Most businesses barely try, as anyone who has heard \"your call is important to us\" knows.",
+      "q": "You please or annoy customers wholesale.",
+      "p": "Get Users"
+     }
+    ]
+   },
+   {
+    "t": "The same recipe makes nations powerful",
+    "l": "Societies that let people keep the wealth they create get inventive, rich and strong, because making wealth replaces taking it.",
+    "k": "join",
+    "b": "This is where the essay's parts come together. Wealth is made, not divided. Big groups can't reward effort. Small teams on hard problems can. The work is painful and risky. Users are the real test. All of that only works if people are allowed to keep what they make, and when they are, a whole society takes off.",
+    "c": [
+     {
+      "t": "The rule of law let makers keep fortunes",
+      "l": "For most of history fortunes came from land, slaves and conquest and were stolen by rulers, until medieval merchant towns grew strong enough to protect what their members earned.",
+      "b": "Until a few centuries ago, wealth meant mines, serfs, land and cattle, gained through inheritance, marriage, conquest or confiscation, so it had a bad reputation. Then merchants and manufacturers gathered in towns and together stood up to the local feudal lord. This first happened in northern Italy and the Low Countries, where central governments were weak, and those regions became the richest of their time. Graham thinks this was a necessary condition, maybe even the cause, of the Industrial Revolution.",
+      "q": "for the first time in our history, the bullies stopped stealing the nerds' lunch money.",
+      "p": "Wealth and Power"
+     },
+     {
+      "t": "Without the incentive, innovation stops",
+      "l": "Banning people from getting rich amounts to ordering them to work slowly, and slow workers never take on the painful job of building new technology.",
+      "b": "A government that forbids accumulating wealth is like a boss you can't ask for ten times the pay, except you can't escape it by starting a company. Engineers will build fighter planes and moon rockets for a salary, but mundane technologies like light bulbs and semiconductors need entrepreneurs. Graham points to the Soviet Union, and to a lesser degree Britain under its 1960s and 1970s Labour governments.",
+      "q": "Take away the incentive of wealth, and technical innovation grinds to a halt.",
+      "p": "Wealth and Power"
+     },
+     {
+      "t": "Technical wealth becomes military power",
+      "l": "A country's technology industry decides what it can actually build, so letting entrepreneurs thrive also wins wars.",
+      "b": "The theory behind the stealth plane came from a Soviet mathematician. But with no computer industry, the Soviets lacked hardware fast enough to design the actual aircraft, so it stayed a theory for them. Graham suggests this may be the nearest cause of Europe's rise, rather than geography, race or religion: Europeans rode the new idea of letting people who made a lot of money keep it."
+     },
+     {
+      "t": "Let the nerds keep their lunch money",
+      "l": "From Florence in 1200 to Santa Clara today, the recipe of small groups and new techniques makes both individuals rich and countries powerful, as long as rulers don't crush the makers.",
+      "k": "join",
+      "b": "Safe property lets makers keep fortunes. Keeping fortunes is what drives the slog of invention. Invention turns into national strength. The lesson of the Cold War, and of most recent wars, is not to let a ruling class of warriors and politicians squash the entrepreneurs.",
+      "q": "Let the nerds keep their lunch money, and you rule the world.",
+      "p": "Wealth and Power"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

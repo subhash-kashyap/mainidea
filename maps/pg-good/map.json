@@ -1,0 +1,262 @@
+{
+ "slug": "pg-good",
+ "title": "Be Good",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, April 2008, from a talk at Startup School. It has no page numbers, so citations name the essay's section headings: Introduction, Examples, Power, Morale, Help, Compass, Notes.",
+  "url": "https://paulgraham.com/good.html"
+ },
+ "tree": {
+  "t": "Being good is a winning startup strategy",
+  "l": "A startup that honestly tries to help people does better than one that doesn't, so being good is practical advice and not just a moral one.",
+  "b": "Graham's claim is that benevolence, meaning a real wish to do people good, isn't a cost a company pays for having values. It works.\n\nHe shows this three ways. Great startups often began by acting like charities. Companies that turn mean once they get big tend to decay. And inside a startup, being good keeps the founders going, draws allies, and tells them what to do next.",
+  "q": "Don't just not be evil. Be good.",
+  "p": "Compass",
+  "c": [
+   {
+    "t": "Two Y Combinator rules describe a charity",
+    "l": "Graham noticed that his two favourite pieces of startup advice, taken together, describe a nonprofit, and he decided that was a discovery and not a mistake.",
+    "k": "context",
+    "b": "The essay grew out of a 2008 Startup School talk. Y Combinator, the startup investor Graham co-founded, tells founders to \"make something people want\" and not to worry much about the business model at first, because making money is far easier than building something great.\n\nPut those together and you get an organisation that gives people what they need without chasing money. A surprising result like that is either a bug, which would mean one of the rules is wrong, or a new idea. Graham bets on the new idea because so many other things suddenly made sense.",
+    "q": "Make something people want. Don't worry too much about making money. What you've got is a description of a charity.",
+    "p": "Introduction"
+   },
+   {
+    "t": "Great startups start out like charities",
+    "l": "Many hugely successful companies behaved like nonprofits early on, and many good nonprofit ideas would make strong companies.",
+    "c": [
+     {
+      "t": "Craigslist runs like a charity and wins",
+      "l": "Craigslist isn't a charity, but it acts like one, and it is astonishingly successful with very few staff.",
+      "b": "Graham borrows a picture from Patrick O'Brian's sea novels: a captain who gets **upwind** of an enemy ship gets to choose when and whether to fight. Craigslist could earn far more whenever it chose. A company pushing a bad product on unwilling users is tacking against the wind, spending ten times as much on sales as on building.\n\nHe doesn't say every startup should end up like Craigslist, only that it is a good model for the early stages.",
+      "q": "Craigslist is effectively upwind of enormous revenues.",
+      "p": "Examples"
+     },
+     {
+      "t": "Google at year one was a nonprofit",
+      "l": "Google ran no ads for over a year, and in that time it looked exactly like a public project to index the web.",
+      "b": "If a government or nonprofit had set out to organise the web, the best they could have hoped for was what Google already was at age one. The money came later, from a thing that was first simply useful.",
+      "q": "At year 1, Google was indistinguishable from a nonprofit.",
+      "p": "Examples"
+     },
+     {
+      "t": "Some good projects only work as companies",
+      "l": "Graham's idea for spam-free email was purely a wish to help people, yet it would have needed to be a business to survive.",
+      "b": "Running a mail service costs money, and funding it with grants and donations would have been painful. So a purely kind project had to take the form of a company.\n\nGraham didn't build it. He thinks whoever had would be rich, because for about two years spam was exploding and the big email services filtered it badly.",
+      "q": "there were purely benevolent projects that had to be embodied as companies to work.",
+      "p": "Examples"
+     },
+     {
+      "t": "Growth can come before profit, if it's real",
+      "l": "It's fine for a company to grow first and earn later, as long as the users actually want it and aren't being paid for.",
+      "b": "Fifty years ago a public company that paid no dividends would have shocked people. Now many tech companies don't pay them, and markets have learned to value money that will come later. Graham guesses markets may also learn to value earnings that are only potential.\n\nHe separates this from bubble-era hype. Buying users with marketing money is a pyramid scheme. Genuine growth is valuable, and markets eventually learn to price valuable things.",
+      "q": "You can't be buying users; that's a pyramid scheme.",
+      "p": "Notes"
+     },
+     {
+      "t": "Both directions meet at the same spot",
+      "l": "Start from winning startups or start from charity ideas, and you land in the same place: helping people is what grows a great company.",
+      "k": "join",
+      "b": "Craigslist and Google show successful companies acting like nonprofits. The spam filter shows a nonprofit idea that wanted to be a company. Real growth is what lets such a company wait before it charges. Arriving at one spot from two sides is what convinces Graham the overlap is real.",
+      "q": "If you start from successful startups, you find they often behaved like nonprofits.",
+      "p": "Examples"
+     }
+    ]
+   },
+   {
+    "t": "Benevolence reaches further than it seems",
+    "l": "Doing good is such a strong force that it probably works in more places than you'd guess, and abandoning it slowly ruins companies.",
+    "c": [
+     {
+      "t": "Helping people without money can still pay",
+      "l": "Even when the people you help are poor, you may profit by making them better off.",
+      "b": "Google's users have money, and if people with money love you, some of it comes your way. The harder question is whether being kind to poor people can work too.\n\nGraham's own case says maybe. Founders who apply to Y Combinator usually have little money, but YC profits because its help lets them make some. He wonders, while admitting he knows nothing about the disease, whether something that lifted malaria off a country could share in the growth that followed.",
+      "q": "If you make people with money love you, you can probably get some of it.",
+      "p": "Power"
+     },
+     {
+      "t": "Betting against benevolence is foolish",
+      "l": "A good test of how far an idea reaches is to ask when you'd bet against it, and betting against kindness feels as risky as calling something impossible.",
+      "b": "People who declare something technically impossible tend to get proven wrong, because technology is so powerful. Graham thinks benevolence is the same kind of force: doubt it and you're likely to look foolish.",
+      "q": "The thought of betting against benevolence is alarming in the same way as saying that something is technically impossible.",
+      "p": "Power"
+     },
+     {
+      "t": "Microsoft started out as Robin Hood",
+      "l": "Even Microsoft was benevolent at first, breaking IBM's grip on the PC and making computers cheap enough for many more people.",
+      "b": "IBM planned to make money selling PC hardware at high prices. By controlling the PC standard, Microsoft let any manufacturer make PCs. Prices crashed and lots of people who couldn't otherwise afford a computer got one. That is the sort of thing Google would do, which suggests the principle isn't limited to internet companies.",
+      "q": "Compared to IBM they were like Robin Hood.",
+      "p": "Power"
+     },
+     {
+      "t": "Nice to grow, mean to stay big",
+      "l": "Small companies have to charm customers, but big ones can mistreat them, and they usually do because it's easier.",
+      "b": "Once a company is big it can push users around, and that takes less work than pleasing them. It gets away with this until conditions change, and then all its victims escape.\n\nGraham links this to Microsoft. When it was Robin Hood its stock rose like Google's. Once users hated it, so much that they petitioned to keep the old Windows instead of the new one, its stock went flat for years.",
+      "q": "You grow big by being nice, but you can stay big by being mean.",
+      "p": "Power"
+     },
+     {
+      "t": "\"Don't be evil\" keeps a company young",
+      "l": "Google's motto may matter most because it stops the company sliding into the laziness of mistreating users.",
+      "k": "join",
+      "b": "If kindness makes companies grow and meanness makes them decay, a rule against meanness works like a medicine against corporate old age. Paul Buchheit's slogan may be the most valuable thing he made for Google.\n\nAny company could adopt it, but people would hold it to the promise. That is why Graham doesn't expect record labels or tobacco companies to try. The power of benevolence, which reaches even poor users and even old giants, can only be kept by actually staying good.",
+      "q": "it may turn out to be an elixir of corporate youth.",
+      "p": "Power"
+     }
+    ]
+   },
+   {
+    "t": "Goodness works through three forces",
+    "l": "From watching many startups, Graham sees being good help in three ways: it lifts morale, it makes people want to help, and above all it makes decisions easy.",
+    "c": [
+     {
+      "t": "Helping people keeps you working",
+      "l": "If you feel you're really helping people, you keep going even when the startup seems doomed.",
+      "c": [
+       {
+        "t": "Despair is a self-fulfilling prophecy",
+        "l": "Feeling doomed makes founders stop working, and stopping all but guarantees failure.",
+        "b": "Startups swing between \"we'll take over the world\" and \"we're finished.\" The two swings aren't equal. Optimism makes you work a bit harder. Despair makes you quit, which seals the outcome. Morale alone comes close to deciding whether a startup succeeds.",
+        "q": "if feeling you're going to fail makes you stop working, that practically guarantees you'll fail.",
+        "p": "Morale"
+       },
+       {
+        "t": "Users turn a startup into a tamagotchi",
+        "l": "Once people depend on your product every day, your natural urge to care for them keeps you working.",
+        "b": "A tamagotchi is the small toy pet that needs feeding or it dies. Most people want to help whoever needs them, so a product people come back to daily becomes something you have to look after.\n\nGraham thinks this may be the biggest reason to launch fast. Caring for real users also forces you to learn what makes them happy, and that knowledge is valuable.",
+        "q": "you've basically built yourself a giant tamagotchi.",
+        "p": "Morale",
+        "e": "Blogger once ran out of money and everyone left. Evan Williams came in the next day alone and kept going, partly because he was hosting thousands of people's blogs."
+       },
+       {
+        "t": "Commitment makes investors lean in",
+        "l": "Founders who will build the thing no matter what stop needing investors, and investors notice and want in.",
+        "b": "The founders of Chatterous decided the world needed their service and that they'd keep going even if it meant living in their parents' basements. Once they stopped depending on investors' approval, the investors became much more interested.",
+        "q": "They could sense that the Chatterouses were going to do this startup with or without them.",
+        "p": "Morale"
+       },
+       {
+        "t": "A sense of mission makes you hard to kill",
+        "l": "Nearly every startup almost dies at some point, so the persistence that comes from helping people is worth more than whatever a selfish idea might have paid.",
+        "k": "join",
+        "b": "Resisting despair, caring for users and staying calm with investors all lead to one result: survival. If the startup is also cheap to run, a committed team is very hard to stop.",
+        "q": "If you're really committed and your startup is cheap to run, you become very hard to kill.",
+        "p": "Morale"
+       }
+      ]
+     },
+     {
+      "t": "Good companies attract help",
+      "l": "People naturally want to help someone who is trying to do good, so a benevolent startup gathers allies.",
+      "c": [
+       {
+        "t": "Octopart versus a business built on ignorance",
+        "l": "A good search site for electronic parts was opposed by a big distributor whose profits depended on buyers not knowing prices.",
+        "b": "Octopart's founders left physics PhDs at Berkeley to fix a problem they had run into in their research: there was no good way to search for industrial components. Users loved what they built. Digi-Key, the biggest distributor, kept trying to get its prices taken off the site, even though Octopart sent it customers for free.\n\nThe search was broken for a reason. The old business model depended on overcharging people who couldn't compare prices. Seeing a big company try to keep search broken made Graham spend more time helping Octopart than most of his other startups.",
+        "q": "They don't want search to work.",
+        "p": "Help"
+       },
+       {
+        "t": "The best hackers want to do good",
+        "l": "The strongest programmers can work anywhere, so most choose work that makes the world better.",
+        "b": "Graham counts potential employees as the most important allies in the long run. A great programmer is worth far more than a mediocre one, and attracting the best, as Google did, is a big advantage. Those people aren't desperate for a job, so the mission matters to them.",
+        "q": "And the very best hackers tend to be idealistic.",
+        "p": "Help"
+       },
+       {
+        "t": "People rally around the benevolent",
+        "l": "Investors, customers, partner companies and future employees all tend to take the side of a company trying to help the world.",
+        "k": "join",
+        "b": "Octopart shows the instinct in an investor and the hackers show it in recruits. Together they show the general pattern: goodness turns bystanders into supporters, and an underdog fighting a bully gets the most support of all.",
+        "q": "If you're benevolent, people will rally around you: investors, customers, other companies, and potential employees.",
+        "p": "Help"
+       }
+      ]
+     },
+     {
+      "t": "Being good is a compass",
+      "l": "The biggest benefit is that \"do whatever's best for your users\" tells a tiny team what to do among a thousand choices.",
+      "c": [
+       {
+        "t": "Do whatever's best for your users",
+        "l": "A startup has two or three people and a thousand possible moves, and this one rule picks among them.",
+        "b": "Graham calls it the answer that carries you through everything you need to do. It even settles questions that seem unrelated, like how to raise money.",
+        "q": "You can hold onto this like a rope in a hurricane, and it will save you if anything can.",
+        "p": "Compass"
+       },
+       {
+        "t": "Win investors through your users",
+        "l": "Instead of talking investors into it, make something users love enough to tell friends, and the growth convinces investors for you.",
+        "b": "A good salesman might charm investors. The surer route is a product people spread on their own. That kind of growth compounds quickly, and any investor finds it persuasive.",
+        "e": "A startup whose users keep inviting their friends doesn't need a polished pitch. Its growth chart is the pitch."
+       },
+       {
+        "t": "Goodness is stateless, like telling the truth",
+        "l": "A liar has to remember every past lie, but someone telling the truth doesn't, and being good works the same way.",
+        "b": "**Stateless** is a programming word for a process that needs no memory of past steps to decide the next one. If your only rule is to help, you never have to track hidden motives or keep your stories straight. That matters most where things move fast.",
+        "q": "Being good is a particularly useful strategy for making decisions in complex situations because it's stateless.",
+        "p": "Compass"
+       },
+       {
+        "t": "Y Combinator's rule at scale",
+        "l": "Advising 57 live startups at once, YC can only work by doing what's best for the founders, because nobody could keep track of ulterior motives.",
+        "b": "Graham says this isn't because the YC partners are especially kind. With that many companies, any strategy that needs remembering private angles collapses. Doing good is simply the algorithm that still works.",
+        "q": "Not because we're particularly benevolent, but because it's the only algorithm that works on that scale.",
+        "p": "Compass"
+       },
+       {
+        "t": "Goodness makes you decisive",
+        "l": "A single honest rule that needs no memory lets a small team make fast, consistent decisions, even about money.",
+        "k": "join",
+        "b": "Users' needs pick the next move, users bring the investors, statelessness keeps choices quick, and YC's experience shows the rule holding up under heavy load. This is why Graham ranks decisiveness as the most important of the three benefits.",
+        "e": "Faced with a choice between a feature users keep asking for and a trick that inflates sign-ups, the compass answers at once."
+       }
+      ]
+     },
+     {
+      "t": "Hard to kill, well helped, quick to decide",
+      "l": "Together the three forces explain why benevolent startups survive: they don't give up, others back them, and they always know the next step.",
+      "k": "join",
+      "b": "Morale keeps the founders working through near-death moments. Help brings money, customers and great people. The compass keeps a small team pointed in one direction. Each covers a different way startups usually fail: quitting, isolation and confusion."
+     }
+    ]
+   },
+   {
+    "t": "Be good because it works, not to look pious",
+    "l": "Graham isn't preaching virtue. He recommends being good as strategy and even as a design spec, and that only works if the good is real and effective.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Good spoken as a second language",
+      "l": "Graham insists he isn't a particularly good person, so his case for goodness rests on results, not character.",
+      "b": "As a child he was \"firmly in the camp of bad,\" partly because adults seemed to use \"good\" to mean \"quiet.\" Nobody calls him a great guy; the best he gets is \"he means well.\" So this is not sanctimonious, holier-than-thou goodness. It is a tool he uses because it pays.",
+      "q": "At best I speak good as a second language.",
+      "p": "Compass"
+     },
+     {
+      "t": "Good intentions aren't good effects",
+      "l": "Openly benevolent businesses are underrated mainly because the people who usually start them do it badly.",
+      "b": "Graham points at rich kids, \"trustafarians,\" who start vaguely benevolent businesses that either push a dubious political agenda or are run weakly. An organic farm is at least plainly kind, but it doesn't help people on Google's scale.\n\nThe common flaw is a lack of accountability: these projects assume meaning well guarantees doing well.",
+      "q": "They act as if having good intentions were enough to guarantee good effects.",
+      "p": "Notes"
+     },
+     {
+      "t": "Goodness as values, strategy and design spec",
+      "l": "Real benevolence, held to account by results, guides a company's values, its strategy and even how it builds software, which goes further than simply avoiding evil.",
+      "k": "join",
+      "b": "Graham doesn't claim to be a saint, and well-meant projects often fail. Both point the same way: what counts is helping people effectively. That moves past Google's \"Don't be evil,\" which only forbids harm, to an active rule. Build what genuinely serves users and let that shape every choice.\n\nThis ties the essay together. The charity-like startups, the youthful companies and the hard-to-kill, well-helped, decisive founders all come from the same practice of being good in fact, not just in name.",
+      "q": "It will work not just as a statement of \"values,\" but as a guide to strategy, and even a design spec for software.",
+      "p": "Compass"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

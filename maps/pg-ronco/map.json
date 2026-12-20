@@ -1,0 +1,176 @@
+{
+ "slug": "pg-ronco",
+ "title": "The Ronco Principle",
+ "author": "Paul Graham",
+ "year": "2015",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Paul Graham essay, January 2015 (paulgraham.com). No page numbers; quotes are cited by paragraph of the main text, counted from the top.",
+  "url": "https://paulgraham.com/ronco.html"
+ },
+ "tree": {
+  "t": "You can't seem good without being good",
+  "l": "When everyone can find out how you behave and nobody can predict who will matter later, the only reliable way to look trustworthy is to actually be trustworthy.",
+  "b": "Graham starts from one person, the investor Ron Conway, and asks why the most powerful investor in Silicon Valley is also the nicest. His answer is that this is not a coincidence. In the startup world, goodness is what *produces* the power.\n\nTwo features of that world explain it. It is **transparent**, so bad behavior gets around. It is **unpredictable**, so you can't work out in advance whom you can afford to mistreat. Together these make faking goodness too hard, and real goodness the winning strategy.",
+  "q": "In a sufficiently connected and unpredictable world, you can't seem good without being good.",
+  "p": "para 11",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham noticed, after arriving in Silicon Valley, that the investor in more top startups than anyone else was also unusually decent.",
+    "k": "context",
+    "b": "Ron Conway (\"Ronco\") is an angel investor who backed Google, Facebook and Twitter, among many others. Graham, cofounder of Y Combinator, first took Conway's benevolence as a lucky accident and only later saw it as the cause of his success. The essay was read in draft by Sam Altman and Jessica Livingston."
+   },
+   {
+    "t": "Ronco became powerful by being good",
+    "l": "Conway's goodness isn't a nice extra on top of his success; it is the reason the best deals come to him.",
+    "q": "It was by being benevolent that Ronco became so powerful.",
+    "p": "para 3",
+    "c": [
+     {
+      "t": "His big deals all came by referral",
+      "l": "Conway didn't hunt down Google, Facebook or Twitter; other people sent them to him.",
+      "b": "In startup investing, the hardest part is getting into the best companies at all. Conway gets in because people who know about a promising startup point it his way. Twitter, for instance, was referred by its own cofounder, Evan Williams.",
+      "e": "A founder raising money asks a friend which investor to talk to first, and the friend says \"Ron, he's a good guy.\""
+     },
+     {
+      "t": "People refer deals to proven good guys",
+      "l": "People recommend an investor to their friends only when they trust him to treat those friends well.",
+      "b": "A referral puts the referrer's own reputation on the line. Nobody wants to send a friend to someone who will cheat them, so referrals flow toward people with a long record of fair dealing."
+     },
+     {
+      "t": "Good is not the same as soft",
+      "l": "Being good doesn't mean letting people walk over you; Conway gets angry, but only at real wrongdoing and without malice.",
+      "b": "Graham compares him to an Old Testament figure: he will punish you if you deserve it, but his anger is about justice, not spite. Goodness here means being fair and consistent, not just pleasant.",
+      "q": "He will smite you in his just wrath, but there's no malice in it.",
+      "p": "para 4"
+     },
+     {
+      "t": "Goodness is his deal flow",
+      "l": "Because trust is what brings in the referrals, being good is the engine of his investing, not a cost to it.",
+      "k": "join",
+      "b": "The referrals are where the deals come from, people only refer to those they trust, and his goodness is the tough, fair kind that earns that trust. Put together, his character is literally his pipeline of investments."
+     }
+    ]
+   },
+   {
+    "t": "Real goodness is costly but now pays",
+    "l": "Actually being good is a pricey way to get a good reputation, yet in startups today it is what the winners do.",
+    "c": [
+     {
+      "t": "Seeming good wins trust everywhere",
+      "l": "In almost any field, people deal more readily with someone they think is good.",
+      "b": "This part is old news. A good reputation makes people trust you, and trust makes everything easier: deals, partnerships, hiring."
+     },
+     {
+      "t": "Being good is the expensive way",
+      "l": "If all you want is a good reputation, actually behaving well toward everyone can look like paying far more than you need to.",
+      "b": "A cynic would say: be nice to the people who matter and save effort on the rest. To an *amoral* person (someone who doesn't care about right and wrong for its own sake), genuine goodness looks like overkill.",
+      "q": "But actually being good is an expensive way to seem good.",
+      "p": "para 5"
+     },
+     {
+      "t": "The top investors are the most upstanding",
+      "l": "Plenty of investors are jerks, but on average, the more decent an investor is, the better they do.",
+      "b": "Graham is careful about the claim. He isn't saying the nicest investor always earns the most. He's saying that if you plotted kindness against returns, you would see a clear upward slope.",
+      "e": "Like height and basketball skill: not a perfect ranking, but a clear pattern."
+     },
+     {
+      "t": "This wasn't true twenty years ago",
+      "l": "Graham wouldn't have said the best investors were the most upstanding two decades earlier, so something must have changed.",
+      "b": "This is what turns the observation into an argument. If goodness only recently started to pay, the cause must be some recent change in how the startup world works."
+     },
+     {
+      "t": "Something made the costly path pay",
+      "l": "The startup world changed in a way that makes faking goodness fail where genuine goodness now succeeds.",
+      "k": "join",
+      "b": "Seeming good always helped, being good always cost more, and yet now the genuinely good come out ahead, which they didn't before. The gap between seeming and being must have closed. Graham names the two changes that closed it: more transparency and more unpredictability."
+     }
+    ]
+   },
+   {
+    "t": "Transparency exposes bad behavior",
+    "l": "When an investor mistreats a founder today, word spreads, and that investor starts losing deals.",
+    "c": [
+     {
+      "t": "Mistreatment of founders gets around",
+      "l": "Even when a story never reaches the press, other founders hear about it.",
+      "b": "Founders talk to each other constantly. A bad experience with an investor becomes a warning passed along through that network.",
+      "q": "When an investor maltreats a founder now, it gets out.",
+      "p": "para 9"
+     },
+     {
+      "t": "Y Combinator sees across many startups",
+      "l": "Groups like Y Combinator collect experiences from so many companies that they get a fairly complete picture of how each investor behaves.",
+      "b": "One founder's bad story might be dismissed. When an organization hears from hundreds of founders, patterns become impossible to hide."
+     },
+     {
+      "t": "Bad behavior now has a price",
+      "l": "Since mistreatment becomes known and known mistreatment costs deals, behaving badly is no longer free.",
+      "k": "join",
+      "b": "Word travels between founders, and aggregators like Y Combinator make the picture complete. The result is that a two-faced investor can't keep the nasty face hidden, and pays for it in lost deals."
+     }
+    ]
+   },
+   {
+    "t": "Unpredictability makes two-faced behavior unworkable",
+    "l": "If you can't tell who will be important later, you can't safely choose whom to mistreat.",
+    "b": "Graham calls this effect more subtle than transparency. It doesn't punish bad behavior directly. Instead it raises the amount of work needed to be inconsistent.",
+    "c": [
+     {
+      "t": "Being two-faced needs a map of who matters",
+      "l": "To be nice only where it pays, you have to know who is worth being nice to.",
+      "b": "Selective niceness is a strategy, and every strategy needs information. The faker has to sort people into \"important, treat well\" and \"unimportant, safe to ignore or abuse\"."
+     },
+     {
+      "t": "Fast change erases the map",
+      "l": "In startups, a nobody today can be a powerful CEO in two years, so nobody can reliably sort people by future importance.",
+      "q": "The random college kid you talk to today might in a couple years be the CEO of the hottest startup in the Valley.",
+      "p": "para 10",
+      "e": "The student you brush off at a meetup turns out to be the founder everyone wants to invest in a few years later."
+     },
+     {
+      "t": "Only the genuinely good can be nice to everyone",
+      "l": "If you must be nice to everyone, all the time, only people who are actually good can keep it up.",
+      "k": "join",
+      "b": "Two-faced behavior requires knowing who matters, and fast change makes that impossible to know. So the safe policy is to treat everyone well. But keeping up good behavior toward everyone, every day, is exhausting to fake. In practice, the people who manage it are the ones for whom it is natural.",
+      "q": "If you can't tell who to be nice to, you have to be nice to everyone.",
+      "p": "para 10"
+     }
+    ]
+   },
+   {
+    "t": "Genuine goodness is the future, everywhere",
+    "l": "As the whole world grows more connected and unpredictable, being truly good stops being a luxury and becomes the way to succeed.",
+    "k": "join",
+    "b": "Conway's referral-driven power shows that goodness can be a source of success. The evidence on investors shows it now pays in startups. Transparency makes faked goodness get caught, and unpredictability makes it too much work to sustain. Together they mean that seeming good and being good have merged, and the trend is spreading beyond startups.",
+    "c": [
+     {
+      "t": "Ron got there by accident, not strategy",
+      "l": "Conway didn't calculate that goodness would pay and force himself into it; behaving any other way would just feel unnatural to him.",
+      "b": "This matters for the argument. If goodness were a tactic, it would be exactly the kind of performance the new world exposes. Conway is the model precisely because his goodness isn't a performance. He was simply already suited to a world that hadn't arrived yet.",
+      "q": "It would feel unnatural to him to behave any other way.",
+      "p": "para 12"
+     },
+     {
+      "t": "The trend reaches beyond startups",
+      "l": "Startups are just further along; almost every field is becoming more transparent and less predictable.",
+      "b": "The startup world is an early, extreme case. As information spreads faster and careers and fortunes shift more quickly elsewhere, the same pressure that rewards Conway will apply more widely."
+     },
+     {
+      "t": "Being truly good puts you ahead",
+      "l": "The people who will thrive as the world catches up are those who are already genuinely good, not those trying to look it.",
+      "k": "join",
+      "b": "Conway shows the payoff comes to those for whom goodness is natural, and the trend shows the rest of the world is moving toward the conditions that reward it. So the lesson of the essay points forward: real goodness is not just right, it is increasingly the practical way to win."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

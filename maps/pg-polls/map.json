@@ -1,0 +1,177 @@
+{
+ "slug": "pg-polls",
+ "title": "Bradley's Ghost",
+ "author": "Paul Graham",
+ "year": "2004",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Web essay on paulgraham.com, November 2004 (no page numbers; p gives the paragraph number, counting the opening note as paragraph 1)",
+  "url": "https://paulgraham.com/polls.html"
+ },
+ "tree": {
+  "t": "Exit polls missed because quiet conservatives stayed silent",
+  "l": "The 2004 exit polls overstated Kerry's vote because many Bush voters, sensing their views were looked down on, would not tell pollsters how they voted.",
+  "b": "Paul Graham asks a narrow question: not why Kerry lost, but why the exit polls got it so wrong. His answer is a version of the **Bradley effect**, where people hide a vote they fear will make them look bad.\n\nHe argues that in the US the people who set the tone, the *elite*, held liberal values, while ordinary voters were more socially conservative. Conservatives who felt awkward about that gap stayed quiet when a stranger asked. Kerry voters, who felt virtuous, answered gladly. That one-sided silence tilts the poll.",
+  "q": "When the values of the elite are liberal, polls will tend to underestimate the conservativeness of ordinary voters.",
+  "p": "para 12",
+  "c": [
+   {
+    "t": "Written in post-election gloom, then shelved",
+    "l": "Graham wrote this right after the 2004 election, buried it because he was depressed about the result, and published it later when it still seemed right.",
+    "b": "The opening note tells us the author was not a neutral observer. He was unhappy with the outcome. That matters for reading the essay: it is someone trying to explain a result he disliked, and deciding the explanation held up when he looked again later.",
+    "k": "context"
+   },
+   {
+    "t": "The polls were wrong in one direction",
+    "l": "The exit polls didn't just miss. They missed the same way in every swing state, always overestimating Kerry.",
+    "b": "A random error scatters. Sometimes it helps one side, sometimes the other. What Graham points out is a *pattern*: the miss always leaned toward Kerry. A pattern like that means something specific was pushing the numbers.",
+    "c": [
+     {
+      "t": "Ohio flipped from Kerry win to Kerry loss",
+      "l": "Exit polls gave Kerry Ohio 52 to 48, but he actually lost it 49 to 51.",
+      "e": "It's like a weather app promising sun at 52 percent confidence, and then it rains. Except here the app made the same mistake in every nearby town."
+     },
+     {
+      "t": "Every swing state leaned the same way",
+      "l": "In Florida the polls showed a dead heat, but Bush won 52 to 47, and every other swing state was off in Kerry's favour too.",
+      "q": "In every swing state they overestimated the Kerry vote.",
+      "p": "para 3"
+     },
+     {
+      "t": "The numbers were late, then quietly changed",
+      "l": "These weren't early guesses. They were midnight figures, long after polls closed, yet by the next afternoon they had been adjusted to match the real count.",
+      "b": "Graham flags this as odd and suspects the poll runners adjusted their figures once they saw actual returns. He sets it aside as a separate issue. It still supports his point: the raw exit poll data, before any fixing, really was skewed.",
+      "q": "The only way I can imagine this happening is if those in charge of the exit polls cooked the books after seeing the actual returns.",
+      "p": "para 4"
+     },
+     {
+      "t": "A one-sided miss needs a one-sided cause",
+      "l": "Because the error always favoured Kerry, the explanation has to be something that affected Bush voters and Kerry voters differently.",
+      "b": "The Ohio miss shows the error was big enough to change the winner. The swing state pattern shows it was systematic. The late timing shows it wasn't just early noise. Together they rule out bad luck and send Graham looking for a bias built into how the polls work.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "How an exit poll can go wrong",
+    "l": "Exit polls should be very accurate, so the error has to come from the people who refuse to answer.",
+    "c": [
+     {
+      "t": "Asking what people just did",
+      "l": "An exit poll asks about a vote already cast, so in principle there is no guessing about future intentions.",
+      "b": "Ordinary polls ask what you *plan* to do, and people change their minds. An exit poll catches you walking out of the booth. That should make it far more reliable.",
+      "q": "You're not asking people what they would do. You're asking what they just did.",
+      "p": "para 6"
+     },
+     {
+      "t": "Some people won't answer",
+      "l": "Pollsters ask, say, every 20th voter, but some refuse, and dropping them would spoil the random sample.",
+      "b": "A **random sample** works because everyone has the same chance of being counted. If refusers are simply left out, the sample only represents people willing to talk, which may be a different group."
+     },
+     {
+      "t": "Pollsters guess the refusers' votes",
+      "l": "For people who refuse, pollsters note age, race and sex and estimate how someone like that probably voted.",
+      "e": "If a 60-year-old white man declines, the pollster fills in his vote using how other 60-year-old white men answered."
+     },
+     {
+      "t": "Guessing only works if silence is random",
+      "l": "Filling in refusers is fine unless the people who stay quiet tend to vote one way, and in 2004 they may have.",
+      "b": "Accuracy depends on asking about a finished act. Refusals threaten it. The pollsters' patch, guessing from demographics, assumes refusers vote like talkers of the same age, race and sex. If Bush voters were more likely to refuse, the patch quietly assigns some of their votes the wrong way.",
+      "q": "This works so long as there is no correlation between who people vote for and whether they're willing to talk about it.",
+      "p": "para 8",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The Bradley effect is the precedent",
+    "l": "Voters have hidden their real choice from pollsters before, when they feared it would make them look bad.",
+    "c": [
+     {
+      "t": "Tom Bradley lost despite leading",
+      "l": "Tom Bradley, the black mayor of Los Angeles, lost a race for governor of California even though polls showed him comfortably ahead."
+     },
+     {
+      "t": "Voters feared their motives would show",
+      "l": "Some voters didn't want to admit voting against a black candidate, in case people suspected racism, and Graham adds that the suspicion was perhaps correct.",
+      "q": "Apparently voters were afraid to say they planned to vote against him, lest their motives be (perhaps correctly) suspected.",
+      "p": "para 5"
+     },
+     {
+      "t": "People hide votes that might look bad",
+      "l": "Whenever a choice carries a social stigma, polls will undercount it, and Graham thinks a variant of this hit the 2004 exit polls.",
+      "b": "Bradley's loss gives the mechanism: a gap between what people do privately and what they will say to a stranger. Graham's move is to swap race for a broader stigma, being openly socially conservative.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Elite values make conservatism embarrassing",
+    "l": "Graham argues the people who set the tone in the US held liberal values, so more conservative ordinary voters felt a little ashamed of their views.",
+    "c": [
+     {
+      "t": "Ordinary people are more conservative than the elite",
+      "l": "Graham thinks the average American is more socially conservative than the elite's values, which he calls 'NPR values', and that both parties would agree.",
+      "b": "**NPR values** is his shorthand for the outlook of educated, liberal opinion leaders, named after National Public Radio. Some voters proudly reject those values. Others feel quietly awkward about not sharing them.",
+      "q": "others feel a little nervous about it, as if they had bad table manners.",
+      "p": "para 9"
+     },
+     {
+      "t": "Religious views on homosexuality go private",
+      "l": "Many deeply religious Americans hold views on homosexuality that elite values call homophobic, so they keep those views but stop saying them out loud.",
+      "q": "I think what many do is keep their opinions, but keep them to themselves.",
+      "p": "para 10"
+     },
+     {
+      "t": "Belief and expected belief split apart",
+      "l": "People can know exactly what they think while also knowing what they are supposed to think.",
+      "q": "They know what they believe, but they also know what they're supposed to believe.",
+      "p": "para 11"
+     },
+     {
+      "t": "Strangers get the approved answer",
+      "l": "Asked by a pollster about something like gay marriage, such people often give the acceptable answer instead of their real one.",
+      "b": "The gap between elite and ordinary values creates the nervousness. The religion example shows how a view gets pushed into private. The split between real and expected belief means there are two answers ready. A stranger with a clipboard gets the safe one, or nothing.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Virtue talks, defiance stays quiet",
+    "l": "Kerry voters felt good about their vote and happily reported it, while Bush voters were more likely to keep quiet, so the poll leaned toward Kerry.",
+    "b": "This is where the parts come together. The polls missed one way. Exit polls can only miss through who refuses. The Bradley effect shows people refuse when a vote carries stigma. Elite values put that stigma on conservative views. So the refusers were disproportionately Bush voters, and the demographic guessing could not catch it.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Kerry voters felt virtuous",
+      "l": "Since elite values said to vote Kerry, his voters felt they had done the right thing and were eager to tell pollsters.",
+      "e": "It's like asking people leaving a gym whether they worked out. Those who did are happy to say so."
+     },
+     {
+      "t": "No Kerry vote was a secret act",
+      "l": "Nobody voted Kerry as quiet rebellion, so Kerry voters had no reason to dodge the question.",
+      "q": "No one who voted for Kerry did it as an act of quiet defiance.",
+      "p": "para 12"
+     },
+     {
+      "t": "Some Bush voters kept their vote hidden",
+      "l": "A meaningful number of Bush voters may simply have declined to say who they voted for.",
+      "b": "Graham presents this as the likeliest explanation, not a proven fact. He calls it the leading theory for why the polls were so far off."
+     },
+     {
+      "t": "Polls tilt toward whatever is respectable",
+      "l": "Whenever one side's vote feels virtuous and the other's feels slightly shameful, polls will overcount the virtuous side.",
+      "b": "Eager Kerry voters raised his share among those who answered. With no Kerry voters hiding, nothing balanced the silent Bush voters. The general rule follows: when elite values lean liberal, polls underestimate how conservative ordinary voters are. Pollsters measure what people are willing to say, and that is shaped by what is respectable.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,205 @@
+{
+ "slug": "pg-google",
+ "title": "How to Start Google",
+ "author": "Paul Graham",
+ "year": "2024",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Essay version of a talk, March 2024, from paulgraham.com. It has no page numbers, so quotes are cited by the part of the talk they come from (intro, technology, ideas, cofounders, conclusion, notes).",
+  "url": "https://paulgraham.com/google.html"
+ },
+ "tree": {
+  "t": "Build your own projects, and do well in school",
+  "l": "To reach the point where you could start the next Google, teenagers should build things they care about and get into the best university they can.",
+  "b": "Graham says a startup founder needs three things: skill in some technology, an idea, and cofounders.\n\nHis surprise is that one habit supplies all three: working on your own projects. Doing well in school adds the last piece, because good universities are where most future cofounders are.",
+  "q": "You need to be good at some kind of technology, you need an idea for what you're going to build, and you need cofounders to start the company with.",
+  "p": "Intro",
+  "c": [
+   {
+    "t": "A talk to teenagers by a startup funder",
+    "l": "Graham gave this talk to 14 and 15 year olds, drawing on almost two decades of funding startups at Y Combinator.",
+    "b": "Many schools feel they should teach students something about startups. This talk is what Graham thinks they should say.\n\nHe and his wife Jessica Livingston started **Y Combinator** in 2005. It works like a startup factory and has funded over 4000 startups, so he has watched closely what founders actually need.",
+    "k": "context"
+   },
+   {
+    "t": "Starting a company beats getting a job",
+    "l": "You don't have to get a job, because you can start your own company, and the Google end of that path is what this talk is about.",
+    "c": [
+     {
+      "t": "Harder work, but no boss",
+      "l": "Running your own company means more work than a job, but it is more exciting and nobody tells you what to do.",
+      "b": "Graham calls it a trick for avoiding a job, not for avoiding work. Founders usually work harder than employees. What they escape is the annoying part of a job, above all having a boss, and they get to work on their own project instead of someone else's."
+     },
+     {
+      "t": "Founding is how people get really rich",
+      "l": "Almost everyone on published lists of the richest people got there by starting their own company.",
+      "q": "If you look at the lists of the richest people that occasionally get published in the press, nearly all of them did it by starting their own companies.",
+      "p": "Intro"
+     },
+     {
+      "t": "Nobody knows at the start it's Google",
+      "l": "When you begin, all you can know is that the idea seems worth pursuing, not whether it will be worth billions or fail.",
+      "b": "Larry Page and Sergey Brin would have been stunned to hear their company would one day be worth over a trillion dollars. So \"how to start Google\" really means getting to the point where your company has the same odds Google had on day one.\n\nGraham admits in a note that the two \"Google\"s in his sentence mean different things, but he keeps it because it sounds zippier.",
+      "q": "I mean I'm going to tell you how to get to the point where you can start a company that has as much chance of being Google as Google had of being Google.",
+      "p": "Intro"
+     },
+     {
+      "t": "The goal is getting into position",
+      "l": "Since no one can plan a Google, what a teenager can do is become someone ready to start a company with a real shot.",
+      "b": "Each sibling shapes the target. A company of your own is worth wanting because of the freedom and the wealth. Because nobody can foresee a Google, the useful aim is to be ready when a promising idea appears. The rest of the talk is about how to get ready.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Get good at technology through projects",
+    "l": "The way to become skilled, and to choose which skill, is the same: work on your own projects about whatever interests you.",
+    "c": [
+     {
+      "t": "Follow interest, not predictions",
+      "l": "Nobody can predict whether gene editing, AI or rockets will matter most, so pick what excites you and you'll work harder at it.",
+      "b": "If you really can't choose, Graham suggests programming. It has been where the median startup came from for 30 years and probably will be for the next 10.",
+      "q": "Just work on whatever interests you the most.",
+      "p": "Technology"
+     },
+     {
+      "t": "Classes aren't enough",
+      "l": "You can get a top computer science degree and still be bad at programming, which is why tech companies all give coding tests.",
+      "b": "Projects teach faster than classes. If you're writing a game and want something in it that you don't know how to do, you'll work it out much faster than a class would teach it to you.",
+      "e": "A company hiring a programmer ignores the famous university on the CV and asks them to solve a coding problem on the spot.",
+      "q": "They know grades and exam results prove nothing.",
+      "p": "Technology"
+     },
+     {
+      "t": "Technology means making things",
+      "l": "Anything you could describe with \"make\" or \"build\" counts, like welding, sewing clothes or making videos, as long as you produce instead of consume.",
+      "e": "Writing computer games counts. Only playing them doesn't.",
+      "q": "The critical distinction is whether you're producing or just consuming.",
+      "p": "Technology"
+     },
+     {
+      "t": "Projects can be playful and many",
+      "l": "Your projects don't need to be serious, and learning several unrelated things often pays off in ways nobody can foresee.",
+      "b": "Probably 90% of programmers start out building games for themselves and their friends. That is exactly what a 15 year old should be doing.\n\nSteve Jobs studied calligraphy as a teenager just because it interested him. Years later the Macintosh arrived just as computers could display book-like lettering, and Jobs was one of the few people in computing who really understood graphic design. He also learned electronics, which was even more valuable.",
+      "e": "Jobs's calligraphy hobby helped Apple win on screen typefaces."
+     },
+     {
+      "t": "Seven years of practice makes you good",
+      "l": "Start building now and by 22 you'll have practiced for seven years, enough to get really good at almost anything.",
+      "b": "The siblings add up to plain practice, the same way people get good at violin or football. Interest keeps you going. Projects teach faster than classes. Making, not consuming, is what counts. Play and variety keep it fun and give you unexpected edges. Begin at 15 and the years add up by the time you could found a company.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Skill reveals startup ideas",
+    "l": "Getting ideas seems like the hard part, but once you're good at a technology you start seeing what's missing everywhere.",
+    "c": [
+     {
+      "t": "Experts see the sticking door",
+      "l": "A skilled person sees dotted outlines around missing things that everyone else has learned to put up with.",
+      "b": "A shop near Graham's house has had a sign for years warning that its door is hard to close. To the staff it seems like a law of nature. A carpenter would just plane off the part that sticks. For a programmer, missing software becomes just as obvious.",
+      "e": "A shop puts up a sign about a sticky door instead of fixing it.",
+      "q": "Once you're good at some technology, when you look at the world you see dotted outlines around the things that are missing.",
+      "p": "Ideas"
+     },
+     {
+      "t": "Great companies began as projects",
+      "l": "Facebook, Apple and Google all started as things their founders built for fun or need, not as companies.",
+      "b": "- **Facebook**: in 2002 Harvard still had no online student directory for the whole university. Zuckerberg wrote one, almost overnight, and had thousands of users.\n- **Apple**: Wozniak just wanted to build his own computer. Jobs suggested selling the plans.\n- **Google**: early search engines didn't rank results by importance, which got worse as the web grew. Page and Brin decided to show the pages that mattered most first.",
+      "q": "Projects aren't just the best way to learn about technology. They're also the best source of startup ideas.",
+      "p": "Ideas"
+     },
+     {
+      "t": "Good ideas never look obvious",
+      "l": "If a great startup idea were obvious, someone would already have done it, so young founders should trust their instincts about what's interesting.",
+      "b": "That is why the best startups grow out of projects that weren't meant to be startups. You aren't trying to build a company, you're following what interests you.",
+      "q": "And if you're young and good at technology, then your unconscious instincts about what's interesting are better than your conscious ideas about what would be a good company.",
+      "p": "Ideas"
+     },
+     {
+      "t": "Build for yourself and your friends",
+      "l": "The biggest mistake young founders make is building for some mysterious group of other people instead of for themselves and their friends.",
+      "b": "The test is whether your friends really use it, not out of loyalty, but because they'd be sad if you shut it down. It may not look like a startup and may not obviously make money. Graham says there's a way.\n\nIn a note he adds that this isn't the only source of ideas. It's the best one for young founders, who know least about what other people want and whose own wants best predict what people will want later."
+     },
+     {
+      "t": "All you need is something friends want",
+      "l": "A startup idea only has to be something your friends actually want, and skilled people find those everywhere.",
+      "b": "Skill makes the sticking doors visible. Projects are where you fix them. Not looking obvious is a good sign, and your friends are the first real test. Together that shrinks the frightening search for \"the idea\" to a simple check.",
+      "q": "What you need in a startup idea, and all you need, is something your friends actually want.",
+      "p": "Ideas",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Find cofounders by building with them",
+    "l": "The best startups have two or three founders, and you find them the same way you find everything else here: by doing projects together.",
+    "c": [
+     {
+      "t": "Only working together reveals a cofounder",
+      "l": "You need someone good at what they do whom you work well with, and you can only judge that by working with them.",
+      "q": "What you need in a cofounder is someone who's good at what they do and that you work well with, and the only way to judge this is to work with them on things.",
+      "p": "Cofounders"
+     },
+     {
+      "t": "Selective universities gather future founders",
+      "l": "Successful startups mostly come from the most selective universities, because getting in filters for smart, determined people.",
+      "b": "Graham doesn't credit the famous names or better teaching. Getting in is hard, so the people who do are mostly smart and determined. They make the best cofounders, and also the best early employees. Page and Brin began Google by hiring the smartest people they knew from Stanford.",
+      "q": "What's driving this is simply the difficulty of getting in.",
+      "p": "Cofounders"
+     },
+     {
+      "t": "Arbitrary admissions test determination",
+      "l": "US admissions make applicants jump through pointless hoops, which by accident picks exactly the qualities founders need.",
+      "b": "The more arbitrary a test, the less it measures intelligence and the more it measures determination and resourcefulness. Graham calls those the two most important qualities in founders. So US admissions departments pick founders better than they would if they were better at picking students.",
+      "q": "But the more arbitrary a test, the more it becomes a test of mere determination and resourcefulness.",
+      "p": "Note 3"
+     },
+     {
+      "t": "University isn't the only place",
+      "l": "Some founders meet elsewhere, but universities are still the main source of cofounders.",
+      "e": "Twitch's founders met at age seven, and Stripe's founders are brothers who met when the younger one was born."
+     },
+     {
+      "t": "Cofounders and ideas come together",
+      "l": "Because the best ideas grow from projects with the people who become your cofounders, finding one tends to bring the other.",
+      "b": "Working together shows who is a good partner. Selective universities, and even their odd admissions, collect people worth partnering with. Other routes exist but are rarer. Put together, the place to meet cofounders is also where ideas get born, because those ideas come out of shared projects.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Just two things: build, and study",
+    "l": "The whole path to starting a startup comes down to building your own things and doing as well in school as you can.",
+    "q": "That's it, just two things, build stuff and do well in school.",
+    "p": "Conclusion",
+    "k": "join",
+    "c": [
+     {
+      "t": "One habit answers three questions",
+      "l": "Projects make you skilled, show you ideas and reveal cofounders, so one habit covers all three needs.",
+      "b": "Graham even jokes about it with his audience (\"Do you notice a theme here?\"). Each time he asks how to get one of the three ingredients, the answer comes out the same: projects."
+     },
+     {
+      "t": "Even dull classes matter",
+      "l": "Graham admits students won't like it, but good grades, even in memorization subjects, are the ticket into the university where cofounders are.",
+      "b": "This doesn't contradict \"classes aren't enough\". Classes won't make you good at technology, but grades open the door to the best pool of future partners and employees."
+     },
+     {
+      "t": "Skill plus people makes a founder",
+      "l": "Building gives you the skill and the ideas, and school puts you among the people, which is everything you need to have Google's odds.",
+      "b": "The projects habit covers skill and ideas and lets you test partners. Good grades get you into the place where the best partners gather. A teenager who does both arrives at 22 able to start something with as much chance of becoming Google as Google had.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,217 @@
+{
+ "slug": "pg-newideas",
+ "title": "Crazy New Ideas",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Paul Graham essay, May 2021 (paulgraham.com). No page numbers, so quotes cite the paragraph of the main text or the numbered note.",
+  "url": "https://paulgraham.com/newideas.html"
+ },
+ "tree": {
+  "t": "Crazy ideas from reasonable experts deserve bets",
+  "l": "When a sensible expert proposes something that sounds absurd, the smart move is to take it seriously and ask questions, because that is how big breakthroughs start.",
+  "b": "Graham names one opinion he would be afraid to say in public: \"That will never work\", aimed at a preposterous-sounding idea from someone who is both an expert and reasonable.\n\nHe argues that such ideas are worth more than they look. Most people dismiss them for bad reasons. The deepest reason is that we all think inside the current way of seeing things. The answer is to ask, to study how new ideas are born, and to help the people who have them.",
+  "q": "Someone proposes an idea that sounds crazy, most people dismiss it, then it gradually takes over the world.",
+  "p": "para. 2",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham draws on the history of science and on Thomas Kuhn's idea of the paradigm to explain a fear he has about dismissing ideas.",
+    "k": "context",
+    "b": "Graham is an essayist and startup investor who spends much of his time judging early, unproven ideas. He starts from a personal reluctance: he would hate to be the one who publicly said a strange idea could never work.\n\nHe credits Thomas Kuhn's *The Structure of Scientific Revolutions* for the sense of \"paradigm\" he uses. He also recommends Kuhn's *The Copernican Revolution* and Rupert Hall's *From Galileo to Newton* as books that put you inside the heads of people living through a new idea."
+   },
+   {
+    "t": "Implausibility flips into a good sign",
+    "l": "Coming from a competent, sensible person, an idea's craziness stops being a warning and becomes a hint that it could be big.",
+    "c": [
+     {
+      "t": "Most crazy ideas really are bad",
+      "l": "Ordinarily an absurd-sounding idea is just wrong and can safely be ignored.",
+      "b": "Graham does not romanticize every wild notion. When an average person proposes something implausible, the implausibility is evidence that they don't know what they're talking about. The exception he cares about is narrow: ideas from people who are both experts and reasonable."
+     },
+     {
+      "t": "A reasonable proposer knows how it sounds",
+      "l": "A sensible person sees that the idea sounds wrong and proposes it anyway, so they probably know something you don't.",
+      "b": "Being reasonable means being aware of how your claim will land. If such a person still puts their name to it, the most likely explanation is that they have information or insight that outsiders lack.",
+      "q": "If the person proposing the idea is reasonable, then they know how implausible it sounds. And yet they're proposing it anyway.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Deep expertise is the likely source",
+      "l": "Whatever hidden knowledge the person has probably comes from years of working deep in a field.",
+      "b": "Expertise is where the private knowledge comes from. In a note Graham adds that the expertise can come from a different field, and that these crossovers are especially promising, because an outsider brings tools the insiders don't have.",
+      "e": "A physicist who moves into biology might see a pattern that biologists, trained differently, never thought to look for."
+     },
+     {
+      "t": "The craziest correct ideas matter most",
+      "l": "Like prices in a market, the ideas that seem most absurd are the ones that will change the most if they turn out true.",
+      "b": "Graham compares this to an efficient market. Ideas that sound reasonable have mostly been thought of and acted on already. The ones left over that sound wild are wild precisely because they break with what everyone assumes, so if they are right, their effect is large."
+     },
+     {
+      "t": "This works mainly in hard fields",
+      "l": "The rule holds in math, engineering and the hard sciences, but not in politics, where crazy ideas are usually as bad as they sound.",
+      "b": "In a note Graham limits his claim. In politics, wild proposals generally are bad. He suggests this might not even be an exception: politicians are experts in tactics, like winning elections and passing laws, not in the world their policies act on. Perhaps no one can be an expert in that.",
+      "p": "Note 2"
+     },
+     {
+      "t": "Rule out incompetence and craziness means excitement",
+      "l": "Once you know the proposer isn't a fool, the idea's strangeness stops pointing to boring and starts pointing to exciting.",
+      "k": "join",
+      "b": "Each part supplies one step. Most crazy ideas are bad, which sets the default. A reasonable proposer and their expertise remove the usual explanation, that they are simply wrong. The market logic says that what remains is likely to be big. The limit to hard fields marks where the reasoning applies.",
+      "q": "its implausibility switches from evidence that it's boring to evidence that it's exciting.",
+      "p": "para. 4"
+     }
+    ]
+   },
+   {
+    "t": "They only need to be good bets",
+    "l": "These ideas don't have to succeed every time, they just have to pay off often enough to be worth backing as a group.",
+    "c": [
+     {
+      "t": "Judge by expected value, not certainty",
+      "l": "A bet is good if its average payoff is high, even when it usually fails.",
+      "b": "Expected value means multiplying how likely something is by how much it would be worth. A long shot with a huge payoff can beat a sure thing with a small one. Graham says crazy ideas from reasonable experts don't need guarantees, only a high enough expected value."
+     },
+     {
+      "t": "Everyone is too conservative",
+      "l": "People in every field are held too tightly by the current way of thinking, so they undervalue anything that breaks with it.",
+      "b": "Graham uses Kuhn's word \"paradigm\": the shared framework of assumptions a field works inside. He says the word is overused, but fits here, because almost everyone is in its grip.",
+      "q": "Everyone is too much in the grip of the current paradigm.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Inventors filter their own ideas too hard",
+      "l": "Even the people with new ideas doubt them at first, so whatever they dare to say publicly has already passed an overly strict test.",
+      "b": "Because the inventor is also under the paradigm's spell, they throw out many of their own ideas before speaking. The ones that make it into public have survived a harsh private screening, which raises their average quality."
+     },
+     {
+      "t": "Backing them all would come out ahead",
+      "l": "If you bet on every crazy idea from a reasonable expert, the wins would outweigh the losses.",
+      "k": "join",
+      "b": "Expected value says you only need a good average. Widespread conservatism means the market underprices these ideas. The inventor's own strict filter means the ones that surface are better than they look. Together this makes the whole set a winning bet.",
+      "q": "I think if you bet on the entire set of implausible-sounding ideas proposed by reasonable domain experts, you'd end up net ahead.",
+      "p": "para. 5"
+     }
+    ]
+   },
+   {
+    "t": "Why people dismiss new ideas anyway",
+    "l": "Many people attack new ideas for reasons that have little to do with whether the ideas are true.",
+    "b": "Graham asks why anyone would risk \"looking like a jerk now and a fool later\" instead of just withholding judgement. He lists several motives, from mildly understandable to plainly low.",
+    "c": [
+     {
+      "t": "Envy of the one who might win",
+      "l": "If a radical idea succeeds its author gains fame and money, and that possible envy turns into a belief that they must be wrong.",
+      "b": "The envy works backward. People sense they would resent the proposer's success, and that feeling hardens in advance into a conviction that the idea will fail."
+     },
+     {
+      "t": "Attacking looks sophisticated",
+      "l": "A brand new idea is weak and easy to knock down, so attacking it makes the critic look clever.",
+      "b": "At birth a new idea is unfinished and full of holes, while accepted wisdom is mature and polished. Anyone can land a crushing blow on the newcomer, and observers who miss this mismatch mistake it for insight.",
+      "q": "It's a mere hatchling. Received wisdom is a full-grown eagle by comparison.",
+      "p": "para. 10"
+     },
+     {
+      "t": "Critics are paid the same either way",
+      "l": "Working on a new idea pays in proportion to its value, but attacking one earns about the same credit whatever the target.",
+      "b": "A builder can rationally take a 10% chance of success if success would make things more than 10 times better. A critic gets roughly constant credit for a sharp attack, whether the idea was trivial or world-changing. So attacks are cheap and steady, and nothing stops critics from aiming at the most valuable ideas.",
+      "e": "A commentator who mocks an early invention looks just as witty as one who mocks a silly gadget, and pays no visible price if the invention later succeeds."
+     },
+     {
+      "t": "Old ideas protect careers",
+      "l": "People who built their lives on existing ideas feel threatened when someone says those ideas are false or obsolete.",
+      "b": "Graham's example: it is no surprise that some of Darwin's harshest critics were churchmen. When a career rests on a belief, a challenge to the belief is a challenge to the person."
+     },
+     {
+      "t": "Factionalism and attacking the person",
+      "l": "The lowest dismissals reject an idea because the other side holds it, or simply because of who proposed it.",
+      "b": "These are the purest cases of judging something without looking at it. Automatic rejection by faction is low, and rejection based on the proposer's identity is the lowest of all."
+     },
+     {
+      "t": "Dismissal pays the critic, not the truth",
+      "l": "Each motive rewards the person doing the dismissing, whether the idea is right or not.",
+      "k": "join",
+      "b": "Envy protects the critic's pride. Looking sophisticated and getting steady credit protect their reputation. Vested interest protects their career. Factionalism protects their group. None of these motives asks whether the idea is correct, which is why dismissal is so common even though it often looks foolish later."
+     }
+    ]
+   },
+   {
+    "t": "The paradigm is the deepest obstacle",
+    "l": "Even fair-minded people reject new ideas because the current framework shapes everything they are able to think.",
+    "b": "Graham says the main thing that makes reasonable people dismiss new ideas is the same thing that stops people from proposing them: how thoroughly the current paradigm fills our minds.",
+    "c": [
+     {
+      "t": "The paradigm is what thoughts are made of",
+      "l": "The current framework doesn't just steer our thinking, it supplies the basic pieces we build every thought from.",
+      "b": "That is why stepping outside it is so hard. You cannot easily reason your way out using parts that belong to the framework itself, and only a few people manage it.",
+      "q": "It doesn't just affect the way we think; it is the Lego blocks we build thoughts out of.",
+      "p": "para. 14"
+     },
+     {
+      "t": "Breaking out means flying on instruments",
+      "l": "Those who escape the paradigm usually have to overrule their own gut feelings at first, like a pilot in cloud trusting the dials over their sense of balance.",
+      "b": "In cloud a pilot's inner ear can insist the plane is level when it is turning. Safety means trusting the instruments. Likewise, someone with a new idea often has to trust the evidence over an intuition trained by the old framework.\n\nIn a note Graham suggests this is one reason people with a touch of Asperger's may have an edge in discovery: they are always flying on instruments."
+     },
+     {
+      "t": "Paradigms erase their own history",
+      "l": "Once accepted, a framework seems so obviously right that we forget how long and messy its acceptance was.",
+      "b": "We imagine that astronomers believed Copernicus the moment he proposed that the Earth goes around the sun. In fact, Graham writes, Copernicus published in 1532 and scientific opinion did not shift his way until the mid seventeenth century, over a century later.",
+      "q": "They also vacuum up the trail of crumbs that led to them, making our standards for new ideas impossibly high.",
+      "p": "para. 15"
+     },
+     {
+      "t": "We hold new ideas to impossible standards",
+      "l": "We expect a newborn idea to look as finished as today's accepted ones did only after decades of work, so nearly every new idea fails our test.",
+      "k": "join",
+      "b": "The paradigm supplies our building blocks, so new ideas feel wrong. Our gut sides with the old framework, so even good ideas feel off to the people who have them. And because the framework hides its own slow birth, we think a true idea should be convincing at once. Put together, these make new ideas look far weaker than they are."
+     }
+    ]
+   },
+   {
+    "t": "Ask, learn and encourage instead of dismissing",
+    "l": "The right response to a strange idea from a sensible expert is curiosity and support, which also teaches you something.",
+    "k": "join",
+    "b": "The other parts set this up. The flipped signal says these ideas are likely to be exciting. The betting logic says backing them pays off on average. The motives for dismissal show that attacking them mostly serves the critic. The paradigm explains why even fair people find them hard to see.\n\nSo the sensible move is to replace dismissal with questions, study and encouragement.",
+    "c": [
+     {
+      "t": "Ask questions, don't make pronouncements",
+      "l": "If a smart person says something that seems wrong, one of you is mistaken, and finding out which is valuable either way.",
+      "b": "If you are the one who is wrong, you have found a hole in your picture of the world. If they are wrong, it is still worth knowing why, since a trap that catches an expert could catch you too.",
+      "q": "Why has this smart and reasonable person proposed an idea that seems so wrong? Are they mistaken, or are you? One of you has to be.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Learn what newborn ideas look like",
+      "l": "If you want new ideas yourself, study history to see how weak and half-finished big ideas looked when they first appeared.",
+      "b": "Graham advises reading about how ideas happened and imagining yourself among the people at the time. Picture the moment when the idea was only half-built and even its author was only half-convinced. This trains you to recognize the real thing despite its weak early look."
+     },
+     {
+      "t": "Watch new ideas being born now",
+      "l": "You don't need history books, because big ideas are appearing around you whenever a reasonable expert says something that sounds wrong.",
+      "b": "The same signal from the first part of the argument becomes a practical search tool. To find tomorrow's breakthroughs, look for sensible specialists making claims that seem absurd today."
+     },
+     {
+      "t": "Encourage the lonely people who have them",
+      "l": "Having new ideas is lonely, so a kind response is to support the people doing it rather than just holding back attacks.",
+      "b": "Graham separates wise from nice. Wisdom means not attacking. Kindness goes further and offers active encouragement, because the people working on unpopular ideas usually face doubt from all sides.",
+      "q": "Having new ideas is a lonely business. Only those who've tried it know how lonely.",
+      "p": "para. 18"
+     },
+     {
+      "t": "Helping new ideas is also how you learn",
+      "l": "Treating a crazy-sounding idea with curiosity and support protects the breakthrough and improves your own understanding.",
+      "k": "join",
+      "b": "Asking questions turns a disagreement into a lesson. Studying history teaches you what to look for. Watching the present shows you where to look. Encouraging the proposer keeps the idea alive long enough to prove itself. Graham's closing point is that the helper gains too: by backing these people, you will probably learn something along the way."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

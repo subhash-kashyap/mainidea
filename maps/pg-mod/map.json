@@ -1,0 +1,191 @@
+{
+ "slug": "pg-mod",
+ "title": "The Two Kinds of Moderate",
+ "author": "Paul Graham",
+ "year": "2019",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, December 2019. The text has no page or section numbers, so quotes are cited by paragraph of the main text (para. 1 to 8) or by endnote.",
+  "url": "https://paulgraham.com/mod.html"
+ },
+ "tree": {
+  "t": "Real moderates are made by thinking, not trimming",
+  "l": "There are two ways to end up in the political middle, and only the one that comes from deciding each question for yourself is worth anything.",
+  "b": "Graham splits moderates into two kinds. **Intentional** moderates aim for the middle on purpose. **Accidental** moderates think each issue through on its own and happen to land in the middle on average.\n\nThe two look alike from a distance but are opposites underneath. The first kind is really a quiet sort of ideologue. The second kind is an independent thinker. For anyone whose work touches political ideas, being the second kind is the price of doing that work well.",
+  "q": "There are two distinct ways to be politically moderate: on purpose and by accident.",
+  "p": "para. 1",
+  "c": [
+   {
+    "t": "Same average, two different sources",
+    "l": "Deliberate and accidental moderates can share the same average position while arriving at it in completely different ways.",
+    "c": [
+     {
+      "t": "Trimmers pick the midpoint on purpose",
+      "l": "Intentional moderates look at where the left and right stand and deliberately choose a spot halfway between.",
+      "b": "Graham calls them **trimmers**, an old word for someone who adjusts their position to stay balanced between two sides. Their starting point is not the question but where the two camps happen to be."
+     },
+     {
+      "t": "Accidental moderates judge each question alone",
+      "l": "Some people land in the middle only because they decide every issue on its merits, and both extremes are wrong about equally often.",
+      "b": "Nobody is aiming at the center here. Sometimes they agree with the left, sometimes with the right. Because neither side has a monopoly on being right, the agreements roughly cancel out.",
+      "q": "Accidental moderates end up in the middle, on average, because they make up their own minds about each question, and the far right and far left are roughly equally wrong.",
+      "p": "para. 1"
+     },
+     {
+      "t": "Neither side is ever simply right",
+      "l": "In theory one side could be right about everything, but history shows that has rarely happened.",
+      "b": "This is the assumption the accidental moderate's middle rests on. Ideologues have to believe their side is wholly right, because they take its views as a package. Graham points out that the record mostly says otherwise.",
+      "q": "It's possible in theory for one side to be entirely right and the other to be entirely wrong. Indeed, ideologues must always believe this is the case. But historically it rarely has been.",
+      "p": "note 1"
+     },
+     {
+      "t": "The spread of opinions gives them away",
+      "l": "Put every issue on a 0 to 100 scale: trimmers sit near 50 on everything, while accidental moderates are scattered widely and only average 50.",
+      "b": "Imagine 0 is the far left answer and 100 the far right answer. A trimmer scores about 50, 50, 50 across the board. An accidental moderate might score 10, 85, 40, 95, 20, which also averages out near the middle. You tell them apart by the spread, not the average.",
+      "e": "One person backs lower taxes, strict free speech and looser drug laws; another is lukewarm on all three. Both may count as centrists, but only the first actually took a stand on each."
+     },
+     {
+      "t": "The middle means nothing without the method",
+      "l": "Landing in the center tells you little; what matters is whether a person reached each view by thinking or by positioning.",
+      "k": "join",
+      "b": "The trimmer's midpoint comes from looking at the camps. The accidental moderate's average comes from looking at the questions, and the truth being split between camps does the rest. The spread test reveals which process is at work, and the next question is what that process says about whose opinions they really are."
+     }
+    ]
+   },
+   {
+    "t": "Trimmers are ideologues in disguise",
+    "l": "Deliberate moderates seem like the opposite of extremists, but they get their views the same way: as a package decided by others.",
+    "c": [
+     {
+      "t": "Ideologues buy opinions in bulk",
+      "l": "What marks an ideologue is taking a whole set of opinions at once instead of choosing them one by one.",
+      "b": "If you are an ideologue you don't get to pick and choose. That is why your view on one topic predicts your view on an unrelated one: Graham notes that your opinion on taxation can be guessed from your opinion on sex, though the two have nothing logically to do with each other.",
+      "q": "The defining quality of an ideologue, whether on the left or the right, is to acquire one's opinions in bulk.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Trimmers must follow the median",
+      "l": "A deliberate moderate's views are set by where the middle is, so when the middle moves, they have to move with it.",
+      "b": "Their beliefs are fixed relative to the two camps, not to the facts. If public opinion drifts left or right, the trimmer drifts too, or stops being a moderate. Graham suggests the word \"positions\" fits them better than \"beliefs\".",
+      "q": "If the median opinion shifts to the right or left, the intentional moderate must shift with it. Otherwise they stop being moderate.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Borrowed positions, not owned beliefs",
+      "l": "Far left, far right and the deliberate center all share one flaw: their opinions are not really their own.",
+      "k": "join",
+      "b": "The ideologue takes a package from one camp. The trimmer takes a package defined by the two camps together. Either way, someone else did the deciding. That sets up the contrast with the person who decides for themselves."
+     }
+    ]
+   },
+   {
+    "t": "Accidental moderates choose their own questions",
+    "l": "Independent thinkers decide not only their answers but which issues are worth caring about at all.",
+    "q": "Accidental moderates, on the other hand, not only choose their own answers, but choose their own questions.",
+    "p": "para. 4",
+    "c": [
+     {
+      "t": "They may ignore the big fights",
+      "l": "An independent thinker may simply not care about questions that both left and right treat as all-important.",
+      "b": "Political camps agree on what the battlegrounds are, even while disagreeing about who should win. An independent mind does not have to accept that agenda."
+     },
+     {
+      "t": "Their politics barely shows on the map",
+      "l": "You can only place such a person on the left-right line using the issues both they and the camps care about, and that overlap can be tiny.",
+      "b": "Political measurement assumes everyone is answering the same set of questions. When someone cares about different questions, most of what they think is invisible to that scale."
+     },
+     {
+      "t": "\"With us or against us\" is often false",
+      "l": "The claim that anyone not on your side is against you is not just a rhetorical trick; it is frequently untrue.",
+      "b": "If someone has their own questions and their own answers, they can be neither with you nor against you. They are simply elsewhere.",
+      "q": "It is not merely a manipulative rhetorical trick to say \"if you're not with us, you're against us,\" but often simply false.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Independent minds don't fit the two-camp frame",
+      "l": "Because they set their own agenda, accidental moderates fall outside the left-right picture rather than sitting in its center.",
+      "k": "join",
+      "b": "Picking their own questions makes them hard to measure, and being hard to measure shows that the either-or demand of political camps does not describe them. This also makes them a target, which is where courage comes in."
+     }
+    ]
+   },
+   {
+    "t": "Thinking for yourself takes courage",
+    "l": "Moderates get called cowards, but openly being an independent thinker is the bravest political stance there is.",
+    "c": [
+     {
+      "t": "The coward charge fits only trimmers",
+      "l": "Calling moderates cowards, a habit mostly of the far left, may be fair for people who hide in the middle on purpose.",
+      "b": "A trimmer avoids commitment by design, so the insult can land. Graham concedes this, then turns it around for the other kind of moderate."
+     },
+     {
+      "t": "Attacked from both sides, with no tribe",
+      "l": "Open accidental moderates are hit by left and right alike and lack the comfort of belonging to a big orthodox group.",
+      "b": "An ideologue who gets attacked has a whole camp behind them. Someone who agrees with each side only part of the time is a target for both and is backed by neither.",
+      "q": "openly being an accidental moderate requires the most courage of all, because you get attacked from both right and left",
+      "p": "para. 6"
+     },
+     {
+      "t": "The far right ignores rather than despises",
+      "l": "Graham notices the far right tends to overlook moderates instead of treating them as traitors, and admits he doesn't know why.",
+      "b": "He offers guesses: the far right may be less ideological than the far left, or more confident, more resigned, or simply more disorganized. He leaves the question open."
+     },
+     {
+      "t": "You can hold heresies quietly",
+      "l": "Having unpopular opinions does not oblige you to announce them, and keeping quiet may make them easier to keep.",
+      "b": "The courage Graham describes is for those who are *openly* independent. The thinking itself can happen in private, out of reach of the attacks.",
+      "q": "Having heretical opinions doesn't mean you have to express them openly. It may be easier to have them if you don't.",
+      "p": "note 3"
+     },
+     {
+      "t": "The real courage is thinking alone",
+      "l": "The hard part of independence is giving up the shelter of a group's ready-made views, whether or not you speak up.",
+      "k": "join",
+      "b": "Trimmers dodge risk, ideologues are shielded by their tribe, and the open independent stands exposed. Since speaking out is optional, the essential bravery is in refusing borrowed opinions at all. Why that bravery pays off shows up in the kind of people who have it."
+     }
+    ]
+   },
+   {
+    "t": "Work with ideas demands independent thought",
+    "l": "If your work touches the political ideas of your time, you must think for yourself about them or your work will be mediocre.",
+    "k": "join",
+    "b": "This is where the threads meet. Trimmers and ideologues borrow their views. Accidental moderates own theirs, set their own questions, and pay for it socially. That same habit of independent judgment is exactly what good work with ideas requires.",
+    "c": [
+     {
+      "t": "The most impressive people are accidental moderates",
+      "l": "Graham observes that nearly all the most impressive people he knows think issue by issue rather than by camp.",
+      "b": "He presents this as an observation from his own circle, people who mostly work with ideas, and not as a universal law."
+     },
+     {
+      "t": "Politics doesn't matter for running or singing",
+      "l": "In fields like sport or entertainment, your political camp has no effect on how good you are.",
+      "b": "Graham admits his sample would look different if he knew many athletes or performers.",
+      "q": "Being on the far left or far right doesn't affect how fast you run or how well you sing.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Independence counts only where ideas overlap",
+      "l": "You only need to think for yourself about the ideas you actually use, so a rigid partisan can still be a fine mathematician.",
+      "b": "Graham's example is the 20th century, when many brilliant people were Marxists. What was missing was anyone smart about the very subjects Marxism deals with, such as economics and history. Dogma did its damage exactly where it touched the work.",
+      "q": "In the 20th century, a lot of very smart people were Marxists just no one who was smart about the subjects Marxism involves.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Accidental moderate or mediocre",
+      "l": "When your field touches current politics, borrowed opinions will spoil your work, so independent thought is the only route to doing it well.",
+      "k": "join",
+      "b": "Where politics and your work don't meet, your politics doesn't matter. Where they do, buying opinions in bulk means buying errors in bulk, because neither side is right about everything. The only way out is to judge each question yourself, which tends to leave you, by accident, in the middle.",
+      "q": "But if the ideas you use in your work intersect with the politics of your time, you have two choices: be an accidental moderate, or be mediocre.",
+      "p": "para. 8"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,273 @@
+{
+ "slug": "pg-power",
+ "title": "Succinctness Is Power",
+ "author": "Paul Graham",
+ "year": "2002",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, May 2002. It has no page numbers, so quotes are cited by the essay's section headings.",
+  "url": "https://paulgraham.com/power.html"
+ },
+ "tree": {
+  "t": "Succinctness is power in programming languages",
+  "l": "The more a programming language lets you say in less code, the more powerful it is.",
+  "b": "Graham proposes that a language's **power** and its **succinctness** (how short it makes your programs) are, for practical purposes, the same thing.\n\nHe treats this as a working hypothesis, not a proven law. He tests it against how code should be measured, how languages get designed, what evidence exists, and how programmers actually feel when they use a language.",
+  "q": "My hypothesis is that succinctness is power, or is close enough that except in pathological examples you can treat them as identical.",
+  "p": "Hypothesis",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A mailing list comment saying Python aims for readability rather than succinctness set Graham thinking.",
+    "k": "context",
+    "b": "In a discussion on the LL1 (Lightweight Languages) mailing list about Graham's earlier essay *Revenge of the Nerds*, Paul Prescod described Python's goals. Graham noticed that if succinctness equals power, the sentence turns into \"Python's goal is regularity and readability, not power\", which sounds like a strange trade to make.\n\nThe essay opens with Charles Babbage, who praised algebraic notation for packing a lot of meaning into a small space.",
+    "q": "Python's goal is regularity and readability, not succinctness.",
+    "p": "Introduction"
+   },
+   {
+    "t": "Shorter code is what languages are for",
+    "l": "High-level languages exist mainly to let you write and think in far less code than the machine needs.",
+    "q": "the main point of high-level languages is to make source code smaller.",
+    "p": "Hypothesis",
+    "c": [
+     {
+      "t": "Computers don't need high-level languages",
+      "l": "A machine would happily run raw machine instructions, so high-level languages must serve the human.",
+      "b": "Nothing about the computer requires a nicer language. Any reason to build one has to come from the person writing the program."
+     },
+     {
+      "t": "Ten lines instead of a thousand",
+      "l": "The payoff of a high-level language is leverage: a few lines stand in for many lines of machine code.",
+      "b": "Graham stresses that this leverage helps you **think**, not just type. Ten lines are something you can hold in your mind. A thousand are not.",
+      "e": "Sorting a list is one line in most modern languages, but it would take pages of machine instructions."
+     },
+     {
+      "t": "Power means doing the job well",
+      "l": "Something's power is how well it achieves its purpose, so a language's power is how small it makes programs.",
+      "b": "This is the hinge of the argument. If the purpose is smaller source code, and power is fitness for purpose, then power is measured by program size."
+     },
+     {
+      "t": "A language that doesn't shrink programs fails",
+      "l": "A language that leaves programs long is bad at its basic job, like a blunt tool.",
+      "k": "join",
+      "b": "Machines don't need the language, so its job is leverage. Power is how well a job gets done. Put those together and a language that doesn't make code shorter is failing at the one thing it is for.",
+      "q": "like a knife that doesn't cut well, or printing that's illegible.",
+      "p": "Hypothesis"
+     }
+    ]
+   },
+   {
+    "t": "Count elements, not lines",
+    "l": "Program size should be measured by how many distinct parts the code has, not by lines or characters.",
+    "c": [
+     {
+      "t": "Lines of code mislead",
+      "l": "Line counts are popular because they are easy, but languages pack very different amounts onto a line.",
+      "q": "in C a lot of lines have nothing on them but a delimiter or two.",
+      "p": "Metrics"
+     },
+     {
+      "t": "Character counts mislead too",
+      "l": "Counting characters mostly rewards languages that use short names, which is not real compactness.",
+      "e": "Perl code often looks short partly because its identifiers are short, not because it needs fewer ideas."
+     },
+     {
+      "t": "An element is a node in the code's tree",
+      "l": "If you drew the program as a tree, each separate node (a name, a number, a piece of text, a block) is one element.",
+      "q": "an element is anything that would be a distinct node if you drew a tree representing the source code.",
+      "p": "Metrics"
+     },
+     {
+      "t": "Elements measure the parts of a program",
+      "l": "Counting elements gets at the real question: how many parts does this program have?",
+      "k": "join",
+      "b": "Lines and characters depend on formatting habits and naming. Elements strip those away. Borderline cases, such as whether -5 is one element or two, come out the same in almost every language, so they don't distort comparisons.\n\nGraham admits the metric still needs work, but he thinks it aims at the right target."
+     }
+    ]
+   },
+   {
+    "t": "Shortness is a compass for design",
+    "l": "The main use of the succinctness test is deciding how to make a language better.",
+    "c": [
+     {
+      "t": "Compare two versions of one language",
+      "l": "The most useful comparison is between your language with a feature and the same language without it.",
+      "b": "Comparing whole languages is interesting, but a designer mostly asks a narrower question: which of these two variants makes programs shorter?"
+     },
+     {
+      "t": "Designing disproves \"all languages are equal\"",
+      "l": "Anyone designing a language constantly judges one option better than another, which would be pointless if all languages were equivalent.",
+      "q": "If this were really a meaningless question, you might as well flip a coin.",
+      "p": "Design"
+     },
+     {
+      "t": "Shortening many programs reveals abstractions",
+      "l": "A change that makes lots of different programs shorter has probably uncovered a useful new idea.",
+      "b": "Graham suggests you might even write a program that searches code for repeated patterns. Languages known for terseness, like Forth, Joy and Icon, are good places to look for such ideas.",
+      "q": "If you can do something that makes many different programs shorter, it is probably not a coincidence: you have probably discovered a useful new abstraction.",
+      "p": "Design"
+     },
+     {
+      "t": "Ask what would make programs shorter",
+      "l": "Designing a good language comes down to repeatedly asking which choice makes programs shorter.",
+      "k": "join",
+      "b": "Comparing variants gives the method. The fact that designers can tell variants apart shows the question has an answer. Finding abstractions is the reward. So \"how do I make programs shorter?\" works as a practical guide to designing a good language."
+     }
+    ]
+   },
+   {
+    "t": "Evidence says shorter languages build faster",
+    "l": "What evidence exists suggests programmers write code at a steady rate, so shorter languages finish sooner.",
+    "c": [
+     {
+      "t": "Brooks: code per day is constant",
+      "l": "Fred Brooks observed that programmers produce about the same amount of code daily whatever the language.",
+      "b": "Graham read this in *The Mythical Man-Month* in his early twenties. If it is true, two things follow:\n\n- the only way to write software faster is to use a more succinct language\n- whoever does that can leave competitors far behind\n\nHe says he has watched for counter-evidence ever since and found none.",
+      "q": "programmers seemed to generate about the same amount of code per day regardless of the language.",
+      "p": "Comparison"
+     },
+     {
+      "t": "Studies are precise but not accurate",
+      "l": "Formal language comparisons give exact numbers but measure the wrong thing.",
+      "b": "Studies such as Lutz Prechelt's use problems that are too small and always set in advance. Real power shows up in programs that take a month to write, and in problems nobody has spelled out yet. So these studies tend to **underestimate** the stronger languages.",
+      "q": "We'll have precise comparisons, but not accurate ones.",
+      "p": "Comparison"
+     },
+     {
+      "t": "Field reports: Erlang 4 to 10 times shorter",
+      "l": "At Ericsson, Erlang code was 4 to 10 times more succinct than C++, and development was faster by about the same factor.",
+      "b": "Ulf Wiger's internal study found similar lines per hour across Erlang, PLEX, C, C++ and Java. Reports like this are less tidy than lab studies but closer to real work.",
+      "q": "What differentiates the different languages then becomes source code volume.",
+      "p": "Comparison"
+     },
+     {
+      "t": "The gut test: would you take any job in it?",
+      "l": "Programmers who get sensitive to how a language lets them think can't stand clumsy ones anymore.",
+      "b": "Graham says he finds languages without **macros** (code that writes code) unbearably restrictive, much as fans of dynamic typing hate declaring every variable's type. Many Lisp hackers feel the same way.",
+      "q": "the most accurate measure of the relative power of programming languages might be the percentage of people who know the language who will take any job where they get to use that language",
+      "p": "The Taste Test"
+     },
+     {
+      "t": "Shorter code means faster work and fewer bugs",
+      "l": "If code flows at a fixed rate, shorter programs get finished sooner and also carry fewer bugs.",
+      "k": "join",
+      "b": "Brooks supplies the steady rate. Field reports confirm the speedup where the lab studies miss it. The gut test is how practitioners feel the same difference. The Ericsson study adds one more payoff: programs in more powerful languages tend to have fewer bugs. In something like a network switch, that may matter even more than speed."
+     }
+    ]
+   },
+   {
+    "t": "Restriction and readability are succinctness in disguise",
+    "l": "Two qualities people praise or complain about, freedom and readability, turn out to depend mostly on brevity.",
+    "c": [
+     {
+      "t": "Restriction feels like a forced detour",
+      "l": "A language feels restrictive when it makes you write something longer than the program in your head.",
+      "b": "Graham compares it to finding your street blocked off. Imagine instead a policeman who sends you down a shortcut: you wouldn't feel restricted at all. So the pain is not being told \"no\". The pain is the extra length. He guesses this explains about ninety percent of the feeling.",
+      "q": "Restrictiveness is mostly lack of succinctness.",
+      "p": "Restrictiveness"
+     },
+     {
+      "t": "Readability counts across the whole program",
+      "l": "What matters is the effort to read the whole program, not one line, and that grows with the number of lines.",
+      "b": "A line of Basic may be easier to read than a line of Lisp. But the Basic program has many more lines, so reading the whole thing takes more effort. Graham calls the zone where people end up reinventing Lisp features badly \"Greenspunland\".",
+      "q": "total effort = effort per line x number of lines",
+      "p": "Readability"
+     },
+     {
+      "t": "Readable lines are an installment plan",
+      "l": "Easy-looking lines are good marketing because they don't scare newcomers, but they cost more over time.",
+      "b": "It is like quoting a low monthly payment instead of a high price. The buyer ends up paying more, and the programmer ends up reading many more lines.",
+      "q": "Installment plans are a net lose for the buyer, though, as mere readability-per-line probably is for the programmer.",
+      "p": "Readability"
+     },
+     {
+      "t": "Math is hard because the ideas are",
+      "l": "Dense notation isn't what makes a math paper slow to read; written out in prose, it would just be longer.",
+      "b": "Before mathematicians developed compact notation, they had to write in words. The same ideas in prose would swell a paper to the size of a book without getting any easier.",
+      "q": "The math paper is hard to read because the ideas are hard.",
+      "p": "Readability"
+     },
+     {
+      "t": "Freedom and readability both come from brevity",
+      "l": "Choosing readability over succinctness is close to meaningless, because succinctness is a big part of readability.",
+      "k": "join",
+      "b": "Restriction is mostly extra length. Whole-program reading effort grows with length. Per-line readability is a pleasant-looking trap. Math shows that compact notation keeps hard ideas manageable. So Prescod's trade, readability instead of succinctness, partly cancels itself out.",
+      "q": "it could be like saying the goal was readability, not readability.",
+      "p": "Readability"
+     }
+    ]
+   },
+   {
+    "t": "How far does succinctness equal power?",
+    "l": "The better question is not whether they are identical, but to what extent, and when a language could be too terse.",
+    "c": [
+     {
+      "t": "Single programs can be too dense",
+      "l": "Clever tricks can make one program shorter but harder to read, so programs can overdo it.",
+      "b": "Graham's example from *On Lisp*: a ten-line macro that saves ten lines per use pays off in line count after one use. But macro definitions are harder to read, so it may take ten or twenty uses before it actually makes the code clearer.",
+      "q": "A complex macro may have to save many times its own length to be justified.",
+      "p": "Languages, not Programs"
+     },
+     {
+      "t": "Languages usually offer a longer way",
+      "l": "A language hardly forces terseness on you, because anything said compactly can usually be said at length too.",
+      "q": "if there were some excessively compact way to phrase something, there would probably also be a longer way.",
+      "p": "Languages, not Programs",
+      "e": "In Arc, factorial can be the dense (rec zero 1 * 1-) or a plain recursive definition that spells out each step."
+     },
+     {
+      "t": "Density means elements, not cryptic names",
+      "l": "A language counts as too succinct only if its programs have too few elements, not just short names or missing punctuation.",
+      "b": "Graham warns against confusing true density with code that merely drops delimiters and uses one-letter names. That kind of shortness is cosmetic."
+     },
+     {
+      "t": "Only a language built to break the rule might",
+      "l": "In any language someone would sincerely design, succinctness and power line up, and Graham invites counterexamples.",
+      "k": "join",
+      "b": "Programs can be too dense, but a language can almost always be written in a longer style, and real density is about elements. So a language that is \"too succinct\" would probably have to be built on purpose to disprove the idea. Graham isn't even sure that could be done, and he asks readers for examples."
+     }
+    ]
+   },
+   {
+    "t": "A good language is a medium to think in",
+    "l": "Succinctness matters most because it frees your limited mind to discover programs, not just type them.",
+    "k": "join",
+    "b": "Languages exist for leverage. Elements measure what you must hold in your head. Shortness guides design. Evidence shows shorter means faster. Freedom and readability ride on brevity. Only contrived cases break the rule. Together these point to one deeper idea: a language is first a tool for thinking, and succinctness is what makes room for thought.",
+    "q": "The true test of a language is how well you can discover and solve new problems",
+    "p": "Comparison",
+    "c": [
+     {
+      "t": "Your head holds a fixed load",
+      "l": "The tree of a program is what you must build in your mind, and each programmer can only carry so much.",
+      "b": "If the mental work of a program grows with its size, and a person can handle a fixed amount, then a shorter program lets the same person get more done. Graham says asking this is the same as asking how to design a good language.",
+      "q": "what can I do to enable programmers to get the most done?",
+      "p": "Design"
+     },
+     {
+      "t": "Fluid media let you discover as you go",
+      "l": "Some art media need a finished plan up front, while others let the picture emerge as you work.",
+      "b": "Tapestries and mosaics are made by first painting the image, called a \"cartoon\", and then copying it. Anything as complex as a portrait has to be found in pencil, ink wash or oil, where changes are cheap.",
+      "q": "mediums like embroidery and mosaic work well if you know beforehand what you want to make, but are absolutely lousy if you don't.",
+      "p": "Comparison"
+     },
+     {
+      "t": "Judge a language by what new things it lets you make",
+      "l": "Meeting someone else's spec tests the wrong skill; the real test is what new programs you can invent.",
+      "b": "Graham believes the main purpose of a language is to be good to think in, not just to tell a computer what to do once the thinking is done. So any comparison built around a predefined task misses the point a little."
+     },
+     {
+      "t": "Less to write leaves more room to think",
+      "l": "A succinct language works like oil paint for programs, keeping things small enough that you can find the design while writing.",
+      "k": "join",
+      "b": "Your mental load is fixed. Discovery needs a medium where change is cheap. The real test is invention. A succinct language serves all three, because every element it saves is attention you can spend exploring. That is why Graham thinks succinctness is power."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

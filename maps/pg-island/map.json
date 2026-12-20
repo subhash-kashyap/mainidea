@@ -1,0 +1,196 @@
+{
+ "slug": "pg-island",
+ "title": "The Island Test",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Mind and consciousness",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Online essay, July 2006. It has no page numbers, so quotes are cited by paragraph number (para 1 is the opening paragraph).",
+  "url": "https://paulgraham.com/island.html"
+ },
+ "tree": {
+  "t": "What you won't leave behind reveals your dependencies",
+  "l": "The things you insist on packing for a trip with no shops show what you truly depend on, and some of those habits feed your thinking while others replace it.",
+  "b": "Graham invents a small thought experiment to find out what he is hooked on. He runs it on himself and gets four items: earplugs, a notebook, a pen, and books.\n\nThe interesting part is how he sorts them. Quiet and a way to write things down protect his own thinking, so he defends them. Books, he admits, are mostly an escape from boredom, so he puts them on trial.",
+  "q": "What, besides clothes and toiletries, do you make a point of packing? That's what you're addicted to.",
+  "p": "para 2",
+  "c": [
+   {
+    "t": "A trip with no shops is the test",
+    "l": "Picture a weekend in an unfamiliar house on an island you can't leave and that has no shops, then notice what you make sure to bring.",
+    "b": "Each condition in the setup closes an escape route. No shops means you can't buy what you forgot. You can't leave, so you can't fetch it. You've never been to the house, so you can't count on it having anything unusual.\n\nWhat is left is a clean reading of what you refuse to go without.",
+    "c": [
+     {
+      "t": "The setup removes every backup plan",
+      "l": "Because you can't buy, leave, or count on the house, anything you need has to be in your bag.",
+      "b": "The test only works if forgetting something has a real cost. Ordinary trips hide our dependencies because a store is always nearby. The island makes the cost certain, so packing turns into an honest choice."
+     },
+     {
+      "t": "The 'just in case' item gives you away",
+      "l": "Whatever you pack out of fear of going without is what you are hooked on.",
+      "b": "Graham's warning example is someone who finds a bottle of vodka in their bag, packed just in case. The phrase 'just in case' is the tell. It means the thought of being without the thing is uncomfortable enough to plan around.",
+      "e": "Someone who checks twice that their phone charger is packed, but shrugs about a sweater, has learned which one they really depend on."
+     },
+     {
+      "t": "Things you'd risk losing aren't addictions",
+      "l": "If you'd gamble on the house having something, or could do without it, you merely like it.",
+      "b": "Graham names music and tea as things he'd bring only if he happened to think of it. He enjoys caffeine, but not so much that a tea-free weekend scares him. That gap between 'nice to have' and 'must pack' is what the test measures.",
+      "q": "I'm not so addicted to caffeine that I wouldn't risk the house not having any tea, just for a weekend.",
+      "p": "para 4"
+     },
+     {
+      "t": "Fear of going without draws the line",
+      "l": "The test splits your belongings into what you merely enjoy and what you can't bear to risk losing.",
+      "b": "The setup forces the choice. The 'just in case' reflex flags the dependency. The tea example shows what falls on the other side. Put together, they turn a packing list into a self-diagnosis that anyone can run in a minute.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Quiet is a real need for thinking",
+    "l": "Graham packs earplugs even for a quiet island, because some kinds of thinking can't survive the wrong noise.",
+    "b": "Bringing earplugs to rural Maine sounds odd, and he admits it. But a snoring neighbor or a kid bouncing a basketball could appear anywhere, and the plugs cost almost nothing to carry.",
+    "q": "Why risk it? Earplugs are small.",
+    "p": "para 5",
+    "c": [
+     {
+      "t": "Momentum lets you work through noise",
+      "l": "Once a project is moving, Graham can edit or fix code even in a busy airport.",
+      "b": "Finishing work, like editing an essay or debugging code, can survive distraction because the direction is already set. Airport noise also helps by being 'whitish': a steady blur of sound with no pattern that pulls your attention.",
+      "q": "But airports are not so bad: most of the noise is whitish.",
+      "p": "para 6"
+     },
+     {
+      "t": "Some noise grabs attention however hard you try",
+      "l": "Sound with meaning or rhythm, like a sitcom through the wall or thumping car music, breaks his concentration.",
+      "b": "What matters is the kind of noise, not how loud it is. Speech and beats have structure, and the mind keeps following them whether it wants to or not.",
+      "e": "You can study in a café with a hum of chatter, but not when the person next to you is on a phone call you can clearly hear."
+     },
+     {
+      "t": "Starting something new needs total silence",
+      "l": "The thinking that begins a new idea needs complete quiet, and you can't predict when it will come.",
+      "b": "This is the deepest reason for the earplugs. New ideas have no momentum to carry them through interruptions. They also arrive without warning, so you can't plan the quiet ahead of time. You can only be ready for it.",
+      "q": "And of course there's another kind of thinking, when you're starting something new, that requires complete quiet.",
+      "p": "para 7"
+     },
+     {
+      "t": "Earplugs are cheap insurance for surprise ideas",
+      "l": "Since fresh thinking can strike anytime and is the most fragile, carrying a tiny guarantee of quiet always pays.",
+      "b": "Momentum shows that ordinary work can survive noise. Patterned noise shows that some sound can't be tuned out. New ideas show that the most valuable thinking is also the most fragile and least predictable. Together they make earplugs the one item Graham will never drop.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Writing ideas down frees room for more",
+    "l": "A notebook and pen matter less as a record than as a way to stop worrying about forgetting.",
+    "b": "Graham calls them professional equipment, then admits they work almost like a drug: their main job is to make him feel better.",
+    "c": [
+     {
+      "t": "He rarely rereads what he writes",
+      "l": "The notes themselves are hardly ever used later, so their value lies somewhere other than storage.",
+      "b": "This is a surprising confession. If the notebook were an archive, you'd expect him to consult it. Instead the benefit happens at the moment of writing.",
+      "q": "I hardly ever go back and read stuff I write down in notebooks.",
+      "p": "para 8"
+     },
+     {
+      "t": "Holding one idea blocks the next",
+      "l": "Trying to remember an idea uses up the attention you'd need to have another one, so writing it down clears the way.",
+      "b": "To 'wick' is to draw liquid away, the way a lamp wick pulls up oil. Paper draws ideas out of your head so they stop pooling there and taking up space.",
+      "q": "if I can't write things down, worrying about remembering one idea gets in the way of having the next. Pen and paper wick ideas.",
+      "p": "para 8",
+      "e": "Jotting a grocery item on your hand so you can stop repeating 'milk, milk' while you think about something else."
+     },
+     {
+      "t": "A notebook beats loose scraps",
+      "l": "Notes kept in order can be decoded from their neighbors, while scattered scraps turn into puzzles.",
+      "b": "Graham only started carrying a notebook about three years before this essay. Before that, he kept finding old scraps that might hold something important if he could just work out what they meant. In a bound notebook, the pages around a scribble supply its context.",
+      "q": "In a notebook you can guess what a scribble means by looking at the pages around it.",
+      "p": "para 10"
+     },
+     {
+      "t": "Pick tools you won't worry about",
+      "l": "He uses tiny Miquelrius notebooks and the cheapest Bic pens, so the tools are easy to carry and painless to lose.",
+      "b": "On such narrow pages he breaks words only when he runs out of room, like an old Latin inscription. The cheap pens have thick ink that doesn't bleed through. Being cheap also means losing one causes no worry, which fits the whole point of the kit.",
+      "q": "I use the cheapest plastic Bic ballpoints, partly because their gluey ink doesn't seep through pages, and partly so I don't worry about losing them.",
+      "p": "para 9"
+     },
+     {
+      "t": "Capture is for flow, not for the archive",
+      "l": "A good note system works by taking worry off your mind, so ideas keep coming.",
+      "b": "Rarely rereading shows the payoff isn't storage. The wicking effect shows where the payoff really is: freed attention. Ordered pages keep notes usable when they are needed. Cheap, small tools remove the last bit of friction and worry. The notebook is less a library than a pressure valve for the mind.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Books are mostly a comfortable escape",
+    "l": "Graham admits he packs books not to learn but so he can flee into someone else's world when he gets bored.",
+    "c": [
+     {
+      "t": "Extra books are insurance against boredom",
+      "l": "He brings about four books per trip and reads one, because the rest are only there in case.",
+      "b": "He knows the house will probably have something to read, and he usually picks up new books along the way anyway. The extra books guard against a feeling, not a real shortage.",
+      "q": "Really bringing books is insurance.",
+      "p": "para 11"
+     },
+     {
+      "t": "Serious books, unserious motive",
+      "l": "Even when the books are worthy, the reason he needs them is distraction, like eating jam instead of fruit.",
+      "b": "The books could be assigned reading in a college class. But the need behind them is to slip into a world already 'distilled' by a writer whenever real life feels dull. Jam is fruit that someone else has boiled down and sweetened. It is easier and more pleasant, and it spoils your taste for the real thing.",
+      "q": "It's like eating jam when you know you should be eating fruit.",
+      "p": "para 12"
+     },
+     {
+      "t": "Without books, his own ideas grew tastier",
+      "l": "On a mountain walk with no books, he found he could amuse himself by thinking his own thoughts.",
+      "b": "He left the books behind to save weight on steep terrain and expected to be bored. Instead, boredom pushed him toward having ideas of his own, and that turned out to be enjoyable.",
+      "q": "I found I could entertain myself by having ideas instead of reading other people's.",
+      "p": "para 13"
+     },
+     {
+      "t": "Dropping books might sharpen his thinking",
+      "l": "Since books mostly fill boredom that his own mind could fill, he plans to try a trip without them.",
+      "b": "The insurance habit shows the books aren't really needed. The jam comparison shows what they cost: a dulled appetite for your own thoughts. The mountain walk shows the alternative works. So books, unlike earplugs, become a habit worth testing.",
+      "q": "If you stop eating jam, fruit starts to taste better.",
+      "p": "para 13",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Keep what feeds thinking, question what replaces it",
+    "l": "The test's real lesson is to sort your habits by whether they make room for your own ideas or fill that room with something else.",
+    "b": "The test gives you the list. Earplugs and notes show dependencies that protect your mind. Books show one that stands in for it. All four items look alike on a packing list, but they do opposite jobs. Graham's closing joke shows where he lands: books might go, the earplugs never will.",
+    "q": "They're going to have to pry the plugs out of my cold, dead ears, however.",
+    "p": "para 14",
+    "k": "join",
+    "c": [
+     {
+      "t": "Quiet and notes protect your own thinking",
+      "l": "Earplugs and a notebook are dependencies worth having because they clear space for new ideas.",
+      "b": "Both remove a specific obstacle. Earplugs block outside noise. The notebook takes away the inner noise of trying to remember. Neither supplies ideas. They only protect the conditions in which your own ideas can appear."
+     },
+     {
+      "t": "Comforts that replace thinking deserve suspicion",
+      "l": "A habit that fills every dull moment with other people's ideas can crowd out your own.",
+      "b": "Boredom isn't only a problem to solve. It is also the pressure that starts original thought. A habit that always relieves it, however respectable, quietly takes away that pressure.",
+      "e": "Reaching for your phone in every queue means you never get the stray thought that boredom might have produced."
+     },
+     {
+      "t": "Run the test, then experiment on yourself",
+      "l": "Once you see which habits support your mind and which stand in for it, try going without the second kind and notice what changes.",
+      "b": "Protective habits are kept without apology. Substitute habits get a trial run, not an outright ban. Graham doesn't swear off books. He says he'll try a trip without them, the same way the mountain walk taught him something by accident. The island test becomes a small, repeatable tool for adjusting your own habits.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

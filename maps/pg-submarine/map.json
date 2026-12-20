@@ -1,0 +1,219 @@
+{
+ "slug": "pg-submarine",
+ "title": "The Submarine",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Love, desire and persuasion"
+ ],
+ "source": {
+  "label": "Online essay at paulgraham.com, April 2005. It has no page numbers, so citations name the essay's section headings (Introduction, Symbiosis, Buzz, Online) or its numbered notes.",
+  "url": "https://paulgraham.com/submarine.html"
+ },
+ "tree": {
+  "t": "Much of the news is quietly placed by PR",
+  "l": "A large share of ordinary news stories exist because a paid PR firm pitched them, and most readers never notice.",
+  "b": "Graham estimates that of the stories in traditional media that aren't about politics, crime or disasters, **more than half** probably come from PR firms.\n\nHe calls the PR industry a submarine: huge, quiet, and moving beneath the surface of the news. You see the stories. You don't see who sent them.",
+  "q": "One of the most surprising things I discovered during my brief business career was the existence of the PR industry, lurking like a huge, quiet submarine beneath the news.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "A founder who paid for press hits",
+    "l": "Graham learned this from the inside, because his own startup spent its whole marketing budget on a PR firm.",
+    "b": "While his team was assembling its own computers to save money, the company paid a PR firm $16,000 a month. He says it was worth it. In 18 months the firm got the company into more than 60 publications.\n\nIn 1997 another founder called him to ask about hiring the same firm. Graham told him they were \"PR gods\" and privately thought the man's auction site had an odd name: eBay.",
+    "k": "context"
+   },
+   {
+    "t": "PR gets you inside the story",
+    "l": "Instead of paying for ads that readers skip, PR gets a company written into the articles themselves.",
+    "c": [
+     {
+      "t": "Ads get ignored, stories get read",
+      "l": "Readers tune out ads, but they read articles, so the smart move is to be in the article.",
+      "b": "Graham compares PR to **search engine optimization**, the craft of getting a website to show up high in search results without paying for an ad slot. PR does the same thing for news: it gets you placed where readers are actually paying attention.",
+      "q": "PR is the news equivalent of search engine optimization; instead of buying ads, which readers ignore, you get yourself inserted directly into the stories.",
+      "p": "Introduction"
+     },
+     {
+      "t": "Suits are back, again and again",
+      "l": "The same trend story about suits making a comeback ran in the press over and over between 2002 and 2005.",
+      "b": "The essay opens with a New York Times headline, \"Suits make a corporate comeback,\" and then lists about a dozen earlier stories announcing the same comeback, some only a month or two apart.\n\nEither fashions now last a few months, or something other than fashion is producing these stories. Graham's answer: PR firms tell the media to run them.",
+      "e": "If you saw \"the suit is back\" in a newspaper every few months for three years, the suit was never really gone. Someone kept selling the headline."
+     },
+     {
+      "t": "PR helps the small against the big",
+      "l": "PR has one upside: it lets small companies get attention that otherwise only big advertisers could buy.",
+      "b": "If PR didn't work, the only way to get noticed would be advertising, and only big companies can afford much of that. A press hit costs far less than a national ad campaign.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Coverage that looks earned but was placed",
+      "l": "Together these make publicity disguised as news: cheap enough for small firms, and repeatable enough to recycle the same story for years.",
+      "b": "Being written into stories beats buying ads because readers trust stories. That makes it worth paying for even when you're tight on money. And because it works, the same pitch can be sent out again and again, which is why the suit keeps coming back.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "PR works by selective truth, not lies",
+    "l": "The best PR firms rarely lie. They hand reporters true stories that happen to favor the client.",
+    "c": [
+     {
+      "t": "Overworked reporters let stories come to them",
+      "l": "PR firms exist mainly because reporters would rather receive stories than go out and dig them up.",
+      "b": "Graham says that if anyone is being dishonest here, it's the reporters, who ought to be finding their own stories. A good PR firm protects its credibility with reporters. It won't pester them just because a client asks, and it won't feed them plain propaganda. So reporters learn they can trust what arrives, which makes it even easier to stay at their desks.",
+      "q": "The main reason PR firms exist is that reporters are lazy. Or, to put it more nicely, overworked.",
+      "p": "Symbiosis"
+     },
+     {
+      "t": "True facts, picked to suit the payer",
+      "l": "Like a flatterer, PR chooses which true things get said, and chooses the ones that help the client.",
+      "b": "The trick isn't false information. It's **selection**. Of all the true stories a reporter could write, PR makes sure the one that gets written is the one that serves whoever is paying.",
+      "q": "A good flatterer doesn't lie, but tells his victim selective truths (what a nice color your eyes are).",
+      "p": "Symbiosis",
+      "e": "Graham's PR firm pitched stories about how the Web let small merchants compete with big ones. That was true, but it got written because small merchants were his startup's customers."
+     },
+     {
+      "t": "Weak outlets print press releases",
+      "l": "Trade magazines are so hungry for content that some print press releases almost word for word.",
+      "b": "Trade publications make most of their money from ads and would give the magazine away free if advertisers let them. Advertisers pay less for ads in free publications, assuming readers ignore what they get for nothing, so many trade magazines list a cover price and then hand out free subscriptions anyway.\n\nIf you write your press release to read like an article, some will run it nearly unchanged.",
+      "q": "The average trade publication is a bunch of ads, glued together by just enough articles to make it look like a magazine.",
+      "p": "Symbiosis"
+     },
+     {
+      "t": "Top reporters are reached through vanity",
+      "l": "Elite reporters can't be pitched directly, so PR makes them feel the story was their own discovery.",
+      "b": "At the New York Times and the Wall Street Journal, reporters do find some stories themselves and listen to PR only briefly and skeptically. Graham's firm got into almost every publication it wanted but never the Times print edition.\n\nEven within one paper, standards vary. Graham says the Times style section ran the suit story, while the Times news reporters would have sent the pitch packing.",
+      "q": "make it seem as if the story you want them to run is something they thought of themselves.",
+      "p": "Symbiosis"
+     },
+     {
+      "t": "Rough guesses harden into facts",
+      "l": "Reporters want punchy, definite numbers, so a loose estimate printed once gets repeated as solid fact.",
+      "b": "Graham's biggest PR coup: his team guessed there were about 5,000 online stores and got one paper to print that number. Then they quoted the \"fact\" to other outlets and claimed that with 1,000 users they had 20% of the market.\n\nThe same thing happens without PR. A spammer named Jeremy Jaynes became \"one of the 10 worst spammers\" because of a rough list. The \"fact\" that the 1988 Internet worm infected 6,000 computers was a guess (about 60,000 machines online, maybe ten percent hit) that Graham watched being made up. No one really knows the count, because rebooting the machines erased all traces.",
+      "q": "But reporters don't want to print vague stuff like \"fairly big.\" They want statements with punch, like \"top ten.\"",
+      "p": "Symbiosis"
+     },
+     {
+      "t": "Easy stories for reporters, a slant for clients",
+      "l": "PR and journalism feed each other: reporters get reliable, punchy stories with little effort, and clients get the truths that favor them.",
+      "b": "Lazy or vain reporters, hungry trade magazines, and a taste for definite numbers all create demand. PR supplies it with true but chosen facts. Nobody quite lies, yet the picture readers end up with is tilted toward whoever paid.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Buzz manufactures trends",
+    "l": "PR becomes deliberately misleading when it places the same story in many outlets at once so it looks like a trend.",
+    "c": [
+     {
+      "t": "Repetition looks like a trend",
+      "l": "When readers see similar stories in several places, they assume something big is happening, which is the whole point.",
+      "b": "Buzz can feed on itself. Once enough outlets cover something, more outlets cover it because everyone else is.",
+      "q": "And when readers see similar stories in multiple places, they think there is some important trend afoot. Which is exactly what they're supposed to think.",
+      "p": "Buzz",
+      "e": "People lined up outside stores at midnight to buy Windows 95. Graham says none of them would have been there without the PR buzz, which grew like a nuclear chain reaction."
+     },
+     {
+      "t": "Experts first, client last",
+      "l": "Placed trend stories quote a few industry experts and then mention the company that paid for the pitch.",
+      "b": "A 2004 Reuters story, \"The suit is back,\" quoted the NPD Group, the creative director of GQ and a Smith Barney research director. After the experts came the client: The Men's Wearhouse, which was running ads at that moment with the slogan \"The Suit is Back.\"\n\nNot every expert comes from the PR firm. Reporters sometimes add a source or two of their own.",
+      "q": "Talk about a successful press hit, a wire service article whose first sentence is your own ad copy.",
+      "p": "Buzz",
+      "e": "Graham compares the reporter's extra sources to someone adding a few fresh vegetables to a can of soup."
+     },
+     {
+      "t": "PR diving: tracing a pitch back",
+      "l": "Since every version of a placed story starts from one PR document, searching its key phrases and names turns up the siblings.",
+      "b": "Searching for the suit story's phrases and experts found close cousins in the Boston Globe, US News and World Report, the Detroit News and a men's entertainment site. Two of those writers, \"in a remarkable coincidence,\" also quoted the creative director of GQ.\n\nGraham proposes calling this sport **PR diving** and guesses most placed trend stories leave a similar trail."
+     },
+     {
+      "t": "The web exposes PR's fingerprints",
+      "l": "The trick that makes buzz work, one pitch in many places, is exactly what lets anyone online now spot it.",
+      "b": "Buzz depends on readers not noticing that many stories share one source. The expert-then-client pattern tells you who the client is, and searching archives lets you gather the whole clump. What used to be invisible is now traceable.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Online writing is more honest",
+    "l": "Most people who publish online write because they want to, so their writing carries fewer hidden motives than PR-fed print.",
+    "c": [
+     {
+      "t": "Bloggers write for their own reasons",
+      "l": "You rarely see PR fingerprints on blog posts, which is partly why readers trust bloggers more than business magazines.",
+      "b": "Online, the question \"why is this person writing about this?\" usually has a simple answer: they wanted to. Readers may not consciously know it, but Graham thinks this is why they trust bloggers more than Business Week."
+     },
+     {
+      "t": "Print's tone is fake",
+      "l": "Mainstream writing often has a bogus, polished tone that talks down to readers.",
+      "b": "Graham quotes the Times suit article's line about the urge to look \"sleek, commanding, prudent, yet with just a touch of hubris on your well-cut sleeve\" and asks you to imagine it on a blog. It would sound absurd.\n\nHe calls such articles mystery meat: scraps of pitch letters and press releases pressed into molds of zippy **journalese**, the stock style of news writing.",
+      "q": "This is the tone of someone writing down to their audience.",
+      "p": "Online"
+     },
+     {
+      "t": "You can write as if to a friend",
+      "l": "Blogs showed that published writing doesn't have to sound artificial. It can be as candid as a letter to a friend.",
+      "b": "Graham says he didn't see how artificial mainstream writing was until there was an alternative. Online writing has flaws, but it's authentic.",
+      "q": "It's people writing what they think.",
+      "p": "Online"
+     },
+     {
+      "t": "Print's decline is structural",
+      "l": "Readers are leaving print media and not coming back, because something better now exists.",
+      "b": "A friend at a big newspaper told Graham the print media were in denial. They treated the decline as a downturn that would pass. Graham's main explanation for why it won't pass: the writing online is more honest.",
+      "q": "Actually it's structural.",
+      "p": "Online"
+     },
+     {
+      "t": "Readers are leaving for authenticity",
+      "l": "Honest motives, a natural voice and the freedom to write candidly are pulling readers away from PR-shaped print for good.",
+      "b": "Bloggers write for their own reasons, so their work lacks the fake tone of placed stories and sounds like real people talking. Once readers had that alternative, the artificiality of print became visible, and the loss of readers became permanent rather than cyclical.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Ask why every story exists",
+    "l": "A truly critical reader asks not only whether a story is true but why it was written at all, and keeps asking as PR moves online.",
+    "b": "School teaches you to ask whether an author is telling the whole truth. Graham says you have to step back one step further. Because PR deals in selective truths, checking facts isn't enough. The real question is who wanted this subject in front of you.",
+    "q": "ask not just whether the author is telling the truth, but why he's writing about this subject at all.",
+    "p": "Online",
+    "k": "join",
+    "c": [
+     {
+      "t": "Mainstream media shows what you're told to think",
+      "l": "Magazines like Time and Newsweek are better read as signals of what people are being told to think than as sources of facts.",
+      "b": "Graham says he stopped simply believing such magazines back in high school. Knowing about PR explains why: much of what they print reflects who pitched it.",
+      "q": "more as guides to what ordinary people were being told to think than as sources of information.",
+      "p": "Online"
+     },
+     {
+      "t": "Spot the signs of a placed story",
+      "l": "Sudden trends, neat numbers, a lineup of experts and a named company near the end all hint that a story was pitched.",
+      "b": "Graham says that after years of chasing press hits, recognizing them became second nature. Before he hired a PR firm, he could tell many articles were bad but didn't know why.\n\nThe tells come straight from his own experience:\n\n- a trend that appears in several outlets at once\n- a confident figure with no clear source\n- general experts first, then a company that benefits"
+     },
+     {
+      "t": "PR fears bloggers, and will adapt",
+      "l": "The PR industry already sees that bloggers resist being used, which is the very thing readers value in them.",
+      "b": "Graham points to an article on the PR Society of America's site admitting that bloggers are sensitive about becoming mouthpieces for companies, the very reason many started blogging. He doesn't expect PR firms to give up. They worked hard for press hits in print, and they'll work just as hard to reach bloggers.",
+      "q": "PR people fear bloggers for the same reason readers like them.",
+      "p": "Online"
+     },
+     {
+      "t": "Vigilance must follow PR wherever it goes",
+      "l": "The submarine will try to surface under blogs too, so asking who placed a story is a lasting habit, not a single discovery.",
+      "b": "Reading mainstream media as a record of what you're told, knowing the signs of a placed story, and expecting PR to adapt all lead to one stance. Honest writing is valuable precisely because it's unpaid, and that makes it the next target. A critical reader keeps asking the motive question in every medium.",
+      "q": "we should be prepared for whatever PR mutates into to compensate.",
+      "p": "Online",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

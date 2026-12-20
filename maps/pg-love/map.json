@@ -1,0 +1,306 @@
+{
+ "slug": "pg-love",
+ "title": "How to Do What You Love",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay published on paulgraham.com, January 2006. No page numbers; citations name the essay's own section headings (Opening, Jobs, Bounds, Sirens, Discipline, Two Routes) or its numbered notes.",
+  "url": "https://paulgraham.com/love.html"
+ },
+ "tree": {
+  "t": "Good work needs love, and love is hard to find",
+  "l": "You only do something well if you like it, but what we learn as kids, plus the pull of prestige and money, steers most people away from work they could love, so finding it takes real effort.",
+  "b": "Graham starts from a familiar slogan, \"do what you love\", and argues that it is far harder to follow than it sounds.\n\nThe obstacles are specific. Childhood teaches that work means pain. Most people set the bar for liking their work too low. Prestige and money pull ambitious people off course. And even once you know what you love, getting paid for it is a separate problem.\n\nThe essay is a map of those obstacles and of the habits that get you past them.",
+  "q": "To do something well you have to like it.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2006, drawing on his own slow escape from the idea that real work has to hurt.",
+    "k": "context",
+    "b": "Graham was a programmer and essayist who had co-founded a startup and then the investment firm Y Combinator. He mixes his own story into the essay: a puzzling remark from his father, a painful stretch in graduate school, and his choice of computers as a field because it kept many doors open.\n\nThe advice is aimed mostly at young, ambitious people who are about to choose what to work on."
+   },
+   {
+    "t": "Childhood teaches that work means pain",
+    "l": "Kids learn that work is by definition the opposite of fun, and adults then confuse them by pretending to love their jobs.",
+    "c": [
+     {
+      "t": "School is a diluted version of work",
+      "l": "School is presented as boring because it prepares you for adult work, which is supposedly even worse.",
+      "b": "To a child, life has two states. Adults make you do things, which is work, and the rest of the time you play. School sits on the work side, and grown-ups agree that real jobs are worse still.\n\nGraham doesn't say kids should do whatever they want. He says that if we make them do dull things, we should tell them dullness is not what defines work, and that the dull work now is meant to lead to more interesting work later.",
+      "e": "Memorizing state capitals instead of playing dodgeball, because \"you couldn't just do what you wanted.\""
+     },
+     {
+      "t": "Adults pretend to love their jobs",
+      "l": "Successful people tend to love their work, so the habit of claiming to love your job is copied by everyone, sincere or not.",
+      "b": "If you have to like something to do it well, then the most successful people will like what they do. Their attitude turns into a social convention. In upper-middle-class circles, saying you hate your job becomes a social mistake.\n\nGraham compares this to furniture: ordinary American chairs are distant copies of chairs made for French kings, and ordinary talk about work is a distant copy of how high achievers feel about theirs.",
+      "e": "A school career day where the bank manager acts just as delighted with his job as the private jet pilot."
+     },
+     {
+      "t": "Three lies leave kids feeling unfit",
+      "l": "Kids are told that school is real work, that adult work is worse, and that adults love their jobs, and they conclude they don't belong.",
+      "b": "None of the three is true. Schoolwork is not real work. Adult work is not necessarily worse than school. And many adults who say they love their jobs are lying.\n\nThe result is alienation. A kid who finds work painful, yet hears every adult claim to enjoy it, decides the problem must be with them.",
+      "q": "You can't blame kids for thinking \"I am not like these people; I am not suited to this world.\"",
+      "p": "Jobs"
+     },
+     {
+      "t": "Self-sacrificing parents teach that work is boring",
+      "l": "A parent who takes a dull job to give the family a nice life may teach the kids that all work is dull.",
+      "b": "Graham calls parents the most dangerous liars here, because their example is the closest one kids have. In this one case, he suggests, parents might help more by being a little less unselfish.\n\nIn a note he adds a related story: a father who hid how much he liked his work, saying he \"had to\" go in on Saturdays instead of admitting he wanted to.",
+      "q": "A parent who set an example of loving their work might help their kids more than an expensive house.",
+      "p": "Jobs"
+     },
+     {
+      "t": "Expecting pain hides the wrong path",
+      "l": "If you believe good work is supposed to hurt, you can't tell when you're doing the wrong work.",
+      "k": "join",
+      "b": "This is what the childhood lessons add up to. School makes work feel like duty, adults hide the truth, and parents model sacrifice. Together they leave the belief that work equals pain.\n\nEven after Graham understood in college that work meant making an original contribution, he still assumed hard problems had to be forced. That belief disabled the warning signal that should have told him something was off, which he says sums up his time in graduate school.",
+      "q": "If you think something's supposed to hurt, you're less likely to notice if you're doing it wrong.",
+      "p": "Jobs"
+     }
+    ]
+   },
+   {
+    "t": "Know how much you should love it",
+    "l": "You need a clear idea of how much to like your work, or you'll settle too early.",
+    "c": [
+     {
+      "t": "Not what you'd most like this second",
+      "l": "Loving your work doesn't mean preferring it to everything at every moment; it means it makes you happiest over a week or a month.",
+      "b": "Graham used to be puzzled by people who said there was nothing they'd rather do than their work. Given the choice between an hour of work and an hour wandering Rome, he'd pick Rome.\n\nBut nearly anyone would rather be at the beach or eating something delicious at any given moment. The rule assumes a longer stretch of time, and over that stretch idle pleasures wear thin.",
+      "e": "Even Einstein probably wanted a coffee sometimes but finished what he was working on first."
+     },
+     {
+      "t": "More than any idle pleasure",
+      "l": "At minimum, you should like your work more than any unproductive pleasure, so free time doesn't feel like the reward.",
+      "b": "You don't have to work all the time. You get tired and need to do something else, even something mindless. What matters is that rest isn't the prize and work isn't the price you pay for it.\n\nThe reason for this bar is practical. If your work isn't your favorite thing, you'll procrastinate and have to force yourself, and forced work comes out worse.",
+      "q": "You have to like what you do enough that the concept of \"spare time\" seems mistaken.",
+      "p": "Bounds"
+     },
+     {
+      "t": "Admire it, and have a test",
+      "l": "Happiness comes from doing something you can look back on and admire, which needs some way to tell if you did it well.",
+      "b": "The work doesn't have to produce an object. Learning to hang glide or becoming fluent in a language is enough to make you think \"that's pretty cool\".\n\nWhat matters is that there is a test. That is why plain reading falls a bit short: outside math and hard science, nothing tells you how well you read a book, so you have to do something with it to feel productive.",
+      "q": "What there has to be is a test.",
+      "p": "Bounds"
+     },
+     {
+      "t": "Make your friends say wow",
+      "l": "The best test is whether your work impresses friends whose judgement you respect.",
+      "b": "Graham credits this test to Gino Lee. He thinks it only works well from about age 22, because before then most people haven't met enough people to pick their friends with care."
+     },
+     {
+      "t": "A bar high enough to keep searching",
+      "l": "Knowing the real standard, enjoyed over time, preferred to idleness and admired by your friends, stops you from settling.",
+      "k": "join",
+      "b": "Each bound does a job. The upper bound stops you from expecting work to beat every pleasure at every moment. The lower bound sets a minimum. The admiration test and the friends test give you something to check against.\n\nTogether they solve the real problem: most people underestimate how much they should like their work, stop looking too soon, and end up doing what parents, money, prestige or inertia picked for them."
+     }
+    ]
+   },
+   {
+    "t": "Prestige and money lure you astray",
+    "l": "The two big forces that pull ambitious people off course are what the world admires and what pays.",
+    "c": [
+     {
+      "t": "Prestige warps what you think you enjoy",
+      "l": "Prestige pulls so hard that you start working on what you'd like to like, not what you actually like.",
+      "b": "Prestige is just the opinion of the rest of the world. Graham asks why strangers' views should count when you can ask people whose judgement you trust. The advice is easy to give and hard to follow, especially when you're young.",
+      "q": "It causes you to work not on what you like, but what you'd like to like.",
+      "p": "Sirens",
+      "e": "Someone loves reading novels, notices novelists win Nobel prizes, and decides to write one, without liking the actual work of making up elaborate lies."
+     },
+     {
+      "t": "Prestige is fossilized inspiration",
+      "l": "Fields become prestigious because someone did great work in them, so do what you like and let prestige follow.",
+      "b": "Many things that now carry status started out with none. Jazz is Graham's example, but almost any established art form would do. Prestige is a leftover from past enthusiasm, not a guide to where good work is now.",
+      "q": "Prestige is just fossilized inspiration.",
+      "p": "Sirens"
+     },
+     {
+      "t": "Prestige is bait for dull errands",
+      "l": "Prestige is used to talk ambitious people into tasks nobody would do otherwise, so be suspicious of it.",
+      "b": "Giving talks, writing forewords, sitting on committees, running departments: these get decorated with status because they would be hard to fill otherwise.\n\nA practical rule follows. If two kinds of work seem equally admirable to you but one is more prestigious, pick the other one. Your sense of what's admirable is always tilted a bit by prestige, so a tie probably means you truly admire the less prestigious one more.",
+      "q": "If it didn't suck, they wouldn't have had to make it prestigious.",
+      "p": "Sirens"
+     },
+     {
+      "t": "Money plus prestige is the real trap",
+      "l": "Money alone rarely tempts ambitious people; a safe, well-paid career that also carries status is what catches them.",
+      "b": "Jobs that pay well but are looked down on don't attract ambitious people. They get done by people \"just trying to make a living\", and Graham advises avoiding any field whose practitioners talk that way.\n\nThe danger is a career like corporate law or medicine: safe, prosperous, and respected by default. That combination is very tempting to a young person who hasn't thought hard about what they like."
+     },
+     {
+      "t": "Would you do it unpaid?",
+      "l": "The test of loving your work is whether you'd still do it for free, with a day job to pay the bills.",
+      "b": "Graham asks how many corporate lawyers would do their work in their spare time while waiting tables to live.\n\nThe test is especially useful for choosing between academic fields. Good mathematicians would do math with no professor jobs at all. In fields at the other end, the teaching jobs are what drive the work, and papers get written to compete for those jobs.",
+      "q": "Math would happen without math departments",
+      "p": "Sirens"
+     },
+     {
+      "t": "Parents lean toward safe money",
+      "l": "Parents push kids toward secure careers not because they're materialistic but because they share the risks more than the rewards.",
+      "b": "There are more students who want to be novelists with parents who want them to be doctors than the reverse. But parents are more cautious for their kids than for themselves. If your son climbs a tall tree you don't share the thrill, but if he falls you deal with the consequences."
+     },
+     {
+      "t": "Friends, not the world, are your compass",
+      "l": "Steer by the judgement of people you respect and ignore the status and pay signals that come from everyone else.",
+      "k": "join",
+      "b": "Each part shows a way outside opinion bends your choice. Prestige distorts your sense of what you enjoy. It is a lagging signal of past inspiration. It is used as bait. Combined with money it becomes a safe-looking trap. Parents add their own caution.\n\nThe unpaid test and the friends test cut through all of this. Graham notes you can still want to help as many people as possible; friends are just the direction-finder. He also explains why the young struggle with this: the people they want to impress aren't very discerning, so official approval counts for a lot with them.",
+      "q": "But friends should be your compass.",
+      "p": "Note 4"
+     }
+    ]
+   },
+   {
+    "t": "Finding it takes discipline",
+    "l": "Great work takes less discipline than people think, but finding the work you love takes a lot.",
+    "c": [
+     {
+      "t": "Few succeed, so admit discontent",
+      "l": "Very few people find work they love, so not having found it yet is normal, and admitting it puts you ahead.",
+      "b": "Most people are lost in childhood to the idea that work equals pain, and most of the rest are pulled away by prestige or money. Graham guesses a few hundred thousand out of billions find work they love.\n\nSo don't underestimate the task, and don't feel bad. If your colleagues claim to love work you find contemptible, they are probably fooling themselves."
+     },
+     {
+      "t": "Careers bounce like ping-pong balls",
+      "l": "Most people who do great things wander between fields before finding theirs, and early on that can look like failure.",
+      "b": "A few people know at 12 and glide along on rails. More often someone studies A, drops out to do B, and becomes famous for C, which they took up on the side.\n\nThe hard part is that switching can come from energy or from laziness, and you often can't tell which from the inside.",
+      "q": "More often people who do great things have careers with the trajectory of a ping-pong ball.",
+      "p": "Discipline"
+     },
+     {
+      "t": "Tests that keep you honest",
+      "l": "Two habits show whether your restlessness is a real search or an excuse.",
+      "c": [
+       {
+        "t": "Do a good job anyway",
+        "l": "Doing work you dislike well proves you aren't using dissatisfaction as an excuse to be lazy.",
+        "b": "It also builds the habit of doing things well, which Graham suggests may be the bigger benefit."
+       },
+       {
+        "t": "Always produce",
+        "l": "Keep making actual things, however bad, so a dream project can't become a comforting fantasy.",
+        "b": "If you have a day job you don't take seriously because you plan to be a novelist, ask whether you're actually writing pages. A real, visibly flawed draft blocks the hazy vision of the great novel you'll write someday, which can otherwise work like a drug.",
+        "e": "Writing a few rough pages of fiction every week instead of just talking about the book you'll write when you have time."
+       },
+       {
+        "t": "Producing finds your life's work",
+        "l": "Making yourself always produce automatically pushes you toward what you really like and away from what you think you should do.",
+        "k": "join",
+        "b": "Doing a good job proves you aren't lazy, and always producing proves you aren't dreaming. Together they turn into a search method: work you only think you should do is hard to keep producing, and work you like keeps flowing.",
+        "q": "\"Always produce\" will discover your life's work the way water, with the aid of gravity, finds the hole in your roof.",
+        "p": "Discipline"
+       }
+      ]
+     },
+     {
+      "t": "Keep wants apart from what seems possible",
+      "l": "Decide what you want before asking whether you can get it, because people quietly shrink their wishes to avoid feeling the gap.",
+      "b": "Ambitious people have to make a conscious effort here. Looking at the gap between what you want and what seems possible hurts, so most people lower their expectations ahead of time.\n\nAsk people if they'd like to draw like Leonardo and most say \"I can't draw.\" But twenty years of all-out effort would take almost anyone surprisingly far. It would just mean facing failure every day, and \"I can't\" is the shield against that.",
+      "q": "This is more a statement of intention than fact; it means, I'm not going to try.",
+      "p": "Discipline"
+     },
+     {
+      "t": "Someone has to do it is usually false",
+      "l": "The claim that some people must do unpleasant work is mostly wrong, since nobody can be forced, only paid or flattered.",
+      "b": "In the US the only way to force people into unpleasant jobs is the military draft. Otherwise society can only offer money and prestige. If people still won't do a job, it gets automated or goes undone.\n\nDomestic servants were the classic job \"someone had to do\" for thousands of years, yet they almost vanished from rich countries in the mid twentieth century, and the rich managed without."
+     },
+     {
+      "t": "Spend discipline on the search, not the work",
+      "l": "Effort belongs in honestly hunting for the right work, because once you find it you won't need to force yourself.",
+      "k": "join",
+      "b": "The odds are bad, careers wander, and excuses are easy, so the search needs rigor. The honesty tests keep you moving. Keeping wants apart from limits stops you settling early, and seeing through \"someone has to\" removes one more excuse.\n\nThis flips the usual picture. People think great work takes huge willpower. Graham says the willpower goes into finding work you like so much that the work itself no longer needs it.",
+      "q": "Although doing great work takes less discipline than people think",
+      "p": "Discipline"
+     }
+    ]
+   },
+   {
+    "t": "Two routes to getting paid for it",
+    "l": "Knowing what you love isn't the same as making a living from it, and there are two main ways to close that gap.",
+    "c": [
+     {
+      "t": "The organic route",
+      "l": "As you get better known, you slowly trade the parts of your job you dislike for the parts you like.",
+      "b": "This is the more common route and it happens naturally to anyone who does good work. Its weakness is that it is slow and uncertain. Even academic tenure isn't real freedom.",
+      "e": "A young architect takes whatever jobs come, and if she does well she can later choose her projects."
+     },
+     {
+      "t": "The two-job route",
+      "l": "You do work you don't love to pay for the work you do love, either in parallel or until you've saved enough.",
+      "b": "At one end is the day job with your real work on evenings and weekends. At the other, you earn until you never need to work for money again.\n\nIt is riskier. Life gets more expensive with age, so you stay at the money job longer than planned. Tedious work changes you and can rot your brain, and the best-paid jobs are worst because they take all your attention.\n\nIts advantage is that it lets you jump walls. Jobs aren't a flat landscape. Slowly reshaping your job can take you from architecture to product design, but probably not to music."
+     },
+     {
+      "t": "Pick a route by your situation",
+      "l": "The right route depends on how sure you are, how well you take orders, how much risk you can bear, and whether anyone will pay for your work.",
+      "b": "If you know the general area and people are likely to pay for it, go organic. If you don't know what you want, or hate taking orders, the two-job route may suit you, if you can handle the risk."
+     },
+     {
+      "t": "Don't decide too soon",
+      "l": "Kids who choose a career early seem impressive, but with so little information their answer is usually wrong.",
+      "b": "You are led to believe you'll have enough information before each choice. With work you don't. Even in college you see little of what jobs are like, and an internship teaches about as much as being a batboy teaches about playing baseball.\n\nGraham's friend wanted to be a doctor in high school and was so determined she overcame every obstacle, including not liking it. Now she complains constantly about her job.",
+      "q": "Now she has a life chosen for her by a high-school kid.",
+      "p": "Two Routes"
+     },
+     {
+      "t": "Use flexible media for your life",
+      "l": "When unsure, choose work that could become either route, and early jobs that show you many kinds of work.",
+      "b": "Graham chose computers partly because they could lead to a professorship, to wealth, or to many other kinds of work.\n\nThe extreme two-job route teaches you little about what you like. Ten years as a bond trader planning to write novels later can end with you discovering you don't like writing novels.",
+      "q": "In the design of lives, as in the design of most other things, you get better results if you use flexible media.",
+      "p": "Two Routes"
+     },
+     {
+      "t": "Freedom without direction is empty",
+      "l": "Money that frees you from work doesn't help if you don't know what you love; constraints are what give life shape.",
+      "b": "Most people think a million dollars would let them figure things out. But look at lottery winners and heirs: with constraints removed, most have no idea what to do. The happiest people aren't the financially secure but those who like what they do.",
+      "q": "Constraints give your life shape.",
+      "p": "Two Routes"
+     },
+     {
+      "t": "Choose paths that keep learning open",
+      "l": "Since you choose with little information, the best route is one that keeps teaching you what you love while you earn.",
+      "k": "join",
+      "b": "Both routes work. The organic route is slow but natural, and the two-job route is faster across walls but riskier. Choosing between them depends on your situation. The deeper lesson from the warnings is about information: early certainty locks in a guess, flexible fields keep options alive, and freedom bought with years of tedious work can leave you no wiser about what you want. Pick the path that keeps showing you what you love while it pays."
+     }
+    ]
+   },
+   {
+    "t": "Knowing you can love work is the home stretch",
+    "l": "The hardest step is believing work can truly be enjoyed; after that, finding which work is nearly the end of the journey.",
+    "k": "join",
+    "b": "Every branch feeds this. Unlearning that work means pain makes the belief possible. Knowing how much to love it sets the target. Resisting prestige and money keeps you aimed at your own taste. Discipline drives the search, and the two routes get you paid. Seeing the destination clearly makes you far more likely to reach it.",
+    "q": "If you know you can love work, you're in the home stretch, and if you know what work you love, you're practically there.",
+    "p": "Two Routes",
+    "c": [
+     {
+      "t": "Believe work can be fun like play",
+      "l": "The first step is grasping that work can be enjoyed the way play is, which sounds absurd to anyone raised on work equals pain.",
+      "b": "When Graham was 9 or 10, his father told him he could be anything he liked as long as he enjoyed it. It sounded like a contradiction, and it took him years to understand that work could literally be fun.",
+      "q": "It was like being told to use dry water.",
+      "p": "Opening"
+     },
+     {
+      "t": "Name the work you love",
+      "l": "The second step is finding the particular work, which the bar, the compass and the habit of producing help you do.",
+      "b": "Once the belief is in place, the tools from the rest of the essay apply. Hold the right standard, steer by friends rather than prestige, and keep producing until the work you like reveals itself."
+     },
+     {
+      "t": "Expect a long struggle",
+      "l": "Finding and earning from work you love is very hard, most fail, and even the lucky rarely get there before their thirties or forties.",
+      "b": "Graham doesn't promise it will be easy. He says it is rare to be free to work on what you want until your thirties or forties, so slow progress is not a sign you're failing."
+     },
+     {
+      "t": "Seeing the destination helps you arrive",
+      "l": "A clear picture of loving your work keeps you going through the long struggle and makes reaching it far more likely.",
+      "k": "join",
+      "b": "Belief that work can be fun opens the door, naming the work gives you a target, and honest expectations about the struggle keep you from quitting. With the destination in view, each step of the search has a direction, which is the whole point of telling people that doing what you love is complicated."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

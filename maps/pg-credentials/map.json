@@ -1,0 +1,266 @@
+{
+ "slug": "pg-credentials",
+ "title": "After Credentials",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Online essay (paulgraham.com, December 2008). It has no page numbers, so citations give the essay's sections as divided by its horizontal rules (§1 to §9), plus its Notes.",
+  "url": "https://paulgraham.com/credentials.html"
+ },
+ "tree": {
+  "t": "Small units beat credentials at blocking inherited power",
+  "l": "An economy of many small organizations can measure what people actually do, which stops parents passing power to their kids better than exams and diplomas ever could.",
+  "b": "Graham's essay asks why, in the US, where you went to college seems to decide less of your life than it did 25 years earlier.\n\nHis answer has two steps. **Credentials** (exam results, degrees, a famous school on your CV) were invented to stop power passing straight from parents to children, and they leak. Then a shift toward smaller companies and market pay let society **measure performance** directly, so credentials, which only ever *predicted* performance, matter less.",
+  "q": "There's an even better way to block the transmission of power between generations: to encourage the trend toward an economy made of more, smaller units.",
+  "p": "§9",
+  "c": [
+   {
+    "t": "A Korean cram school story, seen by a VC",
+    "l": "Graham started from a news story about South Korean exam pressure that sounded oddly old fashioned, and he watches the change from inside startup funding.",
+    "k": "context",
+    "b": "A New York Times piece quoted a Korean parent saying college entrance exams decide 70 to 80 percent of a person's future. To Graham this sounded like the US of his own high school years, which meant the US had changed.\n\nHe admits he sees an exaggerated version of the trend. As a partner at an early stage investment firm (Y Combinator), he spends his days helping people skip the credential route entirely.",
+    "q": "I'm like a jumpmaster shoving people out of the old world of credentials and into the new one of performance.",
+    "p": "§6"
+   },
+   {
+    "t": "Credentials were progress, but they leak",
+    "l": "Judging people by exams beat judging them by family, but wealth keeps finding ways back in.",
+    "c": [
+     {
+      "t": "Exams replaced family influence and bribes",
+      "l": "Choosing officials by test score was a huge step up from handing jobs to relatives or the highest briber.",
+      "b": "Imperial China began exams on classical literature for civil service candidates in 587. The test also screened for wealth, since passing took years of costly study, but money alone wasn't enough.\n\nEurope didn't adopt formal civil service exams until the nineteenth century, probably copying China.",
+      "q": "Before credentials, government positions were obtained mainly by family influence, if not outright bribery.",
+      "p": "§2",
+      "e": "A rich official's son in Ming China still had to sit the same exam as everyone else, instead of simply inheriting his father's post."
+     },
+     {
+      "t": "Cram schools are holes in the seal",
+      "l": "Cram schools let rich parents convert their money into their children's test scores.",
+      "b": "Credentials were meant to *seal off* the direct handover of power between generations. Cram schools are where that power leaks through. They existed in Ming China, in nineteenth century England, and in South Korea today.",
+      "q": "Cram schools turn wealth in one generation into credentials in the next.",
+      "p": "§2"
+     },
+     {
+      "t": "The cramming reshapes itself to fit any test",
+      "l": "Whatever a test measures, a paid service appears to train people for exactly that.",
+      "b": "Narrow, predictable tests produce classic cram schools, like the ones that prepared candidates for Sandhurst, Britain's military academy, or today's SAT prep classes. Broad tests produce broad preparation, like years of study for the Chinese exams, or prep school today.\n\nGraham is careful in his notes: prep schools do other things too, but if they had no effect on college admissions there would be far less demand for them.",
+      "q": "But as the tests get broader, the schools do too.",
+      "p": "§2",
+      "e": "When an admissions office starts valuing community service, a consultant appears who will plan your volunteering for you."
+     },
+     {
+      "t": "A seal that money keeps prying open",
+      "l": "Credentials beat inheritance, but because the coaching adapts to every test, they can only ever be a partial barrier.",
+      "k": "join",
+      "b": "Exams were a real advance over bribes. Cram schools show that the advance leaks. Because the schools adapt to whatever the test measures, no redesign of the test closes the leak for good. So credentials are a stage, not an endpoint.",
+      "q": "Credentials are a step beyond bribery and influence. But they're not the final step.",
+      "p": "§9"
+     }
+    ]
+   },
+   {
+    "t": "Societies thrive by blocking parents' direct help",
+    "l": "A society does better the more it stops parents from buying success for their kids, as opposed to raising them well.",
+    "c": [
+     {
+      "t": "Indirect help is fine, direct help is the problem",
+      "l": "Helping your kid become smarter is good. Using your money or power in place of your kid's ability is the harm.",
+      "b": "Graham separates two kinds of parental help:\n\n- **Indirect**: making children smarter or more disciplined, which then makes them succeed.\n- **Direct**: using the parent's own wealth or power as a substitute for the child's qualities.\n\nHis historical claim is that, other things equal, prosperity tracks how well a society blocks the second kind.",
+      "q": "a society prospers in proportion to its ability to prevent parents from influencing their children's success directly.",
+      "p": "§3",
+      "e": "Tutoring a child in math is indirect help. A phone call from a powerful parent to get the child hired is direct help."
+     },
+     {
+      "t": "Parents will push their scruples to the limit",
+      "l": "People who would die for their children will also bend the rules for them, especially when other parents do.",
+      "b": "This isn't a moral failing of a few parents. It's close to a law of nature, and it gets stronger when everyone around you is doing it, because then holding back feels like abandoning your child.",
+      "q": "We're dealing with one of the most powerful forces in human nature.",
+      "p": "§3"
+     },
+     {
+      "t": "Blocking it pays off twice",
+      "l": "Sealing off direct help gets the best person into each job and pushes parents into actually raising their kids well.",
+      "b": "The first gain is obvious: jobs go to whoever is best for them. The second is subtler. When parents can't buy the outcome, all that parental ambition flows into the one channel left open, which is making their children genuinely capable.",
+      "q": "parents' ambitions are diverted from direct methods to indirect ones, to actually trying to raise their kids well.",
+      "p": "§3"
+     },
+     {
+      "t": "A force this strong defeats naive barriers",
+      "l": "Because blocking parents matters so much and the urge is so strong, simple fixes should be expected to fail.",
+      "k": "join",
+      "b": "Put the parts together: the prize for blocking direct help is large, the problem is specifically direct help, and parents will push as hard as they can. So any barrier, including credentials, will be under constant, clever pressure. A solution has to work with that pressure, not merely forbid it.",
+      "q": "We shouldn't expect naive solutions to work, any more than we'd expect naive solutions for keeping heroin out of a prison to work.",
+      "p": "§3"
+     }
+    ]
+   },
+   {
+    "t": "Patching credentials is a slow, rigged fight",
+    "l": "You could make tests harder to game, but progress would be slow and the testers don't really want it.",
+    "c": [
+     {
+      "t": "Cram schools map the holes",
+      "l": "Watching how people beat a test shows where to fix it, and fewer cram schools means the fixes are working.",
+      "b": "The obvious fix is to study how tests get hacked and plug the gaps. Cram schools are useful here: they show where the weak points are and act as a gauge of success.",
+      "q": "They also tell you when you're succeeding in fixing them: when cram schools become less popular.",
+      "p": "§4"
+     },
+     {
+      "t": "Transparency exposes tricks like legacy admissions",
+      "l": "Opening up key gatekeepers such as college admissions would expose quiet favoritism, like the boost given to alumni children.",
+      "b": "The official story is that legacy status, being the child of an alumnus, only breaks ties. Applicants are sorted into ability buckets, and legacy status decides only within the bucket that straddles the cutoff.\n\nGraham points out the catch. Whoever sets the size of that bucket controls how much legacy status counts.",
+      "q": "a university can make legacy status have as much or as little weight as they want, by adjusting the size of the bucket that straddles the cutoff.",
+      "p": "§4",
+      "e": "If the 'tie' bucket is ten applicants wide, legacy barely matters. If it is a thousand wide, legacy quietly decides a large share of admissions."
+     },
+     {
+      "t": "The gatekeepers prefer the leaks",
+      "l": "The institutions running the tests gain from the old system, so they won't push hard to make it airtight.",
+      "b": "Chipping away at abuses could gradually tighten credentials. But the fight is long, and the people in charge of the tests are not eager allies.",
+      "q": "Especially when the institutions administering the tests don't really want them to be airtight.",
+      "p": "§4"
+     },
+     {
+      "t": "Make credentials matter less instead",
+      "l": "Since fixing credentials is so hard, the better move is to shrink how much they count.",
+      "k": "join",
+      "b": "Plugging holes works only slowly, transparency meets resistance, and the gatekeepers like the leaks. That points to a different strategy. Don't build a better wall. Reduce the importance of what the wall protects.",
+      "q": "Instead of trying to make credentials harder to hack, we can also make them matter less.",
+      "p": "§5"
+     }
+    ]
+   },
+   {
+    "t": "Credentials only predict what markets can measure",
+    "l": "Credentials exist because big organizations couldn't see who performed well, and markets of small firms can.",
+    "c": [
+     {
+      "t": "A credential is a forecast of performance",
+      "l": "A degree is just a guess about how well you'll do, and real measurement would make the guess unnecessary.",
+      "b": "Asking what credentials are *for* reframes the problem. They aren't valuable in themselves. They stand in for something you can't see yet.",
+      "q": "What they are, functionally, is a way of predicting performance.",
+      "p": "§5"
+     },
+     {
+      "t": "Big organizations can't see individuals",
+      "l": "Inside a huge organization it's hard to tell who did the good work, so it has to guess at hiring time.",
+      "b": "Credentialism first appeared in choosing candidates for large organizations, like imperial bureaucracies. If such an organization could cheaply measure each recruit's work, it would hire everyone and keep only the good ones. It can't, so it screens up front.",
+      "q": "the harder performance is to measure, the more important it is to predict it.",
+      "p": "§5"
+     },
+     {
+      "t": "Markets keep only the good organizations",
+      "l": "In a market of many small firms, the bad ones go under, so success itself becomes the measurement.",
+      "b": "A market does what a big organization can't. It lets every organization try and keeps the ones that work. The smaller the organizations, the closer this gets to trying every person and keeping the good ones.",
+      "q": "A market takes every organization and keeps just the good ones.",
+      "p": "§5"
+     },
+     {
+      "t": "More, smaller organizations, less credentialism",
+      "l": "As an economy breaks into smaller units, it measures people directly and cares less about their diplomas.",
+      "k": "join",
+      "b": "Credentials are predictions, predictions are needed where measurement is hard, and markets of small units make measurement easy. So the size of a society's organizations decides how much its credentials matter.",
+      "q": "a society consisting of more, smaller organizations will care less about credentials.",
+      "p": "§5"
+     }
+    ]
+   },
+   {
+    "t": "America moved from pedigree to market pay",
+    "l": "Since around 1980 the US shifted from big companies and seniority pay toward small firms paying people what their work is worth.",
+    "c": [
+     {
+      "t": "Big-company eras make pedigree self-fulfilling",
+      "l": "When a few giant companies dominate, people with elite degrees get promoted and so seem to prove the degree's worth.",
+      "b": "The Korean quotes describe an economy like America's a few decades ago. There, the path for the ambitious was to join a big company and climb. Bosses favored good schools, the favored rose, and their rise seemed to confirm that the schools mattered.",
+      "q": "In the culture of a large organization, an elite pedigree becomes a self-fulfilling prophecy.",
+      "p": "§6"
+     },
+     {
+      "t": "Small companies only care what you can do",
+      "l": "In a small company, a star CV can't hide weak work, because the company would simply fail.",
+      "b": "Even if colleagues are dazzled by your credentials, a small firm that carries a weak performer goes out of business and its people scatter. So small firms are forced to judge by results, which Graham says is all that should ever matter.",
+      "q": "People hiring for a startup don't care whether you've even graduated from college, let alone which one.",
+      "p": "§6"
+     },
+     {
+      "t": "Seniority pay gave way to market pay",
+      "l": "Companies once paid by years served, and now increasingly pay young people what their work is worth.",
+      "b": "Graham's friend Julian Weber saw 1950s New York law firms pay associates little, by seniority, with rewards promised later. At Westinghouse in the 1970s, Graham's father had people under him who earned more than he did because they had been there longer.\n\nTwo things broke this:\n\n- Employees stopped trusting **deferred rewards**, since the company might go bankrupt or be taken over and wipe out its unwritten promises.\n- Some firms in consulting, law and finance broke ranks and paid young people a lot, creating the **yuppie**, typically working for the small law firm or bank serving a big company.",
+      "q": "Pay was based on seniority. The younger employees were paying their dues.",
+      "p": "§7",
+      "e": "In 1985 a 25 year old professional driving a new BMW was rare enough to need a new word: yuppie."
+     },
+     {
+      "t": "Startups and yuppies fused into one principle",
+      "l": "Two separate trends of the late 1970s and early 1980s combined into the now obvious idea of paying energetic young people market rates.",
+      "b": "Startups arose because technology changed so fast that big companies could no longer hold small ones down. Yuppies arose from changing conventions, and perhaps laws, about how big companies worked. Graham sees no causal link between them, but they merged into one principle.\n\nAround the same time the US economy escaped the slump of the 1970s. Graham won't claim a connection, but says it felt like a lot of energy was released.",
+      "q": "paying energetic young people market rates, and getting correspondingly high performance from them.",
+      "p": "§7"
+     },
+     {
+      "t": "Being judged by the market became an option",
+      "l": "Ambitious people no longer have to climb a corporate ladder past bosses who care about their college.",
+      "k": "join",
+      "b": "Big companies made pedigree pay off. Small companies made results the only thing that counted. Market pay and the startup principle spread that standard. Together they gave ambitious people a real choice that 25 years earlier mostly didn't exist: skip the bosses and be paid directly for what they do.\n\nLarge organizations lost their monopoly on power precisely because they couldn't measure, and so couldn't reward, individual performance.",
+      "q": "Why spend twenty years climbing the corporate ladder when you can get rewarded directly by the market?",
+      "p": "§6"
+     }
+    ]
+   },
+   {
+    "t": "Measurement spreads and outruns credentials",
+    "l": "Once some part of an economy pays for performance, the practice spreads, and credentials shrink into a minor role.",
+    "k": "join",
+    "b": "This is where the parts meet. Credentials leak, parents' pressure is relentless, patching is slow, and markets of small units can measure what credentials only guess at. America shows it happening. The result is a self-spreading shift from prediction to measurement, and it blocks inherited power better than any exam.",
+    "c": [
+     {
+      "t": "The young are the test",
+      "l": "To see whether an economy pays for performance, check whether energetic young people can earn market rates.",
+      "b": "Countries worried about competitiveness count their startups. Graham says they should look at the principle underneath. When people aren't paid by performance, they're paid by seniority, so the young show which system you have.",
+      "q": "The young are the test, because when people aren't rewarded according to performance, they're invariably rewarded according to seniority instead.",
+      "p": "§8"
+     },
+     {
+      "t": "A few beachheads are enough",
+      "l": "Once some firms pay for performance, competition forces the rest to follow.",
+      "b": "If smart, driven young people can earn more by starting companies, existing companies must pay more to keep them. Market rates seep into every organization, even government.\n\nIn his notes Graham adds one damper: progressive taxes shrink the gap between good and bad measurers, which slows the spread.",
+      "q": "Measurement spreads like heat.",
+      "p": "§8",
+      "e": "When a startup offers a talented 24 year old engineer twice her salary, her big-company employer has to raise her pay or lose her."
+     },
+     {
+      "t": "Gatekeepers become forecasters, not deciders",
+      "l": "As results replace credentials, colleges and other issuers will have to predict success honestly instead of causing it.",
+      "b": "Graham remembers annoying his sister by ordering her to do things she was about to do anyway. That, he says, is the best old gatekeepers can hope for. Once a famous degree no longer opens doors by itself, the institutions granting it must actually get better at spotting who will succeed.",
+      "q": "As credentials are superseded by performance, a similar role is the best former gatekeepers can hope for.",
+      "p": "§8"
+     },
+     {
+      "t": "Markets block inherited power better than credentials",
+      "l": "Left and right both dislike inherited power, and the market tool of the right beats the credential tool of the left at stopping it.",
+      "b": "Nobody on either side wants power passed down by birth. The left has leaned on credentials to stop it. Graham argues that markets, favored by the right, turn out to do the job better, because they measure instead of predicting.",
+      "q": "But the market forces favored by the right turn out to be a better way of preventing it than the credentials the left are forced to fall back on.",
+      "p": "§9"
+     },
+     {
+      "t": "A new era built on measurement",
+      "l": "The age of credentials peaked with big organizations, and an age of measuring real performance has replaced it because it works better.",
+      "k": "join",
+      "b": "Young people as the test, beachheads that spread, gatekeepers demoted, and markets beating credentials all point the same way. The credential era began to end when large organizations peaked in the late twentieth century. The measurement era advances fast because it works so much better, and Graham sees no sign of it slowing.",
+      "q": "Now we seem to be entering a new era based on measurement.",
+      "p": "§9"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

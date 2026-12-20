@@ -1,0 +1,280 @@
+{
+ "slug": "pg-america",
+ "title": "Why Startups Condense in America",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, May 2006. It has no page numbers, so citations give the essay's own section headings ('Introduction' means the opening paragraphs).",
+  "url": "https://paulgraham.com/america.html"
+ },
+ "tree": {
+  "t": "Startups condense where the climate is humid",
+  "l": "Startups appear in clusters wherever certain conditions exist, and America has more of those conditions than anywhere else, but a country that understands them could build something better.",
+  "b": "Graham's image is condensation. Put a cold piece of metal in humid air and water droplets form on their own. Set up the right conditions and startups form the same way, without anyone ordering them into being.\n\nHis earlier recipe was simple: a great university near a town smart people like. Looking abroad, he sees that this recipe works so well in the US partly because the whole country is unusually 'humid'. Ten national features make startups easier there. The essay lists them, then asks how a rival could copy them and do better.",
+  "q": "If you set up those conditions within the US, startups will form as inevitably as water droplets condense on a cold piece of metal.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "A keynote about copying Silicon Valley",
+    "l": "Graham wrote this from a 2006 keynote at the Xtech conference, while many countries were trying to grow their own Silicon Valley.",
+    "b": "Graham had co-founded Viaweb, an early web startup, and later started Y Combinator to fund new startups. In an earlier essay he argued that a silicon valley needs a great university near a town smart people want to live in.\n\nHere he tests that recipe against real countries one by one (Japan, India, China, Singapore, Germany, the Netherlands, Sweden, Switzerland) and asks what each would lack.",
+    "k": "context"
+   },
+   {
+    "t": "A hub must be a mecca for talent",
+    "l": "A silicon valley is made of people, so it has to pull the smartest and most ambitious people from everywhere into one place.",
+    "c": [
+     {
+      "t": "A one-nation silicon valley fails",
+      "l": "A country that pictures its tech hub filled only with its own citizens has already doomed it, because half of Silicon Valley comes from abroad.",
+      "b": "Graham doubts Japan could reproduce Silicon Valley. Japan dislikes immigration, and he suspects Japanese planners quietly imagine a hub made only of Japanese people. That framing, he says, almost guarantees failure.\n\nAmerica deserves little credit here. Being more open than Japan is a low bar, and he later argues immigration is exactly where a rival could beat the US.",
+      "q": "A silicon valley has to be a mecca for the smart and the ambitious, and you can't have a mecca if you don't let people into it.",
+      "p": "1. The US Allows Immigration",
+      "e": "Walk around Silicon Valley and roughly half the people you hear speak with an accent."
+     },
+     {
+      "t": "Great universities need concentrated stars",
+      "l": "A hub is seeded by a university good enough to attract talent from abroad, and that only happens when the best professors are gathered together.",
+      "b": "Germany and the Netherlands deliberately keep their universities roughly equal, perhaps from a fear of elitism. The cost is that none is outstanding.\n\nScattered top professors lack great colleagues to spark them, so they get less done. No single campus becomes a magnet that draws foreigners and lets startups form around it.",
+      "q": "The best professors are spread out, instead of being concentrated as they are in the US.",
+      "p": "4. American Universities Are Better",
+      "e": "Asked which European universities they admired, American computer science professors said 'Cambridge' and then went quiet trying to think of another."
+     },
+     {
+      "t": "Private competition keeps universities sharp",
+      "l": "Because so many American universities are private, they compete with each other, while government-run systems drift toward the average.",
+      "b": "When a central government controls universities, politics decides where things go. Graham calls this log-rolling: politicians trading favours. The new research institute ends up in a powerful politician's district instead of where it would do the most good.\n\nCompetition among independent universities pushes some to excellence. To copy American universities, he suggests, you probably have to copy this competition too."
+     },
+     {
+      "t": "Driving people out leaves lasting gaps",
+      "l": "When a country expels a large share of its best minds, its universities may never recover, because those people don't come back.",
+      "b": "Germany invented the modern university and had the world's best until the 1930s. Then it excluded Jews. Graham expected a rebound by now, then realised it might never come. Few Jews are left in Germany, and most he knows would not move there. Remove the Jews from any great American university and you would see big holes.\n\nIn a note he makes the general point about size. Japanese are about 2% of the world's people and Jews about 0.2%. Any hub built from one group, whichever group, draws on too small a pool."
+     },
+     {
+      "t": "A pool drawn from the whole world",
+      "l": "A hub's strength is the size of the talent pool it can draw on, so everything that widens the pool helps and everything that narrows it hurts.",
+      "b": "- Openness to immigrants lets the whole world's talent in.\n- Concentrated great universities give that talent a reason to come.\n- Competition keeps those universities great.\n- Exclusion shrinks the pool, sometimes for generations.\n\nTogether these decide whether a place can become a mecca at all.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Imagination needs room to dissent",
+    "l": "A state that crushes political criticism can get factories but not inventors, because original thinking can't be kept inside one subject.",
+    "c": [
+     {
+      "t": "Odd ideas leak across fields",
+      "l": "People who think freely about technology will think freely about politics too, so silencing one silences the other.",
+      "b": "Graham doubts China can build a silicon valley yet, because it still seems to be a police state. Even an enlightened despot can get you factories that build things designed elsewhere. It is far less clear it can get you the designers.\n\nMany technical ideas also have political consequences. Squash dissent and the pressure spreads backward into technical fields. In a note he points to the Ming dynasty, when the court ordered China to turn away from industrialization. Europe benefited from having no government strong enough to do that.",
+      "q": "Imagination means having odd ideas, and it's hard to have odd ideas about technology without also having odd ideas about politics.",
+      "p": "3. The US Is Not (Yet) a Police State"
+     },
+     {
+      "t": "Imaginative people are prickly",
+      "l": "Inventive people in every age have shared a stubborn independence, and they work best when no one tells them what to do.",
+      "b": "Could there be a path to innovation through obedience and cooperation instead of individualism? Graham bets not. He traces the same streak across two thousand years, and notes that Confucius, though politer, also refused to be told what to think.",
+      "q": "Imaginative people don't want to follow or lead. They're most productive when everyone gets to do what they want.",
+      "p": "3. The US Is Not (Yet) a Police State",
+      "e": "Diogenes told Alexander the Great to get out of his light. Feynman broke into safes at Los Alamos for fun."
+     },
+     {
+      "t": "A state can run a port, not grow startups",
+      "l": "Energetic government management can make big systems efficient, but it cannot coax startups into existence.",
+      "b": "Singapore knows startups matter and works hard to encourage them. But the same tight control that runs its port so well works against the loose, slightly unruly culture startups grow in. A San Francisco, Graham suggests, comes from tolerance, not planning.",
+      "e": "A country that bans chewing gum has a long way to go before it could create a San Francisco."
+     },
+     {
+      "t": "Freedom is an economic input",
+      "l": "Civil liberties aren't a luxury that comes after growth. They are part of what produces the inventors a startup economy runs on.",
+      "b": "Leaking ideas, prickly people and the limits of state management all point the same way: a free society is a working condition for invention.\n\nGraham adds a warning about home. Of all rich countries, the US had recently lost the most civil liberties. He hoped America's natural openness would come back once that administration left office.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Startups live in the margins",
+    "l": "New companies begin in spare time, spare rooms and spare money, so a society that tidies up every margin kills them.",
+    "c": [
+     {
+      "t": "Founders are poor, timid and unqualified",
+      "l": "Startups are usually begun by people without money or business knowledge, often while they're supposed to be doing something else.",
+      "b": "Graham calls startups marginal. They are started by the poor and the timid. They begin in odd spaces and spare hours. Their founders often know nothing about business, so they don't know the rules they're breaking and have no time to look them up. At this stage they are fragile.",
+      "q": "A society that trims its margins sharply will kill them all.",
+      "p": "7. America Is Not Too Fussy"
+     },
+     {
+      "t": "Loosely enforced rules let companies begin",
+      "l": "Many famous companies started where running a business wasn't strictly legal, and they survived only because nobody enforced the rules.",
+      "b": "Hewlett-Packard, Apple and Google all began in garages. Many more, including Graham's own Viaweb, began in apartments. Enforce the zoning rules strictly and most of them would never have happened.\n\nA fussier society, one where neighbours report each other to the authorities, removes that slack.",
+      "e": "Had Hewlett and Packard tried this in Switzerland, the old lady next door would have reported them to the town council."
+     },
+     {
+      "t": "The price of incorporating screens out founders",
+      "l": "When just registering a company costs a lot of money, the people most likely to start one are shut out.",
+      "b": "A friend who started a company in Germany in the early 1990s found he needed $20,000 in capital just to incorporate. A World Bank figure Graham cites put Germany's starting capital requirement at nearly half a year's average income.\n\nJobs and Wozniak funded Apple by selling a VW bus and an HP calculator. They could never have raised that sum, and neither could Viaweb.",
+      "e": "Graham jokes that this rule is why he isn't typing on an 'Apfel' laptop."
+     },
+     {
+      "t": "Prosperity has to come first",
+      "l": "A rich country quietly supplies basics founders never think about, and economies can only grow out of poverty so fast.",
+      "b": "India clearly has the people, judging by how many Indians work in Silicon Valley. The problem is that India is still poor, and poor countries lack things rich ones take for granted. A friend sprained her ankle on railway station steps that were all different heights. Rich countries have systems that stop such stairs being built.\n\nThe US was never that poor, so there's no example of a country going from swarms of beggars to a silicon valley. Graham suspects there is a speed limit. In a note he observes that England in 1750, just before its Industrial Revolution, already had a higher income per person than India in 1960.",
+      "q": "Economies are made out of people, and attitudes can only change a certain amount per generation.",
+      "p": "2. The US Is a Rich Country"
+     },
+     {
+      "t": "Replay Apple's story and prune what kills it",
+      "l": "A government can test its own rules by imagining famous startups being founded at home and removing whatever would have stopped them.",
+      "b": "This is Graham's practical tip. Because startups are fragile and marginal, the danger isn't one big rule but many small ones: zoning, capital requirements, paperwork, basic infrastructure.\n\nThe test catches all of them. Read the stories of real startups, run them through your country's laws step by step, and when you reach something that would have killed Apple, cut it off.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Work is a series of jobs, not a station",
+    "l": "Where a job is a simple exchange you can leave or lose, and careers can be chosen late, starting a company stops looking like a leap.",
+    "c": [
+     {
+      "t": "Rigid firing laws hurt startups most",
+      "l": "Laws that make firing hard burden every company, but a tiny startup with no spare people can't carry anyone who isn't doing the job.",
+      "b": "Graham sees Europe's attitude toward employment as one of the biggest obstacles to startups there. Startups have the least time for bureaucratic hassle. With no redundancy, every person must do their job well, so one bad hire they can't let go can sink them."
+     },
+     {
+      "t": "Job security trades off against performance",
+      "l": "Across jobs and countries, the people easiest to fire tend to perform best, and the hardest to fire tend to perform worst.",
+      "b": "Actors and directors are let go after every film, junior professors are let go by default unless given tenure, and athletes are benched after a couple of bad games. At the other end are American auto workers, New York City schoolteachers and civil servants, who are nearly impossible to fire.\n\nIf performance isn't everything, Graham asks, are the secure groups happier than the insecure ones? He notes that European opinion already accepts firing in the one field it cares enough about: soccer.",
+      "q": "The trend is so clear that you'd have to be willfully blind not to see it.",
+      "p": "5. You Can Fire People in America",
+      "e": "A footballer who plays two bad matches is dropped, and fans think that's only fair."
+     },
+     {
+      "t": "Employment as exchange, not protection",
+      "l": "When a job is a trade of work for pay rather than a lifelong bond, leaving it to start a company risks much less.",
+      "b": "Traditional places like Europe and Japan treat an employee as a kind of servant the employer must protect. America did too around 1970: join a big company for life, and it would keep you on, pay your medical bills and support your retirement.\n\nAs that paternalism fades, it gets easier for startups to grow. More important, it gets easier to start them. If your career is a series of different kinds of work, a startup replaces one segment instead of throwing away the whole thing.",
+      "q": "When you see your career as a series of different types of work, instead of a lifetime's service to a single employer, there's less risk in starting your own company",
+      "p": "6. In America Work Is Less Identified with Employment",
+      "e": "A year after Apple was founded, Wozniak still worked at HP and planned to stay for life. He at first refused to quit even to get venture funding."
+     },
+     {
+      "t": "Dynamic typing for careers",
+      "l": "Americans decide their careers late and change them freely, which suits a job like 'startup founder' that nobody plans as a teenager.",
+      "b": "In programming, 'static typing' fixes what kind of thing each value is in advance, and 'dynamic typing' decides as the program runs. Graham borrows the idea. Europe often routes teenagers into careers early, as if each person had one natural station in life. America decides later, often after college.\n\nThat haphazard approach wins as economies become more fluid. Asked at sixteen, people pick safe, well-known jobs like doctor or lawyer. American computer science PhD students are often there just to learn more, so they don't feel like failures for founding a company instead of doing research. Even bad public schools help a little: students wait for college with an open mind.",
+      "q": "Better to make everyone feel like a late bloomer than a failed child prodigy.",
+      "p": "10. America Has Dynamic Typing for Careers"
+     },
+     {
+      "t": "Founding becomes a small, ordinary bet",
+      "l": "When jobs can end, aren't lifelong bonds and needn't be chosen early, starting a company is just the next step in a career.",
+      "b": "- Flexible firing lets young startups build only with people who perform.\n- Seeing performance and security as a trade makes insecurity feel normal, even healthy.\n- Treating a job as an exchange shrinks what you give up by leaving.\n- Late, fluid career choices let people pick a path no one plans as a teenager.\n\nTogether they shrink the leap into a step, which matters because most would-be founders are cautious.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Early customers and money are close at hand",
+    "l": "American startups can sell first to a huge home market and raise money from nearby founders, which keeps the first steps small.",
+    "c": [
+     {
+      "t": "A huge home market allows a simple first version",
+      "l": "American startups can launch something basic for local buyers, while startups in small countries must go international from day one.",
+      "b": "What keeps a young startup going is getting its first product out, so the smart ones make it as simple as possible. In the US, 'local' means 300 million people. In Sweden it doesn't, so a startup must handle many languages and markets from the start.\n\nThe EU was meant partly to fake one big home market, but Europeans still speak many languages. Graham predicts that within decades educated Europe will in effect share English, leaving French and German to homes and nationalists.",
+      "e": "Europe's most famous recent startup, Skype, worked on a problem that was international by nature."
+     },
+     {
+      "t": "Angels come from earlier founders",
+      "l": "The earliest and most important money comes from individuals who got rich from their own startups, and only organic growth produces them.",
+      "b": "Venture capital firms matter, but angel investors matter more because they come earlier and are more personal. Google raised a hundred thousand dollars from Andy Bechtolsheim, a Sun co-founder, before it could raise millions from funds.\n\nThe cycle is slow. A founder takes about five years on average before being able to invest. Governments can set up venture funds with public money, but they can't manufacture angels.",
+      "q": "This pattern is repeated constantly in startup hubs. It's this pattern that makes them startup hubs.",
+      "p": "9. America Has Venture Funding"
+     },
+     {
+      "t": "University endowments feed venture funds",
+      "l": "Much of the money in American venture funds comes from private university endowments, so part of the nation's wealth sits with forward-looking investors.",
+      "b": "This is a second payoff from private universities. Beyond competing to be excellent, their large endowments invest heavily in venture funds, putting a good chunk of national wealth into growing companies."
+     },
+     {
+      "t": "Success funds the next wave",
+      "l": "Once the first few startups succeed and their founders stay, the hub starts feeding itself with money, advice and examples.",
+      "b": "A large home market lets the first startups survive with simple products. Those that win make founders rich. If they stay, they become angels who fund and encourage the next batch, alongside endowment money flowing into venture funds.\n\nThe good news: you only need to launch the first few. The bad news: the loop takes years and can't be rushed.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Missing examples, not missing nerve",
+    "l": "Americans aren't braver or more entrepreneurial by nature. People elsewhere just meet fewer others who've started companies.",
+    "c": [
+     {
+      "t": "Entrepreneurship isn't an American trait",
+      "l": "The common claim that Americans are uniquely bold doesn't hold, since Indians and Chinese seem at least as entrepreneurial.",
+      "b": "Graham leaves 'American attitudes' off his list on purpose. He also rejects the idea that Europeans lack energy. And even in the US, the most successful founders are rarely backslapping extroverts. Many are technical people who start out quite timid about founding anything."
+     },
+     {
+      "t": "Founders start after meeting founders",
+      "l": "Timid technical people find the push to start a company when they meet people who have done it and realise they could too.",
+      "b": "The same gap shows up inside the US. Stanford students are more entrepreneurial than Yale students. Their characters aren't different. Yale students simply see fewer examples.",
+      "q": "I think the problem with Europe is not that they lack balls, but that they lack examples.",
+      "p": "Attitudes"
+     },
+     {
+      "t": "Europe's ambition was discredited, not lost",
+      "l": "Open ambition fell out of favour in Europe after the horrors ambitious people caused in the early twentieth century, but it will return.",
+      "b": "In the US it's fine to be openly ambitious, and in much of Europe it isn't. Yet earlier generations of Europeans were just as ambitious. Graham's guess is that the disasters of 1914 to 1945 made swagger look dangerous.\n\nIn a note he adds that much of the optimism Europeans call American is just what Europeans themselves felt before 1914. Ambition is human nature and will come back slowly."
+     },
+     {
+      "t": "Attitude follows the cluster",
+      "l": "Because boldness comes from seeing examples, it isn't a separate condition to wait for. Build the conditions and the attitude grows.",
+      "b": "If no nation is naturally more entrepreneurial, and the gap comes from missing role models plus a historical wound that is healing, then attitude is an effect, not a cause. The first successful startups create the examples that make the next founders brave.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Silicon Valley is a prototype a rival can beat",
+    "l": "America is only the best place so far, so a country should study Silicon Valley like a competitor's product and fix its flaws.",
+    "b": "The ten advantages explain why America leads, but Graham stresses the sample size is small and 'so far' isn't long. The 'users' to design for are the few thousand critical people you want to move to your hub. Ask what they dislike about Silicon Valley and build something they'd like better.",
+    "q": "On historical time scales, what we have now is just a prototype.",
+    "p": "How To Do Better",
+    "k": "join",
+    "c": [
+     {
+      "t": "Build an interesting town that puts cars last",
+      "l": "Silicon Valley sits far from the city people want to live in, and its sprawl is dull, so a rival should build a walkable, lively place.",
+      "b": "Palo Alto is about thirty miles from San Francisco, and today's centre nearer forty. People must either live in boring sprawl or commute an hour each way, and many choose the commute. That shows how demoralising the strip development is.\n\nIts train is decent by American standards, which means it would look third-world to Europeans or Japanese. The people you want get around by train, bike and on foot.",
+      "q": "So if you want to beat America, design a town that puts cars last.",
+      "p": "How To Do Better"
+     },
+     {
+      "t": "Tax capital gains lightly",
+      "l": "A low tax on investment profits steers money toward growing companies, and it works fast because money moves more easily than people.",
+      "b": "Low income taxes matter less, because people must move to benefit. With capital gains (profits from selling investments that rose in value) you move assets, not yourself. A lower rate makes buying stock in growing companies cheaper compared with property, bonds or dividend stocks.\n\nPoliticians face a bind: cut the rate and be accused of tax breaks for the rich, or raise it and starve growth of capital. Graham quotes Galbraith, who said politics means choosing between the unpalatable and the disastrous. In a note he says things go wrong above about 50%, when people get serious about avoiding tax.",
+      "q": "But if capital gains rates vary, you move assets, not yourself, so changes are reflected at market speeds.",
+      "p": "Capital Gains",
+      "e": "Belgium, unexpectedly, led at the time with a capital gains tax of zero."
+     },
+     {
+      "t": "Recruit immigrants instead of filtering them",
+      "l": "America's visa system keeps out most smart people and pushes the rest into big-company jobs, so a rival could win simply by seeking talent out.",
+      "b": "US policy reflects a 1970s idea of work: good technical people have degrees, and work means being employed by a big company. The usual programmer visa requires a degree. You can't get a visa to work on your own company. Anyone applying for citizenship daren't join a startup, because if the sponsor fails they must start over.\n\nGraham doubts even half the smart people who want to come can get in. A hub that admitted them all would get more than half the world's top talent for free. Silicon Valley firms are stuck, like software makers who depend on Windows: hostages of the platform.",
+      "q": "But a test that excludes Steve Jobs, Bill Gates, and Michael Dell can't be a good one.",
+      "p": "Immigration"
+     },
+     {
+      "t": "Every ingredient is good in its own right",
+      "l": "Building a startup hub costs no great sacrifice, since each ingredient is worth having anyway, and skipping it may leave a country a whole era behind.",
+      "b": "Look back over the list: great universities, livable towns, civil liberties, flexible employment, smart immigration, growth-friendly taxes. Better towns, lighter capital gains taxes and talent recruiting are the clearest ways to beat the prototype, and none of them asks a country to harm itself.\n\nGraham then turns it around. If the trend continues, ambitious young people will one day start companies by default rather than join someone else's. Places without startups would then be as far behind as those that missed the Industrial Revolution.",
+      "q": "It's not as if you have to risk destroying your country to get a silicon valley; these are all good things in their own right.",
+      "p": "A Good Vector",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

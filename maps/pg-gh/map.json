@@ -1,0 +1,274 @@
+{
+ "slug": "pg-gh",
+ "title": "Great Hackers",
+ "author": "Paul Graham",
+ "year": "2004",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "paulgraham.com essay, July 2004, from a talk at Oscon 2004. No page numbers; quotes are cited by the essay's section heading.",
+  "url": "https://paulgraham.com/gh.html"
+ },
+ "tree": {
+  "t": "Great hackers must be won on their terms",
+  "l": "The best programmers are many times more productive than average, and you only get and keep them by giving them what they actually want: interesting work, good tools, quiet space and each other.",
+  "b": "Graham calls the best programmers great hackers. They produce a share of the output far larger than their numbers, and that share grows as technology spreads.\n\nThey are not mainly bought with money. They come for interesting problems, tools they respect, a place to think, and other great hackers. They are also almost impossible to spot unless you are one. The essay ends with how you might become one: keep loving the work and refuse to do it badly.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay grew out of a 2004 conference talk, given just after Graham's book drew fire for saying that unequal wealth can be a sign of something good.",
+    "k": "context",
+    "b": "Graham had just published *Hackers & Painters*. Reviewers called it provocative, controversial, even idiotic. The most contested idea was that variation in wealth might partly reflect variation in productivity.\n\nHe compares that to a headache: not good in itself, but possibly a sign of something good, like waking up after a blow to the head. This talk follows that thread into programming, where the productivity gaps are huge.",
+    "p": "Edisons"
+   },
+   {
+    "t": "Technology magnifies differences in productivity",
+    "l": "The more powerful the tool, the bigger the gap between what the best and worst people can do with it.",
+    "q": "In every field, technology magnifies differences in productivity.",
+    "p": "Edisons",
+    "c": [
+     {
+      "t": "Simple tools keep people roughly equal",
+      "l": "In a low-tech task, the best worker is only a little better than the worst.",
+      "b": "Picture a tribe of nomads gathering sticks for a fire. The best gatherer might collect twice as much as the worst, not a hundred times as much. Hand people a computer, though, and the spread in what they can make becomes enormous.",
+      "e": "Two people raking leaves finish at similar speeds. Two people building a website might differ by months."
+     },
+     {
+      "t": "Choosing the problem outweighs solving it",
+      "l": "The real gap is not speed at a given task but imagination about which task is worth doing.",
+      "b": "Fred Brooks wrote in 1974 that the best programmers solve a given problem in a tenth of the time. Graham thinks this underestimates the gap, because in real work the problem usually isn't given. Deciding what to build is the hard part, and that is where the best pull furthest ahead.",
+      "q": "Imagination is hard to measure, but in practice it dominates the kind of productivity that's measured in lines of code.",
+      "p": "Edisons"
+     },
+     {
+      "t": "Every field's lever is getting longer",
+      "l": "Programming isn't special; it simply has more technological leverage today, and other fields are heading the same way.",
+      "b": "Graham does not think programming is unique by nature. It just got powerful tools early. As tools improve everywhere, more fields will see the same huge spread, and companies and countries will succeed or fail by how they handle it."
+     },
+     {
+      "t": "Pulling stars to the average is costly",
+      "l": "When a tiny group produces most of the output, anything that drags them down to normal wipes out most of the value.",
+      "q": "When you reach the point where 90% of a group's output is created by 1% of its members, you lose big if something (whether Viking raids, or central planning) drags their productivity down to the average.",
+      "p": "Edisons"
+     },
+     {
+      "t": "Understanding the few becomes the key question",
+      "l": "Since the top people matter more every year, you need to learn what drives them, how to spot them and how to become one.",
+      "k": "join",
+      "b": "Small gaps with simple tools, the dominance of problem choice, and the lengthening lever all add up to one thing: the most productive people's share keeps growing. That is why Graham asks what motivates them, what they need, how to recognize and hire them, and how to join them. The rest of the essay answers those questions."
+     }
+    ]
+   },
+   {
+    "t": "Interesting work is the real pay",
+    "l": "Great hackers care more about what they work on than about what they earn.",
+    "c": [
+     {
+      "t": "Money buys freedom, not motivation",
+      "l": "Hackers like the idea of being rich because it would let them work on anything, but day to day they care more about the work than the salary.",
+      "b": "So you don't have to pay them what they're worth. Someone ten or a hundred times as productive feels lucky to earn three times as much. Part of the reason is that money isn't what they want most. Part is that they don't know how good they are.",
+      "q": "Great hackers think of it as something they do for fun, and which they're delighted to find people will pay them for.",
+      "p": "More than Money"
+     },
+     {
+      "t": "Novel challenges make any problem interesting",
+      "l": "A problem becomes interesting when it needs a new kind of solution, even if the subject looks dull.",
+      "b": "Airline fare search seemed like one of the most boring jobs imaginable until ITA, the company behind Orbitz, recast it as a far more ambitious problem. Web search was dismissed as boring by the big portals, but Google's founders didn't see it that way, which is why they did it so well. You can't easily predict which problems hackers will love, because some only become interesting once someone finds a fresh angle."
+     },
+     {
+      "t": "Good managers redefine the problem",
+      "l": "A leader with high standards can turn an ordinary task into a challenge good people want to meet.",
+      "b": "It works like a parent saying, \"I bet you can't clean your whole room in ten minutes.\" There were many cheap small computers before the Mac. Steve Jobs set a different goal, make one that's beautiful, and that drove the team harder than any reward or threat.\n\nThe standards have to be about the right things, which usually means the manager must be a hacker too.",
+      "e": "Graham found a Mac SE in someone's trash, carried it home, and it booted straight up, as simple and clear as Google."
+     },
+     {
+      "t": "Nasty little problems make you stupid",
+      "l": "Work made of many small, random fixes teaches nothing, so good hackers avoid it to protect their minds.",
+      "q": "Working on nasty little problems makes you stupid.",
+      "p": "Nasty Little Problems",
+      "c": [
+       {
+        "t": "Random problems are noise, not signal",
+        "l": "Patterned problems teach you something; random ones just wear you down.",
+        "b": "Writing a compiler is interesting because its many problems fall into a pattern, and solving them teaches you what a compiler is. Writing an interface to buggy software, or customizing for one client's vague needs, means solving problems that are random. Graham suggests this pattern-versus-noise feeling is close to what people mean by the \"meaning of life\".",
+        "e": "Fixing one leaky pipe after another in a badly built house teaches you less than designing the plumbing once."
+       },
+       {
+        "t": "Founders will do any drudgery",
+        "l": "People happily take on dull work for a company they own a piece of.",
+        "b": "At Graham's startup, Robert Morris worked as a system administrator, which he compares to having the Rolling Stones play a bar mitzvah. You can't hire talent like that for such a job, but ownership changes everything. Einstein once designed refrigerators, and he had equity.",
+        "q": "people will do any amount of drudgery for companies of which they're the founders.",
+        "p": "Nasty Little Problems"
+       },
+       {
+        "t": "Partition the company to protect talent",
+        "l": "Big firms keep smart people away from customer chores with a research lab or a toolmaking team.",
+        "b": "The classic answer is a separate R&D department that works like a mine: it digs up ideas the rest of the company might use. A lighter version is to make smart people toolmakers. One group builds tools for writing a kind of software, and another uses those tools to build the products.\n\nThat way smart people can write almost all the code while their only users are fellow developers. Graham thinks Microsoft's software would have fewer security holes if application writers snapped together big building blocks instead of handling low-level details like memory."
+       },
+       {
+        "t": "Shield the best minds from the noise",
+        "l": "Tedious problems pay well, so whoever gets great hackers to solve them without rotting wins.",
+        "k": "join",
+        "b": "Random problems teach nothing, so hackers flee them. Yet some problems are tedious by nature and pay well for that reason. Ownership, research labs and toolmaking are three ways to point great minds at such work without grinding them down. The common thread is keeping them in the signal and out of the noise."
+       }
+      ]
+     },
+     {
+      "t": "Protecting interest is how you buy hackers",
+      "l": "Since hackers trade money for meaningful problems, a company's real offer is the quality of the problems it gives them.",
+      "k": "join",
+      "b": "Low pay relative to value, a love of novel challenges, managers who reframe goals, and an allergy to random drudgery all point the same way. To attract and keep great hackers, design the work itself: make it interesting, and shield them from what makes them stupid."
+     }
+    ]
+   },
+   {
+    "t": "Tools and space are part of the work",
+    "l": "Hackers treat their software and their office as instruments for thinking, and refuse ones that get in the way.",
+    "c": [
+     {
+      "t": "Choosing a language means choosing a community",
+      "l": "Picking a programming language decides which programmers you can hire, not just how the code is written.",
+      "b": "Business people favor the most popular languages because they treat them as standards, like a network protocol. But a language is not just a format, it is how you think and express ideas. Graham says the programmers you could hire for a Python project would be smarter than those for a Java project, and the quality of your hackers matters more than the language itself.",
+      "q": "A programming language is a medium of expression.",
+      "p": "More than Money"
+     },
+     {
+      "t": "Hackers insist on control",
+      "l": "Good hackers prefer open source because they need to be able to fix whatever breaks.",
+      "b": "The same urge to fix things is what makes them good at the software you pay them for, so you shouldn't be surprised when they want it for the operating system too.\n\nGraham heard of a startup that built on Windows NT and hired a veteran NT developer as its technical chief. He predicted doom: a great hacker wouldn't have chosen NT again and again, and even a good one couldn't hire good people for an NT project. The company shut down a few months later.",
+      "q": "Good hackers insist on control.",
+      "p": "More than Money"
+     },
+     {
+      "t": "An office is a place to think",
+      "l": "Big companies use offices to show rank, but hackers need them as quiet places for hard thought.",
+      "b": "Noisy open spaces are like a paint factory with soot in the air. The mere prospect of being interrupted stops hackers from tackling hard problems, so in cubicle offices they work from home or come in when everyone else is gone.\n\nCisco gives everyone a cubicle, even the CEO, yet buys most of its new technology from startups. Microsoft once advertised jobs with a picture of a door, and unusually for a big company it builds software in house.",
+      "q": "An office environment is supposed to be something that helps you work, not something you work despite.",
+      "p": "The Final Frontier"
+     },
+     {
+      "t": "Watch what hackers choose when free",
+      "l": "The best guide to good tools and workplaces is what hackers pick for their own projects at home.",
+      "k": "join",
+      "b": "Language, control over software and a quiet room all come down to one test. At home, hackers work in rooms with doors, near pleasant streets they can walk to think, with a sofa for naps and no meetings. On their own projects they tend to use Perl and Linux, not Java and Windows. Popularity figures mislead; free choices reveal what actually works."
+     }
+    ]
+   },
+   {
+    "t": "Only hackers can recognize hackers",
+    "l": "Great hackers are nearly impossible to spot from the outside, and even they can't judge themselves.",
+    "c": [
+     {
+      "t": "First impressions mislead",
+      "l": "Odd manners and showy talk hide who is actually good.",
+      "b": "When Graham first met Trevor Blackwell, who later wrote all the software for a homemade Segway in a single day, he thought Trevor was a nut and tried to get him shooed away. Robert Morris misjudged him too. Meanwhile, some hackers put real effort into seeming smart. At the MIT AI Lab, Graham learned to talk fast by simply using twice as many words."
+     },
+     {
+      "t": "You learn who's good by working together",
+      "l": "Resumes and meetings tell you little; collaborating on a real problem shows you everything.",
+      "b": "This explains why high-tech hubs grow around universities. The key ingredient is not the professors but the students: young people put to work on the same projects learn who the smart ones are and start new things together.",
+      "q": "It seems like the only way to judge a hacker is to work with him on something.",
+      "p": "Recognition"
+     },
+     {
+      "t": "Hackers can't tell how good they are",
+      "l": "Their work is hard to compare and they can't watch themselves, so even great hackers honestly don't know their own level.",
+      "b": "In the hundred meters you know who's fastest in ten seconds. Hacking is more like writing: who can say which of two novels is better? Other hackers can tell, because collaborators see how hard you hit problems back, but you can't see yourself. Great people tend to be less sure of their greatness than puzzled by everyone else's incompetence.\n\nSo famous hackers are famous partly by accident of publicity, and nobody really knows who the heroes should be.",
+      "q": "If there is a Michael Jordan of hacking, no one knows, including him.",
+      "p": "Recognition"
+     },
+     {
+      "t": "Managers without taste can't pick talent",
+      "l": "If you can't judge good work yourself, you can't recognize the people who do it.",
+      "b": "Graham calls this the design paradox. Hiring a great designer won't make your products beautiful if you lack taste, because you can't tell a great designer from a portfolio, and awards and job titles follow fashion and networking more than ability. That is why he says American cars are ugly.\n\nFor managing programmers his advice to non-programmers is two words: give up. Good hackers mostly manage themselves; the real job is telling who is good.",
+      "q": "you can't manage a process intended to produce beautiful things without knowing what beautiful is.",
+      "p": "Interesting"
+     },
+     {
+      "t": "Hiring talent requires being talent",
+      "l": "Because only insiders can judge hackers, a company needs a hacker with good taste at the top to attract and keep good ones.",
+      "k": "join",
+      "b": "Misleading first impressions, judgment that only comes through collaboration, self-ignorance, and the design paradox all lead to the same requirement. Someone in charge has to be a hacker, the most demanding user of the product. Then, as with Jobs, satisfying that person becomes the kind of problem good people want to solve."
+     }
+    ]
+   },
+   {
+    "t": "Great hackers clump, so it's winner take all",
+    "l": "Good hackers go where other good hackers are, so a handful of places get nearly all of them.",
+    "c": [
+     {
+      "t": "Attraction grows like a square",
+      "l": "Improving your environment draws hackers far faster than in simple proportion, because hackers draw hackers.",
+      "b": "Places like Xerox Parc show how dramatic the clustering can be. At any time there are only ten or twenty places where hackers most want to work. If you aren't one of them, you don't just get fewer great hackers, you get none.",
+      "q": "So you won't attract good hackers in linear proportion to how good an environment you create for them.",
+      "p": "Clumping"
+     },
+     {
+      "t": "Hackers help but can't save a bad business",
+      "l": "Great hackers give a big edge, but not if the business model is sinking.",
+      "b": "Hackers worked out well for Google and ITA, but not for Thinking Machines or Xerox. Sun had good hackers but a business model Graham calls a down elevator. Still, all else being equal, the company that attracts great hackers has a huge advantage."
+     },
+     {
+      "t": "Good products do tend to win",
+      "l": "Investors who say software wins by brand and deals are generalizing from Microsoft, a one-off.",
+      "b": "In the 1990s several venture capitalists told Graham that software companies win through brand, distribution and deals, not great software. He thinks they were unconsciously looking for the next Microsoft. But Microsoft's rise came from one lucky break, IBM handing it the market. Leave that case out and good products tend to win. Investors should look for the next Apple or Google, and Graham suspects what worries Bill Gates about Google is its better hackers.",
+      "q": "Microsoft is a bad data point.",
+      "p": "Clumping"
+     },
+     {
+      "t": "Becoming a hacker hot spot pays off hugely",
+      "l": "Since hackers cluster and good products win, being one of the few places they want to work is a decisive advantage.",
+      "k": "join",
+      "b": "Squared attraction means the gains concentrate in a few companies. The bad business caveat sets the limit, and the Microsoft exception shows that otherwise quality wins. Together these make attracting great hackers one of the strongest bets a technology company can make."
+     }
+    ]
+   },
+   {
+    "t": "Loving the work is what makes the hacker",
+    "l": "Everything great hackers want, and how you might become one, comes from protecting your love of the work and never doing it badly.",
+    "k": "join",
+    "b": "Each part of the essay points here. Technology's lever makes the few count. They want interesting problems over money, demand good tools and quiet, can only be judged by peers, and cluster together. All of it follows from people who program because they love it. So the last question, how to become one, comes down to keeping that love alive.",
+    "q": "To do something well you have to love it.",
+    "p": "Cultivation",
+    "c": [
+     {
+      "t": "Work on what you like",
+      "l": "Great hackers are almost impossible to make work on things they don't want to do.",
+      "b": "Graham can't tell whether this is a cause of greatness or an effect; it may be both. If you can keep the sense of wonder you had about programming at 14, you're likely to stay good. If you worry your job is rotting your brain, it probably is. And since you can make yourself stupid, you can probably make yourself smart too."
+     },
+     {
+      "t": "Curiosity about how things work",
+      "l": "Hackers are unusually curious about mechanisms, which fits because programs are descriptions of how things work.",
+      "b": "Graham had assumed all smart people were curious, that curiosity was just the first derivative of knowledge. But friends named curiosity, especially about how things work, as the quality most special to hackers."
+     },
+     {
+      "t": "Deep concentration holds the whole program",
+      "l": "Great hackers can tune out the world and keep a whole program in mind while looking at one line.",
+      "b": "Some hackers say half a beer stops them programming. Graham compares the gift to basketball player Bill Bradley's unusual peripheral vision: he could see the basket while looking at the floor. This also explains the cubicle fight. Facility managers who have no such concentration to break don't realize a cubicle feels like having your brain in a blender.",
+      "e": "Reading one sentence of a novel while remembering the whole plot, instead of just the words in front of you."
+     },
+     {
+      "t": "Questioning assumptions by habit",
+      "l": "Great hackers are more willing than other smart people to hold unpopular opinions, which helps in complex, fluid programs.",
+      "b": "Graham calls this being politically incorrect. Good hackers' secret handshake is knowing each other well enough to voice opinions the public would condemn. In programming, where systems are complex and always changing, a habit of doubting what everyone assumes is useful.",
+      "q": "In such situations it's helpful to have a habit of questioning assumptions.",
+      "p": "Cultivation"
+     },
+     {
+      "t": "The deal: no boring work, no sloppy work",
+      "l": "Promise yourself you never have to do boring projects, and in return you never do a half-hearted job.",
+      "k": "join",
+      "b": "You may not be able to build curiosity or concentration, but you can avoid crushing them. Doing what you like keeps the love alive, curiosity and focus thrive on interesting work, and questioning assumptions needs freedom. The deal guards all of these. Every great hacker Graham knows seems to have made it, though perhaps none had a choice.",
+      "q": "you never have to work on boring projects (unless your family will starve otherwise), and in return, you'll never allow yourself to do a half-assed job.",
+      "p": "Cultivation"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

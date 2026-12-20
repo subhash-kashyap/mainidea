@@ -1,0 +1,305 @@
+{
+ "slug": "pg-mit",
+ "title": "A Student's Guide to Startups",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2006, from a talk at MIT. There are no page numbers, so citations name the essay's sections: Intro (the untitled opening), Plus, Minus and Now.",
+  "url": "https://paulgraham.com/mit.html"
+ },
+ "tree": {
+  "t": "Found young, but after learning what work is",
+  "l": "Students can now start their own companies, and youth gives them real advantages, but the best time is a few years out, once they have learned what work and users really demand.",
+  "b": "Graham thinks a third path is opening for graduates, next to getting a job or going to grad school: starting a startup. He asks when in life that works best.\n\nHis answer has two halves. Young founders have edges older people lose: energy, cheap lives, freedom to move, friends to build with, and a useful naivety. Their big weakness is that school never taught them what real work is or that users judge only results. The sweet spot keeps the first half and fixes the second.",
+  "q": "I think there will increasingly be a third option: to start your own startup.",
+  "p": "Intro",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham gave this as a talk at MIT in 2006, drawing on running Y Combinator, a program that funds a batch of new startups at a time.",
+    "k": "context",
+    "b": "A year and a half earlier he had pointed out that the founders of Yahoo, Google and Microsoft averaged 24 years old, and asked why undergrads could not do the same. Y Combinator began as a summer program and at first urged students to start while still in college.\n\nWatching many batches of founders changed his mind on some points. This essay is his revised view, partly shaped by his own company Viaweb, which he started at 30 with Robert Morris."
+   },
+   {
+    "t": "Graduation changes the winds",
+    "l": "Finishing school matters, because after it a startup counts as who you are, and that pressure helps you succeed.",
+    "q": "Graduation changes the prevailing winds, and those make a difference.",
+    "p": "Intro",
+    "c": [
+     {
+      "t": "Fear of looking bad drives you most",
+      "l": "What your peers think pushes you harder day to day than the distant hope of getting rich.",
+      "b": "Graham calls the opinion of peers the strongest motivator of all. Even founders with funding and a cool idea speed up wildly when they have to demo to each other at Y Combinator's Prototype Day.\n\nYou can't switch this off, and someone who truly didn't care what peers think would be worrying. So treat it like wind: pick good peers and set up so they push you where you want to go.",
+      "q": "What drives you day to day is not wanting to look bad.",
+      "p": "Intro",
+      "e": "A team that has coasted for weeks suddenly works all night because they must show their prototype to the other teams on Tuesday."
+     },
+     {
+      "t": "School is an escape hatch",
+      "l": "A startup done during college reads to everyone as a summer job, so failing costs you nothing socially.",
+      "b": "People sum you up by one occupation at a time. While enrolled you are a student, so if the startup fizzles you just go back in the fall and nobody sees a failure. A year later, after graduation, the same startup is your job, and you have to make it work.",
+      "q": "The problem with starting a startup while you're still in school is that there's a built-in escape hatch.",
+      "p": "Intro"
+     },
+     {
+      "t": "Startups are close calls",
+      "l": "Even successful startups barely survive, so a small extra force against you can tip you into failure.",
+      "b": "Graham pictures a plane that just cleared the trees at the end of the runway, with leaves stuck in its landing gear. When margins are that thin, losing the pressure that graduation supplies is enough to matter.",
+      "q": "In such a close game, the smallest increase in the forces against you can be enough to flick you over the edge into failure.",
+      "p": "Intro"
+     },
+     {
+      "t": "Discouraging everyone filters for determination",
+      "l": "Y Combinator tells all students to wait, knowing the truly determined will ignore the advice.",
+      "b": "He compares this to a probably made-up violin judge who told every player they lacked the talent to go pro. The unsure gave up, and the determined thought \"I'll succeed anyway.\" The same answer was right for both groups.\n\nIt can work in college. Sam Altman founded Loopt after his second year. But such people are rare.",
+      "q": "So our official policy now is only to fund undergrads we can't talk out of it.",
+      "p": "Intro"
+     },
+     {
+      "t": "If unsure, wait, ideas keep coming",
+      "l": "Waiting until graduation costs little, because for every idea that runs out of time, new ones become possible.",
+      "k": "join",
+      "b": "This pulls the branch together. Peer pressure is your strongest engine, and school switches it off by offering an escape hatch. Because startups are such close calls, losing that engine matters. So the default advice is to wait, and only the determined, who will start anyway, should ignore it.\n\nWaiting is safe because the supply of chances has only grown over time.",
+      "q": "Historically the opportunities to start startups have only increased with time.",
+      "p": "Intro"
+     }
+    ]
+   },
+   {
+    "t": "Youth has five hidden strengths",
+    "l": "Young founders win through stamina, poverty, rootlessness, colleagues and ignorance, which are not the strengths people expect.",
+    "q": "As a young founder your strengths are: stamina, poverty, rootlessness, colleagues, and ignorance.",
+    "p": "Plus",
+    "c": [
+     {
+      "t": "Stamina for long hours",
+      "l": "Startups seem to need very long hours, and young founders can work them, which makes up for being less efficient.",
+      "b": "Graham knows of no successful startup whose founders kept office hours. Younger founders need the hours even more, since they haven't yet learned to work as efficiently as they will later.",
+      "q": "I can't think of any successful startups whose founders worked 9 to 5.",
+      "p": "Plus"
+     },
+     {
+      "t": "Poverty is an advantage",
+      "l": "Being used to having little lets you run a startup cheaply and build cheap things.",
+      "c": [
+       {
+        "t": "Living cheaply buys time to recover",
+        "l": "A startup that spends little can survive its early mistakes long enough to find what works.",
+        "b": "The **burn rate** is how fast a company spends money. Whatever the deeper cause of trouble, startups usually die when the money runs out. Most change plans along the way, finding what works by trying things that don't, so a rigid plan with heavy spending is the worst setup.\n\nIn software the main cost is people. A 32 year old may code better than a 25 year old but usually has a mortgage and kids. Graham and Morris were 29 and 30 at Viaweb but lived like 23 year olds, which helped.",
+        "q": "Nearly every startup that fails, fails by running out of money.",
+        "p": "Plus"
+       },
+       {
+        "t": "Thinking cheaply makes things ten times cheaper",
+        "l": "Poor founders build cheap products by instinct, and making something far cheaper is a classic way startups beat big companies.",
+        "b": "Wozniak designed the Apple II with a cassette recorder for storage and a TV for a screen because he couldn't afford better, and its low price made it popular. Viaweb charged $300 a month, about a tenth of the norm, simply because that already felt like a lot of money to its founders.\n\nEstablished companies often refuse even to imagine a world where their product costs a hundredth as much, as phone companies did with internet calling. Prices keep falling as technology improves, so a poor founder's instincts point the same way.",
+        "q": "Being poor helps in this game, because your own personal bias points in the same direction technology evolves in.",
+        "p": "Plus",
+        "e": "Old long distance phone companies didn't want to think about internet calling, but it came anyway."
+       },
+       {
+        "t": "Cheap lives and cheap ideas move with technology",
+        "l": "Poverty helps twice: it stretches your money and points your product toward the low prices the future brings.",
+        "k": "join",
+        "b": "Living cheaply keeps you alive while you search for the right idea. Thinking cheaply tends to steer you toward that idea, because it lines you up with falling costs. Older founders with expensive lives lose both."
+       }
+      ]
+     },
+     {
+      "t": "Rootless founders can go to the hubs",
+      "l": "Young people can move easily, and that matters because startups do far better in a few startup cities.",
+      "b": "With no house, little stuff and often no serious partner, a young founder can pack one car and move. Graham argues that places which aren't startup hubs quietly smother startups, judging by how few succeed per person in cities like Houston or Miami. Towns have always specialized in industries, so he expects this to last.",
+      "q": "Places that aren't startup hubs are toxic to startups.",
+      "p": "Plus",
+      "e": "The founders of Kiko could move to the Bay Area because everything they owned fit in one car."
+     },
+     {
+      "t": "School is full of co-founders",
+      "l": "Finding a co-founder is the hardest problem for older founders, and students are surrounded by them without knowing it.",
+      "q": "Most students don't realize how rich they are in the scarcest ingredient in startups, co-founders.",
+      "p": "Plus",
+      "c": [
+       {
+        "t": "Startups need someone to say \"let's try it\"",
+        "l": "Startups almost always begin when one friend has an idea and another agrees to try it, and school packs those friends together.",
+        "b": "\"Where can I find a co-founder?\" is the question Y Combinator hears most and can't answer well. Co-founders should be people you already know. At school you meet many smart people, see how they handle the same tasks, and everyone's life is still fluid. Google, Yahoo and Microsoft were all started by people who met in school.\n\nBy 30, old friends have drifted away or are tied to jobs, and the best ones are the most tied down. Pick people you actually like, because a startup will stress-test the friendship."
+       },
+       {
+        "t": "Look for incurable builders",
+        "l": "The classmates most likely to succeed as founders are the ones who keep starting projects and finish some of them.",
+        "b": "This is what Y Combinator itself looks for. It may lead you past the impressive person with an attitude to the quiet classmate who keeps making things.",
+        "q": "Above all else, above academic credentials and even the idea you apply with, we look for people who build things.",
+        "p": "Plus"
+       },
+       {
+        "t": "Co-founders are a window that closes",
+        "l": "The right partners are easiest to find and recruit now, and harder every year you wait.",
+        "k": "join",
+        "b": "You need a partner to say yes, and school is where you can find and judge them. Builders are the ones to watch. Both point to the same lesson: notice the people around you now, before life locks them into other projects."
+       }
+      ]
+     },
+     {
+      "t": "Ignorance is a strength",
+      "l": "Not knowing how hard it will be, or how things are usually done, helps young founders start and invent.",
+      "c": [
+       {
+        "t": "Too naive to be scared",
+        "l": "Many founders say they would never have started if they had known how hard it would be, yet they were capable of more than they thought.",
+        "b": "Graham calls this innocence a counterweight. Startups are harder than you expect, but you can do more than you expect, so the two errors cancel out.\n\nBig companies look like untouchable institutions, but each began as a few people in a room. He guesses a quarter of computer science majors at top schools could succeed as founders if they really wanted to. Past a certain level of intelligence, wanting it is the deciding factor. If you aren't a genius, pick a dull field, like software for HR departments, where the bar is low.",
+        "q": "Institutions are made up, and made up by people no different from you.",
+        "p": "Plus"
+       },
+       {
+        "t": "Reinventing from scratch clears old assumptions",
+        "l": "Someone who doesn't know the standard way has to reinvent it, and may leave out ideas that are out of date.",
+        "b": "Much of what people believe about software dates from slow processors and tiny memories. Graham borrows a programming idea, **garbage collection**, where a system automatically discards data nothing uses anymore. Outdated assumptions get cleared the same way: a smart newcomer rebuilds everything and simply never copies them.",
+        "q": "All the best things that I did at Apple came from (a) not having money and (b) not having done it before, ever.",
+        "p": "Plus (quoting Steve Wozniak)"
+       },
+       {
+        "t": "Not knowing lets you start and see fresh",
+        "l": "Ignorance helps twice: it gets you past fear at the start, then lets you find better ways than the experts.",
+        "k": "join",
+        "b": "Fearlessness gets the startup going, and reinvention gives it something new to offer. Experience would weaken both."
+       }
+      ]
+     },
+     {
+      "t": "Cheap, free and unafraid, young teams can experiment",
+      "l": "Together, youth's strengths let a small team survive long enough, in the right place, to find something new that works.",
+      "k": "join",
+      "b": "Stamina supplies the hours. Poverty stretches the runway and points toward cheaper products. Rootlessness puts you where startups thrive. Colleagues give you a partner. Ignorance gets you started and lets you see past old assumptions. None of these is a skill. They are conditions of a young life, and they fade with age."
+     }
+    ]
+   },
+   {
+    "t": "Young founders build class projects",
+    "l": "The main weakness of young founders is that they build things the way they did for school, not the way real startups must.",
+    "b": "Y Combinator noticed the struggling startups had something in common and finally named it. Class projects lack two things: a real problem that gets redefined as you go, and the intensity that comes from being judged on results.",
+    "q": "What goes wrong with young founders is that they build stuff that looks like class projects.",
+    "p": "Minus",
+    "c": [
+     {
+      "t": "Real problems are found by building",
+      "l": "Startups discover the right problem by building the wrong thing first, while class projects only carry out a fixed assignment.",
+      "b": "Good new problems are rare. If a professor could hand them out, he would be giving away discoveries. Startups find theirs by evolution: they build something and learn the real problem is a different one. A class has no time for that and no market to push it.\n\nIn a startup, building is a way to test the idea, and learning it was wrong is valuable. In class that same discovery just earns a bad grade, so students make every line of code count toward showing effort.",
+      "q": "Often the only value of most of the stuff you build in the first six months is that it proves your initial idea was mistaken.",
+      "p": "Minus"
+     },
+     {
+      "t": "Users measure what's missing, not effort",
+      "l": "Teachers grade how far you came, but customers judge how far you still are from what they need.",
+      "b": "Users want software that does what they need and give you nothing otherwise. Graham calls \"good effort\" a kind story adults tell kids to encourage them. Nobody hands graduates a list of these stories, so the real world has to beat them out of you.",
+      "q": "That is one of the most distinctive differences between school and the real world: there is no reward for putting in a good effort.",
+      "p": "Minus",
+      "e": "A student who wrote 10,000 lines gets an A, but a customer missing one key feature won't pay."
+     },
+     {
+      "t": "Work experience means unlearning childhood",
+      "l": "What employers call work experience isn't a technical skill but the loss of habits left over from being a kid.",
+      "b": "As a student Graham could program better than many professionals and couldn't see why jobs wanted experience. He later saw that the phrase misleads, as if it meant knowing a machine. It really means two lessons about how adult life works.",
+      "c": [
+       {
+        "t": "Losing the flake reflex",
+        "l": "Kids can say \"I can't\" and get let off, while adults who flake get fired, and that pressure shows them they can do more.",
+        "b": "No one can force an adult to do anything either. They just fire you. Facing that, people find they can get things done without excuses, and that is what employers want.",
+        "q": "One of the defining qualities of kids is that they flake.",
+        "p": "Minus"
+       },
+       {
+        "t": "The brutal equation of work",
+        "l": "Most people must spend most of their waking hours doing what someone else wants, or they starve.",
+        "b": "Adults never explain this. A child is carried on the shoulders of someone treading water, and starting work means being dropped in to tread water yourself. What you \"are\" matters less than not drowning. Interesting jobs can hide this, but only while what you want and what the employer wants happen to match.\n\nSo money means something different to someone who has worked. To an undergrad, getting rich means Ferraris or admiration. To a worker, it means escaping the equation that rules almost everyone's life.",
+        "q": "Getting rich means you can stop treading water.",
+        "p": "Minus"
+       },
+       {
+        "t": "Experience means knowing what you're escaping",
+        "l": "A founder who has worked knows a startup is the way out of the brutal equation, and that gives the energy of a drowning man.",
+        "k": "join",
+        "b": "Dropping the flake reflex means you deliver. Understanding the equation means you know why a startup is worth it. Together they are the edge a 24 year old has over a 20 year old."
+       }
+      ]
+     },
+     {
+      "t": "Money comes from doing what others want",
+      "l": "Once you see that pay comes from serving others, you focus on users and judge your work the way the market does.",
+      "k": "join",
+      "b": "This cures class-project syndrome from both sides. Knowing what you're escaping supplies the intensity class projects lack. Knowing that money comes from what users want makes you look for the real problem and measure the distance left to go rather than the distance travelled.",
+      "q": "You don't get money just for working, but for doing things other people want.",
+      "p": "Minus"
+     }
+    ]
+   },
+   {
+    "t": "Prepare now while still in school",
+    "l": "Students who might found a startup later can get ready by watching startups, learning useful tools, and building for real users.",
+    "b": "Future employees take summer jobs and future academics do research. Graham asks what the startup equivalent is: how to keep the option open while still in college.",
+    "c": [
+     {
+      "t": "Learn startups by watching them",
+      "l": "Skip business classes and most books, and instead hang around a real startup and start helping.",
+      "b": "Business schools sit at the opposite end from startups. Most startup books are useless because successful founders don't need to write books for money, so people who don't understand startups write them.\n\nStartups are careful about hiring, since each hire raises costs. But they are informal and swamped with work, so someone who simply starts doing useful things is often allowed to stay, and may turn it into a job.",
+      "q": "The way to learn about startups is by watching them in action, preferably by working at one.",
+      "p": "Now"
+     },
+     {
+      "t": "Pick tools that get the most done",
+      "l": "Learn the languages that let you build fastest, not the ones employers ask for.",
+      "b": "Job hunting pushes you toward Java and C++. A founder picks the language, so the test is which one gets the most done. By that test you might choose Ruby or Python."
+     },
+     {
+      "t": "Build software with real users",
+      "l": "The most important founder skill is understanding users, so build something people will use.",
+      "b": "College programming leaves users out, which Graham compares to teaching writing as grammar without mentioning readers. Since an audience is now only a web request away, build a website people find useful. At minimum it teaches you to write for users.",
+      "q": "Get into the habit of thinking of software as having users.",
+      "p": "Now"
+     },
+     {
+      "t": "A useful side project may become the startup",
+      "l": "The best preparation can turn into the company itself, as it did for Yahoo and Google.",
+      "k": "join",
+      "b": "Watching a startup shows how they really work. Choosing your own tools builds the habits of a founder rather than an employee. Building for users fixes the class-project flaw before you graduate. Together they turn school projects into real ones, and sometimes the practice run is the real thing."
+     }
+    ]
+   },
+   {
+    "t": "Mid-twenties is the sweet spot",
+    "l": "The best founders are old enough to know what work demands but young enough to keep youth's advantages.",
+    "b": "A 21 year old has the five strengths but tends to build class projects. A 32 year old knows about work but has an expensive life and has lost touch with co-founders. Around 25 you can have the lesson and most of the strengths at once.",
+    "q": "If I had to pick the sweet spot for startup founders, based on who we're most excited to see applications from, I'd say it's probably the mid-twenties.",
+    "p": "Intro",
+    "k": "join",
+    "c": [
+     {
+      "t": "Keep the startup alive while you wait",
+      "l": "While getting experience, meet your would-be co-founders regularly to scheme, so the plan doesn't fade.",
+      "b": "The risk of waiting is that friends get absorbed in projects they won't leave. Graham admits he doesn't know if regular scheming works, but it can't hurt to try."
+     },
+     {
+      "t": "Work where startups are born",
+      "l": "If you take a job first, choose one that leads toward founding rather than one that keeps you forever.",
+      "b": "Work among smart young people, in a startup hub. Avoid employers whose contracts grab too much, and don't write your startup's code while employed, because investors and buyers will ask who owns it.\n\nBeware pleasant jobs too. Almost no startups had come out of Google, because people liked it too much to leave. That is a **local maximum**, a spot that feels best nearby but isn't the best overall, and leaving takes a push of energy. A startup job is best: it's the right experience, and one way or another it ends soon.",
+      "q": "The best place to work, if you want to start a startup, is probably a startup.",
+      "p": "Plus"
+     },
+     {
+      "t": "Grasp the lesson early and skip the wait",
+      "l": "A perceptive student can learn what work and users demand while still in school, and found with both halves at once.",
+      "k": "join",
+      "b": "Scheming keeps the co-founders and the plan alive. The right job teaches the lesson without trapping you. Both serve one goal: arrive at founding with youth's edges still intact and the class-project habits gone. Sam Altman shows it can happen early, since Loopt was no class project.",
+      "q": "Sam Altman did. He must have, because Loopt is no class project.",
+      "p": "Minus"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

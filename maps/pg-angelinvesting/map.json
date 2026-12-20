@@ -1,0 +1,243 @@
+{
+ "slug": "pg-angelinvesting",
+ "title": "How to Be an Angel Investor",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2009, adapted from a talk at AngelConf. It has no page numbers, so citations give the essay's own section headings (Intro, Mechanics, Picking Winners, Deal Flow, Being Good, Notes).",
+  "url": "https://paulgraham.com/angelinvesting.html"
+ },
+ "tree": {
+  "t": "Angels win by picking the right startups",
+  "l": "Almost all of an angel investor's success comes from choosing which young companies to back, and very little comes from clever deal terms.",
+  "b": "An **angel investor** is a rich individual who puts personal money into a startup at its very beginning, before the big professional funds (venture capitalists, or VCs) show up.\n\nGraham says the parts that look hard, like contracts, valuations and legal terms, are actually easy and matter little. The part that looks soft, judging which founders will succeed, is hard and matters most. Everything else in the essay supports that one point: keep the mechanics simple, earn a steady flow of good deals, behave well, and spend your real effort on choosing.",
+  "q": "That's how you win: by investing in the right startups.",
+  "p": "Intro",
+  "e": "People don't praise a successful angel for negotiating a 4x liquidation preference. They say he invested in Google.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham sold his startup in 1998, put off angel investing for seven years because it seemed mysterious, then found it easier and more interesting than he expected.",
+    "b": "The startup was Viaweb. After the sale he meant to do some angel investing but kept delaying because the process looked complicated. By 2009 he had cofounded Y Combinator, which funds batches of new startups and presents them to investors. This essay grew out of a talk he gave at AngelConf to people thinking of becoming angels.",
+    "k": "context"
+   },
+   {
+    "t": "The mechanics are easy and matter little",
+    "l": "The paperwork of investing is simple and standard, so don't waste effort trying to squeeze out better terms.",
+    "b": "Graham covers the mechanics so readers aren't scared off. He also warns that even discussing them risks giving them too much weight. His advice is to *archive* this knowledge, in the Gmail sense: keep it where you can find it, but don't let it occupy your attention.",
+    "c": [
+     {
+      "t": "Money goes in, stock comes out",
+      "l": "You give the startup money and get either preferred stock or convertible debt that later turns into stock.",
+      "b": "**Preferred stock** is stock with extra rights, such as getting your money back first if the company is sold.\n\n**Convertible debt** is, on paper, a loan to the company. It converts into stock at the next big funding round. It can be **capped**, meaning it converts at no more than a set valuation, or **discounted**, meaning you get stock as if you'd paid less than the next investor. A discount lets you skip setting a price yourself. Many investors still insist on a cap so they know what they're getting.\n\nWhich form you use rarely matters much. Convertible debt just has simpler paperwork.",
+      "e": "Convertible debt at a 30% discount means that when it converts, you get stock as if you had invested at a valuation 30% lower than the new investor's."
+     },
+     {
+      "t": "Standard papers and startup lawyers save money",
+      "l": "Use published standard documents and lawyers who specialize in startups, rather than drafting everything from scratch.",
+      "b": "Y Combinator and the law firm Wilson Sonsini published the **series AA** documents online. The costly part of a custom agreement isn't the writing. It's paying lawyers several hundred dollars an hour to bicker over details. The standard documents start from the compromise you'd have reached anyway.\n\nBoth sides should have lawyers, and both should be startup specialists. Ordinary corporate lawyers tend to overbuild: huge agreements and hours of arguing over things that don't matter."
+     },
+     {
+      "t": "Valuation is just bargaining power",
+      "l": "The price you pay for your share reflects how badly the startup needs you, not any real measure of what it's worth.",
+      "b": "You care about two numbers: how much you put in and the company's **valuation**, which sets how much of the company your money buys. Angel rounds usually value companies between about half a million and 4 or 5 million dollars. A typical round might be $150,000 from five people.\n\nIf a startup badly needs money, or you can help it a lot, it accepts a low valuation. If it doesn't need you, the price goes up. Neither side really knows the right number, so you guess.\n\nOne trap: don't end up owning too much. Later investors may refuse to fund a company whose founders own too little to stay motivated.",
+      "q": "There is no rational way to value an early stage startup.",
+      "p": "Mechanics",
+      "e": "Put $50,000 into a company valued at $1 million before your money arrives, and you own .05 divided by 1.05, about 4.76%."
+     },
+     {
+      "t": "Dilution is safe when you share the founders' boat",
+      "l": "Later investors shrink your percentage, but the founders shrink too, so they'll only accept it when everyone ends up richer.",
+      "b": "**Dilution** means each new round sells part of the company and leaves earlier owners with a smaller slice. Ideally you get a smaller slice of a much bigger pie: half a percent at the IPO might turn $50,000 into $5 million.\n\nYour agreement should let you invest in later rounds to keep your percentage. Those **anti-dilution** rights also protect you from abuse. One example is a **recapitalization**, where a VC funds the company at a valuation of zero, wipes out the old owners, then gives new options to the founders but nothing to you. Graham suggests agreeing with founders in advance that you won't give these rights up. Investing alongside a powerful angel also protects you, since VCs avoid crossing him.",
+      "q": "They can't dilute you without diluting themselves just as much.",
+      "p": "Mechanics"
+     },
+     {
+      "t": "Agree up front how much you'll help",
+      "l": "An angel can be anything from a silent source of money to almost an employee, so settle the expectations in advance.",
+      "b": "Help is the second, less obvious part of an investment, and like the amount of money it varies widely. The most sought-after startups sometimes audition angels and only take money from famous or hardworking ones. You don't need to promise lots of time to get into good deals, though. Many future winners are unpopular and will take money from anyone."
+     },
+     {
+      "t": "Archive the mechanics, judge the company",
+      "l": "Since terms barely change outcomes, the time you'd spend on them is better spent asking whether the company is any good.",
+      "b": "Each mechanical piece points the same way. The investment forms are interchangeable, standard documents remove negotiation, valuation is a guess that rarely decides returns, and dilution is self-policing. Big angel returns come from the company being a big success, not from paying $1.5 million instead of $3 million. Founders should take the same lesson and spend their time making the company good.",
+      "q": "Don't get hung up on mechanics or deal terms. What you should spend your time thinking about is whether the company is good.",
+      "p": "Mechanics",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Good deals flow to proven investors",
+    "l": "To pick well you need a stream of good startups to choose from, and that stream comes from being a known, reliable investor.",
+    "b": "**Deal flow** is investor slang for the startups that come to you looking for money. The hard part isn't finding startups at all. It's finding a steady stream of reasonably good ones.",
+    "c": [
+     {
+      "t": "Syndicates are the easy on-ramp",
+      "l": "Joining a friend's group of investors solves the paperwork and the deal-finding for you, so you just write checks.",
+      "b": "A **syndicate** is a group of angels investing on the same terms. Usually a **lead** investor negotiates for everyone. Joining a friend's syndicates is the simplest way to start, though doing deals alone isn't hard either. Syndicates also bring social protection, because a strong lead deters bad behavior by later investors."
+     },
+     {
+      "t": "The Valley runs on referrals",
+      "l": "Most startups reach investors through personal introductions from other founders and investors.",
+      "b": "If you're friends with many founders and investors, they send deals your way. Events like Y Combinator's Demo Day, where a batch of new startups pitch to investors all at once, are a newer route. Graham calls them mass referrals. They still cover only a fraction of matches, and the personal referral remains the main channel."
+     },
+     {
+      "t": "Investing is what earns referrals",
+      "l": "Insiders won't send you good startups until you've proven yourself by actually investing and behaving well.",
+      "b": "However smart and pleasant you seem, people hold back until you've done a few deals, because some smart, nice people turn out to be flaky, high-maintenance investors. Once you're known as reliable and useful, your deals improve quickly in both number and quality. For a top angel like Ron Conway, his deal flow is basically the whole Valley's.",
+      "q": "The best way to get lots of referrals is to invest in startups.",
+      "p": "Deal Flow"
+     },
+     {
+      "t": "Angels are the limiting reagent",
+      "l": "Serious angels are so rare that each new one noticeably widens the pipeline of startups that can get started.",
+      "b": "A **limiting reagent** is the ingredient in a chemical reaction that runs out first and so caps how much gets made. Graham guesses there are no more than a couple hundred serious angels in Silicon Valley, yet they may be the most important ingredient in what makes the Valley work. One person deciding to become a good angel can make a real difference to how many startups exist.",
+      "q": "Angels are the limiting reagent in startup formation.",
+      "p": "Deal Flow"
+     },
+     {
+      "t": "Bootstrap off friends into a chain reaction",
+      "l": "Start with the deals your connections bring, treat those startups well, and your reputation will multiply your deal flow.",
+      "b": "The parts form a loop. Syndicates and friends give you your first deals. Referrals are how deals travel. Investing well earns more referrals. And because good angels are scarce, a newcomer who behaves well stands out fast. Every good investment feeds the next.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A good angel is decisive and decent",
+    "l": "Founders value investors who make up their minds quickly and then treat them well, and being that investor also pays you back.",
+    "c": [
+     {
+      "t": "Good investors write checks",
+      "l": "Being decisive means deciding fast and following through, which is hard because the best early ideas look wrong.",
+      "b": "\"He writes checks\" is how founders praise an investor. It doesn't mean saying yes to everyone. Deciding is hard by nature: if a startup's promise were obvious, VCs would already have funded it, so angels must commit while the best ideas still seem counterintuitive.",
+      "q": "It means he makes up his mind quickly, and follows through.",
+      "p": "Being Good",
+      "e": "In 1998 two grad students say they'll work on search, though big public companies already do search and call it passé. They seem smart. Graham asks what you'd do. That was Google."
+     },
+     {
+      "t": "Shrink the check until losing it is painless",
+      "l": "Beginners can be decisive by investing only amounts they wouldn't much mind losing, and treating early deals as tuition.",
+      "b": "Every rich person has some amount that would be annoying but painless to lose. Until you're comfortable, invest no more than that per startup. Graham adds that you probably shouldn't angel invest at all unless you think of yourself as rich. Experience teaches more than anything else.",
+      "q": "Treat the first few as an educational expense.",
+      "p": "Being Good",
+      "e": "With $5 million to invest, make three or four $15,000 investments. That's less than a lot of graduate programs cost, and you get equity."
+     },
+     {
+      "t": "Stringing founders along is the real sin",
+      "l": "Pretending to be interested while waiting to see how a startup does is unfair to founders and should be resisted.",
+      "b": "With so little information, it's tempting to stay vague and watch the startup's trajectory. A common version is saying you're interested but don't want to lead. Graham says that usually means no, while keeping the option to claim credit later. If you like a startup enough, use the standard terms and write the check.",
+      "q": "No, but if you turn out to be a hot deal, I want to be able to claim retroactively I said yes.",
+      "p": "Notes"
+     },
+     {
+      "t": "Be a good person, since wealth isn't zero-sum",
+      "l": "Startups create new wealth, so nobody needs to lose for you to win, and mistreating founders only hurts the company.",
+      "b": "A **zero-sum game** is one where one side's gain is another's loss. Startups aren't like that: they make new value. If you mistreat founders, they get demoralized and the company does worse, and your referrals dry up too.",
+      "q": "No one has to lose for you to win.",
+      "p": "Being Good"
+     },
+     {
+      "t": "Help everyone and let it flow back",
+      "l": "The best angels just try to help, even companies they didn't fund, and trust that good things return to them.",
+      "b": "Decisiveness, small first checks, avoiding indecision and basic decency all add up to one stance. The most successful angels Graham knows want only to help once they invest, help others too, and don't keep score because it's too much overhead. Empirically, he says, it works. Being good is also what powers the referral chain reaction.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Pick startups that will make something people want",
+    "l": "The investor's version of the startup motto is to choose the companies that will end up building what users really want.",
+    "b": "Y Combinator tells founders to \"make something people want.\" Graham's version for investors is \"pick the right startups.\" Put together, the job is to spot, early, the startups that will eventually make something people want. That's the hardest part of angel investing and the part that drives returns.",
+    "q": "What \"Make something people want\" is for startups, \"Pick the right startups\" is for investors.",
+    "p": "Picking Winners",
+    "k": "join",
+    "c": [
+     {
+      "t": "Angels must predict, not follow",
+      "l": "Angels have to spot winners before they're obviously winning, because by then the big funds have already moved in.",
+      "q": "To be a good angel investor, you have to be a good judge of potential.",
+      "p": "Picking Winners",
+      "c": [
+       {
+        "t": "By the time it's a hit, it's too late",
+        "l": "Most VCs just notice quickly what's already winning, so angels have to bet before the hit appears.",
+        "b": "VCs can be **fast followers**. Angels can't. They must back startups that have made something great users don't yet see, or that are still an iteration or two away from their real hit. The few VCs who do predict rather than react are, unsurprisingly, the most successful ones.",
+        "e": "PayPal started out making software to send money between PDAs, the handheld organizers of the late 1990s, before finding its real product."
+       },
+       {
+        "t": "Hot deals are a poor guide",
+        "l": "How popular a startup is with investors says surprisingly little about whether it will succeed.",
+        "b": "Many hot startups fail and many unloved ones succeed. The unloved ones are often so desperate that they'll take money from anyone at a low valuation, which is good news for a sharp-eyed angel. Graham says he always knows a few Y Combinator alumni he thinks will be big but who are running on vapor because investors don't get them yet.",
+        "q": "There is a surprising lack of correlation between how hot a deal a startup is and how well it ends up doing.",
+        "p": "Mechanics"
+       },
+       {
+        "t": "Empathy with founders beats termsheet expertise",
+        "l": "Someone who can recognize a great founder may already out-pick most professional investors, even with no deal experience.",
+        "b": "A person who knows what a successful founder looks like is far ahead of someone who knows every contract clause but thinks a hacker is a computer criminal. Graham's slightly sneaky point is that this bar is low, because most VCs lose money. Many funds exist mainly because fund managers want venture capital in their portfolios.",
+        "q": "the median VC loses money.",
+        "p": "Notes",
+        "e": "Paul Buchheit started angel investing a year after Graham and was almost immediately as good at picking. The extra year was rounding error next to their shared feel for founders."
+       },
+       {
+        "t": "Judging potential means reading founders",
+        "l": "Since there's no hit to measure and buzz misleads, the only real evidence for early potential is the founders themselves.",
+        "b": "Predicting rules out waiting for traction. Hype rules out following the crowd. What's left is the ability to resonate with founders and sense who will make things work. That moves the question from things to people.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Bet on people over markets",
+      "l": "In the old debate over backing great founders or great markets, Graham sides with founders.",
+      "b": "Ron Conway says people matter most, because the idea will change but the people are the company's foundation. Marc Andreessen says he'd back okay founders in a hot market over great founders in a bad one. Graham thinks angels should go with Conway.",
+      "c": [
+       {
+        "t": "Good founders are the opposite of hapless",
+        "l": "Bad founders get overwhelmed and give up, while good ones keep finding ways to make things go their way.",
+        "b": "Being smart isn't what separates them. Good founders respect reality and don't force a fixed plan, but they stay **relentlessly resourceful**: they keep finding a way. That's the closest Graham can get to a word for the opposite of hapless.",
+        "q": "You want to fund people who are relentlessly resourceful.",
+        "p": "Picking Winners"
+       },
+       {
+        "t": "Market fans rode thermals and underrate themselves",
+        "l": "The investors who favor markets mostly had startups that hit an explosively growing market, which colors their view.",
+        "b": "A **thermal** is a rising column of warm air that lifts a glider. Andreessen, Jawed Karim and Joe Kraus each flew into one: a market growing so fast they could barely keep up. Looking back, it felt easy, so they think anyone could have done it. Graham says that isn't true. They aren't ordinary people."
+       },
+       {
+        "t": "Good people find good markets",
+        "l": "The two sides of the debate are closer than they seem, because strong founders tend to end up in strong markets.",
+        "b": "VCs who say they prefer markets really want both. They only look at great people to begin with, so the market is just how they choose among them.",
+        "q": "These two positions are not so far apart as they seem, because good people find good markets.",
+        "p": "Picking Winners",
+        "e": "Bill Gates would probably have ended up rich even if IBM hadn't dropped the PC standard in his lap."
+       },
+       {
+        "t": "Only good people can ride an unpredictable thermal",
+        "l": "Nobody can foresee which market will explode, but only strong founders can take advantage when one does, so bet on the founders.",
+        "b": "Resourcefulness is something you can judge. The success of market-focused investors is partly their own talent mistaken for luck. And good founders steer toward good markets anyway. A thermal is the one thing you can't forecast, so the founder is the only part of the bet you can actually assess.",
+        "q": "Thermals happen, yes, but no one can predict them, not even the founders, and certainly not you as an investor.",
+        "p": "Picking Winners",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Fund the relentlessly resourceful before the world notices",
+      "l": "The angel's edge is backing great founders early, while their ideas still look odd and before the market proves them right.",
+      "b": "Prediction tells you when to act: before the hit, while it still looks counterintuitive. The people-over-markets argument tells you what to judge: the founders' resourcefulness, not the market's forecast. Together they make the essay's core skill. Spot people who will make something people want, and back them before anyone else can see it.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

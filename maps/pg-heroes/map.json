@@ -1,0 +1,214 @@
+{
+ "slug": "pg-heroes",
+ "title": "Some Heroes",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, April 2008. It has no page numbers, so references name the part of the essay: the introduction or the heading of each hero.",
+  "url": "https://paulgraham.com/heroes.html"
+ },
+ "tree": {
+  "t": "Heroes care too much and never pander",
+  "l": "The people worth copying share two traits: they care almost too much about their work, and they never say or do things just because the audience wants them to.",
+  "b": "Graham made a list of his personal heroes, then looked for a pattern. Two traits ran through every one of them.\n\nThe first is caring about the work almost excessively. The second is a special kind of honesty. He doesn't mean being trustworthy. He means never **pandering**, never shaping what you make to please the crowd.\n\nThe rest of the essay is a tour of these people. Each one shows one or both traits in a different field: football, art history, teaching, painting, computing, fiction, aircraft, business and physics.",
+  "q": "they cared almost excessively about their work, and they were absolutely honest.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham saved this topic up because he expected it to be fun to write, and he built the list from his own life rather than from reputations.",
+    "k": "context",
+    "b": "The essay came out in April 2008. Graham was a programmer, essayist and startup investor, and his heroes reflect that mix: a childhood in 1970s Pittsburgh, a love of art and English prose, and a career in software.\n\nHe only noticed the shared pattern after making the list. The traits were not a filter he started with."
+   },
+   {
+    "t": "A hero is someone you would copy",
+    "l": "Calling someone a hero means you would decide what to do by asking what they would do, which is a stricter test than admiring them.",
+    "c": [
+     {
+      "t": "Influence beats reputation",
+      "l": "Einstein is left off because Graham had to ask a friend whether he was really that smart, so Einstein never actually shaped him.",
+      "b": "Einstein surely belongs on any shortlist of admirable people. But Graham couldn't judge his work for himself. A hero has to be someone whose work changed you directly, not someone you trust is great on other people's word.",
+      "q": "This is a list of people who've influenced me, not people who would have if I understood their work.",
+      "p": "Introduction"
+     },
+     {
+      "t": "Copying is stricter than admiring",
+      "l": "Graham's test even rejected Montaigne, the inventor of the essay, because Graham would not steer his own choices by him.",
+      "b": "You can admire someone's achievement without wanting to act the way they acted. The hero test asks something harder: in this situation, would I do what they would do?",
+      "q": "it meant I'd decide what to do by asking what they'd do in the same situation.",
+      "p": "Introduction",
+      "e": "You might admire a famous chef but still not ask yourself what that chef would do when you plan your own dinner."
+     },
+     {
+      "t": "A personal map, not a ranking",
+      "l": "Because the test is about your own conduct, the list ends up being a picture of the person making it, not a ranking of humanity.",
+      "k": "join",
+      "b": "Leaving out Einstein shows the list is about real influence. Leaving out Montaigne shows it is about action rather than admiration. Together they make the list personal, which is why it can reveal the values its maker actually lives by.",
+      "q": "I'm not claiming this is a list of the n most admirable people.",
+      "p": "Introduction"
+     }
+    ]
+   },
+   {
+    "t": "Caring almost too much",
+    "l": "Each hero threw more of themselves into the work than the job seemed to require.",
+    "c": [
+     {
+      "t": "Relentlessness as a personal stake",
+      "l": "Steelers linebacker Jack Lambert played as if every gain by the other team were an insult to him personally.",
+      "b": "In 1970s Pittsburgh the steel industry was dying, but the Steelers were the best team in football, and they won without fuss. Offensive players got the fame. To twelve-year-old Graham, the defensive player Lambert was the best of all, because he cared more than seemed reasonable.",
+      "q": "He seemed to regard it as a personal insult when someone from the other team had possession of the ball on his side of the line of scrimmage.",
+      "p": "Jack Lambert"
+     },
+     {
+      "t": "Loving the subject, not just studying it",
+      "l": "Art historian Kenneth Clark actually enjoyed art, and that delight shows up as a flood of ideas in his books.",
+      "b": "Graham says most art historians don't really like art, and you can tell from small signs. Clark loved it the way you look forward to a good meal. His casual style hides more ideas than a library of specialist studies. Reading *The Nude* feels like being thrown around in a fast car.\n\nGraham's top pick for a single art history book is Clark's *Civilisation*.",
+      "q": "But Clark did, and not just intellectually, but the way one anticipates a delicious dinner.",
+      "p": "Kenneth Clark"
+     },
+     {
+      "t": "A teacher who was curious and caring",
+      "l": "Fourth-grade teacher Larry Mihalko changed everything for Graham because he was curious about ideas and he genuinely liked his students.",
+      "b": "Other teachers were smart but not curious, and at best kindly indifferent to the kids. Mihalko made class an adventure and wanted to be his students' friend. On the last day of school he played them \"You've Got a Friend\". Graham says he never cried as hard as he did at Mihalko's funeral.",
+      "q": "The other thing that made him different was that he liked us. Kids are good at telling that.",
+      "p": "Larry Mihalko"
+     },
+     {
+      "t": "Care is visible, and it spreads",
+      "l": "People can sense when someone truly cares, and that care is what makes the work, or the person, change others.",
+      "k": "join",
+      "b": "Lambert's intensity, Clark's appetite for art and Mihalko's warmth were all obvious to the people watching. A kid could feel it. A reader could tell from a thousand little signs. Caring this much is not a private feeling. It reaches out and shapes whoever is on the receiving end, which is exactly what makes these people heroes."
+     }
+    ]
+   },
+   {
+    "t": "Honest means never pandering",
+    "l": "The heroes answer to the work itself and to the truth, not to what an audience would applaud.",
+    "c": [
+     {
+      "t": "Willing to be despised",
+      "l": "P. G. Wodehouse wrote funny, popular books, knowing that this would make the literary world look down on him all his life.",
+      "b": "To be seen as a great novelist in your own time, you have to sound intellectual. Funny or popular work is suspect by default. Wodehouse chose to write that way anyway, and his rhythm and style were nearly flawless.\n\nEvelyn Waugh and Nancy Mitford wrote almost as well, but both worried what people thought of them. Wodehouse didn't, so he was at ease on the page.",
+      "q": "to write as he wanted to, he had to commit to being despised in his own lifetime.",
+      "p": "P. G. Wodehouse"
+     },
+     {
+      "t": "Best when no one is watching",
+      "l": "Leonardo's finest work is his drawings, made to study the world rather than to please anyone, and they still rival any art ever made.",
+      "b": "Much of the best work in museums wasn't made for an audience at all. It was a way of exploring. Leonardo is often seen as a dreamer sketching flying machines, but he was as good an engineer as a painter and made many practical discoveries. His studies show what someone can do with no audience to please.",
+      "q": "No one else, before or since, was that good when no one was looking.",
+      "p": "Leonardo"
+     },
+     {
+      "t": "Correct about how correct you are",
+      "l": "Robert Morris is almost never wrong, because he qualifies every claim to match exactly how sure he is.",
+      "b": "Never being wrong sounds like it needs you to know everything. It doesn't. It needs you to pay as much attention to the possible error in an idea as to the idea itself. If you aren't sure, you say less, or you say it with the right hedge.\n\nFor Morris this isn't a trick but built-in integrity, so it holds even in moments of excitement. His one known miss came as a student, when he said little desktop computers would never be good for real hacking.",
+      "q": "He's not just generally correct, but also correct about how correct he is.",
+      "p": "Robert Morris",
+      "e": "Saying \"I think the store closes at nine, but check\" instead of \"It closes at nine\" when you only half remember."
+     },
+     {
+      "t": "Judging with your own taste",
+      "l": "Steve Jobs didn't hand off decisions about quality to someone else. He used his own taste, and showed how much taste matters.",
+      "b": "Most CEOs delegate taste to a subordinate. Graham argues they are then choosing almost at random, because a boss without taste can't tell good taste from bad in the people he hires. Jobs didn't design the products himself, but he judged them himself, more like a Renaissance patron of the arts than an ordinary executive.\n\nGraham nearly left him out, since many at Apple seemed afraid of him, but Jobs compels admiration.",
+      "q": "such good taste that he's shown the world how much more important taste is than they realized.",
+      "p": "Steve Jobs"
+     },
+     {
+      "t": "Answering to the work, not the crowd",
+      "l": "Not pandering means letting the truth and the work set the standard, even at a cost to approval.",
+      "k": "join",
+      "b": "Wodehouse gave up status to write what he wanted. Leonardo did his best work with no audience. Morris would rather say less than claim too much. Jobs trusted his own judgment over delegated opinion. Each puts the real standard of the work above what others would reward, and that is what Graham means by honesty."
+     }
+    ]
+   },
+   {
+    "t": "The best work feels found, not made",
+    "l": "In the greatest work the maker's effort disappears, and the result seems as natural as something that already existed.",
+    "c": [
+     {
+      "t": "Fiction that reads like fact",
+      "l": "Jane Austen writes so well that you can't see how she does it, and her novels feel like true accounts.",
+      "b": "Graham usually reads novels watching the author's choices, and he finds most novels thin next to history and biography. With Austen he can't see the gears turning, so her stories don't seem made up. Reading her is like reading nonfiction.",
+      "q": "She writes so well you don't even notice her.",
+      "p": "Jane Austen"
+     },
+     {
+      "t": "A language discovered, not designed",
+      "l": "John McCarthy's Lisp joined the mathematical and the practical views of programming, and felt more like a discovery than an invention.",
+      "b": "In 1958 some people treated programming as math and proved things about abstract machines. Others treated it as a way to get things done, with languages shaped by the hardware of the time. McCarthy made a language that was itself math.\n\nIts success hides how big a leap it was: nearly every new language borrows from Lisp, and the typical language gets more Lisp-like every year.",
+      "q": "He designed a language that was math. But designed is not really the word; discovered is more like it.",
+      "p": "John McCarthy"
+     },
+     {
+      "t": "The maker's spirit shining through",
+      "l": "Alexander Calder's sculptures never get boring, because his own happiness seems to radiate from them.",
+      "b": "The point of art is to engage the viewer, and much that seems interesting at first is dull a month later. Calder's mobiles keep working. Graham thinks this is because their cheerfulness is simply Calder's own, showing through without effort.",
+      "q": "They just sit there quietly radiating optimism, like a battery that never runs out.",
+      "p": "Alexander Calder"
+     },
+     {
+      "t": "Honest work hides its own effort",
+      "l": "When a maker cares deeply and isn't performing, the work stops looking like a performance and simply seems true.",
+      "k": "join",
+      "b": "Austen's stories feel real, McCarthy's language feels discovered, and Calder's sculptures feel like his own mood. In each case nothing is put on for show, so there is nothing for the audience to see through. The two traits together produce work that feels inevitable."
+     }
+    ]
+   },
+   {
+    "t": "Subversive, and a reason to aim higher",
+    "l": "Because they won't pander, all these heroes quietly push against the way things are, and their example dares us to try something big.",
+    "k": "join",
+    "b": "Caring too much and refusing to pander add up to something more than good work. Anyone who ignores what the audience wants ends up challenging the usual way of doing things, whether openly or not.\n\nThe definition of a hero, someone you would copy, turns this into a personal challenge. If these are your models, you should work the way they did.",
+    "q": "They are all fundamentally subversive for this reason, though they conceal it to varying degrees.",
+    "p": "Introduction",
+    "c": [
+     {
+      "t": "An exception in a bland world",
+      "l": "In dull, uniform 1970s suburbs, Lambert stood out simply by being unlike anything else.",
+      "b": "School was boring, the adults were bored with their corporate jobs, and everything on the mass media was bland and made somewhere else. A person who cares fiercely and doesn't play to expectations breaks through that sameness just by existing.",
+      "q": "Everything that came to us through the mass media was (a) blandly uniform and (b) produced elsewhere.",
+      "p": "Jack Lambert"
+     },
+     {
+      "t": "Starting over with a child's confidence",
+      "l": "Modernism threw out stuffy, pretentious 19th-century art and began again with a child's earnest motives.",
+      "b": "Popular 19th-century paintings were, in Graham's words, the art version of McMansions: big, showy and fake. What Modernism got right was freshness. The artists who gained most, like Klee and Calder, were the ones who had kept a child's confidence.",
+      "q": "Modernism meant starting over, making things with the same earnest motives that children might.",
+      "p": "Alexander Calder"
+     },
+     {
+      "t": "The high road can win",
+      "l": "The Spitfire was beautiful and ambitious where its German rival was brutally practical, and in the air beauty just barely came out ahead.",
+      "b": "Graham lists the Spitfire, a fighter plane, as a hero because it connected heroes: its designer R.J. Mitchell, test pilot Jeffrey Quill and pilot Douglas Bader. Pushing to the edge of what could be built was a risk, and against the ME 109 it paid off.",
+      "q": "Extraordinary devotion went into it, and extraordinary courage came out.",
+      "p": "The Spitfire"
+     },
+     {
+      "t": "Find questions nobody saw",
+      "l": "Newton is Graham's reproach to himself: great work means hunting for questions people didn't know were questions.",
+      "b": "Small problems are comfortable. They feel familiar and pay off quickly, often more in your own lifetime than big ones do. Graham sees that path as the route to deserved obscurity. Newton worked on big things, at least for part of his life.",
+      "q": "To do really great things, you have to seek out questions people didn't even realize were questions.",
+      "p": "Isaac Newton"
+     },
+     {
+      "t": "The wall to great work is thin",
+      "l": "What separates us from the next big breakthroughs is mostly laziness and stupidity, so with one life to live, we should try for something huge.",
+      "k": "join",
+      "b": "The sameness Lambert broke, the fresh start of Modernism, the gamble of the Spitfire and Newton's big questions all point the same way: going against the expected path is where great work lies. Graham borrows Thomas Kuhn's idea of a **paradigm shift**, a change in the basic way a field sees things, and insists more of them are waiting. The heroes are proof the barrier can be crossed, if we work the way they did.",
+      "q": "separated from us by what will later seem a surprisingly thin wall of laziness and stupidity.",
+      "p": "Isaac Newton"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

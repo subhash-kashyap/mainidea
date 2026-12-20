@@ -1,0 +1,246 @@
+{
+ "slug": "pg-philosophy",
+ "title": "How to Do Philosophy",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, September 2007. It has no page numbers, so citations name the essay's section headings (Words, History, Theoretical Knowledge, The Singularity, A Proposal, Notes).",
+  "url": "https://paulgraham.com/philosophy.html"
+ },
+ "tree": {
+  "t": "Seek the most general useful truths",
+  "l": "Philosophy went wrong by chasing deep truths it assumed were useless, and it can restart by asking which useful things are also the most general.",
+  "b": "Graham argues that most philosophy has been wasted effort. Everyday words blur when pushed too hard, and Aristotle told philosophers that the noblest knowledge was useless, so nothing warned them when their arguments dissolved into word games.\n\nHis fix keeps Aristotle's goal of finding the most general truths but flips the direction. Start from things that are clearly useful and make them more and more general. Usefulness then acts as a compass that stops you wandering past what your words can carry.",
+  "q": "Of all the useful things we can say, which are the most general?",
+  "p": "A Proposal",
+  "c": [
+   {
+    "t": "A philosophy major who found no wisdom",
+    "l": "Graham chose philosophy as a teenager hoping it was a shortcut to wisdom, and spent decades working out why it wasn't.",
+    "k": "context",
+    "b": "He picked philosophy partly to shock people in a town where college meant job training. He also believed it would teach him 'what was really what' while other majors only got domain knowledge.\n\nPhilosophy 101 taught him little, and he blamed himself for not reading Berkeley closely enough. Twenty-six years later he still doesn't understand Berkeley, and he now thinks Berkeley probably isn't worth understanding. The one lesson that stuck came in a freshman class with Sydney Shoemaker.",
+    "q": "Anything so admired and so difficult to read must have something in it, if one could only figure out what.",
+    "p": "How to Do Philosophy"
+   },
+   {
+    "t": "Words break if pushed too far",
+    "l": "Everyday words work well enough for daily life, but they always fall apart under enough pressure, and this is the central fact of philosophy.",
+    "c": [
+     {
+      "t": "Even the concept of I is fuzzy",
+      "l": "There is no single, indivisible self, so a thought experiment can leave 'you' as two people.",
+      "b": "You are a collection of cells that calls itself I. People can survive losing half a brain, so in principle a brain could be split and each half put in a different body. Waking up after that, which one is you? The question has no clean answer.\n\nThe real lesson isn't about identity. Even our most precious everyday concepts were never precise. They just never got pushed hard enough for us to notice.",
+      "q": "I learned that I don't exist.",
+      "p": "Words",
+      "e": "Asking whether a ship that has had every plank replaced is 'the same ship' has no answer until you decide what 'same' should mean."
+     },
+     {
+      "t": "Only math has truly precise words",
+      "l": "Math can be defined as the study of terms with exact meanings, and everything outside it runs on words that will eventually give way.",
+      "b": "Everyday words seem to work the same way Newtonian physics seems to: fine at normal scales, wrong at the extremes.\n\nGraham calls math the precise half of the most abstract ideas and philosophy the imprecise half. Philosophy suffers by comparison because its precision has no lower limit. Formal logic tries to bridge the gap but can only formalize a small share of real statements.",
+      "q": "Outside of math there's a limit to how far you can push words; in fact, it would not be a bad definition of math to call it the study of terms that have precise meanings.",
+      "p": "Words"
+     },
+     {
+      "t": "Big debates are driven by word confusion",
+      "l": "Famous philosophical questions often hang entirely on what a key word is taken to mean.",
+      "b": "Do we have free will? That depends on what you mean by 'free'. Do abstract ideas exist? That depends on what you mean by 'exist'.\n\nWittgenstein usually gets credit for seeing this. Graham suspects many people saw it and simply chose not to study philosophy.",
+      "q": "Most philosophical debates are not merely afflicted by but driven by confusions over words.",
+      "p": "Words"
+     },
+     {
+      "t": "Philosophy has no core of knowledge",
+      "l": "Unlike math or history, philosophy has no body of settled results a student must master, only a record of who said what.",
+      "b": "In real sciences, correct discoveries become so standard that people forget who made them. In philosophy, few ideas were right enough for that to happen, so the subject is mostly the names of individual thinkers and their views."
+     },
+     {
+      "t": "Debates as artifacts of low resolution",
+      "l": "Since words are blurry, philosophers who pushed them too far ended up arguing about distortions their own tools created.",
+      "k": "join",
+      "b": "Fuzzy concepts like I, the gap between math's precise terms and ordinary ones, and debates that turn on single words all point the same way. Arguments that run past the resolution of their words produce patterns that aren't really there, like jagged edges on a photo blown up too far.\n\nThat is why philosophy never piled up settled knowledge. Its puzzles were often side effects of the medium, not features of the world.",
+      "q": "They were in effect arguing about artifacts induced by sampling at too low a resolution.",
+      "p": "History",
+      "e": "Zoom into a low-resolution image and you see blocky squares. Arguing about the true shape of those squares tells you nothing about the original scene."
+     }
+    ]
+   },
+   {
+    "t": "Aristotle confused motive with result",
+    "l": "Aristotle saw that deep knowledge is often pursued out of curiosity and wrongly concluded that the best knowledge must be useless.",
+    "c": [
+     {
+      "t": "More general knowledge is more admirable",
+      "l": "A master craftsman beats a worker who follows habit because he grasps the underlying principles.",
+      "b": "Aristotle's starting point was sound. The more general your understanding, the more you can do. His goal was to find the most general principles of all, and Graham thinks that goal is still worth pursuing.",
+      "e": "A cook who understands why bread rises can rescue a failed loaf. One who only follows the recipe cannot."
+     },
+     {
+      "t": "Useless knowledge declared the noblest",
+      "l": "Aristotle split theoretical knowledge into useful and useless kinds and decided the useless kind was nobler because people seek it for its own sake.",
+      "b": "Graham calls this possibly the most important mistake in the history of philosophy. Once uselessness became the goal, nothing signalled trouble. Aristotle could take on grand but vaguely understood questions and drift into a sea of words without any alarm going off.\n\nThis work became the *Metaphysics*, which Aristotle himself called 'first philosophy'."
+     },
+     {
+      "t": "Deep understanding pays off in practice",
+      "l": "People may seek deep knowledge out of curiosity, but what they learn usually turns out to be powerful.",
+      "b": "Understanding what you're doing helps even on simple problems. You spot shortcuts, and your knowledge doesn't fail in odd edge cases the way memorized formulas do.\n\nCuriosity itself isn't neutral. We tend to be curious about the things that will turn out useful, because our instincts evolved that way. So interesting ideas surprisingly often find practical uses, as even Hardy's 'useless' number theory did.",
+      "q": "Knowledge is power. That's what makes theoretical knowledge prestigious.",
+      "p": "Theoretical Knowledge"
+     },
+     {
+      "t": "Searching north while assuming south",
+      "l": "Aristotle set out to explore the most abstract ideas while assuming they were useless, so his aims contradicted each other.",
+      "b": "If general truths are in fact useful, then a search guided by the belief that they're useless is aimed the wrong way from the start.",
+      "q": "He was like an explorer looking for a territory to the north of him, starting with the assumption that it was located to the south.",
+      "p": "Theoretical Knowledge"
+     },
+     {
+      "t": "A wrong map, shielded from correction",
+      "l": "The Metaphysics became the map for later thinkers, sent them the wrong way, and taught them to ignore anyone who called it useless.",
+      "k": "join",
+      "b": "Each sibling adds a piece. Generality really is worth chasing, but labelling the best knowledge useless removed the alarm that should have warned philosophers. That label also contradicted what deep understanding actually gives you, so the search was misdirected from the outset.\n\nWorst of all, the principle that noble knowledge must be useless protected philosophers from outside critics and from their own inner compass. The result is a famous book almost nobody reads, and nobody acts differently after reading it.",
+      "q": "It's not hard to understand the way Newton's Principia is, but the way a garbled message is.",
+      "p": "Theoretical Knowledge"
+     }
+    ]
+   },
+   {
+    "t": "Why the error lasted so long",
+    "l": "Reverence for old texts and the strange appeal of unclear writing kept philosophy repeating Aristotle's mistake for centuries.",
+    "c": [
+     {
+      "t": "The Greeks were brilliant, naive pioneers",
+      "l": "Plato and Aristotle were among the first to analyze abstractions at scale, so it was impressive to ask their questions even when their answers were wrong.",
+      "b": "Earlier Greek thinkers wrote speculative cosmology, often in verse, which tends to become incantation. Progress in math likely showed Plato and Aristotle that things could be settled more conclusively than by telling good stories.\n\nThe jump from calling things hot to asking 'what is heat?' took thousands of years. Aristotle raced across the new territory the way people do after a discovery. Like early programmers whose programs surprised them by not working, the first abstract thinkers were surprised to find they couldn't agree on answers."
+     },
+     {
+      "t": "First drafts became sacred texts",
+      "l": "Instead of treating Plato and Aristotle as early versions to improve on, later centuries revered and studied them as authorities.",
+      "b": "The Western world fell on intellectual hard times. It wasn't until around 1600 that people were confident enough to treat Aristotle as a catalog of mistakes, and even then they rarely said so openly. Math stalled over the same stretch.\n\nMeanwhile writing works like the *Metaphysics* became a prestigious job held by a class called philosophers. No one went back to debug Aristotle's motivating argument.",
+      "q": "Instead of version 1s to be superseded, the works of Plato and Aristotle became revered texts to be mastered and discussed.",
+      "p": "The Singularity"
+     },
+     {
+      "t": "Unclear big ideas lure ambitious students",
+      "l": "Vague writing about grand topics looks to beginners like deep difficulty, so it attracts bright young readers.",
+      "b": "Until you know better, it's hard to tell a text that's hard because the author was confused from one that's hard because the ideas are hard, like a mathematical proof. Graham calls this a 'singularity'. It is exactly what drew him in as a high school student.",
+      "q": "as hard (and therefore impressive) as math, yet broader in scope.",
+      "p": "The Singularity"
+     },
+     {
+      "t": "Nonsense can't be proven meaningless",
+      "l": "Skeptics stay quiet because there's no way to prove a difficult text is empty.",
+      "b": "The closest anyone can get is showing that the official judges of a type of writing can't tell it apart from a fake. Alan Sokal did that with a nonsense physics paper accepted by a cultural studies journal.\n\nGraham adds that abstract-sounding nonsense is most popular when it supports a grievance the audience already has."
+     },
+     {
+      "t": "Flaws drove off the minds that could fix them",
+      "l": "Sharp people who suspected philosophy was empty just studied something else, so the field kept attracting people who loved vague generalities.",
+      "b": "That exodus is damning in itself. A field that claimed to deliver ultimate truths should have interested every smart person. Because the critics left, nobody stayed behind to correct the problems.",
+      "q": "Hitherto the people attracted to philosophy have been mostly those who loved the big generalizations, which were all wrong, so that few people with exact minds have taken up the subject.",
+      "p": "The Singularity"
+     },
+     {
+      "t": "Wittgenstein's revolt, and theory's takeover",
+      "l": "Wittgenstein attacked empty philosophy from inside, and literary theorists moved in to fill the vacated space.",
+      "b": "Graham thinks Wittgenstein deserves fame not for noticing the problem, which many had, but for making noise about it instead of leaving. Afterward many philosophers studied how words work.\n\nAcademics in 'critical theory' and plain 'theory' took up grand speculation instead. Graham shows the style is unchanged by quoting a passage on gender that is really Duns Scotus from around 1300, with 'number' swapped for 'gender'.",
+      "q": "Instead of quietly switching to another field, he made a fuss, from inside. He was Gorbachev.",
+      "p": "The Singularity"
+     },
+     {
+      "t": "A permanent market for unfalsifiable prose",
+      "l": "Writing that sounds impressive and can't be disproven will always find writers and readers, so if one group leaves, another moves in.",
+      "k": "join",
+      "b": "The pieces lock together. Naive first attempts became sacred instead of being revised. Unclear writing lured the ambitious, couldn't be refuted, and drove away the precise thinkers who might have fixed it. Even Wittgenstein's revolt only moved the speculation to new departments.\n\nThe singularity defends itself, so attacking it won't kill it. The only hope is to offer something better.",
+      "q": "There's a market for writing that sounds impressive and can't be disproven.",
+      "p": "The Singularity"
+     }
+    ]
+   },
+   {
+    "t": "Start from usefulness and climb",
+    "l": "Do what Aristotle meant to do, finding the most general truths, but use practical usefulness as the guide instead of avoiding it.",
+    "c": [
+     {
+      "t": "Ask a different question",
+      "l": "Replace 'What are the most general truths?' with 'Which of the useful things we can say are the most general?'",
+      "b": "The destination is the same as Aristotle's. Only the approach changes. The criterion he despised, applicability, becomes the guide that keeps the search out of the swamp of abstractions."
+     },
+     {
+      "t": "Readers must act differently afterward",
+      "l": "Writing passes the test only if the people who read it do something differently as a result.",
+      "b": "Having to give definite advice, even implicitly, keeps you from going beyond the resolution of your words. If an argument changes nothing anyone does, that is a sign it may be floating free of reality, the way the *Metaphysics* does.",
+      "q": "The test of utility I propose is whether we cause people who read what we've written to do anything differently afterward.",
+      "p": "A Proposal"
+     },
+     {
+      "t": "Controlled experiments, evolution, and bullshit",
+      "l": "The best examples of real philosophy are broad ideas that change what people do across many fields.",
+      "b": "- The **controlled experiment** belongs to no single science. It is meta-physics in the literal sense.\n- **Evolution** applies far beyond biology, for instance in genetic algorithms and product design.\n- Harry Frankfurt's distinction between **lying and bullshitting** (the liar cares about the truth enough to hide it, the bullshitter doesn't care either way) is a promising recent case.",
+      "q": "These seem to me what philosophy should look like: quite general observations that would cause someone who understood them to do something differently.",
+      "p": "A Proposal"
+     },
+     {
+      "t": "Useful philosophy annoys and won't get tenure",
+      "l": "This approach must make broad, definite claims, which academic careers punish and readers often resent.",
+      "b": "To get tenure you must avoid conclusions a committee can dispute. Scientists do this by proving claims or keeping them modest. Humanities scholars do it by concluding that 'the issue is complex' or by drawing conclusions too narrow to argue with.\n\nUseful philosophy can't take either route. It can only reach an essayist's standard of proof, and it must still imply broad conclusions.",
+      "q": "there's no use in telling people things they already believe, and people are often upset to be told things they don't.",
+      "p": "A Proposal"
+     },
+     {
+      "t": "Anyone can climb the gentle slope",
+      "l": "You can start with something small and useful and slowly ask more general questions, with no credentials needed.",
+      "b": "Approached from the useful side, the mountain has a gradual slope. You can go as far up as you like, take as long as you want, and never tell anyone you're doing philosophy. Professors who already have tenure can do it too.",
+      "q": "Joe's has good burritos. What makes a good burrito? What makes good food? What makes anything good?",
+      "p": "A Proposal"
+     },
+     {
+      "t": "A new road into abstraction",
+      "l": "Starting from usefulness won't end vague philosophy, but it gives well-meaning thinkers a reliable path and makes the empty stuff look bad by comparison.",
+      "k": "join",
+      "b": "The new question sets the goal, the act-differently test keeps words within their range, and the examples show the target is reachable. The costs explain why academia won't lead the effort, and the gentle slope explains why anyone else can.\n\nThe ideas will still involve imprecise words, since precise ones would make it math. So the singularity remains. But honest thinkers finally get a roadmap, and good work can crowd out bad."
+     }
+    ]
+   },
+   {
+    "t": "Philosophy is still at its first step",
+    "l": "Because most past philosophy was wasted effort, the field is structurally young, like math in 1500, with most of its discoveries still ahead.",
+    "k": "join",
+    "b": "This is what the other parts add up to. Words break, Aristotle aimed the search the wrong way, and reverence plus the singularity kept it pointed there. So the real work has barely begun, and the usefulness method is a way to begin it properly.\n\nGraham admits some will call this unfairly broad and others will call it old news. He thinks it's true anyway.",
+    "q": "Philosophy is as young now as math was in 1500. There is a lot more to discover.",
+    "p": "A Proposal",
+    "c": [
+     {
+      "t": "Most of 2500 years wasn't real work",
+      "l": "For most of its history, philosophy was commentary on Plato and Aristotle or tangled up with religion.",
+      "b": "Leading thinkers spent centuries writing commentaries while watching for the next invading army. When they weren't, philosophy was mixed up with religion. It broke free only a couple of hundred years ago, and the structural problems came along with it."
+     },
+     {
+      "t": "Age is structural, not counted in years",
+      "l": "A field is old only if it shows mature results, and philosophy is still reeling from discovering that words break.",
+      "b": "Calendar age misleads because the present always feels like the end of a long history. The honest measure is how much a field has actually settled. By that measure philosophy is young, and the claim won't sound preposterous in 10,000 years.",
+      "q": "Civilization always seems old, because it's always the oldest it's ever been.",
+      "p": "A Proposal"
+     },
+     {
+      "t": "Philosophers wanted results, not just process",
+      "l": "Saying philosophy is valuable only as a way of learning to argue betrays the philosophers, who hoped to find real truths.",
+      "b": "Some introductory books now teach philosophy as a process rather than a source of truths. Graham says the philosophers they cover would be rolling in their graves. Most of them were wrong, but hoping for real results is not an impossible hope.",
+      "p": "Notes"
+     },
+     {
+      "t": "Backtrack and try another route",
+      "l": "Like the people who moved past alchemy, philosophy will get results by changing its approach, not by honoring the failed one.",
+      "k": "join",
+      "b": "If most of the 2500 years weren't real work and the field is structurally young, then its lack of results doesn't prove results are impossible. It suggests the method was wrong, and that is the reason to hope for real truths instead of settling for process.\n\nCalling alchemy's value 'the process' in 1500 would have been a mistake too. Lead can in fact be turned into gold, though not cheaply, but the way there was to go back and take a different path. For philosophy, that path is usefulness.",
+      "e": "A hiker who has walked in circles for hours doesn't need praise for the exercise. They need to turn around and pick a better trail."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

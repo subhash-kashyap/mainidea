@@ -1,0 +1,218 @@
+{
+ "slug": "pg-badeconomy",
+ "title": "Why to Start a Startup in a Bad Economy",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2008. It has no page numbers, so quotes are cited by paragraph number in the essay text.",
+  "url": "https://paulgraham.com/badeconomy.html"
+ },
+ "tree": {
+  "t": "Who you are matters, not when you start",
+  "l": "A startup's fate depends on its founders far more than on the economy, so a recession is no reason to wait.",
+  "b": "Graham wrote this as the 2008 financial crisis hit and people asked whether it was still a sane time to start a company. His answer sidesteps the question. The economy is not a great time or a terrible time. It barely matters.\n\nWhat does matter is the quality of the people. For a given team with a given idea in technology, waiting only costs you. Bad times bring some headwinds, like nervous investors, and some tailwinds, like less competition. Roughly, they cancel out.",
+  "q": "The truth is more boring: the state of the economy doesn't matter much either way.",
+  "p": "para 3",
+  "c": [
+   {
+    "t": "Written as the 2008 crash began",
+    "l": "Graham wrote this in October 2008, when experts feared a slump as bad as the mid 1970s, the years Microsoft and Apple were founded.",
+    "k": "context",
+    "b": "Graham ran Y Combinator, which had funded many startups by then. That gave him a large sample of companies to judge from, and that experience is what he leans on.\n\nHis opening joke makes the point fast. The dreaded mid seventies were when two of the biggest tech companies began.",
+    "q": "When Microsoft and Apple were founded.",
+    "p": "para 2"
+   },
+   {
+    "t": "The economy is rounding error next to founders",
+    "l": "Across many startups, the founders' qualities predict success far better than the state of the economy does.",
+    "c": [
+     {
+      "t": "Founders decide success",
+      "l": "Funding many startups taught Graham that they rise or fall on the people who run them.",
+      "b": "The economy has *some* effect. But next to the founders it is tiny, the way a rounding error is tiny next to the number being rounded.",
+      "q": "The economy has some effect, certainly, but as a predictor of success it's rounding error compared to the founders.",
+      "p": "para 4"
+     },
+     {
+      "t": "Boom and bust breed the same mistake",
+      "l": "Fearing a bad economy is the same error as thinking a good economy guarantees riches: both blame or credit the timing instead of the people.",
+      "b": "During the dot-com Bubble many people thought that simply starting a startup would make them rich. Many of those companies died. Now people think the opposite, that a slump dooms every startup. Both groups think the weather decides the outcome.",
+      "q": "If you're the right sort of person, you'll win even in a bad economy. And if you're not, a good economy won't save you.",
+      "p": "para 5"
+     },
+     {
+      "t": "Look in the mirror, not the news",
+      "l": "The biggest threats to your startup are the team's own weaknesses, so choosing a cofounder matters more than reading economic forecasts.",
+      "e": "Two friends spend weeks debating whether the market is too shaky to launch, when the real question is whether one of them will quit after six months.",
+      "q": "And if you're worried about threats to the survival of your company, don't look for them in the news. Look in the mirror.",
+      "p": "para 6"
+     },
+     {
+      "t": "Spend your worry on the team",
+      "l": "Since people decide the outcome, effort goes further into recruiting great cofounders than into timing the market.",
+      "k": "join",
+      "b": "The data says founders matter most. The Bubble shows that timing misleads people in both directions. So the useful move is to turn your attention inward, to who is building the company."
+     }
+    ]
+   },
+   {
+    "t": "Technology does not wait for the market",
+    "l": "For a tech idea, waiting for a better economy usually means missing the moment the idea was right for.",
+    "c": [
+     {
+      "t": "Tech moves on its own clock",
+      "l": "Technology advances more or less independently of stock prices, so a slump does not pause it.",
+      "b": "A restaurant might sensibly wait for diners to have money again. A tech idea is tied to what the technology makes possible right now, and that keeps moving whatever the markets do.",
+      "q": "Technology progresses more or less independently of the stock market.",
+      "p": "para 7"
+     },
+     {
+      "t": "Microsoft's first product had a window",
+      "l": "Gates and Allen's Basic interpreter for the Altair computer fit 1975 exactly, and a few years later it would have been too late.",
+      "b": "The Altair was an early home computer kit. A Basic interpreter let people write programs for it. The need existed at that moment and would have been filled by someone else if they had waited."
+     },
+     {
+      "t": "Ideas keep coming, but act on this one",
+      "l": "You will have other ideas later, but if you have a specific one now, now is when it pays.",
+      "q": "But if you have a specific idea you want to act on, act now.",
+      "p": "para 8"
+     },
+     {
+      "t": "Waiting costs more than a bad economy",
+      "l": "Because tech keeps moving and good ideas have windows, the payoff for acting fast beats the payoff for waiting out a slump.",
+      "k": "join",
+      "b": "Technology ignores the stock market, the Altair shows how quickly a window closes, and a specific idea is worth most right now. Together they mean that a delay chosen out of caution is a real cost, while the recession is only a small one."
+     }
+    ]
+   },
+   {
+    "t": "Bad times bring real headwinds",
+    "l": "Customers and investors both feel pinched in a recession, and founders have to deal with that.",
+    "c": [
+     {
+      "t": "Pinched customers can be an opening",
+      "l": "Customers short on money want to save it, and startups often make things cheaper.",
+      "b": "That gives startups an edge over big companies in a recession. A product that saves money becomes more attractive when everyone is cutting costs.",
+      "q": "Startups often make things cheaper, so in that respect they're better positioned to prosper in a recession than big companies.",
+      "p": "para 9"
+     },
+     {
+      "t": "Investors pull back when they should buy",
+      "l": "Investors grow reluctant in bad times, even though that is exactly when buying makes the most sense.",
+      "b": "Everyone knows the rule: buy low, sell high. But in stock markets, \"good times\" just means everyone thinks it is time to buy. Being right requires going against the crowd, and only a minority can do that.\n\nSo in 1999 investors scrambled to fund bad startups, and in 2009 they would likely hesitate even on good ones.",
+      "q": "You have to be a contrarian to be correct, and by definition only a minority of investors can be.",
+      "p": "para 10"
+     },
+     {
+      "t": "Investors are always fickle",
+      "l": "Investors chase one fashionable quality at a time, so founders always have to adjust their pitch.",
+      "b": "Both fashions name good traits. The mistake is fixating on one and ignoring the rest. Founders face this in every economy, so a recession just changes which word they need to say.",
+      "q": "Last year you had to be prepared to explain how your startup was viral. Next year you'll have to explain how it's recession-proof.",
+      "p": "para 12"
+     },
+     {
+      "t": "Adapt to the mood, as always",
+      "l": "The headwinds are real but familiar: sell savings to customers and speak to whatever investors currently fear.",
+      "k": "join",
+      "b": "Pinched customers can actually help a cheap product. Reluctant investors are a real problem, but investors are always swayed by the mood of the day. So a recession asks for the same skill founders always need, which is adjusting to how the money side feels."
+     }
+    ]
+   },
+   {
+    "t": "Bad times bring hidden advantages",
+    "l": "A recession also helps founders: lean companies survive, quitting is less risky than it looks, and rivals stay home.",
+    "c": [
+     {
+      "t": "Be a cockroach",
+      "l": "The way to be recession-proof is what you should do anyway: run the company as cheaply as possible.",
+      "c": [
+       {
+        "t": "Startups die by running out of money",
+        "l": "Whatever goes wrong, the immediate cause of a startup's death is always that the cash runs out.",
+        "q": "The immediate cause of death in a startup is always running out of money. So the cheaper your company is to operate, the harder it is to kill.",
+        "p": "para 14"
+       },
+       {
+        "t": "Running a startup keeps getting cheaper",
+        "l": "Starting a company already costs very little, and a recession tends to make things cheaper still.",
+        "e": "In a slump, office space, used equipment and contractors all get easier to find at lower prices."
+       },
+       {
+        "t": "Cheap is hard to kill",
+        "l": "A company that spends little can outlast almost anything, like a cockroach.",
+        "k": "join",
+        "b": "If running out of money is the only way to die, and costs are low and falling, then a frugal startup has a very long runway. That is what makes it recession-proof."
+       }
+      ]
+     },
+     {
+      "t": "Safer than keeping your job",
+      "l": "An employer can fire you all at once, but customers leave one at a time, so a lean startup may be the safer bet.",
+      "q": "Customers may drop off individually if they can no longer afford you, but you're not going to lose them all at once; markets don't \"reduce headcount.\"",
+      "p": "para 15"
+     },
+     {
+      "t": "Hackers can always find work",
+      "l": "If the startup fails, good programmers can still get some job quickly, unlike people in sales or marketing.",
+      "b": "Graham calls hackers \"liquid\". Their skill turns into a paycheck fast, even in a slump. So the downside of quitting to start a company is smaller for them than it looks.",
+      "q": "Good hackers can always get some kind of job. It might not be your dream job, but you're not going to starve.",
+      "p": "para 16"
+     },
+     {
+      "t": "Less competition",
+      "l": "When most people are too scared to start companies, the ones who do face fewer rivals.",
+      "q": "Technology trains leave the station at regular intervals. If everyone else is cowering in a corner, you may have a whole car to yourself.",
+      "p": "para 17"
+     },
+     {
+      "t": "Bad times favor the lean and the bold",
+      "l": "Low costs, a safe fallback and an empty field make a recession friendlier to a frugal tech team than it looks.",
+      "k": "join",
+      "b": "Being cheap keeps you alive. Losing customers slowly beats being laid off at once. Hackers can always find work if it fails. Fewer people try. Each one shrinks the risk or grows the reward for a team willing to move while others hide."
+     }
+    ]
+   },
+   {
+    "t": "For a given team, the time is always now",
+    "l": "Founders should act like smart investors and move in bad times, even though most will flinch just as investors do.",
+    "k": "join",
+    "b": "This is where the parts land. Founders matter most, so check the team rather than the news. Technology does not wait, so delay is costly. The headwinds are real but familiar, and the hidden advantages offset them.\n\nWhat is left is a choice about yourself, and Graham argues that the right choice is to go.",
+    "c": [
+     {
+      "t": "Founders are investors too",
+      "l": "Founders buy stock in their company with their work, so they too should buy when times are bad.",
+      "b": "Larry Page and Sergey Brin are not rich mainly because their work was worth tens of billions. They are rich because they were Google's first investors, paying in effort instead of cash.",
+      "q": "As a founder, you're buying stock with work",
+      "p": "para 18"
+     },
+     {
+      "t": "Founders flinch like investors",
+      "l": "In bad times hackers retreat to grad school, making the same herd mistake they mock investors for.",
+      "b": "Graham turns on the reader. If you nodded along at \"stupid investors\", notice that founders do the same thing. The advice works partly *because* most readers will not act on it, which is what keeps the field empty for those who do.",
+      "q": "When times get bad, hackers go to grad school.",
+      "p": "para 19"
+     },
+     {
+      "t": "Pros and cons roughly cancel",
+      "l": "It is hard to tell whether less competition outweighs reluctant investors, and it hardly matters.",
+      "b": "Graham does not claim a recession is clearly better. He claims the question is small. The net effect of the economy is close to zero next to the people involved."
+     },
+     {
+      "t": "People matter, so act now",
+      "l": "With the economy close to neutral, a given team with a given technology gains nothing by waiting.",
+      "k": "join",
+      "b": "Founders are investors who should buy low. Most will flinch, which leaves room for those who do not. The economy's pros and cons mostly cancel. So only the people are left, and for them delay is pure loss.",
+      "q": "It's the people that matter. And for a given set of people working on a given technology, the time to act is always now.",
+      "p": "para 20"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

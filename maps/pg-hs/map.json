@@ -1,0 +1,276 @@
+{
+ "slug": "pg-hs",
+ "title": "What You'll Wish You'd Known",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Learning and memory",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, January 2005. It has no page numbers, so citations name the essay's own section headings (Opening, Upwind, Ambition, Corruption, Curiosity, Now) or its numbered Notes.",
+  "url": "https://paulgraham.com/hs.html"
+ },
+ "tree": {
+  "t": "Start real work now, not after graduation",
+  "l": "High schoolers can take charge of their own minds today by working on hard things they're curious about, instead of waiting for a plan, a diploma or adulthood.",
+  "b": "Graham asked his friends what they wished someone had told them in high school, and their answers matched. The regret they share is wasted time.\n\nThe fix he offers isn't a life plan. You keep your options open, treat school as a side job, follow your curiosity into hard projects, and decide to act like an adult before anyone tells you that you're allowed to.",
+  "q": "When I ask people what they regret most about high school, they nearly all say the same thing: that they wasted so much time.",
+  "p": "Ambition",
+  "c": [
+   {
+    "t": "A talk the school never heard",
+    "k": "context",
+    "l": "Graham wrote this in 2005 as a talk for a high school, but school officials vetoed inviting him, so it became an essay.",
+    "b": "To prepare, he asked friends what they wished they'd known at sixteen. The essay is built from their remarkably similar answers, plus his own memory of being a bored, cynical student.",
+    "q": "So I'm going to tell you what we all wish someone had told us.",
+    "p": "Opening"
+   },
+   {
+    "t": "Don't lock in a life plan early",
+    "l": "You don't need to know at sixteen what you'll do with your life, and committing early is a mistake.",
+    "c": [
+     {
+      "t": "The career question is just small talk",
+      "l": "Adults ask what you want to be mostly to get you talking and see what kind of person you are, not because you need an answer.",
+      "q": "They ask it the way you might poke a hermit crab in a tide pool, to see what it does.",
+      "p": "Opening"
+     },
+     {
+      "t": "You can't see most jobs clearly yet",
+      "l": "Jobs look different from the inside, and many future jobs don't exist yet, so a fixed plan ages badly.",
+      "b": "Being a doctor isn't like TV. You can volunteer in a hospital to watch real doctors, though a doctor friend warns even that hides the endless training and the beeper.\n\nWorse, the world changes fast and keeps speeding up. Most of Graham's own work in the ten years before he wrote this didn't exist when he was in school.",
+      "q": "Most of the work I've done in the last ten years didn't exist when I was in high school.",
+      "p": "Opening"
+     },
+     {
+      "t": "Chasing early dreams is premature optimization",
+      "l": "\"Don't give up on your dreams\" binds you to a plan made with very little information, a mistake programmers have a name for.",
+      "b": "**Premature optimization** means tuning something for a goal before you understand the problem, which locks in early guesses. Graham says the graduation speakers really mean something simpler: don't give up, and don't get demoralized.",
+      "q": "The computer world has a name for this: premature optimization. And it is synonymous with disaster.",
+      "p": "Opening"
+     },
+     {
+      "t": "Genius is mostly an excuse for laziness",
+      "l": "Great people seem like a race apart mainly because biographies streamline their lives, and believing in magic talent lets us off the hook.",
+      "b": "Biographers know how the story ends, so they make the life look like destiny. Graham suspects a sixteen-year-old Shakespeare or Einstein would seem impressive but not unlike your other friends. That's uncomfortable, because it means they worked very hard.",
+      "q": "But if you're trying to choose between two theories and one gives you an excuse for being lazy, the other one is probably right.",
+      "p": "Opening"
+     },
+     {
+      "t": "Honest slogans about ability stop guiding",
+      "l": "Natural ability does vary a bit, so the truthful version of the slogan gets too messy to tell you what to do.",
+      "b": "The careful version is: what someone else with your abilities can do, you can do, and don't underestimate your abilities. True, but now you have to ask what your abilities are, and you can't know that yet.",
+      "e": "Telling a four-foot-tall kid who wants to play in the NBA that you can do anything if you try would just be silly.",
+      "q": "But as so often happens, the closer you get to the truth, the messier your sentence gets.",
+      "p": "Opening"
+     },
+     {
+      "t": "Work forward from promising situations",
+      "k": "join",
+      "l": "Since you can't know your goal or your limits, pick from today's options the ones that leave you the best range of options afterward.",
+      "b": "The career question needs no answer yet. Jobs are hard to see and keep changing, early dreams freeze bad guesses, genius isn't the barrier, and ability is unknowable in advance. Together these rule out planning backward from a goal twenty years away. What's left is moving forward from where you stand, which Graham says is what most successful people actually do.",
+      "q": "Instead of working back from a goal, work forward from promising situations.",
+      "p": "Upwind"
+     }
+    ]
+   },
+   {
+    "t": "Stay upwind of good options",
+    "l": "Like a glider pilot, keep yourself in a position where many good landing places stay within reach.",
+    "b": "A glider has no engine, so flying into the wind costs a lot of altitude. Drift too far downwind of good landing spots and your choices shrink fast. Graham offers \"stay upwind\" as the replacement for \"don't give up on your dreams.\"",
+    "q": "As a rule you want to stay upwind.",
+    "p": "Upwind",
+    "c": [
+     {
+      "t": "Prefer choices that keep doors open",
+      "l": "When two paths look equal, take the one you can easily switch out of later.",
+      "e": "A math major can easily go to grad school in economics, but an economics major will struggle to get into grad school in math.",
+      "q": "Well, math will give you more options: you can go into almost any field from math.",
+      "p": "Upwind"
+     },
+     {
+      "t": "Find clumps of smart people, mind the fakes",
+      "l": "Smart people gather together and joining such a group pays off, but some fields only sound difficult.",
+      "b": "To a new student all departments look equally brainy. In some, papers are hard because the ideas are hard. In others they are deliberately obscure. In the **Social Text affair**, a physicist sent intellectual-sounding nonsense to a literary theory journal, and it was published.\n\nThis is also why grades still matter: universities are where many of the clumps of smart people are now.",
+      "q": "Smart people tend to clump together, and if you can find such a clump, it's probably worthwhile to join it.",
+      "p": "Upwind"
+     },
+     {
+      "t": "Hard means you're worried",
+      "l": "If you aren't afraid your work will come out badly or that you won't understand it, it isn't hard enough.",
+      "b": "Hard problems also protect you from the fakes, because faking can't survive them. The worry isn't as grim as it sounds. Overcoming it is exhilarating, and the joy on a gold medalist's face is mostly relief.",
+      "e": "Writing novels is hard. Reading novels isn't.",
+      "q": "Hard means worry: if you're not worrying that something you're making will come out badly, or that you won't be able to understand something you're studying, then it isn't hard enough.",
+      "p": "Upwind"
+     },
+     {
+      "t": "Staying upwind means hard problems",
+      "k": "join",
+      "l": "In practice, keeping your options open comes down to working on hard problems, and you can start today.",
+      "b": "Open-door choices, smart company and real difficulty all point the same way. Hard problems teach you the most, attract the best people and can't be faked, so they keep you upwind of the widest range of futures. Graham wishes he'd grasped in high school that he didn't have to wait to begin."
+     }
+    ]
+   },
+   {
+    "t": "Treat school as a day job",
+    "l": "Do school properly, but don't let it define you. Your real work happens alongside it.",
+    "c": [
+     {
+      "t": "Adults take intellectual responsibility",
+      "l": "What separates adults from kids isn't earning a living but taking responsibility for themselves, above all for their own minds.",
+      "b": "People like being good at what they do, and in the adult world that drive is powerful. High school wastes it by handing students a fake job. Graham let himself think his job was to be a high school student, so doing well in school satisfied his urge to be good at something.\n\nAdults also choose whose opinion matters to them. Teens are stuck caring about peers picked by accidents of age and geography, which is their second biggest regret.",
+      "q": "Far more important is to take intellectual responsibility for oneself.",
+      "p": "Ambition"
+     },
+     {
+      "t": "Boredom shows you're ready for more",
+      "l": "The restless malaise of high school isn't proof that teens can't do real work. It's a sign that childhood play has gone stale.",
+      "b": "At eight, a back yard and a few friends could fill a whole day. \"Hanging out\" is the same activity as playing, and it gets old because you've outgrown it.\n\nWasting time depends on distraction. Try sitting alone for an hour with only a notebook, and most people soon crave a distraction.",
+      "e": "Chocolate cake is great now and then, but after three meals of nothing else you feel sick. Nonstop hanging out does the same to your mind.",
+      "q": "And that's what the malaise one feels in high school is: mental queasiness.",
+      "p": "Ambition"
+     },
+     {
+      "t": "Admissions is a mindless target",
+      "l": "Designing your life to please admissions officers means serving a process so weak that a whole industry exists to game it.",
+      "b": "Admissions officers, not professors, usually decide, and they can't tell how smart you are. Prep schools openly aim to make the same kid look like a better applicant, which proves the process can be hacked.\n\nExtracurriculars are mostly bogus too. Collecting for charity is admirable but not hard. Real accomplishments, like learning to write, program or draw a face from life, rarely show up as a line on an application. Living for such a target breeds the cynicism of a tobacco executive, without the pay.",
+      "q": "But that means you're designing your life to satisfy a process so mindless that there's a whole industry devoted to subverting it.",
+      "p": "Corruption"
+     },
+     {
+      "t": "School is bad by accident, not malice",
+      "l": "School gets away with being poor because nothing forces it to be good, so the unfairness is a foul, not a plot.",
+      "b": "Air traffic control works because planes would crash otherwise. Businesses deliver because competitors would steal their customers. No planes crash if your school is bad, and it has no competitors. Indifference, not evil, is the cause.",
+      "q": "High school isn't evil; it's random; but random is pretty bad.",
+      "p": "Note 7"
+     },
+     {
+      "t": "Rebelling lets them define you too",
+      "l": "Refusing everything you're told is just as much a reaction to orders as obeying them.",
+      "b": "Graham smelled a rat in high school and gave up. When he found a teacher using Cliff's Notes, he decided grades meant nothing. Looking back, that was like being fouled in a soccer game and storming off the field. Fouls happen. You keep playing.",
+      "q": "Rebellion is almost as stupid as obedience. In either case you let yourself be defined by what they tell you to do.",
+      "p": "Corruption"
+     },
+     {
+      "t": "Step off at right angles",
+      "k": "join",
+      "l": "Neither obey nor rebel. Do school well enough, as a fairly easy day job, and put your real energy into your own work.",
+      "b": "A **day job** pays the bills so you can do what you really want. Taking it doesn't mean doing it badly. It means not being defined by it. Adulthood is self-responsibility, boredom says you're ready, admissions is a game, school's flaws are accidental, and rebellion is a trap. So the only sensible stance is sideways, which Graham calls an orthogonal vector.\n\nTreating classes as a game can even make good grades easier, because pointless assignments stop demoralizing you.",
+      "e": "A musician who waits tables doesn't think of himself as a waiter.",
+      "q": "Instead treat school as a day job. As day jobs go, it's pretty sweet.",
+      "p": "Corruption"
+     }
+    ]
+   },
+   {
+    "t": "Curiosity, not discipline, drives great work",
+    "l": "Your real job is finding what you're deeply curious about, because interest, not willpower, is what produces great work.",
+    "c": [
+     {
+      "t": "Aptitude is an acquired interest",
+      "l": "The strongest kind of aptitude is a consuming interest in some question, and such interests are often learned, not inborn.",
+      "b": "\"Aptitude\" misleads because it sounds innate. Popular culture calls the real thing \"passion,\" but an ad wanting waiters with a \"passion for service\" shows how the word has been cheapened. Graham's better word is curiosity.",
+      "q": "The most powerful sort of aptitude is a consuming interest in some question, and such interests are often acquired tastes.",
+      "p": "Curiosity"
+     },
+     {
+      "t": "Curiosity narrows into a deep well",
+      "l": "Kids wonder about everything shallowly. In most adults curiosity dries up, but in ambitious ones it digs deep into a few things.",
+      "b": "Curiosity has to change shape. Nobody gets anything done asking why about everything. The question is whether it dies or concentrates.",
+      "q": "But in ambitious adults, instead of drying up, curiosity becomes narrow and deep. The mud flat morphs into a well.",
+      "p": "Curiosity"
+     },
+     {
+      "t": "Great workers have little discipline",
+      "l": "School teaches that great work takes iron discipline, but people who do great work are often procrastinators carried by interest.",
+      "b": "School subjects are taught so dully that only discipline gets you through, which creates the illusion. Wittgenstein said he couldn't deny himself even a cup of coffee. Graham's high-achieving friends include one who still hasn't sent his wedding thank-you notes after four years, and another with 26,000 emails in her inbox.\n\nYou need only enough discipline to get to your desk. For Einstein relativity was a mystery to solve, not a textbook to learn, and Shakespeare was having fun.",
+      "e": "Going for a run takes a little push to start, but once you're out you enjoy it, and skipping several days makes you feel ill.",
+      "q": "But once they get started, interest takes over, and discipline is no longer necessary.",
+      "p": "Curiosity"
+     },
+     {
+      "t": "Subjects hide what they're really about",
+      "l": "It can take years to see what a field is really like, because the school version often looks nothing like the real work.",
+      "b": "Most people think they hate math, but school math isn't what mathematicians do. G. H. Hardy disliked math in high school and took it up only because he was better at it than others. He found it interesting only later.",
+      "q": "only later did he start to ask questions instead of merely answering them correctly.",
+      "p": "Curiosity"
+     },
+     {
+      "t": "Great questions notice an odd detail",
+      "l": "People who do great things see the same world as everyone else but spot something strange that demands an explanation.",
+      "b": "This isn't limited to intellectual work. A friend's mother told him, whenever he grumbled about a school paper, to find a way to make it interesting.",
+      "e": "Henry Ford asked why cars had to be luxury items. Franz Beckenbauer asked, in effect, why defenders couldn't score goals too.",
+      "q": "The critical moment for Einstein was when he looked at Maxwell's equations and said, what the hell is going on here?",
+      "p": "Curiosity"
+     },
+     {
+      "t": "Aim deep curiosity at a promising question",
+      "k": "join",
+      "l": "Good work needs strong curiosity aimed at a question worth asking, and finding that question is your first real task.",
+      "b": "Interest can be acquired, it has to narrow, it replaces discipline, it takes years to see what a subject is about, and it pays off when it catches an odd detail. Put together: what you're really looking for is one consuming, promising question. Unless you're Mozart, you don't have it yet.",
+      "q": "If you want to do good work, what you need is a great curiosity about a promising question.",
+      "p": "Curiosity"
+     }
+    ]
+   },
+   {
+    "t": "Do projects until a big question arrives",
+    "k": "join",
+    "l": "Since great questions grow out of experience, spend your own time on short, fun, hard projects and let each one lead to the next.",
+    "b": "Each branch feeds this. With no fixed plan, the path can grow out of the work itself. Staying upwind means the projects should be hard. Treating school as a day job frees the hours. Curiosity is what the projects are slowly searching for.\n\nThe result is a way of living, not a plan: stop waiting to be taught and start doing.",
+    "q": "The important thing is to get out there and do stuff. Instead of waiting to be taught, go out and learn.",
+    "p": "Now",
+    "c": [
+     {
+      "t": "Big ideas come from time, not hunting",
+      "l": "You can't find a great question by searching for one. It forms after you've put in a lot of time on work that interests you.",
+      "b": "If you could answer \"what great discovery shall I make?\" you'd already have made it. Einstein, Ford and Beckenbauer knew their work the way a pianist knows the keys, so when something seemed off, they had the confidence to notice.",
+      "q": "Great questions don't appear suddenly. They gradually congeal in your head. And what makes them congeal is experience.",
+      "p": "Now"
+     },
+     {
+      "t": "Pick small hard projects you can finish",
+      "l": "Choose a project under a month long, within your means, just hard enough to stretch you, and the most fun of your options.",
+      "b": "A project can be mastering some chunk of material, making something, or answering a question. If one blows up, start another. Getting projects to feed each other could take years.",
+      "e": "Learning how to draw the human face from life, or how to program, instead of chasing a line on an application.",
+      "q": "Repeat till, like an internal combustion engine, the process becomes self-sustaining, and each project generates the next one.",
+      "p": "Now"
+     },
+     {
+      "t": "Keep projects free and a bit secret",
+      "l": "A project not done for school feels less like work, and keeping it quiet lets you take risks because nobody sees you fail.",
+      "b": "Bring in friends if you like, but few, and no flakes. Few startups are started by one person, yet a secret project has its own pleasure. Don't worry whether it leads toward some goal. Paths bend more than you think, so let the path grow out of the project.",
+      "q": "And you can take more risks, because no one will know if you fail.",
+      "p": "Now"
+     },
+     {
+      "t": "Use unseemly motives",
+      "l": "Wanting to beat others, to do forbidden things or to be audacious are powerful fuels worth using.",
+      "b": "Hardy admitted that the urge to be better than others got him started. Audacity is a free bet: sixteen-year-olds aren't supposed to write novels, so anything you achieve is a plus, and total failure leaves you no worse than expected. Money motivates too, though it matters less at sixteen.",
+      "q": "Don't disregard unseemly motivations. One of the most powerful is the desire to be better than other people at something.",
+      "p": "Now"
+     },
+     {
+      "t": "Beware models that excuse laziness",
+      "l": "Copying impressive-looking work that is easier than the real thing is a danger sign, and so is learning from whatever book is nearest.",
+      "b": "Graham wrote plotless \"existentialist\" stories like famous writers'. They were easier than entertaining ones, and he found them boring himself. Fame says little about quality in the short run. Doing what you actually like is the real road to coolness.\n\nFinding good books is almost a project of its own. Most books are bad, and nearly all textbooks are, often written by people who need money under publishers' tight control.",
+      "q": "Beware of bad models. Especially when they excuse laziness.",
+      "p": "Now"
+     },
+     {
+      "t": "Adulthood is a decision you can make now",
+      "k": "join",
+      "l": "No switch flips at a certain age. You become an adult when you take responsibility for your life, and you can do that at sixteen.",
+      "b": "Patient incubation, small projects, freedom, honest motives and good models add up to someone running their own mind, which is what being an adult means. Being a minor is no excuse: most adults work under restrictions just as heavy and still get things done. If you think being a kid is restrictive, imagine having kids.\n\nAdults realize they need to get things done, usually around 23. Graham shares that early, hoping for a generation whose biggest regret isn't wasted time.",
+      "q": "You start being an adult when you decide to take responsibility for your life. You can do that at any age.",
+      "p": "Now"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

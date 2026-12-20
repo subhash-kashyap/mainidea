@@ -1,0 +1,270 @@
+{
+ "slug": "pg-taste",
+ "title": "Taste for Makers",
+ "author": "Paul Graham",
+ "year": "2002",
+ "kind": "essay",
+ "themes": [
+  "Design and products",
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Essay published on paulgraham.com, February 2002 (later in Hackers & Painters). No page numbers; quotes are cited by the essay's section heading.",
+  "url": "https://paulgraham.com/taste.html"
+ },
+ "tree": {
+  "t": "Taste is real, and makers can train it",
+  "l": "Good and bad design really exist, they follow shared principles across every field, and if you make things you can learn to see and build the good kind.",
+  "b": "Graham treats beauty as a practical question rather than an airy one: **how do you make good stuff?** If taste were only personal preference, no designer could ever get better.\n\nHe then lists principles that keep showing up wherever people call work \"beautiful\", from math proofs to paintings to airplanes. He ends with a recipe for great work.",
+  "q": "We need good taste to make good things.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A friend at MIT said many applicants seemed smart, but he couldn't tell whether they had any taste, and that set Graham thinking.",
+    "b": "The essay opens with three quotes from very different worlds. Copernicus rejected a clumsy part of Ptolemy's astronomy partly because it was ugly. Kelly Johnson's engineers believed a beautiful plane would fly beautifully. The mathematician G. H. Hardy called beauty the first test of mathematics.\n\nThe friend wanted students who could do more than handle technique. He wanted people who could use it to design beautiful things.",
+    "q": "Beauty is the first test: there is no permanent place in this world for ugly mathematics.",
+    "p": "Opening epigraph (Hardy)",
+    "k": "context"
+   },
+   {
+    "t": "Taste is not just personal preference",
+    "l": "The common view that taste is subjective falls apart as soon as you try to design things.",
+    "c": [
+     {
+      "t": "Relativism keeps the peace, not the truth",
+      "l": "Adults teach children that taste is personal mainly to stop arguments, and then contradict themselves at the museum.",
+      "b": "A mother tells the child mocking his brother's green people that everyone likes to do things their own way. She is ending a fight, not teaching aesthetics.\n\nThe same adults then say Leonardo is a great artist. A child raised on \"it's all preference\" concludes that great art is like broccoli: good for you because a book says so.",
+      "q": "Saying that taste is just personal preference is a good way to prevent disputes. The trouble is, it's not true.",
+      "p": "Opening",
+      "e": "Telling two kids \"you both draw your own way\" ends the squabble but leaves them with no idea why some drawings are better."
+     },
+     {
+      "t": "Getting better proves taste can be wrong",
+      "l": "If your taste improves as you practice, your earlier taste was worse, so taste can be wrong.",
+      "b": "Everyone who works wants to get better at the job. If there is no such thing as beauty, a designer has nothing to get better at, because everyone's taste is already perfect.\n\nBut designers do improve, and they know it. That alone breaks the idea that taste can't be mistaken.",
+      "q": "If so, your old tastes were not merely different, but worse.",
+      "p": "Opening"
+     },
+     {
+      "t": "Different fields agree on beauty",
+      "l": "Mathematicians, engineers, painters and writers all call good work beautiful, and they mean overlapping things.",
+      "b": "The overlap is not a coincidence of vocabulary. When you look closely, the same qualities keep coming up, which means one field's lessons about beauty can help another.",
+      "q": "The same principles of good design crop up again and again.",
+      "p": "Opening"
+     },
+     {
+      "t": "Once admitted, good design can be studied",
+      "l": "Admit to yourself that good and bad design exist, and you can start studying how your taste changed, why you made mistakes, and what others learned.",
+      "b": "The peace-keeping myth is false, your own progress shows taste can be wrong, and the agreement across fields shows there is something shared to learn. Put together, they turn taste from a mood into a subject you can study in detail.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Beauty comes from economy of means",
+    "l": "Good design does a lot with a few well-chosen elements: it is simple, it uses symmetry, and it resembles nature.",
+    "c": [
+     {
+      "t": "Simplicity forces you to face the problem",
+      "l": "Ornament is often a way to hide that nothing much is going on, and simplicity takes that hiding place away.",
+      "b": "In math a shorter proof tends to be better. In architecture beauty should rest on a few structural elements, not a lot of surface decoration. In writing it means saying what you mean, briefly.\n\nOrnate is more work, yet people reach for it when they try to be creative: pompous prose, swooshes and curlicues, \"expressive\" brushwork. Graham calls it evasion, because the plain version would show how little is underneath.",
+      "q": "When you can't deliver ornament, you have to deliver substance.",
+      "p": "Good design is simple",
+      "e": "A beginner's essay full of long words often turns out, when rewritten plainly, to be making one small point."
+     },
+     {
+      "t": "Symmetry, by repetition and recursion",
+      "l": "Good design often repeats a pattern, either side by side or inside its own parts, the way veins branch in a leaf.",
+      "b": "Graham sees symmetry as a kind of simplicity, important enough to name on its own. **Repetition** copies an element; **recursion** repeats the pattern within its sub-parts.\n\nIt shows up in sentences and novel plots, in mosaics, in paintings like the Creation of Adam where two halves answer each other, in short inductive proofs, and in the Eiffel Tower, a tower standing on a tower. Even deliberately asymmetric modernist buildings kept hundreds of minor symmetries.",
+      "q": "The danger of symmetry, and repetition especially, is that it can be used as a substitute for thought.",
+      "p": "Good design uses symmetry"
+     },
+     {
+      "t": "Nature is a long-tested designer",
+      "l": "Resembling nature is a good sign because nature has been working on the same problems for a very long time.",
+      "b": "Copying from life is not cheating. Painting from life gives your mind something to chew on, and boats have long had spines and ribs.\n\nSometimes copying has to wait for technology. Early bird-shaped airplanes failed because engines were too heavy and controls too crude. With enough computing power we can now copy nature's method as well as its results, for example with genetic algorithms.",
+      "q": "It's a good sign when your answer resembles nature's.",
+      "p": "Good design resembles nature"
+     },
+     {
+      "t": "Strip down to the structure that works",
+      "l": "Simplicity, symmetry and nature all point the same way: beauty is a few right elements doing real work, not decoration piled on top.",
+      "b": "Simplicity removes the hiding places. Symmetry gets a lot of structure out of one idea, as long as it doesn't replace thinking. Nature shows what survives long testing. Each is a way of finding the lean form underneath.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Aim at the right target",
+    "l": "Good design solves the real problem, for people now and later, and leaves room for others to build on it.",
+    "c": [
+     {
+      "t": "Solve the right problem",
+      "l": "A neat answer to the wrong question is bad design, however hard someone worked on it.",
+      "b": "Stove dials in a row look simplest, but the dials exist for humans, who then have to stop and work out which dial runs which burner. Dials laid out in a square like the burners solve the real problem.\n\nSans-serif fonts are closer to pure letterforms, but in body text what matters is telling letters apart. You can also improve the problem itself: physics moved faster once it tried to predict what we observe instead of reconciling it with scripture.",
+      "q": "But this is a simple answer to the wrong question.",
+      "p": "Good design solves the right problem",
+      "e": "In Times Roman a lowercase g is easy to tell from a y, which helps reading more than a purer modern shape would."
+     },
+     {
+      "t": "Aim at timelessness",
+      "l": "Trying to make something that will last pushes you to find the best answer and escape passing fashion.",
+      "b": "If a solution is ugly, a better one exists and someone will eventually find it. So if you can imagine being surpassed, surpass yourself. Dürer did this so well that every engraver since has lived in his shadow.\n\nA practical trick: the future, like the past, won't care about today's fashions. Something that pleases people now and would have pleased people in 1500 has a good chance of pleasing people in 2500.",
+      "q": "if you can imagine someone surpassing you, you should do it yourself.",
+      "p": "Good design is timeless"
+     },
+     {
+      "t": "Suggest rather than dictate",
+      "l": "Good design leaves room for the user's imagination and use, instead of spelling everything out.",
+      "b": "Jane Austen barely describes anything, yet readers picture every scene. Everyone makes up their own story about the Mona Lisa.\n\nIn software this means a few basic pieces users can combine like Lego. In math, a proof that sparks lots of later work beats a hard one that leads nowhere.",
+      "q": "a good building, for example, will serve as a backdrop for whatever life people want to lead in it",
+      "p": "Good design is suggestive"
+     },
+     {
+      "t": "Design for the real user, now and later",
+      "l": "Good design keeps its eye on what people actually need, over time, and what they will make of it.",
+      "b": "Solving the right problem points design at the real user. Timelessness stretches that user across generations. Suggestiveness hands part of the work back to them. Together they move the focus from the designer's cleverness to the thing's lasting use.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Beauty is made by hard work and rework",
+    "l": "Good design takes great effort, many attempts and a willingness to borrow, even when the result looks effortless.",
+    "c": [
+     {
+      "t": "Hard problems force elegance",
+      "l": "When a problem is truly difficult there is no spare effort for flourishes, so the form has to follow the function.",
+      "b": "A climber throws everything unneeded out of the pack. An architect with a tough site or small budget is pushed into an elegant design. Faces are the hardest thing to draw because we notice a five-degree change in an eye but not in a branch.\n\nBut there is **good pain and bad pain**: a hard problem helps a designer, a fickle client or unreliable materials do not.",
+      "q": "Wild animals are beautiful because they have hard lives.",
+      "p": "Good design is hard"
+     },
+     {
+      "t": "Good design looks easy",
+      "l": "Great work looks effortless, but the ease is mostly an illusion built by practice.",
+      "b": "Some Leonardo heads are just a few lines, but every line must be in exactly the right place, which makes line drawing the hardest visual medium. Great discoveries often look obvious afterward.\n\nPractice trains the unconscious mind, and even the body, to handle what used to need conscious thought. Graham suggests being \"in the zone\" means the spinal cord has things under control, freeing the mind for the hard parts.",
+      "q": "The easy, conversational tone of good writing comes only on the eighth rewrite.",
+      "p": "Good design looks easy",
+      "e": "Many kids quit drawing around ten when they first try to draw a face in clean lines, the hardest version of the task."
+     },
+     {
+      "t": "Good design is redesign",
+      "l": "Almost nothing comes out right the first time, so experts expect to throw work away and fix mistakes.",
+      "b": "Throwing work away takes confidence that more will come. Beginners cling to a flawed drawing and convince themselves it's fine.\n\nLeonardo's drawings show five or six tries at one line. The Porsche 911's famous rear came from redesigning an awkward prototype. Make mistakes easy to admit and fix: Leonardo more or less invented the sketch, open-source software has fewer bugs because it admits bugs exist, and oil paint beat tempera because you can paint over it.",
+      "q": "if anything you should cultivate dissatisfaction.",
+      "p": "Good design is redesign"
+     },
+     {
+      "t": "The best can copy",
+      "l": "Mature designers borrow freely, because they care more about being right than being original.",
+      "b": "Attitudes to copying make a round trip. A novice imitates without knowing it, and probably copies an imitator, as nineteenth-century artists copied diluted Raphael. Next comes a conscious push to be original.\n\nThe greatest masters reach a kind of selflessness. If part of the right answer already exists, they use it, confident their own vision won't get lost.",
+      "q": "finally, he decides it's more important to be right than original.",
+      "p": "Good design can copy"
+     },
+     {
+      "t": "Ease is effort that no longer shows",
+      "l": "The effortless look of great work is the visible result of hard problems, endless revision and freely borrowed parts.",
+      "b": "Hard problems strip away the inessential. Redesign corrects what the first try got wrong. Copying saves effort for what is new. Practice then hides all of it, so the finished thing looks easy.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Some qualities come only as byproducts",
+    "l": "The best work is often slightly funny, strange and distinctive, but chasing these directly fails.",
+    "c": [
+     {
+      "t": "Good design is often slightly funny",
+      "l": "Humor goes with strength, and confident work often seems to be gently making fun of the whole process.",
+      "b": "Graham finds Dürer's engravings, the Pantheon and the original Porsche 911 slightly funny, and Gödel's incompleteness theorem like a practical joke. Keeping your sense of humor means shrugging off misfortune; losing it means being wounded.\n\nHitchcock, Bruegel and Shakespeare all have this playful confidence. Good design may not need to be funny, but it is hard to call something humorless and good.",
+      "q": "the mark, or at least the prerogative, of strength is not to take oneself too seriously.",
+      "p": "Good design is often slightly funny"
+     },
+     {
+      "t": "The best work is often strange",
+      "l": "Some of the greatest work is uncannily beautiful, and that strangeness comes from pursuing truth, not from trying to be odd.",
+      "b": "Euler's formula, Bruegel's Hunters in the Snow, the SR-71 spy plane and the programming language Lisp are strangely beautiful. Graham admits this may be his own limit, the way a can-opener must seem miraculous to a dog.\n\nUnlike the other qualities, you can't cultivate strangeness. The best you can do is not squash it when it appears.",
+      "q": "He tried to make it true, and the truth turned out to be strange.",
+      "p": "Good design is often strange"
+     },
+     {
+      "t": "The only style worth having is unavoidable",
+      "l": "Try to do good work and you will do it in your own way, just as everyone walks in their own way.",
+      "b": "Art students wanted most of all to develop a personal style. But Michelangelo wasn't trying to paint like Michelangelo. He was trying to paint well and couldn't help it.",
+      "q": "The only style worth having is the one you can't help.",
+      "p": "Good design is often strange"
+     },
+     {
+      "t": "Go through good and come out the other side",
+      "l": "Humor, strangeness and style arrive when you aim at good work, never by a shortcut aimed at them directly.",
+      "b": "Humor comes from the confidence of strength, strangeness from following the truth, style from simply working well. The Mannerists, the Romantics and many teenagers searched for a shortcut to the remarkable. Graham thinks no such passage exists.",
+      "q": "The only way to get there is to go through good and come out the other side.",
+      "p": "Good design is often strange",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Great work needs a place and nerve",
+    "l": "Great design clusters in communities of talented people, and it often requires defying what everyone believes.",
+    "c": [
+     {
+      "t": "Good design happens in chunks",
+      "l": "Great work comes from a few hotspots, because a community working on related problems matters more than inborn talent.",
+      "b": "Fifteenth-century Florence had Brunelleschi, Donatello, Botticelli, Leonardo, Michelangelo and more. Milan was just as big, yet few can name a Milanese artist from then. Talent was surely born there too.\n\nThe US has about a thousand times as many people as Florence did, so a thousand Leonardos walk among us. To make Leonardo you also need Florence in 1450. Later hotspots include the Bauhaus, the Manhattan Project, Skunk Works and Xerox Parc.",
+      "q": "Nothing is more powerful than a community of talented people working on related problems.",
+      "p": "Good design happens in chunks"
+     },
+     {
+      "t": "Good design is often daring",
+      "l": "Every age and field holds some ridiculous beliefs, and new discoveries often lie exactly where they clash with the truth.",
+      "b": "Much Renaissance art seemed shockingly secular; some painters burned their own work. Relativity offended many physicists and in France was not fully accepted until the 1950s.\n\nInstead of ignoring places where conventional wisdom and truth don't quite match, pay special attention to them.",
+      "q": "Today's experimental error is tomorrow's new theory.",
+      "p": "Good design is often daring"
+     },
+     {
+      "t": "Be in the center, but not of it",
+      "l": "You need to be close to where the best work is happening, yet willing to see what that crowd gets wrong.",
+      "b": "Hotspots supply the problems, colleagues and standards. Daring keeps you from simply absorbing their blind spots. Graham notes you can push or pull a field's trends a bit, but you can't fully break away from them.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Great work: exacting taste plus the skill to meet it",
+    "l": "All the principles come down to this: be very hard to satisfy, and be able to satisfy yourself.",
+    "b": "Each principle is something exacting taste notices. Admitting taste is real lets you study it. Economy, the right target, effort and reworking, honest byproducts and the right community are what taste demands, and skill is what delivers them.",
+    "q": "The recipe for great work is: very exacting taste, plus the ability to gratify it.",
+    "p": "Good design is often daring",
+    "k": "join",
+    "c": [
+     {
+      "t": "Seeing ugliness is easier than imagining beauty",
+      "l": "Most beautiful things were made by someone who looked at something ugly and thought, I could do better than that.",
+      "b": "Giotto saw Byzantine madonnas painted to a formula that had satisfied everyone for centuries and found them wooden and unnatural. Copernicus was bothered by a hack in astronomy that all his contemporaries tolerated.",
+      "q": "it's easier to see ugliness than to imagine beauty.",
+      "p": "Good design is often daring",
+      "e": "Plenty of useful tools began as someone's irritation with a clumsy existing one."
+     },
+     {
+      "t": "A good nose needs homework",
+      "l": "Disliking ugliness isn't enough; you have to know a field well before you can tell what really needs fixing.",
+      "q": "You have to understand a field well before you develop a good nose for what needs fixing.",
+      "p": "Good design is often daring"
+     },
+     {
+      "t": "Cultivate the voice that says there's a better way",
+      "l": "As you become expert, small voices will call things hacks, and those voices are where great work starts.",
+      "b": "Seeing ugliness gives you the itch. Expertise makes the itch accurate. Together they produce the inner voice saying \"What a hack! There must be a better way.\" Graham's last advice is to listen to that voice and strengthen it.",
+      "q": "Don't ignore those voices. Cultivate them.",
+      "p": "Good design is often daring",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

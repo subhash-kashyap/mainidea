@@ -1,0 +1,225 @@
+{
+ "slug": "pg-newthings",
+ "title": "Six Principles for Making New Things",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Design and products"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, February 2008. No page numbers, so quotes are cited by paragraph (para. 1 is the opening paragraph).",
+  "url": "https://paulgraham.com/newthings.html"
+ },
+ "tree": {
+  "t": "Good new ideas look wrong at first",
+  "l": "The method that produces genuinely new things also makes them look flimsy and wrong at first, so the best ideas around you are the ones you are ignoring.",
+  "b": "Graham notices that his programming language Arc, his startup Viaweb, his investment firm Y Combinator and his essays all got the same first reaction: contempt for being too small and too lightweight.\n\nHe traces this to one shared working method. That method wins because it ignores what looks impressive, and that is exactly why it looks wrong to most people at first.",
+  "q": "ideas like that are all around you. But you ignore them because they look wrong.",
+  "p": "para. 16",
+  "c": [
+   {
+    "t": "Scorn for Arc revealed a pattern",
+    "l": "Critics called Arc flimsy, and Graham realized people had said the same of everything else he had made.",
+    "k": "context",
+    "b": "Arc was a new programming language Graham had worked on for years. Critics mocked it as just a few thousand lines of macros.\n\nThat sounded familiar. In 1995 investors laughed at Viaweb, two guys in an apartment making something that did not even look like software. Y Combinator looked too lightweight next to serious venture funding. Online commenters dismissed his essays as too short and informal to matter. Seeing the same reaction four times made him ask what the four had in common.",
+    "q": "The fiery reaction to the release of Arc had an unexpected consequence: it made me realize I had a design philosophy.",
+    "p": "para. 1"
+   },
+   {
+    "t": "Six principles make one method",
+    "l": "Find simple solutions to overlooked problems that really need solving, deliver them informally, start crude, and improve fast.",
+    "q": "I like to find (a) simple solutions (b) to overlooked problems (c) that actually need to be solved, and (d) deliver them as informally as possible, (e) starting with a very crude version 1, then (f) iterating rapidly.",
+    "p": "para. 8",
+    "c": [
+     {
+      "t": "Prefer the simple solution",
+      "l": "Go for the plainest answer that works, even when a complicated one would look more serious.",
+      "e": "Viaweb's simple move was to run the store-building software on its own server, so shop owners needed nothing installed."
+     },
+     {
+      "t": "Pick problems others overlook",
+      "l": "Work on problems most people have decided don't matter.",
+      "e": "In 1995 every online store was built by hand by a designer. Viaweb saw that this could never scale and generated stores automatically."
+     },
+     {
+      "t": "Solve what actually needs solving",
+      "l": "Find out which part of the problem really matters, and don't get pulled toward the parts that only sound important.",
+      "b": "Experts thought online shopping was all about processing credit cards, which sounded hard and serious. Viaweb skipped that for its whole first year, because what shop owners really needed was a good-looking store."
+     },
+     {
+      "t": "Deliver it informally",
+      "l": "Present the work plainly, without corporate polish or a show of credentials.",
+      "e": "Viaweb's sales pitch was Graham turning up at a retailer's office in jeans and a t-shirt."
+     },
+     {
+      "t": "Start with a crude version 1",
+      "l": "Release something small and rough early, instead of waiting until it is complete.",
+      "e": "Viaweb launched with fewer than 10,000 lines of code."
+     },
+     {
+      "t": "Iterate rapidly",
+      "l": "Improve the rough first version quickly, again and again, based on what happens once it is out.",
+      "b": "Iterating means repeating a cycle: release, watch how it is used, fix, release again. The crude start only pays off if the improvements come fast."
+     },
+     {
+      "t": "Aim at substance, let reality refine it",
+      "l": "Together the six principles point all effort at the real need and let contact with the world shape the result.",
+      "k": "join",
+      "b": "Simple, overlooked and actually needed decide *what* to build: the real problem, solved plainly. Informal delivery, a crude start and fast iteration decide *how* to build it: skip the show, get it out, and learn.\n\nThe common thread is a refusal to spend effort on looking impressive."
+     }
+    ]
+   },
+   {
+    "t": "The method invites contempt",
+    "l": "Each principle, taken on its own, makes the work look unimpressive to anyone judging it at first glance.",
+    "q": "this is practically a recipe for generating a contemptuous initial reaction.",
+    "p": "para. 9",
+    "c": [
+     {
+      "t": "Simple looks unimpressive",
+      "l": "A simple solution can be better and still look like less effort than a complex one.",
+      "q": "Though simple solutions are better, they don't seem as impressive as complex ones.",
+      "p": "para. 9"
+     },
+     {
+      "t": "Overlooked means judged unimportant",
+      "l": "If most people thought a problem mattered, it would not be overlooked, so working on it looks like a waste.",
+      "q": "Overlooked problems are by definition problems that most people think don't matter.",
+      "p": "para. 9"
+     },
+     {
+      "t": "Informality makes people think harder",
+      "l": "Without impressive packaging, people have to understand the thing itself to judge it, and most won't bother.",
+      "q": "Delivering solutions in an informal way means that instead of judging something by the way it's presented, people have to actually understand it, which is more work.",
+      "p": "para. 9"
+     },
+     {
+      "t": "Version 1 is always small",
+      "l": "A crude first release is incomplete by design, so it is easy to dismiss.",
+      "q": "starting with a crude version 1 means your initial effort is always small and incomplete.",
+      "p": "para. 9"
+     },
+     {
+      "t": "Like a contrarian fund, you look wrong",
+      "l": "Taken together, the principles mean you will almost always be doing what seems mistaken to the average observer.",
+      "k": "join",
+      "b": "Graham used to think people missed new ideas simply because they were not smart. Now he sees a structural reason. A contrarian investment fund buys what most investors avoid, so its choices look foolish until they pay off. Someone following these six principles is in the same position: looking wrong is built into the strategy.",
+      "q": "someone following this strategy will almost always be doing things that seem wrong to the average person.",
+      "p": "para. 10"
+     }
+    ]
+   },
+   {
+    "t": "Looking wrong is the advantage",
+    "l": "The method wins in the long run precisely because it collects the benefits other people give up in order to seem legitimate.",
+    "c": [
+     {
+      "t": "Overlooked ground has little competition",
+      "l": "Few people work on problems everyone ignores, so you are more likely to find something new there.",
+      "q": "If you work on overlooked problems, you're more likely to discover new things, because you have less competition.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Informality saves effort and self-deception",
+      "l": "Skipping the polish frees effort for the real work and keeps impressive packaging from fooling even you.",
+      "b": "Two gains. First, all the energy that would go into making the work look serious goes into the work instead. Second, a polished presentation can hide weak substance from the audience and from the maker. Plain delivery leaves nothing to hide behind.",
+      "q": "avoid the danger of fooling yourself as well as your audience.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Release early to borrow nature's imagination",
+      "l": "Real users and real conditions will suggest improvements you could never have imagined alone.",
+      "b": "Graham borrows a point from the physicist Richard Feynman: reality is more inventive than any one person's imagination. A crude version that meets the world early gets shaped by that inventiveness.",
+      "q": "your solution can benefit from the imagination of nature, which, as Feynman pointed out, is more powerful than your own.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Gain what others forgo to seem legit",
+      "l": "Every benefit above is one that people chasing respectability give up, and that is the whole point of the strategy.",
+      "k": "join",
+      "b": "Less competition comes from choosing ignored problems. Saved effort and honest judgment come from informal delivery. Nature's help comes from launching crude and iterating. Each is paid for with a worse first impression, and the trade is worth it over time.",
+      "q": "This technique is successful (in the long term) because it gives you all the advantages other people forgo by trying to seem legit.",
+      "p": "para. 11"
+     }
+    ]
+   },
+   {
+    "t": "It works in any creative field",
+    "l": "The same method shows up in a startup, an investment firm, a website and in painting.",
+    "q": "It probably extends to any kind of creative work.",
+    "p": "para. 13",
+    "c": [
+     {
+      "t": "Viaweb crushed its competitors",
+      "l": "The company experts laughed at won by focusing on design, not on the part they thought mattered.",
+      "q": "The part that actually mattered was graphic design, not transaction processing.",
+      "p": "para. 12"
+     },
+     {
+      "t": "Reddit solved the real problem",
+      "l": "Reddit's bare design looked like no design at all, but it did the one thing users needed and grew huge.",
+      "q": "Reddit solved the real problem, which was to tell people what was new and otherwise stay out of the way.",
+      "p": "para. 15"
+     },
+     {
+      "t": "Y Combinator bets money on it",
+      "l": "YC pushes its startups to work this way, and the many imitators suggest the lightweight model was right.",
+      "q": "At Y Combinator we bet money on it, in the sense that we encourage the startups we fund to work this way.",
+      "p": "para. 14"
+     },
+     {
+      "t": "Cezanne and Klee painted this way",
+      "l": "Graham claims these painters followed the same approach, so it is not just a tech trick.",
+      "b": "He gives no detail, only the claim. It serves to show the method is about making new things in general, not about software or business."
+     },
+     {
+      "t": "Same pattern, any medium",
+      "l": "Across software, funding, websites and art, simple and plain work that first looked trivial ended up winning.",
+      "k": "join",
+      "b": "Viaweb shows the method in business, Reddit in product design, YC in how money is invested, and Cezanne and Klee in art. In each case the work drew dismissal first and success later, which is what the method predicts."
+     }
+    ]
+   },
+   {
+    "t": "New ideas hide in plain sight",
+    "l": "Ideas like the ones that win are always right under your nose, missed only because they look wrong.",
+    "k": "join",
+    "b": "This is what the rest adds up to. The six principles produce work that looks wrong, looking wrong is where its advantage comes from, and the pattern holds in every field. So the ideas worth having are not rare or far away. They are nearby, hidden by the very look that makes people dismiss them.",
+    "q": "There are always new ideas right under your nose.",
+    "p": "para. 14",
+    "c": [
+     {
+      "t": "Look for the future obvious",
+      "l": "The ideas to chase are simple ones others missed, which everyone will later insist were obvious.",
+      "b": "Hindsight hides how unclear things were. Once an idea wins, people forget it was ever dismissed. So a good test is: would this seem obvious if it worked?"
+     },
+     {
+      "t": "Old conventions and showiness mislead",
+      "l": "People miss good ideas when they follow outdated habits or chase work that only looks impressive.",
+      "q": "especially when they've been led astray by obsolete conventions, or by trying to do things that are superficially impressive.",
+      "p": "para. 14",
+      "e": "Experts in 1995 thought real software meant big Windows programs, so a web-based store builder did not register as software at all."
+     },
+     {
+      "t": "Winners later look merely lucky",
+      "l": "Once convention catches up, a hard-won success looks like easy luck, hiding the struggle against opinion.",
+      "q": "The Reddits pushed so hard against the current that they reversed it; now it looks like they're merely floating downstream.",
+      "p": "para. 15"
+     },
+     {
+      "t": "Bet on the product, not the look",
+      "l": "Ignore how things seem, find the real problem, launch soon, and let the product win over time.",
+      "k": "join",
+      "b": "The hidden ideas are found by distrusting appearances: the future obvious looks trivial today, conventions and showiness point the wrong way, and later success will be mistaken for luck.\n\nSo the practical rule is to stop managing how the work looks. Figure out the real problem, don't try to seem corporate, and launch as early as you can so users teach you what you should have built.",
+      "q": "Don't worry about trying to look corporate; the product is what wins in the long term.",
+      "p": "para. 14"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

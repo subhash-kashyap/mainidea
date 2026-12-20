@@ -1,0 +1,300 @@
+{
+ "slug": "pg-ds",
+ "title": "Do Things That Don't Scale",
+ "author": "Paul Graham",
+ "year": "2013",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, July 2013. No page numbers; citations name the essay's section headings (Opening, Recruit, Fragile, Delight, Experience, Fire, Meraki, Consult, Manual, Big, Vector) or its endnotes.",
+  "url": "https://paulgraham.com/ds.html"
+ },
+ "tree": {
+  "t": "Founders must crank their startups by hand",
+  "l": "Startups don't take off on their own. Founders push them into motion with slow, manual work that could never work at large scale.",
+  "b": "Graham compares an early startup to an old car engine that had to be started with a hand crank. Once the engine runs, it keeps running. But getting it going is a separate, tiring job.\n\nThe essay lists the hand-cranking jobs: recruiting users one by one, delighting them far beyond normal, and doing by hand what the product will later automate. It also warns against shortcuts that skip the effort.",
+  "q": "Actually startups take off because the founders make them take off.",
+  "p": "Opening",
+  "e": "The early Airbnb founders went door to door in New York, signing up hosts and helping them improve their listings.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "This is the advice Y Combinator gives most often, written up to counter the myth that a good product sells itself.",
+    "k": "context",
+    "b": "Graham co-founded Y Combinator, which funds very young startups. He wrote this in 2013 after watching many founders wait for users who never came.\n\nThe myth he targets is the 'better mousetrap': build something better and the world will beat a path to your door. In a note he points out that Emerson never mentioned mousetraps. He wrote about corn, chairs, knives and church organs.",
+    "q": "A lot of would-be founders believe that startups either take off or don't.",
+    "p": "Opening"
+   },
+   {
+    "t": "Go out and recruit users yourself",
+    "l": "You can't wait for users to find you, so you go and get them one at a time.",
+    "b": "Nearly every startup has to recruit its first users by hand. Founders resist this for two reasons. Talking to strangers who mostly say no is unpleasant, and the numbers look too small to matter.\n\nGraham says at least one founder, usually the CEO, must spend a lot of time on sales. You can't hire someone to do it for you at first.",
+    "c": [
+     {
+      "t": "Set them up on the spot",
+      "l": "When someone agrees to try your product, don't send a link. Install it for them right then.",
+      "b": "Stripe solved an urgent problem and could have waited for users to arrive. Instead its founders became famous inside YC for chasing users hard. Shy founders ask 'Will you try our beta?' and promise to send a link. The Collison brothers did the setup themselves, on the person's own laptop. YC now calls this the 'Collison installation'.",
+      "q": "When anyone agreed to try Stripe they'd say \"Right then, give me your laptop\" and set them up on the spot.",
+      "p": "Recruit"
+     },
+     {
+      "t": "Tiny numbers compound into huge ones",
+      "l": "Ten new users a week looks like nothing, but steady weekly growth turns it into millions.",
+      "b": "Founders assume famous startups can't have begun with a few dozen users won by hand. That assumption underestimates **compound growth**, where each week's gain is a percentage of an ever-larger base.\n\nYC asks startups to track their weekly growth rate. At 100 users, growing 10% a week means finding just 10 more next week. Keep that up and the numbers explode.",
+      "q": "After a year you'll have 14,000 users, and after 2 years you'll have 2 million.",
+      "p": "Recruit",
+      "e": "A savings account at a high interest rate looks dull in month one and impressive after a decade."
+     },
+     {
+      "t": "Find the most eager kind of user",
+      "l": "Launch loosely, see which users get most excited, then go hunting for more people like them.",
+      "b": "If you built something for your own problem, your first users are your peers, and they are easy to find. Otherwise you do a fairly untargeted launch, watch who is most enthusiastic, and look for more of that group.\n\nIn a note Graham asks whether you should be working on an idea at all if you can't easily find a small group of users to watch.",
+      "e": "Ben Silbermann noticed many early Pinterest users cared about design, so he went to a design bloggers' conference to sign up more."
+     },
+     {
+      "t": "Keep the fire contained at first",
+      "l": "Start with a deliberately narrow market so a dense group of users can catch on before you expand.",
+      "b": "A small fire burns hotter if you keep it tight before adding logs. Marketplaces nearly always have to start in one slice of their market, and other startups can do the same. It's always worth asking which slice could reach critical mass quickly.\n\nAmong companies, the best early adopters are usually other startups. They're open to new things, they haven't made all their choices yet, and when they succeed they grow fast and take you with them.",
+      "q": "It's like keeping a fire contained at first to get it really hot before adding more logs.",
+      "p": "Fire",
+      "c": [
+       {
+        "t": "Make a small group feel it's theirs",
+        "l": "A product built clearly for one tight community gets a large share of that community to join.",
+        "b": "Facebook began only at Harvard, a market of a few thousand people. Because students felt it was really for them, enough signed up to reach critical mass. Later it opened college by college. Zuckerberg said building course lists for each school was a lot of work, but it made students feel the site was their natural home."
+       },
+       {
+        "t": "Pick fast adopters over big payers",
+        "l": "If you must choose, start with the people who will sign up quickest, not those who would pay the most.",
+        "b": "Quick signers are probably the early adopters. They shape the product better and need less selling. They have less money, but early on you don't need much revenue to keep up your growth rate.\n\nMany founders do this without noticing, by building for themselves and friends who happen to be early adopters. The danger comes when you build for people who aren't, for example corporate friends who don't try new things."
+       },
+       {
+        "t": "Critical mass first, then spread outward",
+        "l": "Winning a small market completely gives you a base that can grow, while a thin spread across a big market fizzles.",
+        "k": "join",
+        "b": "The tight focus (Facebook at Harvard) and the choice of eager users (fast adopters) do the same job. Both concentrate early effort where it can catch. Once that group is fully on board, the fire can take more logs."
+       }
+      ]
+     },
+     {
+      "t": "Hand recruiting turns into momentum",
+      "l": "Users won one by one eventually pile up until size itself starts bringing in more.",
+      "k": "join",
+      "b": "Installing for people, trusting compound growth, finding the eager vein and keeping the market narrow all serve one plan. You push by hand until growth can carry itself. Then you switch, gradually, to less manual methods. Growth works this way because as you get bigger, your size helps you grow.",
+      "q": "It tipped from being this boulder we had to push to being a train car that in fact had its own momentum.",
+      "p": "Note 3"
+     }
+    ]
+   },
+   {
+    "t": "Early startups are fragile, not failures",
+    "l": "A young startup looks tiny and weak, and judging it like a grown company is the classic mistake.",
+    "b": "Airbnb now looks unstoppable. Early on, about 30 days of meeting users in person made the difference between success and failure. Almost every startup is that fragile at first.",
+    "q": "They unconsciously judge larval startups by the standards of established ones.",
+    "p": "Fragile",
+    "c": [
+     {
+      "t": "The real danger is self-dismissal",
+      "l": "Critics and investors misjudging you is survivable. Giving up on your own startup is not.",
+      "b": "Reporters and forum know-it-alls are always wrong, and investors change their minds once they see growth. Founders who underrate their own startup are the ones who kill it. Bill Gates went back to Harvard after starting Microsoft. He wouldn't have gone back if he'd guessed even a fraction of how big it would become.",
+      "q": "The big danger is that you'll dismiss your startup yourself.",
+      "p": "Fragile",
+      "e": "Looking at a newborn and concluding it will never accomplish anything."
+     },
+     {
+      "t": "Ask how big it could get",
+      "l": "The right question isn't whether it's taking over the world yet, but how far it could go if the founders did the right things.",
+      "b": "Microsoft was once two people in Albuquerque writing Basic interpreters for a few thousand hobbyists. Looking back, that was the best possible path to dominating microcomputer software.",
+      "q": "how big could this company get if the founders did the right things?",
+      "p": "Fragile"
+     },
+     {
+      "t": "The right moves look small and tedious",
+      "l": "The work that builds a giant usually feels laborious and pointless while you're doing it.",
+      "k": "join",
+      "b": "Fragility means small efforts decide everything. Self-dismissal is what stops founders from making those efforts. Asking how big it could get keeps them going. Together they say: do the dull work and don't read its smallness as a verdict.",
+      "e": "Brian Chesky and Joe Gebbia taking 'professional' photos of their first hosts' apartments just to survive. In hindsight, that was the path to dominating a big market."
+     }
+    ]
+   },
+   {
+    "t": "Give early users an insanely great experience",
+    "l": "Go to extreme lengths to make your first users happy, far beyond what any normal company does.",
+    "b": "Getting users isn't enough. You should also take extraordinary measures to make them happy, and keep thinking up new ways to delight them.",
+    "c": [
+     {
+      "t": "Make signing up a great choice",
+      "l": "Your first users should feel joining you was one of the best decisions they ever made.",
+      "b": "For as long as it could, which turned out to be surprisingly long, Wufoo sent every new user a hand-written thank-you note. Graham says he has never seen a startup led into a dead end by trying too hard to please its first users.",
+      "q": "Your first users should feel that signing up with you was one of the best choices they ever made.",
+      "p": "Delight"
+     },
+     {
+      "t": "Why founders hold back on care",
+      "l": "Three habits make heavy attention to users feel wrong to founders, and none holds up.",
+      "c": [
+       {
+        "t": "Engineers aren't trained in service",
+        "l": "Engineering teaches you to build elegant things, not to hover over individual customers.",
+        "b": "That tradition comes from a time when engineers only built things and someone else ran the company. A founder runs the whole show, so the old excuse no longer fits.",
+        "q": "You can be ornery when you're Scotty, but not when you're Kirk.",
+        "p": "Delight"
+       },
+       {
+        "t": "The worry that it won't scale",
+        "l": "Founders fear they can't keep it up for many users, but a tiny startup has nothing to lose.",
+        "b": "Having too many happy users to serve this way would be a great problem to have. When it comes, delighting customers scales better than expected. You find clever ways, and the habit has become part of the culture."
+       },
+       {
+        "t": "They've never been treated this way",
+        "l": "Founders set their bar by the big companies they buy from, which can't give much personal attention.",
+        "b": "In a note, Garry Tan points to a related trap. Founders want to look big, so they copy big companies' flaws, like indifference to individual users, because it seems professional."
+       },
+       {
+        "t": "Being small is a service advantage",
+        "l": "A tiny company can offer care no giant can, so current conventions are not the ceiling.",
+        "k": "join",
+        "b": "Engineering habit, scaling fears and low expectations all make founders aim at the level of big companies. Drop them and you find you can go much further. Graham finds it a pleasant puzzle to work out how far.",
+        "q": "Tim Cook doesn't send you a hand-written note after you buy a laptop. He can't. But you can.",
+        "p": "Delight"
+       }
+      ]
+     },
+     {
+      "t": "The experience, not the product, is great",
+      "l": "Early on, a buggy, incomplete product can still give an amazing experience if your attention fills the gaps.",
+      "b": "Steve Jobs's 'insanely great' meant caring about quality to a degree that would seem pathological in daily life. At an established Apple, that applied to the Mac and even its packaging. Rewind to a startup's first months and it changes. The product is only one part of what users get, and attentiveness can make up for its flaws.",
+      "q": "It's not the product that should be insanely great, but the experience of being your user.",
+      "p": "Experience"
+     },
+     {
+      "t": "Close contact is how the product gets good",
+      "l": "Over-engaging with early users isn't just allowed. It's the feedback loop that shapes the product.",
+      "k": "join",
+      "b": "Delight brings users in, low expectations no longer cap your effort, and a focus on experience lets you ship before the product is polished. All three put you right next to your users, and that closeness is what teaches you what to build.",
+      "q": "Making a better mousetrap is not an atomic operation.",
+      "p": "Experience",
+      "c": [
+       {
+        "t": "Ship once it's barely useful",
+        "l": "Outside fields where mistakes are costly, put something in users' hands as soon as it does one useful thing.",
+        "b": "The first version is never quite right, even if you built it for yourself. Aiming for perfection is often an excuse to procrastinate. Software especially works best when you ship a 'quantum of utility', the smallest useful thing, and watch what people do with it."
+       },
+       {
+        "t": "Your picture of users is always wrong",
+        "l": "You can't fully predict users' needs, partly because your product changes those needs.",
+        "b": "This holds even when you are one of the users. Needs shift in response to what gets built.",
+        "e": "Build a microcomputer and suddenly people need spreadsheets, because the computer's arrival led someone to invent the spreadsheet."
+       },
+       {
+        "t": "Early feedback is the best you'll get",
+        "l": "Watching a handful of users directly gives insight that focus groups never will.",
+        "k": "join",
+        "b": "Since your model will be wrong and your first version imperfect, the fastest fix is to watch real people use it. That's easiest when there are only a few of them. Once you're big, you'll miss being able to visit users' homes and offices and watch."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Do the work yourself before automating",
+    "l": "Build, run or even act as the product by hand at first, and you learn what the real version needs.",
+    "c": [
+     {
+      "t": "Pull a Meraki: be the factory",
+      "l": "Hardware startups can assemble their first units themselves instead of waiting for a costly factory run.",
+      "b": "Factory runs usually need several hundred thousand dollars up front. That traps you: no product means no growth, and no growth means no money to make the product. Preorders through crowdfunding help, but Graham still advises building by hand first. Meraki's founders assembled their own routers. Pebble's founders assembled their first several hundred watches before selling $10 million worth on Kickstarter.\n\nBeing the factory lets you change the design faster and teaches you things you'd never learn otherwise.",
+      "q": "how valuable it was to source good screws.",
+      "p": "Meraki"
+     },
+     {
+      "t": "Build for one user like a consultant",
+      "l": "Pick one customer and shape the product to fit them perfectly, and others will usually want it too.",
+      "b": "This is mainly for B2B startups, those selling to businesses. One user who truly needs something and can act on it gives you a foothold, which is all a startup needs at first.\n\nThe line not to cross is getting paid for the attention. A product company being extra helpful earns gratitude even if it doesn't solve everything. Bill by the hour and the client expects you to do everything.",
+      "q": "The initial user serves as the form for your mold; keep tweaking till you fit their needs perfectly, and you'll usually find you've made something other users want too.",
+      "p": "Consult"
+     },
+     {
+      "t": "Use your software on their behalf",
+      "l": "If a reluctant customer won't use your tool, use it for them and learn how it feels.",
+      "b": "At Viaweb, some merchants wouldn't build online stores themselves but let Graham's team do it. It felt lame to be selling luggage and shirts instead of signing big partnerships. But it taught them how the software felt to merchants. Sometimes he found a missing feature mid-build, coded it in a couple of hours, and carried on."
+     },
+     {
+      "t": "Be the software until you automate",
+      "l": "With few users, do by hand what the product will later do automatically, so you launch sooner.",
+      "b": "When you finally automate yourself out of the loop, you know exactly what to build, because you've done the job yourself. Some startups can be entirely manual at first, then automate the bottlenecks one by one.",
+      "q": "less frightening than the far more common case of having something automatic that doesn't yet solve anyone's problems.",
+      "p": "Manual",
+      "e": "Stripe's 'instant' merchant accounts were really the founders quietly signing users up for traditional accounts behind the scenes."
+     },
+     {
+      "t": "Doing the job teaches what to build",
+      "l": "Hand-making, hand-fitting and hand-running the product give knowledge you can't get from planning.",
+      "k": "join",
+      "b": "Each tactic puts the founder where the work actually happens. Building hardware reveals the screws. Fitting one client reveals the real need. Using the tool reveals how it feels. Being the software reveals what to automate. The unscalable phase is also the founders' education."
+     }
+    ]
+   },
+   {
+    "t": "Shortcuts that skip the effort fail",
+    "l": "Big launches and big partnerships promise users without the grind, and they rarely deliver.",
+    "c": [
+     {
+      "t": "Startups aren't projectiles",
+      "l": "A huge launch won't make you big. Startups are powered aircraft that have to keep flying.",
+      "b": "Some founders plan launches in eight publications at once, on a Tuesday. But think of successful startups: how many of their launches do you remember? A launch only needs to give you an initial core of users. How happy they are matters more than how many.\n\nFounders overrate launches out of self-absorption and laziness. Even great things spread slowly, partly because they're new, but mostly because people have other things to think about. Graham suspects big launches may even hurt. Google Wave was a good idea partly killed by its overdone launch.",
+      "q": "believe startups are projectiles rather than powered aircraft",
+      "p": "Big"
+     },
+     {
+      "t": "Big-company partnerships rarely pay off",
+      "l": "Inexperienced founders think a deal with a giant will be their break, and it almost never is.",
+      "b": "Google did grow on the back of Yahoo, but Graham notes that wasn't a partnership. Yahoo was Google's customer.",
+      "q": "that was way more work than we expected, and we ended up getting practically nothing out of it.",
+      "p": "Big"
+     },
+     {
+      "t": "Any plan without effort is suspect",
+      "l": "Success needs an extraordinary effort at the start, so a strategy that skips it is a warning sign.",
+      "k": "join",
+      "b": "Launches and partnerships share the same flaw. They hope to get users by broadcasting or borrowing, instead of earning them one at a time. That alone is reason to doubt them.",
+      "q": "It's not enough just to do something extraordinary initially. You have to make an extraordinary effort initially.",
+      "p": "Big"
+     }
+    ]
+   },
+   {
+    "t": "A startup idea is product plus push",
+    "l": "Think of every startup idea as two parts: what you'll build, and the unscalable things you'll do to get it going.",
+    "k": "join",
+    "b": "Graham pulls the essay together by treating an idea as a **vector**, a quantity with two directions, instead of a single number. Recruiting by hand, treating fragility as normal, delighting users and doing the work yourself are all the second part. Rejecting launch shortcuts is a reminder that the second part can't be skipped.",
+    "q": "Instead we should try thinking of them as pairs of what you're going to build, plus the unscalable thing(s) you're going to do initially to get the company going.",
+    "p": "Vector",
+    "c": [
+     {
+      "t": "Work hard in two dimensions",
+      "l": "Founders can be inventive about the push as well as the product, though it's usually recruiting plus delight.",
+      "b": "In most cases the second part will be the usual one: recruit users by hand and give them an overwhelmingly good experience. The main value of the vector view is to remind founders they owe effort on both fronts."
+     },
+     {
+      "t": "No possible push, probably a bad idea",
+      "l": "If there's nothing you can do by hand to get started, the idea is likely wrong for you.",
+      "b": "An idea whose second part is empty, for example because you have no way to find users to recruit, is probably a bad idea, at least for those particular founders."
+     },
+     {
+      "t": "Early labor becomes company DNA",
+      "l": "In the best case, the unscalable things aren't a necessary evil. They change the company for good.",
+      "k": "join",
+      "b": "Inventing a push, and checking that one exists, both point to the same reward. Habits formed while small stick. Aggressive recruiting stays aggressive. Building your own hardware or running your own software teaches lasting lessons. Most important of all is that delighting users becomes permanent.",
+      "q": "if you have to work hard to delight users when you only have a handful of them, you'll keep doing it when you have a lot.",
+      "p": "Vector"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

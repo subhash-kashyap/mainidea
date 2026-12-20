@@ -1,0 +1,228 @@
+{
+ "slug": "pg-earnest",
+ "title": "Earnestness",
+ "author": "Paul Graham",
+ "year": "2020",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay, December 2020. No page numbers; citations say 'Main text' or the number of the endnote.",
+  "url": "https://paulgraham.com/earnest.html"
+ },
+ "tree": {
+  "t": "Caring about the problem itself wins",
+  "l": "People who care about a problem for its own sake and try as hard as they can are the closest thing to unstoppable, and startups now let that kind of caring pay.",
+  "b": "Paul Graham says the highest praise he and Jessica Livingston give founders is \"earnest\": doing the work for the right reasons and putting everything into it. Being earnest isn't enough alone, since you can be earnest and incapable. Combined with being formidable, though, it is the best bet there is.\n\nThe essay explains what earnestness is, why it is both a strength and a weakness, where it matters, why it often looks naive, and why business is newly a place where it can thrive.",
+  "q": "But when founders are both formidable (another of our words) and earnest, they're as close to unstoppable as you get.",
+  "p": "Main text",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The idea comes from the private vocabulary Graham and Livingston use when judging startup founders at Y Combinator.",
+    "b": "Graham and Jessica Livingston have a few words with special meaning when they talk about startups. \"Earnest\" is the top compliment and \"formidable\" is another.\n\nHe admits it sounds like a dull, even Victorian virtue, which is odd to hear prized in Silicon Valley. The essay is his attempt to explain why it matters so much.",
+    "k": "context"
+   },
+   {
+    "t": "Earnestness is right direction and full force",
+    "l": "Being earnest means you do something for the right reasons and you try as hard as you can.",
+    "b": "Calling someone earnest is a claim about their motives. Picture a motive as an arrow: earnestness means it points the right way and is long enough.",
+    "q": "If we imagine motives as vectors, it means both the direction and the magnitude are right.",
+    "p": "Main text",
+    "c": [
+     {
+      "t": "The right reason is interest in the problem",
+      "l": "The right motive is caring about the problem for its own sake, not about getting rich and famous.",
+      "b": "A successful startup makes you rich and famous, so many people start one for exactly that. Graham says the alternative, genuine interest in the problem, is the root of earnestness.",
+      "e": "A founder who started a payments company because broken payment systems annoyed her, rather than because fintech was hot."
+     },
+     {
+      "t": "Right reasons make you try harder",
+      "l": "Direction and force are linked: people who care about the problem naturally push harder at it.",
+      "b": "The two halves of earnestness aren't independent. When the reason is right, the effort tends to follow, because you want the thing to actually work, not just to look like it works."
+     },
+     {
+      "t": "Many ways to miss the target",
+      "l": "Earnestness isn't one end of a scale; you can fall short of it in lots of different directions.",
+      "b": "Graham lists ways of not being earnest: being cleverly cynical, superficially brilliant, conspicuously virtuous, cool, sophisticated, orthodox, a snob, a bully, a panderer, or on the make.\n\nHe notes the list reads like a description of behavior on Twitter. Social media, he says, is a vivid catalogue of ways not to be earnest.",
+      "q": "This pattern suggests that earnestness is not one end of a continuum, but a target one can fall short of in multiple dimensions.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Wrong motives fail, they aren't sinful",
+      "l": "Starting a company for money isn't immoral; it just tends to work less well.",
+      "b": "Motives are mixed everywhere. Money-driven founders are a bit interested in the problem, and problem-driven founders like the idea of being rich. What varies is the proportion.\n\nWhen Graham calls a motive \"wrong\", he means it predicts worse results, not that it is bad.",
+      "q": "There's nothing morally wrong with starting a startup to make money. I just mean that those startups don't do as well.",
+      "p": "Note 2"
+     },
+     {
+      "t": "A motive aimed squarely at the problem",
+      "l": "Put together, earnestness is a strong drive pointed at the work itself, as opposed to the rewards or appearances around it.",
+      "b": "Pointing at the problem gives the direction. Effort grows from that direction and gives the force. The many ways of missing show how easy it is to point elsewhere: at status, at looking smart, at the crowd. Calling those misses \"wrong\" is about results, not morals, so this is a practical claim about what works.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The nerd's caring is strength and weakness",
+    "l": "Genuine interest is a huge source of energy, but it also leaves you exposed, especially when you are young.",
+    "c": [
+     {
+      "t": "Nerds give up cool for their interest",
+      "l": "Calling yourself an \"x nerd\" means you love x for itself, enough to stop caring whether that looks cool.",
+      "b": "Earnestness is the hallmark of a nerd. An \"x nerd\" isn't into x because it is fashionable or useful, but because x itself grips them.",
+      "q": "They're saying they care so much about x that they're willing to sacrifice seeming cool for its sake.",
+      "p": "Main text"
+     },
+     {
+      "t": "For some, curiosity beats everything",
+      "l": "For most people family is the strongest motivator, but for some, intellectual curiosity comes first.",
+      "b": "That is why Graham and Livingston look for genuine interest in founders: for the people who have it, nothing drives them harder.",
+      "q": "In his (wonderful) autobiography, Paul Halmos says explicitly that for a mathematician, math must come before anything else, including family.",
+      "p": "Note 3"
+     },
+     {
+      "t": "Caring makes you the straight man",
+      "l": "People who care can't easily answer mockery with mockery or act unimpressed by everything.",
+      "b": "The cool pose of admiring nothing (Latin *nihil admirari*) is unavailable to someone who cares. In the teenage years, when banter and detachment rule, that is a real handicap.",
+      "q": "Caring constrains you.",
+      "p": "Main text",
+      "e": "The kid who answers a sarcastic question seriously in class and gets laughed at."
+     },
+     {
+      "t": "Real problems reward caring",
+      "l": "Nerds end up as the cool kids' bosses not just because they're smart, but because hard problems need people who care.",
+      "b": "High school problems are fake, so caring gives no edge. Once problems get genuinely hard, caring about them starts to decide who solves them.",
+      "q": "When the problems get harder than the fake ones you're given in high school, caring about them starts to matter.",
+      "p": "Main text"
+     },
+     {
+      "t": "Weak in fake games, strong in real ones",
+      "l": "The same caring that loses social games as a teenager wins later, once the problems are real.",
+      "b": "Nerds love things for their own sake, and for some that love is the strongest motive they have. That caring stops them playing the cool game, which costs them early. Once the work becomes real, the cost turns into the edge.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Earnestness matters only where work is real",
+    "l": "In some fields caring about the problem doesn't help at all, and that tells you something about those fields.",
+    "c": [
+     {
+      "t": "Fields where the earnest don't win",
+      "l": "Earnestness probably doesn't matter much in politics, crime, crime-like business, bogus academic fields, and maybe some humor.",
+      "b": "Graham's crime-like businesses include gambling, personal injury law and patent trolling. He is unsure about humor: it may be possible to be fully cynical and still very funny."
+     },
+     {
+      "t": "\"Politics\" means the opposite of earnest",
+      "l": "Just as \"nerd\" implies earnestness, \"politics\" implies its absence, even in offices and universities.",
+      "b": "Earnestness seems to be a handicap not only in actual politics but in office politics and academic politics too, wherever the game is about positioning rather than the problem.",
+      "p": "Note 4"
+     },
+     {
+      "t": "Use earnestness to pick your field",
+      "l": "A good test for which field to work in: how much does earnestness matter there, judging by how many nerds are at the top?",
+      "b": "Graham notices that, apart from maybe humor, every field on his list is one he'd avoid like the plague. So whether caring pays off may be a reliable sign of whether the work is worth doing.",
+      "q": "So that could be a useful heuristic for deciding which fields to work in: how much does earnestness matter?",
+      "p": "Main text"
+     },
+     {
+      "t": "Where caring pays, the work is worth doing",
+      "l": "The fields that reward earnestness are the ones with real problems, so following earnestness leads you to good work.",
+      "b": "Some fields, like politics, crime and the bogus ones, reward something other than caring. The word \"politics\" names that something. Turned around, this becomes a compass: go where the people who care rise to the top.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A little naivete is an asset",
+    "l": "The earnest often seem naive, and being slightly naive about both motives and problems actually helps.",
+    "c": [
+     {
+      "t": "Naive about other people's motives",
+      "l": "Earnest people often don't feel motives like greed or status-seeking, so they forget those motives exist.",
+      "b": "They may know in theory that other people act from such motives. Because they don't feel them, though, those motives slip out of their picture of the world."
+     },
+     {
+      "t": "Naive about how hard the problem is",
+      "l": "Naive optimism lets you attack problems that experts wrongly assume are still impossible.",
+      "b": "When things change fast, settled beliefs about what can't be done go stale, a kind of \"bit rot\". Someone who doesn't know the problem is supposedly impossible may just solve it.",
+      "q": "You plunge into some problem saying \"How hard can it be?\", and then after solving it you learn that it was till recently insoluble.",
+      "p": "Main text"
+     },
+     {
+      "t": "Sophisticates can't see earnest founders",
+      "l": "People who prize seeming sophisticated can't believe founders who say they want to make the world better.",
+      "b": "Since Oscar Wilde's *The Importance of Being Earnest* (1895), intellectuals have only used the word in scare quotes. So they mock rich founders who claim good motives as hopelessly naive.\n\nGraham says their mocking question \"how can they be so naive?\" isn't rhetorical. Many founders, especially the smaller ones, are faking it, but a significant number really do care mainly about the problem.",
+      "q": "Reporters literally can't believe it when founders making piles of money say that they started their companies to make the world better.",
+      "p": "Main text"
+     },
+     {
+      "t": "Cultures that scorn naivete get fewer startups",
+      "l": "Seeming naive is a bigger social mistake in most of Europe than in America, which may be one reason startups are rarer there.",
+      "b": "Graham points to Scandinavia as Europe's most earnest region, and also the one with the most successful startups per person.",
+      "q": "Founder culture is completely at odds with sophisticated cynicism.",
+      "p": "Note 5"
+     },
+     {
+      "t": "Seeming naive is the price of seeing fresh",
+      "l": "The earnest pay with looking naive, and the sophisticated pay by missing what is actually going on.",
+      "b": "Not feeling cynical motives and not knowing what is \"impossible\" both come from looking straight at the problem. Observers who value sophistication read this as foolishness, and whole cultures that punish it may lose founders. So naivete is a cost the earnest pay, and a blind spot for everyone else.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Curiosity and money are finally aligning",
+    "l": "The big change startups represent is that you can now get rich working on something you find genuinely interesting.",
+    "b": "This is the deepest point in the essay. The reason people doubt earnest founders is a historical habit, and the habit is now out of date.",
+    "c": [
+     {
+      "t": "Why not love cars like bus tickets?",
+      "l": "We accept that people love math or old bus tickets for their own sake, so why not self-driving cars or social networks?",
+      "b": "Seen from this side it seems obvious there would be such people. And deep interest is a source of great energy and resilience in every other field, so why not business?",
+      "q": "Why can't there be people interested in self-driving cars or social networks for their own sake?",
+      "p": "Main text"
+     },
+     {
+      "t": "Our blind spot comes from history",
+      "l": "For most of history, getting very rich wasn't intellectually interesting, so we assume business can't attract curious people.",
+      "b": "Before industry, big money was close to theft. Some kinds of business still work that way, just with lawyers in place of soldiers.",
+      "q": "In preindustrial times it was never far from robbery, and some areas of business still retain that character, except using lawyers instead of soldiers.",
+      "p": "Main text"
+     },
+     {
+      "t": "Interesting work now makes money",
+      "l": "Since Henry Ford, and faster lately, more fortunes come from working on genuinely interesting problems.",
+      "b": "Ford spent much of his time on interesting technical problems. Graham says it is much easier now than 50 years ago to make a lot of money doing something you're interested in. He thinks this matters more than how fast startups grow, and it is also part of why they grow fast: interesting work gets done quickly.",
+      "e": "An engineer who would happily tinker with battery chemistry for free building a company around exactly that."
+     },
+     {
+      "t": "Much of the job is still drudgery",
+      "l": "Even interesting jobs are full of tedious chores, and that probably won't change.",
+      "b": "Graham calls the dull, unavoidable parts of work \"schleps\". Being a professor is largely schleps too. He guesses few jobs are less than 30% schlep, so alignment never means the work is all fun.",
+      "q": "Much of business is schleps, and probably always will be.",
+      "p": "Note 6"
+     },
+     {
+      "t": "Two great forces converging, live",
+      "l": "Curiosity and money, two of the most powerful forces in the world, are lining up, and that is fascinating to watch.",
+      "b": "Once you accept that people can love any problem for itself, the blind spot about business turns out to be a leftover from when money meant robbery. Interesting work now pays, and that pull holds even though plenty of drudgery remains. Earnest founders are the visible sign of this shift.\n\nGraham ends by admitting he meant to write about earnestness in general and drifted back to startups. That drift, he says, makes him an example of an x nerd in the wild.",
+      "q": "These are two of the most powerful forces in the world, and in my lifetime they've become significantly more aligned.",
+      "p": "Main text",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Earnest work now pays as never before",
+    "l": "Caring about a problem for itself is the strongest drive for hard real work, and the economy now rewards it in a way it rarely did.",
+    "b": "Earnestness is a motive aimed at the problem itself. It costs nerds in fake social contests and pays off once the problems are real. It is the mark of fields worth working in. It looks naive to sophisticates, yet naivete helps solve what others think impossible. Business has now become a place where this caring can make people rich. Together these explain why the earnest, when also capable, are as close to unstoppable as you get.",
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,211 @@
+{
+ "slug": "pg-mac",
+ "title": "Return of the Mac",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Design and products"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, March 2005. No page numbers; citations give the paragraph number in the main text (para. N) or the endnote (Note N).",
+  "url": "https://paulgraham.com/mac.html"
+ },
+ "tree": {
+  "t": "Hackers returning to Macs means Apple will rise",
+  "l": "The best programmers are switching back to Macs, and because everyone else eventually copies what hackers use, Apple is headed for much wider success.",
+  "b": "Paul Graham starts from a small observation: the most hardcore programmers he knows are buying Apple laptops again. He then argues this is not trivia but a forecast.\n\nHackers (here meaning skilled programmers, not criminals) are a tiny market. But they adopt computing ideas years before everyone else, and they write the new software that makes people buy a particular machine. So where they go, the mass market tends to follow.\n\nThe essay ends as a stock tip to his father: Apple, now both beautifully designed and a serious Unix machine, is a company a lot of people are going to want.",
+  "q": "When it comes to computers, what hackers are doing now, everyone will be doing in ten years.",
+  "p": "para. 10",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2005, after he and his friends had started carrying Powerbooks themselves.",
+    "k": "context",
+    "b": "Graham got a Powerbook at the end of 2004. When his IBM Thinkpad's hard disk died soon after, the Mac became his only laptop. A friend's whole MIT research group had just bought Powerbooks, and another friend turned up at his house carrying one identical to his.\n\nHe was also running Y Combinator, a startup investor whose website was visited mostly by programmers, which gave him a view of what that crowd was using.",
+    "e": "Two friends arriving at each other's houses with the same laptop is the kind of small coincidence that made Graham notice a trend."
+   },
+   {
+    "t": "Hackers are coming home to the Mac",
+    "l": "Serious programmers once loved the Mac, left it for more powerful systems, and are now returning because the Mac has become the powerful system.",
+    "c": [
+     {
+      "t": "OS X put Unix inside a beautiful machine",
+      "l": "Apple's new operating system, OS X, runs on FreeBSD, a Unix system hackers trust, inside hardware that is a pleasure to use.",
+      "b": "Unix is the family of operating systems programmers have long preferred for real work. FreeBSD is one free version of it. Before OS X, a programmer had to choose between a pretty Mac and a powerful Unix box. OS X removed the choice.\n\nThe buyers Graham describes are not the graphic designers and grandmothers who kept Apple alive in its weak mid-1990s years. They are about as hardcore as operating system programmers get.",
+      "q": "Powerbooks are beautifully designed and run FreeBSD. What more do you need to know?",
+      "p": "para. 2"
+     },
+     {
+      "t": "The Mac was once the hacker's computer",
+      "l": "In the 1980s nearly every serious programmer Graham knew was writing Mac software or wanted to.",
+      "b": "This is why Graham calls it a return rather than a switch. In the mid-1990s it was hard to believe, but the Mac had been the standard machine for hackers in its time.",
+      "q": "Hard as this was to believe in the mid 90s, the Mac was in its time the canonical hacker's computer.",
+      "p": "para. 4",
+      "c": [
+       {
+        "t": "Small, powerful, cheap, and well designed",
+        "l": "The first Mac delivered the predicted cheap personal power and added something nobody expected from a computer: real design.",
+        "b": "In fall 1983 a professor told Graham's class that a computer with half a MIPS (a measure of processing speed) would soon fit under an airline seat and cost what a student could save from a summer job. The room gasped. The Mac kept that promise, and its design was the surprise on top.",
+        "q": "But it was also something we'd never considered a computer could be: fabulously well designed",
+        "p": "para. 5"
+       },
+       {
+        "t": "Inside Macintosh on every futon",
+        "l": "Apple's programming manual was so widely read that it seemed to lie open on every couch in Cambridge.",
+        "b": "*Inside Macintosh* was the thick official guide to writing Mac software. Its presence everywhere is Graham's shorthand for how completely the Mac had captured programmers' attention in the mid to late 1980s.",
+        "q": "Every futon sofa in Cambridge seemed to have the same fat white book lying open on it.",
+        "p": "para. 6"
+       },
+       {
+        "t": "Loyalty from the Mac days, earned by design",
+        "l": "The Mac's early hold on hackers showed they would choose a well-made machine whenever it was also capable.",
+        "k": "join",
+        "b": "The 1983 promise explains the capability: real power at a personal price. The futon scene shows the result: a whole generation of programmers building for the Mac. Together they mean hackers had a real bond with Apple that could come back once the machine deserved it again."
+       }
+      ]
+     },
+     {
+      "t": "Hackers follow power, not brands",
+      "l": "When free Unix systems like Linux and FreeBSD appeared on ordinary Intel PCs, hackers left the Mac to get the strongest operating system.",
+      "b": "Hackers who cared about looks could buy an IBM Thinkpad, which Graham calls at least not actively repellent, once you peeled off the Intel and Microsoft stickers.\n\nIn a note he says those stickers are like the cluttered ads on search engines before Google: they tell buyers the maker cares more about its partners than about them.",
+      "q": "They say to the customer: you are unimportant.",
+      "p": "Note 1",
+      "e": "A laptop with brand stickers you have to scrape off is a small sign of who the company is really trying to please."
+     },
+     {
+      "t": "Apple feels run by someone who cares",
+      "l": "Walking into an Apple store felt to Graham like coming home, because the company still seemed run by people who cared, not by dealmakers.",
+      "q": "that feeling that the show was being run by someone who really cared, instead of random corporate deal-makers.",
+      "p": "para. 8"
+     },
+     {
+      "t": "The best OS now lives on a Mac",
+      "l": "Since hackers always go wherever the most powerful system is, and that system is now on a well-designed Mac, their return was almost bound to happen.",
+      "k": "join",
+      "b": "Each part supplies one piece:\n\n- OS X made the Mac powerful by hackers' standards.\n- Their 1980s history means they already liked Apple.\n- Their habit of following power explains why they ever left.\n- Apple's sense of care is what makes the return feel like home.\n\nPut together, the reason that drove hackers away has flipped into the reason drawing them back."
+     }
+    ]
+   },
+   {
+    "t": "Hackers show what everyone will do next",
+    "l": "The hacker market is small, but what programmers use today becomes what ordinary people use about ten years later.",
+    "b": "Graham anticipates the business reply: who cares about such a small market? His answer is that almost every major computing technology, from Unix to bitmapped displays to the Web, caught on first in university computer science departments and research labs before spreading to the rest of the world.",
+    "c": [
+     {
+      "t": "Sun: the stock tip his father ignored",
+      "l": "In 1986 Graham told his father about Sun's small, cheap Unix machines and suggested buying the stock, and his father now wishes he had.",
+      "b": "Before Sun, a Unix user typically sat at a VT100 terminal, a screen and keyboard wired to one shared central computer called a Vax. Sun made a serious Unix machine small and cheap enough for one person to own. Hackers saw that early; the stock market saw it later."
+     },
+     {
+      "t": "Internet phone calls started as a student hack",
+      "l": "In 1994 Graham's friend wrote software to send his voice over the Internet to his girlfriend in Taiwan, which became the huge business now called VoIP.",
+      "b": "VoIP means voice over Internet Protocol: turning speech into data packets and sending them across the Internet instead of paying for phone lines. At the time they weren't sure it was even a proper use of the Internet, which was still partly a government project.",
+      "e": "Free video and voice calls between countries, now ordinary, began as one student's trick to save on long-distance bills."
+     },
+     {
+      "t": "Look at CS departments to see your future",
+      "l": "If you want to know what you'll be doing with computers in ten years, look at what a good university's computer science department is doing now.",
+      "k": "join",
+      "b": "The Sun story shows hackers spotting the next kind of computer early. The VoIP story shows them inventing the next kind of use. Both point to the same rule: hacker habits are an early view of mass behavior.",
+      "q": "If you want to know what ordinary people will be doing with computers in ten years, just walk around the CS department at a good university.",
+      "p": "para. 13"
+     }
+    ]
+   },
+   {
+    "t": "Platforms win by winning hackers",
+    "l": "For choosing which computer succeeds, hackers matter even more, because the software that sells a machine is written by hackers for the machine they personally use.",
+    "c": [
+     {
+      "t": "Great hackers write for their own machine",
+      "l": "New kinds of software come from great programmers, and they build it first for whatever computer sits on their own desk.",
+      "b": "This is a personal choice, not a market calculation. A programmer making something new uses the machine they like best, and that machine gets the software first."
+     },
+     {
+      "t": "Software sells hardware",
+      "l": "People buy computers to run particular programs, so the machine that gets the killer program wins.",
+      "b": "Many, maybe most, early sales of the Apple II came from people who wanted VisiCalc, the first spreadsheet program. Its creators, Dan Bricklin and Bob Frankston, wrote it for the Apple II simply because they liked that computer.",
+      "q": "They could have chosen any machine to make into a star.",
+      "p": "para. 14",
+      "e": "Someone in 1979 who just wanted spreadsheets ended up buying an Apple II, because that was where VisiCalc ran."
+     },
+     {
+      "t": "Open is not enough, it must be good",
+      "l": "Letting programmers build for your machine is not enough; it has to be a machine they actually want to use every day.",
+      "b": "\"Open\" here means letting outsiders write software for the platform. Graham's point is that openness only invites hackers in. Quality is what makes them choose the machine for themselves, and that is what decides where their new software appears.",
+      "q": "It has to be open and good.",
+      "p": "para. 15"
+     },
+     {
+      "t": "Build what hackers themselves use",
+      "l": "A computer maker that wants hackers to write the software that sells its machines must make the machine those hackers personally choose.",
+      "k": "join",
+      "b": "The chain runs: hackers write new software for their own computers, that software drives hardware sales, and hackers only adopt a computer that is both open and good. So the way to win a platform is to win hackers' own desks, which is what the Mac has now done."
+     }
+    ]
+   },
+   {
+    "t": "Apple wins the top and bottom, not the middle",
+    "l": "In 2005 Apple was popular with beginners and with experts but not with the broad middle, a situation Graham had never seen before.",
+    "q": "Apple is popular at the low end and the high end, but not in the middle.",
+    "p": "para. 16",
+    "c": [
+     {
+      "t": "His mother and his PhD friends",
+      "l": "Graham's seventy-year-old mother and his friends with computer science PhDs both used Mac laptops, yet Apple's overall market share stayed small.",
+      "b": "Beginners like the Mac because it is easy and well designed. Experts now like it because of Unix underneath. The middle, ordinary office and home users, still mostly bought Windows PCs."
+     },
+     {
+      "t": "Hacker visitors already lean Mac",
+      "l": "Among visitors to Y Combinator's mostly-hacker website, Macs were 18.8 percent, a big jump from what it would have been five years earlier.",
+      "b": "The full split Graham reports: Windows 66.4%, Macintosh 18.8%, Linux 11.4%, FreeBSD 1.5%. Windows still dominates, but for a hacker crowd the Mac share is a clear change.",
+      "p": "Note 2"
+     },
+     {
+      "t": "An unusual gap that won't last",
+      "l": "Because the middle tends to follow the experts, Graham predicts the hole in Apple's market will fill in.",
+      "k": "join",
+      "b": "His mother shows the easy-to-use end is already won. His PhD friends and the Y Combinator numbers show the expert end is being won. Once the experts lead, his earlier rule says the middle follows within years.",
+      "q": "Though unprecedented, I predict this situation is also temporary.",
+      "p": "para. 17"
+     }
+    ]
+   },
+   {
+    "t": "So buy Apple: design and Unix in one",
+    "l": "Graham ends with a new stock tip for his father: Apple makes a beautifully designed computer that is also the best Unix machine, and many people will want one.",
+    "k": "join",
+    "b": "Every earlier part feeds this bet:\n\n- Hackers have come back to the Mac.\n- What hackers use, everyone uses a decade later.\n- Platforms that win hackers get the software that sells hardware.\n- Apple's missing middle is exactly where that growth will show up.\n\nThe ending deliberately echoes the Sun advice his father ignored in 1986. This time Graham is giving the hint again, about a different company.",
+    "q": "as well designed as a Bang & Olufsen stereo system, and underneath is the best Unix machine you can buy.",
+    "p": "para. 18",
+    "c": [
+     {
+      "t": "Designed like a luxury stereo",
+      "l": "The Mac's outside is as carefully made as a Bang & Olufsen sound system, which appeals to people who know nothing about Unix.",
+      "b": "Bang & Olufsen is a Danish maker of famously elegant audio equipment. The comparison points at ordinary buyers, people who choose a product partly because it is beautiful."
+     },
+     {
+      "t": "Underneath, the best Unix you can buy",
+      "l": "The Mac's inside is a serious Unix system, which is what wins the experts who lead everyone else.",
+      "b": "This is the half that matters to hackers, and so, by Graham's argument, the half that drives future software and future sales."
+     },
+     {
+      "t": "A pricey stock, but demand is coming",
+      "l": "Graham admits Apple's stock already looks expensive, but argues that growing demand will justify it.",
+      "b": "A price to earnings ratio compares a company's share price with its profits; a high one means investors are already paying a lot for expected growth. Graham's bet is that the growth is real, because hackers have already moved."
+     },
+     {
+      "t": "One machine for grandmas and hackers",
+      "l": "By serving both the design lover and the programmer at once, the Mac can win the middle that sits between them.",
+      "k": "join",
+      "b": "The design wins ordinary buyers. The Unix core wins the hackers who set the direction. The stock price only makes sense if both groups keep coming, and Graham thinks they will. A computer that no longer forces a choice between beautiful and powerful is, in his view, one most people will eventually want."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

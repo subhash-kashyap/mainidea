@@ -1,0 +1,224 @@
+{
+ "slug": "pg-best",
+ "title": "The Best Essay",
+ "author": "Paul Graham",
+ "year": "2024",
+ "kind": "essay",
+ "themes": [
+  "Story, art and craft",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2024. No page numbers, so citations say whether a quote is from the main text or a numbered note.",
+  "url": "https://paulgraham.com/best.html"
+ },
+ "tree": {
+  "t": "An essay is only as good as its discoveries",
+  "l": "What makes an essay great is the new ideas found while writing it, so the craft is a method for discovering them.",
+  "b": "Graham sets out to describe the best possible essay. Assuming the writing is good, the topic seems to be the only thing left to decide, and that turns out to be a dead end.\n\nAsked another way, the question becomes how you write essays well. The answer is a procedure: gather lots of promising questions, then answer them with ruthless care. Writing is treated as a tool for thinking, not a way to report thoughts you already had.",
+  "q": "Ultimately the quality of an essay is a function of the ideas discovered in it, and the way you get them is by casting a wide net for questions and then being very exacting with the answers.",
+  "p": "Main text",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay is itself a live demonstration, a tour of essay writing that Graham writes, cuts and rewrites in front of the reader.",
+    "k": "context",
+    "b": "Graham has written essays for decades and runs Y Combinator, the startup program, where he spends hours in office conversations. He keeps reporting on his own draft as he goes. He mentions cutting a 17-paragraph branch, and a note says he later put back the first 5 paragraphs and threw out the rest.\n\nHe also admits that the question of which starting questions produce great essays feels strangely new to him, even after all those years."
+   },
+   {
+    "t": "The best essay is really the best discovery",
+    "l": "Look for the single best essay and you end up describing a great scientific discovery, not a piece of writing.",
+    "c": [
+     {
+      "t": "Great essays tell people surprising, important things",
+      "l": "A good essay has to tell readers something they don't already know, about something that matters.",
+      "b": "Graham rules out both extremes: trivia like this year's lipstick colors, and vague talk about lofty themes. The best essay would be on the most important topic you could tell people something surprising about.",
+      "e": "An essay explaining a new idea about why people trust strangers beats a polished essay restating what everyone already believes."
+     },
+     {
+      "t": "Science enters like an elephant",
+      "l": "By that test, Darwin's 1844 essay on natural selection was probably the best essay of its year.",
+      "b": "If importance plus surprise is the measure, then the best essay at any moment would usually describe the most important scientific or technological discovery it was possible to make. A note adds that excluding hard discoveries because few readers could follow them leads to absurd cutoff problems.",
+      "q": "One is that science enters the picture like an elephant stepping into a rowboat.",
+      "p": "Main text"
+     },
+     {
+      "t": "The best essay depends on its moment",
+      "l": "Unlike a great painting, the best essay changes over time, because what was news in 1844 is common knowledge now.",
+      "b": "Graham expected the best essay to be timeless. It isn't. Introducing natural selection today would impress nobody. The best essay now would describe a great discovery we haven't made yet."
+     },
+     {
+      "t": "Ask how to write well instead",
+      "l": "Since \"what is the best essay\" collapses into \"how to make discoveries\", the better question is how to write essays well.",
+      "k": "join",
+      "b": "Surprise ties the best essay to discovery, and its dependence on the moment shows that it is really about whatever is newly known. Together they push the question out of essay writing altogether. Graham swaps it for a near twin, \"how do you write essays well?\", which forces the answer to be about writing. That answer is that writing, at its best, is a way of discovering ideas."
+     }
+    ]
+   },
+   {
+    "t": "Writing is a way of discovering ideas",
+    "l": "You find ideas by committing to words, checking them hard, and following the most promising thread that comes up.",
+    "c": [
+     {
+      "t": "Start with a question you have an edge on",
+      "l": "Begin from something puzzling where you have a way in, not from an important-sounding topic picked at random.",
+      "b": "A \"question\" here means anything that provokes a response. Traders only trade when they have an \"edge\", a convincing reason to expect to win. Writers need the equivalent: a fresh insight, an angle, or just doubts about something others take for granted.\n\nA puzzle can be worth pulling on even if it looks small. Darwin's finches seemed minor. A note suggests that strong curiosity about something random may mean you have unconsciously noticed it is less random than it looks.",
+      "q": "you shouldn't attack a topic unless you have a way in, some new insight about it or way of approaching it.",
+      "p": "Main text"
+     },
+     {
+      "t": "Commit to words, even wrong ones",
+      "l": "Writing down a specific answer makes a fuzzy idea concrete enough that you can see what is wrong with it.",
+      "b": "You think \"out loud\" on the page, as if talking. The first answer is usually mistaken or incomplete, and that is the point. A note warns that detailed outlines, as taught in school, work against this, because they fix your ideas before writing can change them.",
+      "q": "Writing converts your ideas from vague to bad. But that's a step forward, because once you can see the brokenness, you can fix it.",
+      "p": "Main text"
+     },
+     {
+      "t": "Reread strictly, because gaps hide new ideas",
+      "l": "At least half of writing is rereading and asking whether each claim is correct and complete.",
+      "b": "Being strict is not only about honesty. When you try to make a roughly right answer exactly right and can't, the reason is sometimes a false assumption. Drop it and the answer may come out completely different. A note adds that dishonest writing is not just biased but boring, because it misses those discoveries.",
+      "q": "a gap between your response and the truth is often a sign of new ideas to be discovered.",
+      "p": "Main text"
+     },
+     {
+      "t": "Follow the branch with most generality and novelty",
+      "l": "Each answer opens several paths, and you pick the one that feels most exciting, which usually means most general and most new.",
+      "b": "Possible responses form a tree, but an essay is a single line, so you choose one branch at each step. Graham calls this a \"greedy\" strategy: it can miss a great question hidden behind a dull one. He sees no better option, because the only way to look ahead is to write.",
+      "q": "There's no lookahead except by writing. So use a greedy algorithm and a lot of time.",
+      "p": "Note 5"
+     },
+     {
+      "t": "Be quick to cut and backtrack",
+      "l": "If a branch doesn't pan out, cut it, even when it holds some good lines or cost a lot of work.",
+      "b": "Rewriting means you don't have to guess right the first time. You try a branch, look at the result, and back out if it isn't good enough.",
+      "q": "One of the most dangerous temptations in writing (and in software and painting) is to keep something that isn't right, just because it contains a few good bits or cost you a lot of effort.",
+      "p": "Main text"
+     },
+     {
+      "t": "Response spurs response until you are sated",
+      "l": "Each answer moves closer to the truth and raises new questions, so the essay grows by repeating the same loop.",
+      "k": "join",
+      "b": "Taken together, these steps form one cycle. The question supplies a way in. Committing to words gives you something to test. Strict rereading pushes it toward the truth. Choosing the best branch decides the next question, and cutting keeps the line clean. The cycle repeats, so every part of an essay is a smaller essay.\n\nIt ends when you, and probably the reader, feel full. That isn't laziness, because leftover questions can start new essays.",
+      "q": "every subtree of an essay is usually a shorter essay, just as every subtree of a Calder mobile is a smaller mobile.",
+      "p": "Main text"
+     }
+    ]
+   },
+   {
+    "t": "The starting question sets the ceiling",
+    "l": "If you execute perfectly, the first question is the only thing left that limits how good the essay can be.",
+    "c": [
+     {
+      "t": "You can't steer to the best ideas",
+      "l": "Ideas are richly connected, but that only helps if you know where you're going, and in an essay you don't.",
+      "b": "People obsessed with one topic can steer any conversation toward it, which shows how connected ideas are. Stephen Fry reportedly did this in Oxford exams, bending every question toward one essay he had memorized. An essayist who did that would write the same essay forever, and would miss the point, which is to discover."
+     },
+     {
+      "t": "You feel bound to the question",
+      "l": "You are free to wander while drafting, but you later pull back when you have strayed too far from where you started.",
+      "b": "Graham doesn't limit his hunt for novelty while writing. He checks it afterwards. A note says \"too far\" means the distance from the topic divided by how valuable the detour turned out to be."
+     },
+     {
+      "t": "Good questions are naughty, cared about and broad",
+      "l": "Promising questions feel counterintuitive, overambitious or heretical, matter to you personally, and reach into many areas.",
+      "b": "Graham likes to start with \"a gleam in my eye\". Caring matters most: a good writer can write well about anything, but reaching for new insight takes real interest. That means the best question differs from person to person. Another good sign is a topic people think has already been fully explored."
+     },
+     {
+      "t": "Write many essays, not cautious ones",
+      "l": "You can't predict where a question will lead, so the fix is volume, not playing safe.",
+      "b": "Real discoveries can't be predicted, so caution doesn't help. Writing a lot also burns off the discoveries that would otherwise keep you from reaching other questions.",
+      "q": "So bizarrely enough, writing lots of essays makes it as if the space of ideas were more highly connected.",
+      "p": "Main text"
+     },
+     {
+      "t": "Improve what pops into your head",
+      "l": "You can't list good questions on demand, but you can feed your mind so that better ones come up on their own.",
+      "k": "join",
+      "b": "You can't steer, you are partly bound to your start, good questions have hard-to-fake qualities like real interest, and volume beats caution. All of this means you can't pick questions from a list, because a topic is useless without an edge on it. The only lever is one step earlier: what goes into your head.",
+      "c": [
+       {
+        "t": "Breadth from reading, talking and seeing",
+        "l": "Learn about very different subjects and spend time with the people who spark new ideas in you.",
+        "b": "Graham's book buying looks like a laundry list of unrelated topics, and that may be ideal for this job. What matters is talking with the right people, not new people: an afternoon with his friend Robert Morris gives him more ideas than 20 new smart people."
+       },
+       {
+        "t": "Depth from doing hard work",
+        "l": "You really learn a field by having to solve problems in it, so good essayists usually have done some other demanding work.",
+        "b": "Graham suspects an essayist could spend half their time on other hard work and still come out ahead. People who have spent their lives on other things are already halfway there.",
+        "q": "While breadth comes from reading and talking and seeing, depth comes from doing.",
+        "p": "Main text"
+       },
+       {
+        "t": "Wide curiosity overlaps great topics",
+        "l": "The more things you care about and know deeply, the more likely your interests include topics that yield great essays.",
+        "k": "join",
+        "b": "Breadth widens the range of topics you have an angle on, and depth gives you real edge in some of them. Combined with caring, they enlarge the overlap between what you are curious about and what makes a great essay."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Essays that teach go out of date",
+    "l": "A successful essay becomes common knowledge, so it stops surprising later readers.",
+    "c": [
+     {
+      "t": "Art and essays differ on timelessness",
+      "l": "Beautiful art stays beautiful, but an essay that teaches loses its effect once everyone has learned the lesson.",
+      "b": "\"Timeless\" can mean being about something permanently important, or having the same effect on every generation. In art the two go together. In essays they split apart.",
+      "q": "But with essays the two senses diverge, because essays teach, and you can't teach people something they already know.",
+      "p": "Main text"
+     },
+     {
+      "t": "Evergreen essays must fail to stick",
+      "l": "To surprise future readers too, an essay's ideas must never become part of what everyone already knows.",
+      "b": "Bertrand Russell's scandalous early 20th century ideas about \"trial marriage\" are dull today because they won. Trial marriage is now called dating.",
+      "q": "to be the evergreen kind of timeless, an essay has to be ineffective, in the sense that its discoveries aren't assimilated into our shared culture.",
+      "p": "Main text"
+     },
+     {
+      "t": "Write about what people never learn",
+      "l": "Some lessons each generation learns only the hard way, or has been lied to about, so they keep surprising new readers.",
+      "b": "- Mistakes people only learn by making, like chasing prizes that prove hollow, or young engineers overcomplicating solutions.\n- Lies adults tell kids, mostly implicit and never undone.\n- Lies systems tell, such as schools training you to \"hack the test\", which is not how you win the real world's important tests.\n- Things everyone \"knows\" but only vaguely, like the rewards of having kids, described in far more detail than culture passes on.",
+      "e": "An essay warning new graduates that impressing gatekeepers isn't how real work gets judged will find fresh readers every year."
+     },
+     {
+      "t": "Breadth is the deeper aim",
+      "l": "Lasting importance is just one kind of breadth, reaching across time, so aim for breadth and don't try to stay unabsorbed.",
+      "k": "join",
+      "b": "The split between art and essays explains why teaching essays fade. Failing to stick is the odd price of lasting, and the topics people never learn show where that happens naturally. Graham doesn't think it is worth aiming for that on purpose. If your ideas stick and later readers find them obvious, you have \"crossed into Darwin territory\". What matters is breadth: ideas that apply widely, across time or across fields.",
+      "q": "So breadth is the ultimate aim.",
+      "p": "Main text"
+     }
+    ]
+   },
+   {
+    "t": "Answers take effort, questions take inspiration",
+    "l": "Persistence can get any answer right in the end, but great questions are the scarce resource that decides the very best essays.",
+    "k": "join",
+    "b": "Seeing the best essay as a discovery shows that quality means new ideas. The writing process is how you get them, the starting question caps how far it can go, and the timelessness puzzle shows that breadth and novelty are what you are really chasing. Together they form a map with alternating stripes of effort and inspiration.",
+    "c": [
+     {
+      "t": "Rewriting makes answers a matter of persistence",
+      "l": "You don't need the right answer first time, and there's no excuse for not reaching it eventually by rewriting.",
+      "b": "Graham says this is not a theory but an accurate description of how he works: \"I'm rewriting as we speak.\""
+     },
+     {
+      "t": "Questions are the bottomless bottleneck",
+      "l": "At the very top, what separates great essays from good ones is the questions, and those can't simply be worked for.",
+      "q": "In the limit case, the questions are the harder thing to get. That pool has no bottom.",
+      "p": "Main text"
+     },
+     {
+      "t": "How to get more questions is the key question",
+      "l": "The essay ends by naming its own successor: finding more and better questions is the most important problem of all.",
+      "k": "join",
+      "b": "If answers give way to effort and questions do not, then the best place to put effort is in getting more questions. In a note Graham wonders whether good starting insights could be produced on purpose after all, and says it's worth writing about, since even a small chance of success has a huge payoff."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

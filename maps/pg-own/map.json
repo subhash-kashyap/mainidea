@@ -1,0 +1,215 @@
+{
+ "slug": "pg-own",
+ "title": "A Project of One's Own",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Online essay, June 2021. It has no page numbers, so quotes are cited by paragraph number in the main text (para. N) or by endnote (Note N).",
+  "url": "https://paulgraham.com/own.html"
+ },
+ "tree": {
+  "t": "Your own projects are skating, not walking",
+  "l": "Work you choose and do your own way is both more fun and far more productive than ordinary work, and a lot of great work comes from it.",
+  "b": "Graham calls this way of working **skating**. Ordinary work is walking: steady, dutiful, pushed along by someone else. Skating is work you pull toward yourself because you want to.\n\nHis claim is that this difference matters for more than how work feels. If not all great work was done by skaters, he thinks a lot of it was. Yet school and our habits of speech steer people away from it.",
+  "q": "Working on a project of your own is as different from ordinary work as skating is from walking.",
+  "p": "para. 1",
+  "e": "A nine-year-old who can't wait to get home and keep writing his story is skating.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay grew from Graham's son being eager to get home to his story, and from years of picking startup founders at Y Combinator.",
+    "k": "context",
+    "b": "Graham writes as a parent watching his son discover this way of working, and as someone who judged thousands of applicants to Y Combinator, his startup program.\n\nHe also draws on his own life. Writing essays and programming have been skating for him since school."
+   },
+   {
+    "t": "Skating feels engaged, not happy",
+    "l": "Working on your own project doesn't make you constantly happy, but it makes you feel awake and in the right place.",
+    "c": [
+     {
+      "t": "Mostly worried and puzzled",
+      "l": "Most of the time on a real project you are anxious it will fail and groping for an idea you can't yet see.",
+      "b": "Graham describes writing an essay: he worries it will turn out badly and struggles to pin a vague idea down in words. The first few attempts often fail.\n\nThe happy moments come when something works, but they don't last, because then you move on to the next problem."
+     },
+     {
+      "t": "Like an animal in its habitat",
+      "l": "For people suited to it, nothing else feels as right as this kind of work.",
+      "q": "You feel as if you're an animal in its natural habitat, doing what you were meant to do, not always happy, maybe, but awake and alive.",
+      "p": "para. 4"
+     },
+     {
+      "t": "Long hours by choice are not sweatshop hours",
+      "l": "Staying late on a project you love is the opposite of being forced to work long hours.",
+      "b": "Graham points to the original Macintosh team, who came back to the office after dinner and worked late into the night. From outside this looks like overwork. From inside it is the reverse of a sweatshop or a boiler room.\n\nPeople who have never felt this can't tell the two apart."
+     },
+     {
+      "t": "Work and life joined by a dash",
+      "l": "For skaters, work and life aren't opposites to balance, so strict 'work/life balance' rules miss the point.",
+      "b": "The phrase 'work/life' assumes the two are separate. That's true if work always means dutiful plodding. For skaters, work is part of life. Graham says he wouldn't want to work on anything he didn't want to take over his life.",
+      "q": "the relationship between work and life would be better represented by a dash than a slash.",
+      "p": "para. 17"
+     },
+     {
+      "t": "Skating is a way of living, not a mood",
+      "l": "Because the reward is feeling fully alive rather than feeling good, skaters gladly let their work fill their lives.",
+      "k": "join",
+      "b": "The worry and puzzlement show that skating isn't about pleasure. The natural-habitat feeling explains why people keep doing it anyway. The willing long hours and the dash between work and life show what follows: work stops being a separate part of the day and becomes how you live."
+     }
+    ]
+   },
+   {
+    "t": "School and custom hide the path",
+    "l": "Kids often start out skating, but school and the way we talk about work push them toward dutiful work instead.",
+    "c": [
+     {
+      "t": "We split play from real work",
+      "l": "Calling kids' projects 'play' or 'hobbies' hides the long but direct road from a treehouse to architecture or engineering.",
+      "b": "A kid building a treehouse can't see that it connects to adult careers. Instead of pointing out that route, adults hide it by treating what kids do as different from real work.\n\nThe word 'hobby' once meant any obsession you rode like a child rides a hobby-horse, even a political opinion. Now it means work you aren't judged by. That label wrongly dismisses many projects that turn out to matter, but it also shelters them while they are still rough.",
+      "q": "the concept provides valuable cover for projects in the early, ugly duckling phase.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Schoolwork is neither a project nor yours",
+      "l": "Assignments are set by others and cut into pieces, so as school gets serious, kids' own projects shrink to a thin thread on the side.",
+      "b": "Some assignments do escape. Whenever Graham had to write a paper, it became a project of his own, except in English class, where the required writing felt fake to him. In college, the programs he wrote for computer science classes became his own too.",
+      "q": "It's usually neither a project, nor one's own.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Great science was closer to treehouses",
+      "l": "Students cram Darwin and Newton for exams, but the work that made those two famous was more like building a treehouse.",
+      "q": "the work that made Darwin and Newton famous was actually closer in spirit to building treehouses than studying for exams.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Projects predict more than grades",
+      "l": "When picking startup founders, Graham ignored grades but wanted to hear all about any projects applicants had done on their own.",
+      "b": "So if he had to choose between his kids getting good grades and working on ambitious projects of their own, he'd pick the projects. He says this isn't indulgence. He has seen which one predicts success.\n\nGrades mattered more when success meant climbing a fixed ladder of credentials. Graham thinks it is lucky that pushy parents focus on grades and leave projects alone. Grades are already a grim, fake world, while being forced into projects could easily spoil such delicate, private work.",
+      "q": "Tiger parents, as parents so often do, are fighting the last war.",
+      "p": "Note 2"
+     },
+     {
+      "t": "School trains us to plod, not skate",
+      "l": "Whether or not school should change, we should see that it shapes our very idea of what work is.",
+      "k": "join",
+      "b": "The play/work split hides the route from childhood projects to adult work. Schoolwork replaces that route with tasks that are neither projects nor one's own. The Darwin and Newton example shows this turns things upside down, and the grades-versus-projects evidence shows the cost. Together they teach people that real work means doing what you're told.",
+      "q": "it steers us toward the dutiful plodding kind of work, often using competition as bait, and away from skating.",
+      "p": "para. 9"
+     }
+    ]
+   },
+   {
+    "t": "What makes work your own",
+    "l": "Work is yours in two senses: you do it because you want to, and you do it yourself.",
+    "c": [
+     {
+      "t": "Pulled, not pushed",
+      "l": "Work you choose feels sharply different from work you're pushed into, even when someone else assigned it.",
+      "b": "The edge here is sharp, and people who care about their work feel it strongly. But the test isn't simply whether someone told you to do it. You can choose a task you were given and own it more fully than the person who gave it to you.",
+      "q": "People who care a lot about their work are usually very sensitive to the difference between pulling, and being pushed",
+      "p": "para. 12",
+      "e": "To Graham's mathematician father, a textbook's problems were the point and the text was just notes around them. Every new math book was a puzzle box, and he set out to solve every problem in it."
+     },
+     {
+      "t": "Alone shades into together",
+      "l": "Working by yourself fades gradually into collaboration, either by sharing one project or by fitting separate projects together.",
+      "b": "This edge is soft. There are two ways to collaborate:\n\n- **Share one project**, like two mathematicians whose proof takes shape as they talk.\n- **Fit separate projects together** like a jigsaw, like one person writing a book while another designs it.\n\nBecause people work together in so many ways, there is endless argument about the lone genius. Graham thinks the idea has a real core that goes with a certain way of working.",
+      "q": "the idea of the lone genius is definitely not a myth.",
+      "p": "Note 3"
+     },
+     {
+      "t": "Autonomy: rockets, not tennis balls",
+      "l": "For work to feel like yours you need freedom, so with the right people you set the direction and let them handle the details.",
+      "b": "Steve Jobs learned this from watching Steve Wozniak. Skaters insist on handling the details themselves. They can't be working to order or slowed down by bureaucracy.",
+      "q": "They were not tennis balls hit by Steve Jobs, but rockets let loose by Steve Jobs.",
+      "p": "para. 16",
+      "e": "On the original Macintosh team, Burrell Smith, Andy Hertzfeld, Bill Atkinson and Susan Kare worked closely together, yet each felt the project was their own."
+     },
+     {
+      "t": "Ownership can survive inside a team",
+      "l": "The right organization blends collaboration with ownership, so the excitement lasts a long time before large-company churn sets in.",
+      "k": "join",
+      "b": "Choosing the work gives ownership its sharp edge. Collaboration that is shared or jigsaw-shaped keeps it from dissolving. Autonomy protects it from orders and bureaucracy. Put together, a group can keep the excitement of a personal project, and Graham reads much of organizational history this way.\n\nCompanies and universities come at the ideal from opposite sides. Companies require collaboration and sometimes manage to let skaters skate. Universities require independent research and let people collaborate as much as they like.",
+      "q": "the history of successful organizations is partly the history of techniques for preserving that excitement.",
+      "p": "para. 15"
+     }
+    ]
+   },
+   {
+    "t": "Skating thrives on new problems",
+    "l": "Fresh work is easy to feel ownership of, which is a big part of why startups and side projects pay off so well.",
+    "c": [
+     {
+      "t": "New things feel like yours",
+      "l": "Programmers love rewriting code from scratch because it's far more rewarding, and that can make them more productive overall.",
+      "b": "Managers worry when programmers rebuild things that already exist, and counted in characters typed it's wasteful. But writing code from scratch is so much more rewarding that a good programmer can come out ahead. Graham suggests capitalism helps here: companies can't use each other's code, so each writes its own, which often turns out better.\n\nHe imagines a company that always gave its best new programmers a clean sheet, perhaps a software backbone defining a game with clear rules for which each programmer writes their own player. Such a company could stay young forever."
+     },
+     {
+      "t": "Startups get a double productivity boost",
+      "l": "Unsolved problems are worth more, and they also draw skaters and let them skate all day.",
+      "q": "you get a double increase in productivity: when you're doing a clean-sheet design, it's easier to recruit skaters, and they get to spend all their time skating.",
+      "p": "para. 19"
+     },
+     {
+      "t": "No boss: startups and open source",
+      "l": "You can get full autonomy by being the boss yourself or by working on projects outside your job, and the two connect.",
+      "b": "Startups and open source projects sit at opposite ends financially, but both are often run by skaters. A wormhole links the two ends: projects done for fun often turn into companies.",
+      "q": "one of the best ways to discover startup ideas is to work on a project just for fun.",
+      "p": "para. 21"
+     },
+     {
+      "t": "Free people on fresh problems pay off most",
+      "l": "Put skaters on unsolved problems with no one in their way and you get unusually valuable work.",
+      "k": "join",
+      "b": "Newness makes it easy to feel ownership. Startups multiply that, because unsolved problems pay more and attract skaters who skate full time. Having no boss guarantees the freedom. This lining up of skating with new problems is one reason startup payoffs are so high."
+     }
+    ]
+   },
+   {
+    "t": "Adults can reclaim skating on purpose",
+    "l": "Grown-ups lose a kid's fearless start, but they gain the power to choose which kind of work they do.",
+    "k": "join",
+    "b": "The other branches lead here. Skating feels like home, school trains it out of us, ownership needs freedom, and new problems reward it. So the practical question is how an adult gets back to it.",
+    "c": [
+     {
+      "t": "Morale is the hard part",
+      "l": "Unpaid projects are hard to keep going because adults worry whether they're wasting time, while kids just plunge in.",
+      "b": "Kids build a treehouse without asking whether it's worthwhile or how it compares to other treehouses. Adults have high standards for 'real' work, and those standards don't always help."
+     },
+     {
+      "t": "The start matters most",
+      "l": "The key moment is going from 'it might be cool to do this' to doing it, and high standards there do real harm.",
+      "b": "A few people start too many projects. Graham suspects far more are scared off by fear of failure from starting projects that would have worked.",
+      "q": "at that point high standards are not merely useless but positively harmful.",
+      "p": "para. 23"
+     },
+     {
+      "t": "Your projects trace back to treehouses",
+      "l": "Knowing your adult projects continue your childhood ones can bring back the careless confidence you had as a kid.",
+      "q": "Remember that careless confidence you had as a kid when starting something new? That would be a powerful thing to recapture.",
+      "p": "para. 24"
+     },
+     {
+      "t": "Adults can see the kinds of work",
+      "l": "Kids get pushed from one kind of work to the next without noticing, while adults know the difference and can choose.",
+      "b": "Adults find it harder to stay confident, but they are more aware of what they're doing and have more control over which kind of work fills their days."
+     },
+     {
+      "t": "Choose deliberately, start carelessly",
+      "l": "The ideal combines an adult's deliberate choice of skating with a kid's carefree way of starting.",
+      "k": "join",
+      "b": "Morale and high standards are what stop adults. Remembering the treehouse brings back the confidence to start. Adult awareness supplies the deliberate choice. Together they give the best of both worlds.",
+      "q": "to be deliberate in choosing to work on projects of our own, and carelessly confident in starting new ones.",
+      "p": "para. 25"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,238 @@
+{
+ "slug": "pg-invtrend",
+ "title": "Startup Investing Trends",
+ "author": "Paul Graham",
+ "year": "2013",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, June 2013. It has no page numbers, so quotes cite the part of the essay they come from or its numbered notes.",
+  "url": "https://paulgraham.com/invtrend.html"
+ },
+ "tree": {
+  "t": "Cheaper, normal startups reward investors who serve founders",
+  "l": "Startups are getting cheaper and more ordinary, so founders gain power, and the investors who win will be the ones who give founders what they want.",
+  "b": "Graham wrote this talk for investors. He asks a blunt question: will investors as a group make more or less money in the future? His answer is more, though not evenly.\n\nTwo forces drive the change. Starting a startup is becoming a normal career choice, and it costs less money than before. That shifts power from investors to founders. It also produces far more startups, many more failures, and a few more giant hits. The investors who adapt to this, by acting like a service founders choose, will do better than ever.",
+  "c": [
+   {
+    "t": "Seen early from inside Y Combinator",
+    "l": "Graham's view comes from running Y Combinator, which had funded 564 startups and so sees funding trends before most people do.",
+    "b": "By mid 2013 YC had funded 564 companies, worth about $11.7 billion in total. The top 10 made up $8.6 billion of that, and about 40 younger ones had a shot at being huge.\n\nYC had also just shrunk its batch from 84 companies to 53. Journalists read this as a sign of some big market story. Graham says the real reason was internal: their way of handling startups scaled badly as numbers grew, like work that grows with the square of the batch size, so they slowed down to redesign it.\n\nHe notes that he quotes fundraising figures only because those are the numbers he has. Revenue is the real test of a startup.",
+    "q": "One consequence of funding such a large number of startups is that we see trends early.",
+    "p": "Opening",
+    "k": "context"
+   },
+   {
+    "t": "Startups are becoming normal and cheap",
+    "l": "Two big forces drive change in startup funding: starting a company is now an ordinary path, and it takes much less money.",
+    "q": "There are two big forces driving change in startup funding: it's becoming cheaper to start a startup, and startups are becoming a more normal thing to do.",
+    "p": "Two forces",
+    "c": [
+     {
+      "t": "A third path after school",
+      "l": "Graduates once had two choices, a job or grad school, and now starting a company has become a real third option.",
+      "b": "When Graham left college in 1986 you could in principle start a company, but it didn't feel possible to start one that would become big. A consulting firm or a niche product, maybe. A future giant, no.\n\nHe thinks going from two paths to three is a social shift that happens only once every few generations, and that it is still near its start. Shifts like this always catch almost everyone by surprise.",
+      "q": "That kind of change, from 2 paths to 3, is the sort of big social shift that only happens once every few generations.",
+      "p": "Two forces",
+      "e": "A computer science graduate who once would have joined IBM by default now seriously weighs launching her own app company instead."
+     },
+     {
+      "t": "Big hierarchies are splitting into networks",
+      "l": "The giant top-down companies of the mid 20th century are slowly being replaced by networks of smaller companies.",
+      "b": "This is not just a Silicon Valley fad. It started decades ago and reaches industries as far away as car making. Graham thinks it has a long way still to run.\n\nIn a note he links it to rising inequality in the US: the person who in 1950 would have managed a division of a big corporation is now the founder of a separate company doing that work, and owns a real share of it.",
+      "q": "The monolithic, hierarchical companies of the mid 20th century are being replaced by networks of smaller companies.",
+      "p": "Two forces",
+      "e": "Car makers buy parts and software from many smaller specialist firms rather than building everything inside one company."
+     },
+     {
+      "t": "Cheapness feeds normality",
+      "l": "Starting a startup needs less money than before, and that falling cost is one reason it feels like a normal thing to do.",
+      "b": "The two forces are linked. When a company needs less up-front cash, starting one is less of a leap, so more ordinary people try it.",
+      "q": "the decreasing cost of starting a startup is one of the reasons startups are becoming a more normal thing to do.",
+      "p": "Two forces"
+     },
+     {
+      "t": "Many more startups, with founders holding leverage",
+      "l": "Together these forces mean there will be far more startups, and their founders will need investors less than before.",
+      "b": "The third path makes more people start companies. The breakup of big firms gives them more room to exist. Cheapness lowers the bar and also removes the main reason founders used to bow to investors. The result sets up everything else in the talk: more companies, and a power balance tilted toward founders.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Founders gain power, yet investors still win",
+    "l": "Founders will keep more of their companies, but investors can still make more money because there will be more great startups to back.",
+    "c": [
+     {
+      "t": "Founders keep more stock and control",
+      "l": "Since startups need less money, founders sell smaller shares and keep more control of their companies.",
+      "b": "Investors still need what founders bring. Founders just need less of what investors bring. So investors will get less stock and less say in each company.",
+      "q": "You still need just as much of their energy and imagination, but they don't need as much of your money.",
+      "p": "Two forces"
+     },
+     {
+      "t": "The 15 big hits a year is no constant",
+      "l": "The number of hugely successful startups each year is limited by how many good founders try, and that number can grow a lot.",
+      "b": "VCs often treat the rule of thumb of about 15 really successful companies a year as a law of nature. Graham disagrees. If technology were the limit, every great startup would be founded the month it became possible, and that does not happen.\n\nThe real limit is the number of good enough founders who actually start companies. Many famous startups began almost by accident, which suggests many equally good ones never happened. There may be 10 to 50 times more potential great founders, so 15 hits a year could become 50 or 100. In a note he adds that a working founder visa could in principle multiply this further, since 95% of people live outside the US.",
+      "q": "So many of the biggest startups almost didn't happen that there must be a lot of equally good startups that actually didn't happen.",
+      "p": "Two forces"
+     },
+     {
+      "t": "Returns come from winners, not cheap prices",
+      "l": "Big returns come from backing companies that do extremely well, not from buying in at low valuations.",
+      "b": "People fear rising valuations will squeeze returns. Graham says that misses where returns come from. If there are more huge winners each year, the best pickers get more hits.\n\nThis makes the VC business more uneven. Firms that can spot and attract top startups will do even better. Weak firms will get the leftovers, as now, but at higher prices.",
+      "q": "High returns don't come from investing at low valuations. They come from investing in the companies that do really well.",
+      "p": "Returns"
+     },
+     {
+      "t": "Serving founders pays better than bossing them",
+      "l": "Evidence already shows investors earn more by supporting founders who stay in charge than by controlling them.",
+      "b": "Founders keeping control longer is not a threat. Graham puts it crudely: investors make more money as the founders' servants than as their bosses. It is a little humbling, but it is good news, because serving founders takes less time than micromanaging them.",
+      "q": "it takes less time to serve founders than to micromanage them.",
+      "p": "Returns"
+     },
+     {
+      "t": "More good stock overall, more for top pickers",
+      "l": "Investors get smaller slices, but the number of great startups grows faster than the slices shrink, and the best pickers gain most.",
+      "b": "Founders keeping more stock shrinks each investor's slice. The growing supply of good founders makes many more slices worth having. Since returns come from winners, more winners means more money for those who can find them. And since founders running things works better, the loss of control costs investors little. Add these up and total desirable stock rises, with the gains flowing to the firms founders want to work with.",
+      "q": "the number of desirable startups will probably grow faster than the percentage they sell to investors shrinks.",
+      "p": "Two forces",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The obelisk becomes a pyramid",
+    "l": "The startup world will grow a little at the top but much more at the bottom, because many more young startups will try and fail.",
+    "q": "What used to be an obelisk will become a pyramid. It will be a little wider at the top, but a lot wider at the bottom.",
+    "p": "Returns",
+    "c": [
+     {
+      "t": "Cheaper failure means more failures",
+      "l": "Starting a startup used to be scary enough to filter people out, and as failure gets cheaper, more people will try and fail.",
+      "b": "Graham says this is not bad. In technology, making failure cheaper often raises the number of failures while still leaving everyone better off overall, because more attempts also produce more successes.",
+      "q": "It's common in technology for an innovation that decreases the cost of failure to increase the number of failures and yet leave you net ahead.",
+      "p": "Returns",
+      "e": "Cheap cloud servers let thousands of tiny companies launch and fold, where once only a few could afford to try."
+     },
+     {
+      "t": "More startups bring more idea clashes",
+      "l": "Good ideas are finite, so more startups means more companies building the same thing at the same time.",
+      "b": "The limit on good ideas is not why there are only 15 big hits a year, but it is still a limit. As startups multiply, clashes grow.\n\nIn a note Graham warns this could change what a startup is. YC tells founders to mostly ignore rivals, because startups compete like runners, each on their own track. If clashes became common, founders might have to fight over the ball like soccer players.",
+      "q": "startups are competitive like running, not like soccer; you don't have to go and steal the ball away from the other team.",
+      "p": "Note 7"
+     },
+     {
+      "t": "A vacuum opens at the earliest stage",
+      "l": "Investors are clustered where they have always been, so the fast-growing base of very young startups is left underserved.",
+      "b": "Picture the investors as their own obelisk sitting on top of the startup obelisk. As the startups spread into a pyramid, the investors stay stuck near the top. That leaves empty space at the bottom, where most of the new volume is.",
+      "p": "Returns"
+     },
+     {
+      "t": "Risk appetite is hard to change",
+      "l": "Existing investment firms struggle to take on new levels of risk, because their comfort with risk is built into their habits and their people.",
+      "b": "Each kind of investor is adapted to a certain degree of risk. That degree is imprinted not only in their procedures but in the personalities of the people who work there, so a firm cannot simply decide to act differently.",
+      "q": "each has its specific degree of risk deeply imprinted on it, not just in the procedures they follow but in the personalities of the people who work there.",
+      "p": "Returns"
+     },
+     {
+      "t": "The new early-stage space belongs to newcomers",
+      "l": "The biggest growth is among the youngest startups, and new investors rather than old firms are the ones likely to fill it.",
+      "b": "Cheaper failure and idea clashes mean hits grow slower than startups, so the pyramid widens mostly at the base. The investor side has not followed, leaving a gap at the bottom. Because old firms can't easily change how much risk they take, the gap is an opening mainly for new investors built for that stage.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Do something founders want",
+    "l": "The best investing opportunities come from fixing what founders complain about, because founders are the investor's real customers.",
+    "q": "the more general recipe is: do something founders want.",
+    "p": "Closing",
+    "k": "join",
+    "b": "This is where the whole talk lands. Founders have more power, more startups exist, and the early stage is underserved. So investors should treat founders as customers and compete to serve them. Graham gives two concrete complaints worth fixing now: investors who take too long to decide, and series A rounds that take too much of the company.",
+    "c": [
+     {
+      "t": "Founder complaints are unsatisfied demand",
+      "l": "When founders grumble about investors, they are pointing to a service nobody is offering yet.",
+      "b": "This turns the usual picture around. Investors often see themselves as the ones choosing. Graham says that in a market where founders hold the upper hand, investors are the sellers and founders the buyers, so the usual business rule applies: find what customers dislike and fix it.",
+      "q": "Founders are your customers, and the things they complain about are unsatisfied demand.",
+      "p": "Closing"
+     },
+     {
+      "t": "Fast angel-sized checks",
+      "l": "An investor who writes small checks and decides very quickly would see nearly every good startup first.",
+      "c": [
+       {
+        "t": "Angels now see the same deals",
+        "l": "Angel investors used to be shut out of the best deals and squeezed by VCs, but now they can reach the same startups VCs do.",
+        "b": "An angel is an individual who invests their own money early. It used to be a bad role: you rarely got into the best companies unless you were lucky, like Andy Bechtolsheim, and later VCs might strip your stock away.\n\nNow events like YC's Demo Day and sites like AngelList give angels the same access as VCs, and they can no longer be pushed out of the company's ownership list.",
+        "q": "And the days when VCs could wash angels out of the cap table are long gone.",
+        "p": "Angels"
+       },
+       {
+        "t": "Fundraising freezes a tiny company",
+        "l": "When a startup is just its founders, everything stops while they raise money, which can take six weeks.",
+        "b": "Few investors grasp this cost. Every meeting, follow-up and negotiation pulls the only people building the product away from building it. That high cost means there is room for a low-cost investor to undercut everyone else, and here low cost means deciding fast.",
+        "p": "Angels"
+       },
+       {
+        "t": "A 24-hour answer wins the first look",
+        "l": "A trusted investor promising a yes or no within a day would be every startup's first stop, while slow investors get approached last or never.",
+        "b": "Graham imagines a reputable investor offering $100k on good terms with an answer in 24 hours. Since angels can now reach good deals and founders badly want fundraising to end, every good startup would come to this investor first.\n\nBad startups would come first too, so the investor still has to pick well. But they would see everything. Investors known for slow decisions or haggling over price get saved for last, and the hottest startups finish raising before they ever get there.",
+        "q": "in the case of the most promising startups, which tend to have an easy time raising money, last can easily become never.",
+        "p": "Angels",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Series A rounds that take less",
+      "l": "VCs make startups sell more of themselves in the series A than founders want, and the firm that stops doing this will win the best deals.",
+      "b": "A series A is usually the first big round led by a venture capital firm. Graham sees it as both the biggest danger and the biggest opportunity for VCs, noting that series A rounds have grown into what used to be series B rounds.",
+      "c": [
+       {
+        "t": "VCs fix the percentage, not the amount",
+        "l": "VCs decide how much of a company they want to own and let competition push up the price, so startups end up taking more money than they need.",
+        "b": "A VC partner who joins a board gives up time that could go to other companies. To make that worthwhile, firms want a big slice, often about 20%. So when many VCs compete, the slice stays fixed and the valuation rises, which means the startup must take more cash.\n\nSome VCs claim the company really needs that much. Others admit their models require owning a certain share. Either way, the amount is not set by what is best for the company.",
+        "q": "They're determined by VCs starting from the amount of the company they want to own, and the market setting the valuation and thus the amount invested.",
+        "p": "Series A"
+       },
+       {
+        "t": "A habit left over from scarcer money",
+        "l": "The VC model was built when founders needed investors badly, and firms kept it after that stopped being true.",
+        "b": "Back then it was natural for founders to sell a big chunk in the series A. The share sold has crept down from about 40% to the 20% VCs now defend, because they are unsure they can profit on less. Graham expects that line to collapse.\n\nHe also doubts the models deserve much faith. In a business where rare successes return a hundred times the money, big wins only need to become a little less rare to make up for buying half as much stock.",
+        "q": "Like a lot of bad things, this didn't happen intentionally.",
+        "p": "Series A"
+       },
+       {
+        "t": "Pressure builds as VCs and founders diverge",
+        "l": "Series A investors are drifting into conflict with the startups they serve, which is risky for them but stores up a big opening.",
+        "b": "Being at odds with your customers tends to come back to bite you. That is the danger. The opportunity is the gap between what the market wants and how VCs work, which acts like stored-up energy waiting to be released by whoever moves first.",
+        "q": "there is now a lot of potential energy built up, as the market has moved away from VCs' traditional business model.",
+        "p": "Series A"
+       },
+       {
+        "t": "The first firm to let the share float wins",
+        "l": "A top VC that starts from what a company needs to raise, and lets its ownership vary, would instantly attract almost all the best startups.",
+        "b": "Fixing the share causes the overfunding. That habit no longer fits a world where founders need less money, and the strain between the two is growing. So the first top firm to sell rounds the way founders want, with no option pool carved only out of the founders' shares, would get the best companies, and that is where the money is. Market forces will win in the end, so it is better to move early and look bold.",
+        "q": "You can't fight market forces forever.",
+        "p": "Series A",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Moving first on founder demand pays",
+      "l": "In each case the investor who breaks ranks to give founders what they want gets first pick of the best startups.",
+      "b": "Seeing complaints as demand tells you where to look. Fast angel checks fix slow decisions and capture the early stage that old firms leave empty. Floating series A shares fix overfunding and capture the top of the market. Both work the same way: founders now choose, so the investor they would choose first wins. Graham suggests VCs might even make more money by doing the right thing.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

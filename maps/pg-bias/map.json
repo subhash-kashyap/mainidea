@@ -1,0 +1,162 @@
+{
+ "slug": "pg-bias",
+ "title": "A Way to Detect Bias",
+ "author": "Paul Graham",
+ "year": "2015",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2015. No page numbers; quotes are cited by paragraph of the essay or by endnote number.",
+  "url": "https://paulgraham.com/bias.html"
+ },
+ "tree": {
+  "t": "Bias shows in how the chosen perform",
+  "l": "If a selection process is unfair to some group, the members of that group who still get picked will do better than everyone else, so you can spot bias just by measuring results.",
+  "b": "Usually people try to prove bias by comparing who applied with who got in. That needs data the selectors keep private.\n\nGraham argues there is a shortcut. Look only at the people who were picked and how they did afterwards. If one group clearly does better, the bar must have been set higher for them.",
+  "q": "it's possible to detect bias in a selection process without knowing anything about the applicant pool.",
+  "p": "para. 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2015, when many people suspected venture capital firms of being biased against female founders.",
+    "b": "Graham ran Y Combinator, which picks startups to fund, so he knew selection processes from the inside. A study published that year by the investment firm First Round Capital gave him a ready-made example. He thanks Sam Altman, Jessica Livingston and Geoff Ralston for reading drafts.",
+    "k": "context"
+   },
+   {
+    "t": "Bias means a higher bar for some",
+    "l": "Being biased against a group simply means making it harder for that group to get through.",
+    "c": [
+     {
+      "t": "The unfavoured must be better to pass",
+      "l": "If the gate is harder for one group, only its stronger members make it through.",
+      "b": "Picture two queues at a door. In one queue you need a score of 70 to enter, in the other a score of 80. Everyone who gets in from the second queue scored at least 80.",
+      "q": "Which means applicants of type x have to be better to get selected than applicants not of type x.",
+      "p": "para. 3"
+     },
+     {
+      "t": "So the survivors outperform",
+      "l": "Because they cleared a higher bar, the selected members of the disfavoured group will do better than the other selected people once they're in.",
+      "e": "If a school quietly demands higher grades from students of one town, the students from that town who get admitted will tend to top the class."
+     },
+     {
+      "t": "Outperformance is what bias means",
+      "l": "Finding that a selected group outperforms isn't just a clue to bias. It is the bias, seen from the other side.",
+      "b": "The first two steps lead here. A higher bar produces stronger survivors, so stronger survivors are the visible trace of a higher bar. Graham insists this is a definition, not a rule of thumb that might happen to work.",
+      "q": "This is not just a heuristic for detecting bias. It's what bias means.",
+      "p": "para. 4",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The test needs certain conditions",
+    "l": "The method only works when a few specific things are true about the people and the measurement.",
+    "c": [
+     {
+      "t": "A random sample of the selected",
+      "l": "You need data on all the people who were picked, or at least a fair random slice of them.",
+      "b": "If you only see the famous successes, or only the failures, the comparison between groups is skewed before you start."
+     },
+     {
+      "t": "Performance is actually measured",
+      "l": "There has to be some later outcome you can count, like returns, sales or grades.",
+      "b": "Some fields have this naturally. Investing has returns. Others have no clear score, and there the method can't be used."
+     },
+     {
+      "t": "Groups start with equal ability",
+      "l": "The groups being compared must have roughly the same spread of talent to begin with.",
+      "b": "If one group really were more able on average, its members would outperform even under a fair process, and you'd mistake talent for bias."
+     },
+     {
+      "t": "The measure itself must be fair",
+      "l": "The way you score performance can't be distorted by the very bias you're looking for.",
+      "q": "And in particular it must not be invalidated by the bias you're trying to measure.",
+      "p": "para. 4",
+      "e": "If biased managers also write the performance reviews, the reviews can't reveal their bias."
+     },
+     {
+      "t": "Same criteria for every group",
+      "l": "The selectors must be looking for the same quality in everyone, just with different thresholds.",
+      "q": "This technique wouldn't work if the selection process looked for different things from different types of applicants, for example, if an employer hired men based on their ability but women based on their appearance.",
+      "p": "Note 1"
+     },
+     {
+      "t": "When these hold, results alone suffice",
+      "l": "Given these conditions, you can judge fairness from outcomes without ever seeing who applied.",
+      "b": "Random sampling and real measurement make the comparison possible. Equal starting ability, a fair measure and shared criteria rule out the other explanations for one group doing better. What remains is the bar itself.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "First Round accidentally measured itself",
+    "l": "A venture firm's study of its own startups ended up showing its own bias against female founders.",
+    "c": [
+     {
+      "t": "Female-founded startups beat others by 63%",
+      "l": "First Round Capital found that, among companies it had funded, those with a female founder did 63% better.",
+      "b": "By Graham's logic, this means women had to clear a higher bar to get First Round's money in the first place."
+     },
+     {
+      "t": "Their sample was their own choices",
+      "l": "Because the study only covered companies First Round itself picked, it told them about their picking, not about startups in general.",
+      "q": "they were producing a study not of startup trends but of their own biases when selecting companies.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Dropping Uber was a mistake",
+      "l": "The study left out its single biggest winner, Uber, which skews results in a field where a few giant hits are everything.",
+      "b": "Paul Buchheit pointed this out. In many studies it's sensible to drop extreme cases. But startup investing makes its money almost entirely from rare huge successes, so removing one hides the thing that matters most.",
+      "q": "studies of returns from startup investing, which is all about hitting outliers, are not one of them.",
+      "p": "Note 2"
+     },
+     {
+      "t": "A portfolio is a mirror of the picker",
+      "l": "Any group's record of who it chose, and how they did, quietly reveals the group's own biases.",
+      "b": "The 63% figure shows the pattern. Limiting the data to their own picks turned it into a self-portrait. The Uber note warns that the mirror only works if you look at the whole of it.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Outsiders can now audit gatekeepers",
+    "l": "Since the method only needs data about who was picked and how they did, people outside an organisation can check it for bias without its help.",
+    "c": [
+     {
+      "t": "Applicant data stays locked away",
+      "l": "Organisations guard the list of who applied, which used to block any outside check on fairness."
+     },
+     {
+      "t": "Data on the chosen is public",
+      "l": "Who got hired, funded or admitted is often already out in the open, waiting to be collected.",
+      "q": "nowadays data about who gets selected is often publicly available to anyone who takes the trouble to aggregate it.",
+      "p": "para. 7",
+      "e": "Anyone can list the startups a venture firm has backed from press releases and its own website."
+     },
+     {
+      "t": "Such studies are rare so far",
+      "l": "Hardly anyone runs this kind of analysis, which is why the idea surprises people.",
+      "b": "Even First Round didn't realise it had done one. Graham expects that to change as the needed data becomes easier to gather."
+     },
+     {
+      "t": "Bias can be checked without permission",
+      "l": "Selectors can no longer hide bias by keeping applicant data private, because anyone can test them on outcomes.",
+      "b": "The locked-away applicant lists used to be the barrier. Public data on who was chosen gets around it. The rarity of such studies means there is plenty of room to start doing them. Together these make the method a tool for third parties, whether the selectors like it or not.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Results expose gatekeepers from outside",
+    "l": "Because unfairness leaves its mark on how the chosen perform, anyone with outcome data can hold selectors to account.",
+    "b": "The definition of bias supplies the logic. The conditions keep the test honest. The First Round case shows it working by accident. Public data on who gets picked lets outsiders run it on purpose.",
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

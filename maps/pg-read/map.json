@@ -1,0 +1,173 @@
+{
+ "slug": "pg-read",
+ "title": "The Need to Read",
+ "author": "Paul Graham",
+ "year": "2022",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, November 2022. The text has no page numbers, so quotes are cited by paragraph number (counting from the first paragraph after the date) or by note number.",
+  "url": "https://paulgraham.com/read.html"
+ },
+ "tree": {
+  "t": "Reading can't be replaced, because it trains thinking",
+  "l": "Reading teaches you to write, and writing is how you think through hard problems, so anyone who wants ideas needs to read.",
+  "b": "Graham's essay is a short chain of claims. Reading well makes you write well. Writing well lets you think well. So a world that swapped reading for some faster way of loading facts would lose more than it gained.\n\nThe catch is that this only matters for one kind of person. If you just want facts, other routes may work. If you want to come up with new ideas, they won't.",
+  "q": "You can't think well without writing well, and you can't write well without reading well.",
+  "p": "para 7",
+  "c": [
+   {
+    "t": "Science fiction dreamed of skipping reading",
+    "l": "The books Graham read as a kid imagined knowledge being loaded straight into the brain, with no reading at all.",
+    "k": "context",
+    "b": "In that old science fiction, reading was a slow, outdated chore. Some machine or \"tape\" would copy knowledge into your head the way you install software on a computer.\n\nGraham starts there because it's the cleanest version of the question: if we could get knowledge without reading, would we lose anything? His answer is that such a machine is unlikely any time soon, and that even if it existed, it would not be enough.",
+    "q": "Mysterious \"tapes\" would load it into one's brain like a program being loaded into a computer.",
+    "p": "para 1"
+   },
+   {
+    "t": "Reading teaches writing, not just its subject",
+    "l": "Every time you read about something, you also pick up, without trying, how good writing works.",
+    "q": "Reading about x doesn't just teach you about x; it also teaches you how to write.",
+    "p": "para 2",
+    "c": [
+     {
+      "t": "Content is only half of what reading gives",
+      "l": "A book about history teaches history, but it also shows you sentences, structure and argument in action.",
+      "b": "This second lesson is why a knowledge-loading machine would fall short. It might hand you the facts about x, but it would skip the side lesson in how to put ideas into words.",
+      "e": "Someone who reads lots of well-written science articles gets better at explaining things clearly, even if they never study writing."
+     },
+     {
+      "t": "Hearing a book teaches writing less",
+      "l": "Audiobooks give you examples of good writing, but you learn less about writing from listening than from reading the page yourself.",
+      "q": "having them read to you doesn't teach you as much about writing as reading them yourself.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Read skillfully, and read good things",
+      "l": "Reading \"well\" means two things: being good at reading, and choosing writing that is worth reading.",
+      "b": "Graham says he means the word \"well\" in both senses. Bad books teach bad habits, and even good books teach little if you read them carelessly.",
+      "c": [
+       {
+        "t": "Good at reading means pulling out meaning",
+        "l": "The skill that matters isn't decoding words fast, it's understanding what the words are really saying.",
+        "q": "You don't have to be good at extracting words from the page so much as extracting meaning from the words.",
+        "p": "Note 2"
+       },
+       {
+        "t": "What you read shapes how you write",
+        "l": "Since reading is where you learn to write, the quality of what you read sets the quality you can reach.",
+        "e": "A student raised on clear, sharp essays writes differently from one raised on padded textbook prose."
+       },
+       {
+        "t": "Close reading of good writing is the training",
+        "l": "Understanding strong writing deeply is what actually builds your own writing ability.",
+        "k": "join",
+        "b": "Skill alone, applied to weak material, has little to absorb. Good material, skimmed for words, gets wasted. Only the two together give you the full lesson in how a good writer thinks on the page."
+       }
+      ]
+     },
+     {
+      "t": "Reading is the apprenticeship for writing",
+      "l": "You learn to write mainly by reading carefully, the way an apprentice learns by watching a master.",
+      "k": "join",
+      "b": "The hidden writing lesson inside every book, the fact that eyes on the page teach more than ears, and the need to read skillfully and read good things all point the same way. Reading is where writing ability comes from, so removing reading removes the training."
+     }
+    ]
+   },
+   {
+    "t": "Writing is a way to have ideas",
+    "l": "Writing doesn't just record thoughts you already had, it produces new ones.",
+    "q": "writing is not just a way to convey ideas, but also a way to have them.",
+    "p": "para 4",
+    "c": [
+     {
+      "t": "Good writing is not a transcript",
+      "l": "Good writers don't finish their thinking and then copy it down. They find new things while they write.",
+      "q": "A good writer will almost always discover new things in the process of writing.",
+      "p": "para 5",
+      "e": "You start an email explaining why a plan will work and realize halfway through that one step doesn't hold up."
+     },
+     {
+      "t": "Talking helps, but doesn't replace writing",
+      "l": "Discussing ideas with people develops them, yet you still discover more once you sit down to write.",
+      "b": "Graham knows of no substitute for this kind of discovery. Conversation is useful, but it doesn't make the writing step unnecessary. Writing forces you to be precise and complete in a way talk lets you avoid."
+     },
+     {
+      "t": "Some thinking happens only in writing",
+      "l": "There is a kind of thinking you can only do by writing, so poor writers can't do it.",
+      "k": "join",
+      "q": "There is a kind of thinking that can only be done by writing.",
+      "p": "para 5",
+      "b": "Because writers discover things while writing, and because talking doesn't stand in for that discovery, writing turns out to be a thinking tool in its own right, not just a way to deliver results."
+     }
+    ]
+   },
+   {
+    "t": "Writing matters most for messy problems",
+    "l": "Not every problem needs writing, but complicated, poorly defined ones almost always do.",
+    "c": [
+     {
+      "t": "Shallow problems don't need writing",
+      "l": "If you don't have to go deep into a problem, you can solve it in your head.",
+      "e": "Deciding which route to drive to a friend's house."
+     },
+     {
+      "t": "Physical fit problems don't need writing",
+      "l": "Working out how two machine parts should fit together is something writing about it rarely helps.",
+      "b": "Some problems are spatial or hands-on. Words are a poor tool for them, and sketches or handling the parts do better."
+     },
+     {
+      "t": "Formal problems can be solved mentally",
+      "l": "When a problem can be stated precisely, like a math puzzle, you can sometimes solve it without writing prose.",
+      "b": "A formal problem already has its structure spelled out. The hard work of figuring out what the problem even is has been done."
+     },
+     {
+      "t": "Ill-defined problems call for writing",
+      "l": "When a problem is complicated and its shape is unclear, writing about it almost always helps.",
+      "q": "if you need to solve a complicated, ill-defined problem, it will almost always help to write about it.",
+      "p": "para 6",
+      "e": "Figuring out why a business is losing customers, where the question itself keeps shifting as you look at it."
+     },
+     {
+      "t": "Poor writers are handicapped on hard problems",
+      "l": "Someone who writes badly will almost always struggle with the complicated, messy problems that matter most.",
+      "k": "join",
+      "b": "The exceptions (shallow, physical and formal problems) show where writing isn't needed. What's left is the hard, vague kind of problem, and that is exactly where writing gives an edge. So being bad at writing is a real handicap where it counts."
+     }
+    ]
+   },
+   {
+    "t": "Want ideas? You can't skip reading",
+    "l": "People after information may find shortcuts, but people who want ideas have to read.",
+    "k": "join",
+    "q": "People who just want information may find other ways to get it. But people who want to have ideas can't afford to.",
+    "p": "para 8",
+    "b": "Put the branches together. Reading trains writing. Writing is a way of thinking you can't get elsewhere. That thinking is what hard, messy problems need. So the chain runs from reading all the way to having ideas.",
+    "c": [
+     {
+      "t": "Information can travel by other routes",
+      "l": "If all you want is facts, videos, conversations or some future knowledge machine might deliver them.",
+      "b": "Graham doesn't argue that reading is the only way to learn facts. A replacement for reading could, in principle, hand over information."
+     },
+     {
+      "t": "Ideas depend on the reading-writing chain",
+      "l": "New ideas come from writing, and writing skill comes from reading, so ideas can't bypass reading.",
+      "b": "A shortcut that delivers facts would skip the side lesson in writing, and with it the kind of thinking that only writing makes possible."
+     },
+     {
+      "t": "Reading is what thinkers can't give up",
+      "l": "For anyone who wants to think originally, reading stays necessary even if faster ways to learn facts appear.",
+      "k": "join",
+      "b": "Information has other routes, but ideas run through writing, which runs through reading. So the people who most need reading are the ones trying to have new ideas, and for them no shortcut works.",
+      "e": "A founder who only skims summaries may know the facts, but will find it harder to reason through a new, murky strategy question than one who reads and writes deeply."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

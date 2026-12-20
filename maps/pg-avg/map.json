@@ -1,0 +1,249 @@
+{
+ "slug": "pg-avg",
+ "title": "Beating the Averages",
+ "author": "Paul Graham",
+ "year": "2001",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com (April 2001, revised April 2003). It has no page numbers, so citations give the essay's section headings.",
+  "url": "https://paulgraham.com/avg.html"
+ },
+ "tree": {
+  "t": "Power rivals can't see is the best edge",
+  "l": "A startup can win by using a more powerful programming language, like Lisp, that its competitors don't understand and won't adopt.",
+  "b": "Graham argues from his own startup. He and Robert Morris built their software in Lisp. That let them move faster than about twenty to thirty competitors, who never worked out why.\n\nThe argument has three steps. Startups must do something unusual to survive. Programming languages really do differ in power. And most programmers can't see that difference, because the language they know shapes how they think. Put together, this means a powerful but unfashionable tool can stay a private advantage for years.",
+  "q": "In business, there is nothing more valuable than a technical advantage your competitors don't understand.",
+  "p": "The Secret Weapon",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham co-founded Viaweb in 1995, wrote it mostly in Lisp, sold it to Yahoo, and later told the story in a 2001 talk.",
+    "k": "context",
+    "b": "Viaweb let shop owners build online stores using ordinary web pages. The software ran on Viaweb's servers, not on the user's computer. Graham believes it was the first web-based application, and the company's name comes from that: software that works *via the Web*.\n\nThe store editor was written in Lisp. At the time Lisp was used mostly in universities and research labs. Yahoo bought the company in 1998 and renamed the product Yahoo Store. The essay comes from a talk at the 2001 Franz Developer Symposium, a gathering of Lisp users."
+   },
+   {
+    "t": "Pick tools by results, not by fashion",
+    "l": "A startup has to choose technology for what works best, because copying everyone else leads to average results, and for startups average means failure.",
+    "c": [
+     {
+      "t": "If a tool makes you better, use it",
+      "l": "The usual advice says Lisp will make you a better programmer but you won't use it, and that makes no sense.",
+      "b": "Eric Raymond's essay \"How to Become a Hacker\" treats Lisp like Latin: worth learning to improve your mind, not something you actually use. Graham says the comparison breaks down. Nobody speaks Latin, but a computer runs whatever language you give it.\n\nSo if Lisp really produces better programmers, you should write your programs in it. If it doesn't, why learn it at all?",
+      "e": "A painter offered a brush that makes him paint better would use it in every painting, not keep it in a drawer."
+     },
+     {
+      "t": "Ignore what everyone else is using",
+      "l": "Knowing that everyone else writes in C++ or Perl tells you nothing about which language is best.",
+      "b": "Graham's quip is that if you picked technology by popularity, you'd be running Windows. The only question that matters is what will work best for the job."
+     },
+     {
+      "t": "Average performance means going out of business",
+      "l": "Fewer than half of startups survive, so a startup that does what the typical startup does should expect to die.",
+      "b": "An average big company grows about ten percent a year, and a big company that copies the others can expect roughly that. A startup is different. Its outcome is close to all or nothing, so it has to do something unusual to have a chance.",
+      "q": "If you do everything the way the average startup does it, you should expect average performance. The problem here is, average performance means that you'll go out of business.",
+      "p": "The Secret Weapon"
+     },
+     {
+      "t": "Server software frees the language choice",
+      "l": "When your software runs only on your own machines, you no longer have to write it in the operating system's language.",
+      "b": "Desktop software was strongly pushed toward the language of the operating system, which at the time meant C. Web software runs on servers you control, so any language will do. That freedom brings a new job: you now have to decide which language to use. Companies that act as if nothing has changed may find that their rivals did notice.",
+      "q": "when you're writing software that only has to run on your own servers, you can use any language you want.",
+      "p": "The Secret Weapon"
+     },
+     {
+      "t": "Freedom of choice becomes a bet worth making",
+      "l": "A startup that must be odd, and is now free to pick any language, should deliberately pick the best one.",
+      "k": "join",
+      "b": "The Latin contradiction shows that the usual advice is confused. Ignoring the crowd clears that confusion away. The survival numbers show that playing it safe is the real risk. Web servers supply the opportunity. Together they turned the language choice into a real business decision, and Graham and Morris chose Lisp."
+     }
+    ]
+   },
+   {
+    "t": "The Lisp experiment worked",
+    "l": "Viaweb bet that Lisp would let a tiny team build features faster and cheaper than anyone else, and the bet paid off.",
+    "c": [
+     {
+      "t": "The hypothesis: faster, smaller, cheaper",
+      "l": "Lisp should let them build features faster, do things rivals couldn't, and need fewer programmers, so they could sell a better product for less.",
+      "b": "Graham and Morris knew nothing about marketing, hiring, raising money or finding customers. The one thing they were good at was writing software, so they took every software advantage they could get. Server software made speed count for even more, because a new feature could go live the moment it was finished."
+     },
+     {
+      "t": "Matching rivals' features in a day or two",
+      "l": "Viaweb stayed so far ahead that it could copy a competitor's newly announced feature before journalists even called to ask about it.",
+      "b": "Viaweb's rivals offered cgi scripts, simple programs that run on a server each time a web page is requested. Viaweb offered a store builder that ran on the server but felt like a desktop program, showing you the page as you edited it (\"wysiwyg\", what you see is what you get).",
+      "q": "with Lisp our development cycle was so fast that we could sometimes duplicate a new feature within a day or two of a competitor announcing it in a press release.",
+      "p": "The Secret Weapon"
+     },
+     {
+      "t": "Keep the secret weapon hidden",
+      "l": "Viaweb never mentioned Lisp in public, because a startup should give competitors as little information as possible.",
+      "b": "Graham compares Lisp to the assassin in *The Day of the Jackal*, who walks past the police disguised as an old man on crutches. Lisp's reputation as a weird AI language full of parentheses worked the same way: it made the real weapon look harmless.\n\nIn a footnote, Robert Morris argues the secrecy wasn't needed. Even if rivals had known about Lisp, they wouldn't have understood why it mattered: \"If they were that smart they'd already be programming in Lisp.\"",
+      "q": "In business, as in war, surprise is worth as much as force.",
+      "p": "The Secret Weapon"
+     },
+     {
+      "t": "Customers judged by results",
+      "l": "Users didn't care what language Viaweb used, but they noticed that it let them build good-looking stores in minutes, and they told their friends.",
+      "b": "Growth came mostly by word of mouth. Viaweb had about 70 stores at the end of 1996, 500 at the end of 1997, and 1,070 when Yahoo bought it six months later. As Yahoo Store it went on to dominate its market and became one of Yahoo's more profitable parts.",
+      "q": "The people who understood our technology best were the customers.",
+      "p": "The Secret Weapon"
+     },
+     {
+      "t": "A hidden speed edge wins all-or-nothing markets",
+      "l": "Faster development that rivals can't explain becomes market dominance, because customers reward results and competitors never find out where the results come from.",
+      "k": "join",
+      "b": "The hypothesis predicted the edge. The feature race showed it was real. Secrecy kept it out of competitors' reach. Customers turned it into growth. This raises the obvious question the essay answers next: why was Lisp so much faster, and why didn't anyone else see it?"
+     }
+    ]
+   },
+   {
+    "t": "Languages differ in power, but few can see it",
+    "l": "Some programming languages really are more powerful than others, yet programmers judge every language from inside the one they already think in.",
+    "c": [
+     {
+      "t": "Power is a continuum, not two camps",
+      "l": "There is no clean line between low-level and high-level languages, and high-level languages are far from equal to one another.",
+      "b": "Almost everyone agrees that machine language is weaker than a high-level language. By convention, though, people treat all high-level languages as equivalent. They aren't. Cobol is probably closer to machine language than Python is, and most Perl programmers agree that Perl 5, which added closures, beats Perl 4.\n\nIn a footnote Graham makes \"power\" more precise. Every language can technically compute anything (they are *Turing equivalent*), but that isn't what programmers mean. A feature counts as real power when the weaker language could only get it by having an interpreter for the stronger language written in it. Something a short helper function could add doesn't count.",
+      "q": "Would anyone seriously argue that Cobol is equivalent in power to, say, Python?",
+      "p": "The Blub Paradox",
+      "e": "A built-in function for removing spaces from text adds little, because you can write one yourself. Recursion is different: if a language lacks it, no library can supply it."
+     },
+     {
+      "t": "Use the most powerful language you can",
+      "l": "For most application software, choosing a weaker language is the same mistake as writing in machine language, just a smaller one.",
+      "b": "Graham lists real exceptions. If the program must work closely with code in another language, matching that language can make sense. Simple number crunching may run slightly faster in a less abstract language. A short throwaway script can just use whichever language has the best ready-made functions. Outside those cases, pick the most powerful language that is reasonably efficient.",
+      "q": "if you have a choice of several languages, it is, all other things being equal, a mistake to program in anything but the most powerful one.",
+      "p": "The Blub Paradox"
+     },
+     {
+      "t": "Looking up, you see only weirdness",
+      "l": "A programmer using a middling language, called Blub here, can spot what weaker languages lack, but sees stronger languages only as odd.",
+      "b": "Blub is an imaginary language in the middle of the power scale. Graham uses it so as not to offend fans of any real language. The Blub programmer looks down at Cobol and asks how anyone gets work done without his favorite feature. Looking up at more powerful languages, he sees no missing features of his own. He sees languages about as good as Blub, with strange extra stuff added.",
+      "q": "But when our hypothetical Blub programmer looks in the other direction, up the power continuum, he doesn't realize he's looking up. What he sees are merely weird languages.",
+      "p": "The Blub Paradox"
+     },
+     {
+      "t": "You don't miss what you can't think",
+      "l": "As a teenager Graham was an expert in Basic, a language without recursion, and never noticed anything was missing.",
+      "b": "Recursion means a function calling itself. It is now hard for him to imagine programming without it. At the time, though, he thought in Basic, so the gap was invisible to him. A language limits what problems you even think of trying to solve.",
+      "q": "I didn't miss it at the time. I thought in Basic.",
+      "p": "The Blub Paradox"
+     },
+     {
+      "t": "Only those at the top see all the gaps",
+      "l": "Most programmers' opinions about languages can't be trusted, because each is satisfied with the language that shapes their own thinking.",
+      "k": "join",
+      "b": "Power varies along a scale. The best rule is to climb as high as you can. But the Blub view and the Basic story show that each programmer sees the scale only below themselves. So only people who understand the most powerful language can see every difference. Graham thinks this is what Raymond meant when he said Lisp makes you a better programmer. It is also why most competitors will never chase a better language."
+     }
+    ]
+   },
+   {
+    "t": "Macros put Lisp at the top",
+    "l": "Lisp's macros, which let programs write programs, are the feature Graham can't imagine working without.",
+    "c": [
+     {
+      "t": "The parentheses mean Lisp has no syntax",
+      "l": "Lisp code is written directly as the tree structures other languages build internally while reading code, and your program can work with those trees.",
+      "b": "A compiler first turns code into a *parse tree*, a structure showing how the pieces of the code fit together. In most languages this tree stays hidden inside the compiler. In Lisp, all those parentheses mean you are writing the parse tree yourself, and your code is made of ordinary Lisp data that other code can walk through and change.",
+      "q": "what's really going on is not so much that Lisp has a strange syntax as that Lisp has no syntax.",
+      "p": "The Blub Paradox"
+     },
+     {
+      "t": "Macros are programs that write programs",
+      "l": "Since code is data, a Lisp program can generate new code, and that ability is what Lisp macros give you.",
+      "b": "Many languages have something called a macro, but Lisp's are different because they work on the code's actual structure, not just on its text. Graham doesn't show an example, because it would look like gibberish to a non-Lisp reader. His own Lisp textbook doesn't reach macros until page 160. He adds that macros get much of their strength from other Lisp features, such as closures, working alongside them.",
+      "q": "In Lisp, these programs are called macros. They are programs that write programs.",
+      "p": "The Blub Paradox"
+     },
+     {
+      "t": "A quarter of Viaweb's code was macros",
+      "l": "Roughly 20 to 25 percent of the Viaweb editor was macros, which suggests that much of the code did things other languages can't easily do.",
+      "b": "Macros are harder to write than ordinary functions, and using them when you don't need to is considered bad style. So each one was there because it had to be. And this wasn't code written for fun. A tiny startup wrote it under pressure to stay ahead of its competitors.",
+      "q": "at least 20-25% of the code in this program is doing things that you can't easily do in any other language.",
+      "p": "The Blub Paradox"
+     },
+     {
+      "t": "The odd syntax hides the real advantage",
+      "l": "The parentheses that make Lisp look strange are the very thing that makes Viaweb's hard-to-copy features possible.",
+      "k": "join",
+      "b": "Code as data makes macros possible. Macros made up a large share of Viaweb's code. That code did things competitors couldn't match. Graham invites the reader to connect these, returning to his image of the old man on crutches who is more dangerous than he looks."
+     }
+    ]
+   },
+   {
+    "t": "Language habits move like an iceberg",
+    "l": "Programmers change languages far more slowly than hardware changes, so the language most people use stays decades behind the best available.",
+    "c": [
+     {
+      "t": "Half technology, half religion",
+      "l": "A programming language isn't just a tool but something programmers think in, so they defend it the way people defend beliefs.",
+      "b": "This is why most comparisons of languages turn into either religious wars or textbooks so neutral they read like anthropology. Graham insists the question is only half religious: there is real substance there, especially for anyone designing a new language.",
+      "q": "They're half technology and half religion.",
+      "p": "Aikido for Startups"
+     },
+     {
+      "t": "Practice lags hardware by decades",
+      "l": "Programming habits usually run ten to twenty years behind what computer chips make possible.",
+      "b": "MIT was using high-level languages in the early 1960s, yet many companies wrote machine language into the 1980s. Graham suspects some stopped only when RISC chips, which were designed for compilers rather than for human programmers, finally made writing machine language by hand impractical.",
+      "q": "programming practice is usually ten to twenty years behind the processor.",
+      "p": "Aikido for Startups"
+     },
+     {
+      "t": "Lisp's old ideas are still arriving",
+      "l": "Features Lisp introduced decades ago are only slowly reaching mainstream languages, and macros haven't arrived at all.",
+      "b": "- **Garbage collection** (the language cleaning up unused memory for you), around 1960: now widely accepted.\n- **Runtime typing** (checking the kinds of data while the program runs): growing in popularity.\n- **Lexical closures** (functions that carry their surroundings with them), early 1970s: just barely noticed.\n- **Macros**, mid 1960s: still uncharted territory."
+     },
+     {
+      "t": "The median language won't catch up soon",
+      "l": "The language the typical programmer uses has huge momentum and drifts very slowly, so a lead in language power can last for years.",
+      "k": "join",
+      "b": "Because languages are what people think in, habits fall behind the hardware, and Lisp's track record shows how slow the catch-up is. So a startup using Lisp can expect most of its rivals to keep not getting it.",
+      "q": "the median language, meaning whatever language the median programmer uses, moves as slow as an iceberg.",
+      "p": "Aikido for Startups"
+     }
+    ]
+   },
+   {
+    "t": "Aikido: turn the crowd's inertia against rivals",
+    "l": "Instead of fighting the slow-moving mainstream, a startup can use that slowness as a weapon, picking technology competitors are too stuck to match.",
+    "k": "join",
+    "b": "This joins every branch. Startups must be odd. Viaweb proved a language edge can win a market. The Blub paradox explains why rivals can't see the edge. Macros are where the edge comes from. The iceberg pace means it will last. Aikido is a martial art that uses an attacker's own force against them, and Graham applies the same move to the mainstream's momentum.",
+    "q": "like a practitioner of Aikido, you can use it against your opponents.",
+    "p": "Aikido for Startups",
+    "c": [
+     {
+      "t": "Startups can do what big companies can't",
+      "l": "Inside a big company a manager will resist an unfashionable language, but a young startup has no such boss in the way.",
+      "b": "Graham's \"pointy-haired boss\" (from the Dilbert comic strip) has just read that some other language is about to take over the world, as people said of Ada twenty years earlier. A startup without that layer of management can actually choose the powerful tool."
+     },
+     {
+      "t": "Read your competitors' job listings",
+      "l": "Job ads reveal what technology a rival really uses, which tells you how dangerous they are.",
+      "b": "Most of a company's website is filler, but a job ad has to be specific or the wrong people apply. Graham's scale while running Viaweb:\n\n- Wants Oracle experience: safe, nothing to fear.\n- Wants C++ or Java: still safe.\n- Wants Perl or Python: a bit frightening, since real hackers may be running the technical side.\n- Wants Lisp hackers: really worrying.",
+      "q": "The more of an IT flavor the job descriptions had, the less dangerous the company was.",
+      "p": "Aikido for Startups"
+     },
+     {
+      "t": "Reassure believers, don't convert skeptics",
+      "l": "The essay isn't meant to talk anyone into Lisp, but to tell people already drawn to it that being unpopular is fine.",
+      "b": "Graham doesn't expect to convince anyone over 25 to learn Lisp, since the Blub paradox predicts they won't. His audience is people who already sense Lisp is powerful but worry because so few use it. His advice to them: don't fear that it isn't widely understood. Hope it stays that way."
+     },
+     {
+      "t": "Unpopularity multiplies the power",
+      "l": "A powerful tool is worth even more when competitors don't understand it, because they can neither copy it nor see it coming.",
+      "k": "join",
+      "b": "Startup freedom lets you pick the tool. Job listings show which rivals are stuck in Blub. Speaking only to those already interested keeps the edge from spreading. Together they turn the mainstream's slowness from a worry into an asset. In Graham's view, the rarity of Lisp makes its power larger, not smaller.",
+      "q": "Lisp's power is multiplied by the fact that your competitors don't get it.",
+      "p": "Aikido for Startups"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

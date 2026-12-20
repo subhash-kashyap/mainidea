@@ -1,0 +1,202 @@
+{
+ "slug": "pg-want",
+ "title": "What You (Want to)* Want",
+ "author": "Paul Graham",
+ "year": "2022",
+ "kind": "essay",
+ "themes": [
+  "Mind and consciousness",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, November 2022. No page numbers; cited by paragraph of the main text (para. 1 to 7) or by endnote (Note 1, Note 2).",
+  "url": "https://paulgraham.com/want.html"
+ },
+ "tree": {
+  "t": "Free to act, but your wants bottom out",
+  "l": "You control what you do, and you can even reshape some of your wants, but somewhere up the ladder of wanting there is a want you don't control.",
+  "b": "Graham tackles an old puzzle: how can a machine made of matter feel free to choose? His answer is a ladder. You do what you want. Sometimes you can change what you want, because you *want to want* something else. Sometimes you can even change that.\n\nBut each step up is rarer and harder, and at some level the climbing stops. There is always a want you didn't pick. That is where your freedom ends and the machine takes over.",
+  "q": "You can do what you want, but there's some statement of the form \"you can't (want to)* want what you want\" that's true.",
+  "p": "para. 7",
+  "c": [
+   {
+    "t": "A nine-year-old looking for a loophole",
+    "l": "Graham started puzzling over free will as a kid who hoped it might get him out of trouble.",
+    "b": "At about 9, often in trouble with adults, he wondered if he could argue he wasn't responsible for what he did, since he was just matter following rules. That hope faded, but the puzzle stayed with him for decades and became this essay.",
+    "q": "it seemed to me that there might possibly be some way to get out of trouble by arguing that I wasn't responsible for my actions.",
+    "p": "para. 1",
+    "k": "context"
+   },
+   {
+    "t": "The clash between matter and choice",
+    "l": "We are physical things that follow physical laws, yet we feel free to do whatever we like.",
+    "q": "How do you reconcile being a machine made of matter with the feeling that you're free to choose what you do?",
+    "p": "para. 1",
+    "c": [
+     {
+      "t": "Matter behaves predictably",
+      "l": "Your body and brain are made of stuff that follows rules, so in principle what you do could be worked out in advance.",
+      "e": "A ball rolling down a ramp doesn't decide where to go. The worry is that you are a very complicated version of that ball."
+     },
+     {
+      "t": "Yet choosing feels completely real",
+      "l": "From the inside, it really seems you could have picked tea instead of coffee this morning.",
+      "e": "Standing at a menu, you feel the choice is open until you make it."
+     },
+     {
+      "t": "Randomness doesn't rescue freedom",
+      "l": "Even if matter acts partly at random, that doesn't make room for a free self, because random isn't the same as chosen.",
+      "b": "The usual escape route is: physics isn't fully predictable, so maybe that's where freedom lives. Graham shuts this door. A coin flip inside your head is no more *you* than a fixed rule is. The \"ghost in the machine\" means a separate self steering the body, and chance gets rid of it just as surely as clockwork does.",
+      "q": "Randomness destroys the ghost in the machine as effectively as determinism.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Both sides must fit together",
+      "l": "The job isn't to deny either the machine or the feeling, but to find exactly where choice sits inside the machine.",
+      "b": "Predictable matter, the felt reality of choice, and the failure of randomness as an exit all point the same way. A good answer has to keep the physics and still explain why choosing feels real. That sends Graham to look at *wants*, the thing that sits between matter and action.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "\"You can't want what you want\" is too strong",
+    "l": "A tempting answer says you control your actions but not your wants, and Graham shows why that's slightly wrong.",
+    "b": "His method is to start with a nearly right answer and keep fixing it. The first try: you can do what you want, but you can't choose what you want. It sounds neat, but real people break it.",
+    "q": "You can do what you want, but you can't want what you want.",
+    "p": "para. 2",
+    "c": [
+     {
+      "t": "Actions follow wants",
+      "l": "You really do control what you do, but you'll always do what you want, so the question moves to whether you control the wanting.",
+      "e": "You choose to eat the cake, but only because you wanted it."
+     },
+     {
+      "t": "People can stop wanting things",
+      "l": "Someone who doesn't want a craving can sometimes get rid of it.",
+      "q": "People who don't want to want something, drug addicts, for example, can sometimes make themselves stop wanting it.",
+      "p": "para. 3",
+      "e": "A smoker who wishes they didn't crave cigarettes, and after a year no longer does."
+     },
+     {
+      "t": "People can learn to want things",
+      "l": "Someone who wishes they liked something can sometimes grow to like it.",
+      "b": "Graham's examples are classical music and broccoli: things people often *want to* enjoy before they actually do. With effort and exposure, the taste can arrive.",
+      "e": "A person who keeps listening to symphonies because they wish they enjoyed them, until one day they do."
+     },
+     {
+      "t": "Move the limit one level up",
+      "l": "Since wants can change when you want them to, the limit must sit at the level of wanting-to-want.",
+      "b": "Actions follow wants, and wants can be dropped or grown. So the thing you can't control isn't your plain wants. It's whatever drives those changes: what you want to want. The claim is revised to \"you can't want to want what you want.\"",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Wanting to want is harder still",
+    "l": "Changing what you wish you wanted is possible too, but it is much rarer, and it gets rarer at every step up.",
+    "c": [
+     {
+      "t": "Even second-order wants can shift",
+      "l": "A person could decide to give up on a goal of liking something, which changes what they want to want.",
+      "q": "I decided to stop wanting to like classical music.",
+      "p": "para. 5",
+      "e": "Someone who spent years trying to love opera and finally says, \"I'm done trying to like this.\""
+     },
+     {
+      "t": "Each level up is rarer",
+      "l": "Changing a want is uncommon, changing a want-to-want is rarer, and every added layer makes it rarer still.",
+      "q": "It's rare for people to change what they want to want, and the more \"want to\"s we add, the rarer it gets.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Control fades as you climb",
+      "l": "The higher you go up the ladder of wanting, the less grip you have, so the true limit lies somewhere up there.",
+      "b": "Second-order wants can move, but seldom. Each layer added cuts the odds again. So no single fixed level is the exact boundary, but control clearly thins out as you go up. That suggests a statement that gets truer the more layers you add.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The ladder converges like 0.999...",
+    "l": "Adding more \"want to\"s brings the statement closer and closer to true, the way adding 9s brings 0.999... closer to 1.",
+    "c": [
+     {
+      "t": "Arbitrarily close, layer by layer",
+      "l": "Each extra \"want to\" makes the claim truer, with no need for a perfect stopping point.",
+      "b": "0.9 is near 1, 0.99 is nearer, 0.999 nearer still. You can get as close as you like by adding 9s. In the same way, \"you can't want to want to want what you want\" is truer than the version with fewer layers."
+     },
+     {
+      "t": "Three or four levels is plenty",
+      "l": "In real life, a few layers of wanting is surely as high as anyone's control reaches.",
+      "q": "In practice three or four \"want to\"s must surely be enough.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Higher levels are hard even to picture",
+      "l": "Try to imagine changing what you want to want to want to want, and the idea barely makes sense, let alone doing it.",
+      "e": "You can picture giving up on liking opera. Try picturing giving up on wanting to want to want to like opera."
+     },
+     {
+      "t": "A true statement is within reach",
+      "l": "Since the claim keeps getting truer and practical limits come fast, some version of it is simply true.",
+      "b": "The 9s analogy shows the pattern converges. The practical limit of three or four layers, and the near impossibility of imagining more, show it converges quickly. So we can stop hunting for the exact level and state the claim in a form that covers all of them.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A regular expression states it exactly",
+    "l": "Graham borrows a programmer's notation, where \"(want to)*\" means \"want to\" repeated any number of times.",
+    "b": "In a *regular expression*, a tool programmers use to describe patterns in text, a star after something means \"zero or more copies of this.\" So \"(want to)* want\" matches \"want\", \"want to want\", \"want to want to want\", and so on. The claim is that one of these, at some length, is out of your control.",
+    "c": [
+     {
+      "t": "The star means any number of layers",
+      "l": "Writing \"(want to)*\" lets one sentence stand for every level of wanting at once.",
+      "e": "Like saying \"ha\" followed by any number of extra \"ha\"s covers every laugh from \"ha\" to \"hahahahaha\"."
+     },
+     {
+      "t": "The same idea as higher-order desires",
+      "l": "Without code, you can say: there is some level n of desire about desire that you don't control.",
+      "b": "A *first-order desire* is wanting something. A *second-order desire* is wanting to have a certain desire, and so on. Graham's footnote puts his point in these terms, which philosophers also use.",
+      "q": "There is some n such that you don't control your nth-order desires.",
+      "p": "Note 2"
+     },
+     {
+      "t": "Precise without naming the level",
+      "l": "The claim is exactly true for some number of layers, even though we can't say which number it is for a given person.",
+      "b": "Both the regex and the nth-order version say the same careful thing: there exists a level beyond your control. Neither needs to pin down whether it's two, three or four. That makes the answer exact without overclaiming.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Choice is real, but not all the way down",
+    "l": "Freedom lives in the lower levels, where you act and reshape wants, and it runs out at a want you never chose.",
+    "q": "Ultimately you get back to a want that you don't control.",
+    "p": "para. 7",
+    "b": "Put the parts together. The puzzle needed both matter and choice to survive. The ladder of wants shows how they do: you steer a lot, but the steering is itself driven by something higher, and the chain ends in a want you were handed.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Your control is genuine",
+      "l": "You really do pick your actions, and you really can change some of your wants, so the feeling of choice is not fake.",
+      "e": "Quitting a habit, or learning to love a food you used to hate, are real acts of self-change."
+     },
+     {
+      "t": "The control runs out somewhere",
+      "l": "At some level up the ladder, there is a want that simply is what it is, and nothing you did set it.",
+      "e": "You may train yourself to like broccoli because you want to be healthy, but you didn't choose to care about being healthy in the first place."
+     },
+     {
+      "t": "Freedom inside a machine",
+      "l": "The feeling of choosing and the fact of being matter both hold, because choice is real but rests on wants you didn't choose.",
+      "b": "This is the answer to the nine-year-old's puzzle. There is no escape hatch from being a machine, and no excuse from responsibility either: you still do what you want. What you can't do is author yourself from the ground up. The deepest want comes with you, unchosen.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

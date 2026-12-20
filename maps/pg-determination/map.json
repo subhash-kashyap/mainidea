@@ -1,0 +1,258 @@
+{
+ "slug": "pg-determination",
+ "title": "The Anatomy of Determination",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, September 2009. A single web page with no page numbers, so quotes cite the paragraph (counted from the top of the essay) or the endnote.",
+  "url": "https://paulgraham.com/determination.html"
+ },
+ "tree": {
+  "t": "Determination, not brains, decides who succeeds",
+  "l": "The best predictor of whether founders make it is how determined they are, and determination can be taken apart into pieces, most of which can be grown.",
+  "b": "Paul Graham invests in startups at the very earliest stage, when there is almost nothing to judge but the founders. He found that the trait that best predicts success is not intelligence but **determination**.\n\nHe then asks what determination is made of. His answer: a strong **will**, held in check by **discipline**, and pointed at a goal by **ambition**. Because at least two of these can be cultivated, determination is less fixed than talent.",
+  "q": "We learned quickly that the most important predictor of success is determination.",
+  "p": "para. 2",
+  "c": [
+   {
+    "t": "Learned by betting on the earliest startups",
+    "l": "Graham's view comes from running Y Combinator, where guessing which tiny startups will succeed is the whole job.",
+    "b": "Y Combinator funds companies earlier than almost any other investor. At that point there is no product, revenue or track record, so prediction is nearly all an investor has.\n\nThat pressure made Graham and his partners study the founders themselves very closely. They first assumed intelligence was the key, then watched the evidence point to determination instead.",
+    "k": "context"
+   },
+   {
+    "t": "Talent is overrated",
+    "l": "Being smart helps, but it is rarely what separates the people who achieve things from those who don't.",
+    "c": [
+     {
+      "t": "Smart people often achieve nothing",
+      "l": "Intelligence is common enough that it can't explain why a few people win big.",
+      "b": "Graham's own first guess was intelligence, and it is the guess most people make. But plenty of very bright people never build anything. If intelligence were the deciding factor, they would.",
+      "q": "There are plenty of people as smart as Bill Gates who achieve nothing.",
+      "p": "para. 2",
+      "e": "The smartest kid in a class is often not the one who, twenty years later, has built the most."
+     },
+     {
+      "t": "Why we credit talent anyway",
+      "l": "People credit success to talent because it tells a better story, excuses their own effort, and determination eventually looks like talent.",
+      "b": "Graham gives three reasons the myth sticks:\n\n- **It makes a better story.** \"They won because they were geniuses\" is what reporters and PR people like to tell, and probably believe.\n- **It excuses onlookers.** If success comes from a gift you weren't born with, you don't have to try.\n- **Determination disguises itself.** Years of stubborn work build real skill, which from outside looks like natural ability.",
+      "q": "after a while determination starts to look like talent.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Pure work rewards talent more",
+      "l": "In fields where you solve one kind of problem over and over, raw ability counts for more than it does in messy, many-sided work.",
+      "b": "Graham can't name a field where determination is overrated, but the balance shifts. In \"purer\" work, like math, you face mostly a single type of problem, so natural ability matters more. In work full of varied problems, persistence carries you further.\n\nHe adds that talent-heavy work is not automatically more admirable: memorizing long strings of digits depends more on natural ability than math does, yet most people respect math more.",
+      "q": "I suspect determination would not take you as far in math as it would in, say, organized crime.",
+      "p": "para. 4"
+     },
+     {
+      "t": "Tech raises the bar, not the rule",
+      "l": "Technology companies do need smarter founders than railroads or newspapers did, but determination still matters more.",
+      "b": "Part of why people think founders win by brains is that brains really do matter more now. Dominating internet search probably takes more intelligence than dominating hotels did, and that trend is likely to continue. Even so, Graham holds that the ranking does not flip.",
+      "q": "But even in the highest of high tech industries, success still depends more on determination than brains.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Determination is the trait worth taking apart",
+      "l": "Since determination outweighs talent almost everywhere, it is worth asking what it is made of and which parts can be grown.",
+      "b": "Each sibling narrows the field: intelligence alone doesn't explain success, the talent story persists for bad reasons, talent only leads in narrow kinds of work, and even high tech still favors persistence. That leaves determination as the lever, which raises Graham's next questions: can we isolate its components, and can we cultivate any of them?",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Will must be balanced by discipline",
+    "l": "A strong will drives you forward, but without equal self-discipline it just carries you into your worst impulses.",
+    "c": [
+     {
+      "t": "Willfulness: wanting it no matter what",
+      "l": "The simplest form of determination is a will that refuses to give up what it wants, and it is mostly inborn.",
+      "b": "Graham thinks much of willfulness is innate, because siblings raised together often differ sharply in it. Bad circumstances can break a strong will, but he doubts much can make a weak will strong.",
+      "q": "When you want something, you must have it, no matter what.",
+      "p": "para. 8",
+      "c": [
+       {
+        "t": "Stubbornness alone is inert",
+        "l": "Someone who never gives way but has no drive just sits there refusing to move.",
+        "q": "The first alone yields someone who's stubbornly inert. The second alone yields someone flighty.",
+        "p": "note 3"
+       },
+       {
+        "t": "Energy alone is flighty",
+        "l": "Someone full of drive but not stubborn jumps from thing to thing and finishes nothing.",
+        "e": "A person who starts a new hobby every month with huge enthusiasm and drops each one as soon as it gets hard."
+       },
+       {
+        "t": "Will needs both, and age drains one",
+        "l": "Real willfulness is stubbornness plus energy, and when energy fades with age, people tend to become merely stubborn.",
+        "b": "Graham uses this split to show that even \"willfulness\" is not a simple thing. It only works when both parts are present. As willful people get older or lose energy, the stubbornness stays but the motion goes.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Discipline is the voice that argues back",
+      "l": "Determined people are hard on themselves, because a strong will that nobody can argue with will happily follow bad impulses.",
+      "b": "A strong-willed but self-indulgent person isn't called determined. The stronger your will, the fewer people can talk you out of anything, so the only one left to argue with you is you.\n\nEveryone has base impulses. If will outruns discipline, you give in to them and get stuck on a **local maximum**: a spot that feels like the best available nearby, such as drug addiction, while far better outcomes lie elsewhere.",
+      "q": "Someone who was strong-willed but self-indulgent would not be called determined.",
+      "p": "para. 10"
+     },
+     {
+      "t": "The melon seed model",
+      "l": "Will and discipline are like two fingers squeezing a slippery seed: squeeze harder and it flies further, but only if both press equally.",
+      "b": "This image is the heart of the essay. Pushing harder with both gets you further. But if one finger presses harder than the other, the seed shoots off to the side instead of forward. Imbalance doesn't just waste effort, it sends you in the wrong direction.",
+      "q": "The harder they squeeze, the further the seed flies, but they must both squeeze equally or the seed spins off sideways.",
+      "p": "para. 12"
+     },
+     {
+      "t": "What the seed model predicts",
+      "l": "The model makes surprising predictions about energetic people, about success, and about being too hard on yourself.",
+      "c": [
+       {
+        "t": "More will makes indiscipline riskier",
+        "l": "The stronger your will, the more damage you do when your discipline slips.",
+        "b": "Graham sees this in some very energetic people, whose lives show something like **wing flutter**: the dangerous shaking a plane wing can fall into. They swing between bursts of great work and stretches of nothing, which from outside can look a lot like bipolar disorder.",
+        "q": "they alternate between doing great work and doing absolutely nothing.",
+        "p": "para. 14"
+       },
+       {
+        "t": "Success breeds its own temptations",
+        "l": "Achieving things brings more temptations, so unless discipline keeps growing, determination wears itself down.",
+        "b": "The simple model is static, but real life isn't: the danger of indiscipline grows with temptation. A determined person who succeeds gets surrounded by perks and distractions. Without becoming proportionally more disciplined, will takes over and results slide back to average.\n\nGraham reads Shakespeare's Caesar this way: thin men were dangerous because they weren't tempted by the small perks of power.",
+        "q": "Which means, interestingly, that determination tends to erode itself.",
+        "p": "para. 15",
+        "e": "A founder whose company takes off and who starts spending days on conferences, interviews and parties instead of the product."
+       },
+       {
+        "t": "Too much discipline crushes will",
+        "l": "Being too hard on yourself can smother the drive you need, which is partly why the young sometimes beat the experienced.",
+        "b": "If the fingers must press equally, too much discipline is also a problem. Some people would achieve more if they eased up on themselves.\n\nYoung people often overrate their early work. That works like **deficit spending**, borrowing confidence they haven't earned yet. It keeps them going until their skill catches up. A clearer-eyed person might see the early incompetence and quit.",
+        "q": "One reason the young sometimes succeed where the old fail is that they don't realize how incompetent they are.",
+        "p": "para. 17"
+       },
+       {
+        "t": "Balance is a moving target",
+        "l": "Will and discipline have to be kept even over time, and the right adjustment depends on which side is currently winning.",
+        "b": "Each prediction is the same rule from a different angle. Strong will without discipline brings wild swings. Success raises temptation, so discipline must keep growing. Too much discipline starves the will. Staying determined means rebalancing again and again, not setting the ratio once.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Determination is will times discipline, minus the mismatch",
+      "l": "How determined you are grows with both will and discipline together and shrinks with any gap between them, so more discipline means more determination.",
+      "b": "In a note Graham sketches the model loosely as a formula: determination rises with will multiplied by discipline, and a penalty is subtracted that grows with the difference between them.\n\nThis ties the branch together. Will is mostly inborn and comes in two parts. Discipline is the check on it. The seed image says they must match, and the predictions show the match must be kept up. Because discipline can be learned and changes over a lifetime, it is the practical way to become more determined.",
+      "q": "then you can become more determined by being more disciplined.",
+      "p": "para. 13",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Ambition chooses the target",
+    "l": "Will and discipline get you somewhere, but ambition decides where, and you can't be very determined about something easy.",
+    "c": [
+     {
+      "t": "Determination needs a hard goal",
+      "l": "Ambition is tied to determination because it would sound wrong to call someone determined to do something trivial.",
+      "b": "Graham admits he isn't sure ambition is strictly a part of determination, but the two aren't separate either. The size of the goal is part of what makes the effort count as determination.",
+      "q": "If willfulness and discipline are what get you to your destination, ambition is how you choose it.",
+      "p": "para. 18"
+     },
+     {
+      "t": "Most people don't know how ambitious to be",
+      "l": "Especially when young, people can't tell what is hard or what they can do, so they aim too low.",
+      "b": "Unlike will, ambition is quite **malleable**, meaning it can be shaped a lot. The problem is that early in life no one knows the real limits of difficulty or of their own ability, so their sense of what to aim for is just a guess."
+     },
+     {
+      "t": "Ambitious peers make ambition bloom",
+      "l": "Ambitious people are rare and usually surrounded by ordinary ones, and putting them together makes them flourish.",
+      "b": "Early in life people are mixed together more or less at random, so an ambitious kid has few ambitious peers. Put such people together and their ambition grows fast. Graham thinks most ambitious people, at any age, are starved for that kind of encouragement.\n\nIn a note he draws a policy lesson. Events and institutions that gather ambitious people help society, like pulling the control rods out of a reactor so the energy spreads instead of being absorbed. By the same logic, it is probably a mistake to keep every university equally good, as some European countries have tried to.",
+      "q": "they bloom like dying plants given water.",
+      "p": "para. 20",
+      "e": "A student who felt odd at their local school suddenly working twice as hard at a summer program full of people chasing the same big goals."
+     },
+     {
+      "t": "Each achievement stretches the next goal",
+      "l": "Accomplishing something gives you the confidence to aim higher the next time.",
+      "q": "With each step you gain confidence to stretch further next time.",
+      "p": "para. 21"
+     },
+     {
+      "t": "Ambition can be fed from outside and inside",
+      "l": "Because people start out unsure how high to aim, the right peers and a string of wins can raise ambition a great deal.",
+      "b": "The siblings fit into one loop. Determination needs a worthy target. Most people set their target from guesswork. Ambitious peers correct the guess upward from outside, and each achievement corrects it upward from inside. Unlike will, ambition responds strongly to the setting you put yourself in.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Loving the work is a third factor",
+    "l": "Besides talent and determination, achievement depends on how much you like the work, and love can stand in for determination.",
+    "c": [
+     {
+      "t": "Love does determination's job",
+      "l": "If you truly love the work, you don't need to force yourself, because you'd do it anyway.",
+      "q": "If you really love working on something, you don't need determination to drive you; it's what you'd do anyway.",
+      "p": "para. 24"
+     },
+     {
+      "t": "Work for others rarely matches your tastes",
+      "l": "Most work means doing things for other people, so some of it will never be what you'd choose to do.",
+      "b": "Because work is mostly serving someone else's needs, it is very unlikely those needs line up exactly with your own interests. So almost every job has parts you don't enjoy, and love alone won't carry you through them."
+     },
+     {
+      "t": "Determination fills the gap between love and need",
+      "l": "The way to create the most value is to follow what others need rather than what you enjoy, and use determination to cover the difference.",
+      "b": "Love covers the parts of the work you'd do anyway. Other people's needs create the parts you wouldn't. Graham's conclusion about creating wealth is to lean toward their needs on purpose and let determination push you through the unenjoyable part. That is why determination stays central even for people who love what they do.",
+      "q": "focus more on their needs than your interests, and make up the difference with determination.",
+      "p": "para. 25",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Will, balanced by discipline, aimed by ambition",
+    "l": "Determination is a strong will kept in check by discipline and pointed at a worthy goal by ambition, and most of it can be grown.",
+    "b": "The branches assemble into one formula. Talent explains less than people think. Will supplies the force, discipline keeps it from flying off sideways, and ambition sets the direction. Determination then covers whatever love of the work can't.\n\nThe hopeful part is that these pieces differ in how fixed they are, so there is real room to become more determined.",
+    "q": "it consists of willfulness balanced with discipline, aimed by ambition.",
+    "p": "para. 22",
+    "k": "join",
+    "c": [
+     {
+      "t": "Will can be raised only a little",
+      "l": "Strength of will is mostly inborn, so you may be able to increase it somewhat, but not by much."
+     },
+     {
+      "t": "Discipline can definitely be learned",
+      "l": "Self-discipline is a skill that changes over a lifetime, which makes it the surest lever on determination."
+     },
+     {
+      "t": "Ambition is badly underfed",
+      "l": "Almost everyone aims lower than they could, so ambition has the most room to grow.",
+      "q": "almost everyone is practically malnourished when it comes to ambition.",
+      "p": "para. 22"
+     },
+     {
+      "t": "Each part is nearly as complex as the whole",
+      "l": "Graham admits that will, discipline and ambition are almost as complicated as determination, so this is a first map, not a final one.",
+      "b": "He says he understands determination \"a bit better\" but only a bit. Splitting it into three parts helps, yet each part hides its own structure, as the split of will into stubbornness and energy shows."
+     },
+     {
+      "t": "Most people can become more determined",
+      "l": "Since two of the three ingredients can be cultivated, determination is a trait you can build, not just one you're born with.",
+      "b": "This is where the essay's line of thought lands. Will is the fixed part, but discipline can be trained and ambition can be fed by peers and small wins. Even if the parts are still only roughly understood, the practical advice is clear: get more disciplined, and put yourself among ambitious people. That makes the trait that best predicts success one you can actually work on.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

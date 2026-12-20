@@ -1,0 +1,136 @@
+{
+ "slug": "pg-noob",
+ "title": "Being a Noob",
+ "author": "Paul Graham",
+ "year": "2020",
+ "kind": "essay",
+ "themes": [
+  "Learning and memory",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, January 2020. No page numbers; quotes are cited by paragraph (para 1 is the first paragraph of the essay).",
+  "url": "https://paulgraham.com/noob.html"
+ },
+ "tree": {
+  "t": "The more you feel like a noob, the better",
+  "l": "Feeling like a beginner is usually a sign that you are learning something new, so it is a feeling worth seeking rather than avoiding.",
+  "b": "A *noob* is internet slang for a newbie, someone clumsy because they are new. Graham argues that this embarrassing feeling is a misleading signal.\n\nThe feeling seems to mean \"you are ignorant\", but it usually means \"you are somewhere new\". People who often feel like noobs end up knowing more overall. Our strong dislike of the feeling is a leftover from a time when the world changed slowly.",
+  "q": "the more you feel like a noob, the better.",
+  "p": "para 8",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham noticed that getting older did not make him feel more expert. He felt like a beginner all the time.",
+    "k": "context",
+    "b": "As a child he assumed adults had everything worked out. As an older man and startup investor, he keeps meeting companies in fields he barely knows, reading books on topics he only half understands, and visiting countries where he doesn't know how things work.\n\nThe essay starts from a realization he had one day: this constant beginner feeling might be good news.",
+    "q": "When I was young, I thought old people had everything figured out. Now that I'm old, I know this isn't true.",
+    "p": "para 1"
+   },
+   {
+    "t": "Local noobs become global experts",
+    "l": "Being a beginner in the place you are standing right now means you are adding to everything you know overall.",
+    "q": "the more of a noob you are locally, the less of a noob you are globally.",
+    "p": "para 3",
+    "c": [
+     {
+      "t": "Local and global ignorance differ",
+      "l": "How lost you feel in one situation is a different thing from how much you know about the world as a whole.",
+      "b": "*Locally* means in the field, book or country you happen to be in right now. *Globally* means across everything you know.\n\nYou can feel completely lost in a new subject while your total knowledge is growing fast. You can also feel very comfortable while your total knowledge stays the same."
+     },
+     {
+      "t": "Moving to Farawavia teaches more",
+      "l": "If you stay home you feel competent, and if you move to a strange country you feel lost, yet the person who moved ends up knowing more.",
+      "b": "Farawavia is Graham's made-up country where everything works differently. Staying put keeps the noob feeling low because you already know the rules. Moving raises it because every errand is unfamiliar, and each of those small confusions is something you are learning.",
+      "e": "Someone who moves abroad struggles for months with buses, shops and paperwork, and comes out understanding two ways of living instead of one."
+     },
+     {
+      "t": "The feeling runs opposite to real ignorance",
+      "l": "The more often you feel like a noob, the less ignorant you tend to actually be.",
+      "k": "join",
+      "b": "The distinction between local and global shows that the feeling and the fact can come apart. Farawavia shows which way they come apart: the person who chose discomfort gained the knowledge. So the feeling is *inversely correlated* with ignorance, meaning that when one goes up, the other tends to go down.",
+      "q": "So the feeling of being a noob is inversely correlated with actual ignorance.",
+      "p": "para 4"
+     }
+    ]
+   },
+   {
+    "t": "Our dislike of it is an outdated instinct",
+    "l": "We hate feeling like beginners because that reaction helped our ancestors, not because it helps us now.",
+    "c": [
+     {
+      "t": "The puzzle: why hate something good?",
+      "l": "If feeling like a noob goes with learning, it is strange that we find it so unpleasant.",
+      "b": "Graham treats the dislike as something that needs explaining. Feelings like this usually exist because they once did a job, so he asks what job this one did.",
+      "q": "What evolutionary purpose could such an aversion serve?",
+      "p": "para 5"
+     },
+     {
+      "t": "Two causes of the same feeling",
+      "l": "You feel like a noob either because you are being slow or because you are doing something new.",
+      "b": "From the inside, these two causes feel identical. One is a real problem: you are failing at something you should be able to handle. The other is a good sign: you are on unfamiliar ground. The feeling cannot tell them apart.",
+      "q": "there are two sources of feeling like a noob: being stupid, and doing something novel.",
+      "p": "para 6"
+     },
+     {
+      "t": "The aversion says \"figure this out\"",
+      "l": "The bad feeling is your brain pushing you to get competent quickly at whatever is confusing you.",
+      "q": "Our dislike of feeling like a noob is our brain telling us \"Come on, come on, figure this out.\"",
+      "p": "para 6"
+     },
+     {
+      "t": "Ancient life rewarded competence over discovery",
+      "l": "Hunter-gatherers faced hard but familiar problems, so getting good at known tasks mattered more than finding new ones.",
+      "b": "Their lives were complex, but the problems stayed much the same from one generation to the next. In that world, feeling like a noob usually meant you were bad at something you needed. Pushing yourself to master it was the right response.",
+      "q": "They didn't suddenly have to figure out what to do about cryptocurrency.",
+      "p": "para 6"
+     },
+     {
+      "t": "Like hunger in a world of plenty",
+      "l": "Hunger was a useful alarm when food was scarce and misleads us now that food is everywhere. The noob alarm works the same way.",
+      "q": "Now that too much food is more of a problem than too little, our dislike of feeling hungry leads us astray.",
+      "p": "para 7",
+      "e": "Craving a second dessert made sense for someone who might not eat tomorrow. It makes less sense next to a full fridge."
+     },
+     {
+      "t": "A once-useful alarm now misfires",
+      "l": "The dislike of feeling like a noob was tuned for a slow world, so today it often pushes us away from the new things that would make us wiser.",
+      "k": "join",
+      "b": "The puzzle asks why we dislike the feeling. The two causes show that it once mostly signalled a real failing. The \"figure this out\" push explains what the dislike was for, and the slow-changing ancient world explains why that push paid off. The hunger analogy shows how a good instinct goes wrong when the world changes. Together they show that the dislike is real and understandable, and that it is now often wrong."
+     }
+    ]
+   },
+   {
+    "t": "Seek the feeling, overrule the alarm",
+    "l": "Once you know the noob feeling usually means novelty, you can choose it on purpose despite the discomfort.",
+    "k": "join",
+    "b": "The inverse correlation says the feeling tracks learning. The evolutionary story says our dislike of it is a misfire. Put together, the sensible move is to stop obeying the dislike and go looking for the feeling.",
+    "c": [
+     {
+      "t": "Read discomfort as a sign of novelty",
+      "l": "When you feel lost, first ask whether you are somewhere new before assuming you are being stupid.",
+      "b": "Because the feeling has two possible causes, it is worth checking which one applies. In a fast-changing world, the honest answer is often \"this is new to me\", and that is good news."
+     },
+     {
+      "t": "Ridicule is a price worth paying",
+      "l": "Other people may mock you for being a beginner, but their mockery doesn't change what you are gaining.",
+      "b": "The word \"noob\" itself is an insult, so choosing to be one means accepting some social sting. Graham's point is that the sting is outweighed by what you learn."
+     },
+     {
+      "t": "Getting older doesn't end it",
+      "l": "Expertise is never finished, so feeling like a beginner late in life means you are still exploring, not that you have failed.",
+      "b": "This turns the opening observation around. The child's belief that old people have everything figured out is false, and that is fine. An older person who still feels like a noob is still meeting new fields, books and places."
+     },
+     {
+      "t": "Stay a noob on purpose",
+      "l": "Keep choosing the new field, the hard book and the strange country, because the beginner feeling is where your knowledge grows.",
+      "k": "join",
+      "b": "Reading discomfort correctly tells you when the feeling is good. Accepting ridicule removes the social reason to avoid it. Knowing it never ends removes the hope of outgrowing it. What is left is a habit: deliberately putting yourself where you are a beginner."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

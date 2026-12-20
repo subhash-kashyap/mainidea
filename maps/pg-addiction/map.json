@@ -1,0 +1,243 @@
+{
+ "slug": "pg-addiction",
+ "title": "The Acceleration of Addictiveness",
+ "author": "Paul Graham",
+ "year": "2010",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, July 2010. It has no page numbers, so quotes are cited by paragraph number in the main text, or by endnote number.",
+  "url": "https://paulgraham.com/addiction.html"
+ },
+ "tree": {
+  "t": "The world is getting more addictive, faster",
+  "l": "Progress keeps turning things we like into things we like too much, so each of us must learn to say no without help from custom.",
+  "b": "Graham's claim has a simple chain. Addictive things are concentrated versions of milder things. Concentrating things is just what technological progress does. Progress is speeding up. So the supply of addictive things grows faster and faster.\n\nSociety's usual defense, slowly built-up customs that tell people what to avoid, can't keep pace. That leaves the job to individuals, who will look odd while doing it.",
+  "q": "And the scary thing is, the process that created them is accelerating.",
+  "p": "para. 1",
+  "c": [
+   {
+    "t": "Addiction is progress applied to pleasure",
+    "l": "The same engine that makes better medicine and solar cells also makes things harder to resist.",
+    "c": [
+     {
+      "t": "Addictive things are concentrated forms",
+      "l": "Heroin, crack, hard liquor and cigarettes are all stronger versions of milder things that came before them.",
+      "b": "Opium became heroin. Coca leaves became crack. Fermented drinks became distilled spirits. In each case the pleasure got packed tighter, and the pull got stronger.",
+      "q": "What hard liquor, cigarettes, heroin, and crack have in common is that they're all more concentrated forms of less addictive predecessors.",
+      "p": "para. 1",
+      "e": "Chewing a coca leaf gives a mild lift. Crack, made from the same plant, can take over a life."
+     },
+     {
+      "t": "Progress means things do more of what we want",
+      "l": "Technological progress just means making things deliver more of whatever we are after.",
+      "b": "Graham defines progress plainly. It isn't progress toward goodness. It's progress toward more effect per unit. That definition covers a better vaccine and a stronger drug equally well."
+     },
+     {
+      "t": "Good or bad depends on our wants",
+      "l": "We call progress good when it boosts something we want to want, and bad when it boosts something we wish we didn't want.",
+      "b": "A *want to want* is a desire we approve of, like wanting to be healthy. A more efficient solar cell boosts one of those. Heroin boosts a desire we would rather not have. The process is identical. Only our judgment of the target differs.",
+      "q": "When the thing we want is something we want to want, we consider technological progress good.",
+      "p": "para. 2"
+     },
+     {
+      "t": "You can't ban only the bad progress",
+      "l": "Trying to stop just the harmful kind of progress would need a police state and would still slow the good kind.",
+      "b": "Good and bad progress blur into each other, so any limit on one catches the other. And history suggests bans backfire anyway.",
+      "q": "as Prohibition and the \"war on drugs\" show, bans often do more harm than good.",
+      "p": "note 1"
+     },
+     {
+      "t": "We can't switch off the engine",
+      "l": "Since addiction comes from the same process as cures, we wouldn't want to stop it and couldn't stop it cleanly anyway.",
+      "k": "join",
+      "b": "The parts combine into a hard fact:\n\n- Addictions are concentrations.\n- Concentrating is what progress does.\n- Whether we like the result depends only on our wants.\n- Restricting the bad kind fails.\n\nSo more addictive things are a built-in side effect of a world we otherwise want."
+     }
+    ]
+   },
+   {
+    "t": "The supply of addictive things is speeding up",
+    "l": "Because technology keeps accelerating, more and more ordinary pleasures are being turned into compulsions.",
+    "c": [
+     {
+      "t": "Technology has always accelerated",
+      "l": "Every era moves faster than the one before, as the Neolithic did compared with the Old Stone Age.",
+      "b": "Graham says no one doubts the acceleration. He points out it isn't new. By the standards of the Paleolithic, the long early Stone Age, change in the Neolithic farming era was blisteringly fast.",
+      "q": "increasing numbers of things we like will be transformed into things we like too much.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Everyday things are already concentrated",
+      "l": "Food, games and screens have all been engineered to hit harder than they used to.",
+      "b": "Factory farming and food processing gave food more immediate payoff, with visible effects on bodies across America. Checkers and solitaire gave way to World of Warcraft and FarmVille. TV became gripping, then lost out to something more gripping still.",
+      "q": "TV has become much more engaging, and even so it can't compete with Facebook.",
+      "p": "para. 4",
+      "e": "A cheap snack designed to be hard to stop eating, next to the apple it competes with."
+     },
+     {
+      "t": "We lack a word for liking too much",
+      "l": "The casual use of \"addictive\" has spread because we keep needing a word for things we like too much.",
+      "b": "There is no proper word for something we enjoy more than is good for us. The nearest is \"addictive\" in its loose, everyday sense. Graham notes that this usage has grown during his lifetime, and reads that growth as evidence: we reach for the word because there are more things it fits."
+     },
+     {
+      "t": "The next 40 years will outpace the last",
+      "l": "Unless addictive technology obeys different rules from all other technology, the world will get more addictive faster than before.",
+      "k": "join",
+      "b": "Steady acceleration, plus the visible spread of engineered pleasures, plus a language straining to keep up, point one way. The change from 1970 to 2010 was large, and the change from 2010 to 2050 should be larger.",
+      "q": "The world is more addictive than it was 40 years ago.",
+      "p": "para. 5"
+     }
+    ]
+   },
+   {
+    "t": "Normal and healthy are drifting apart",
+    "l": "Doing what most people do and doing what works best are becoming two very different things.",
+    "c": [
+     {
+      "t": "Two meanings of normal",
+      "l": "Normal can mean what everyone else does, or it can mean the range where a machine works best.",
+      "b": "The first is *statistical* normal, the average. The second is like a machine's *normal operating range*, the conditions it was built to run well in. For most of history the two roughly matched for people. Addictive abundance pulls them apart."
+     },
+     {
+      "t": "Good things still need care",
+      "l": "Many of the coming pleasures are worth having, but each one is another thing to handle carefully.",
+      "b": "Graham isn't arguing for avoiding everything. Most people can live alongside alcohol if they are careful. The cost of a richer world is a longer list of things to watch.",
+      "q": "Alcohol is a dangerous drug, but I'd rather live in a world with wine than one without.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Most people won't be careful",
+      "l": "Since the majority won't take that care, the average way of living slides further from the healthy one.",
+      "b": "This is what turns the abstract split into a social one. If most people simply go along with each new pleasure, the statistical normal follows them, and someone living well already looks oddly restrained in much of the US."
+     },
+     {
+      "t": "If you seem normal, you're living badly",
+      "l": "Looking weird to others becomes a rough sign that you are doing things right.",
+      "k": "join",
+      "b": "Put the two meanings of normal next to a world full of worthwhile but risky pleasures and a majority that won't hold back, and you get Graham's rule of thumb. Fitting in now means drifting with the average, and the average is moving the wrong way.",
+      "q": "if people don't think you're weird, you're living badly.",
+      "p": "para. 8"
+     }
+    ]
+   },
+   {
+    "t": "Social antibodies are too slow",
+    "l": "Societies do learn to resist new addictions, but it takes generations, and new ones now arrive faster than that.",
+    "c": [
+     {
+      "t": "Cigarettes spread like an epidemic",
+      "l": "Smoking swept through society so fully that even non-smokers kept ashtrays for guests.",
+      "b": "Graham's parents didn't smoke, yet the house had ashtrays, because hosting meant providing them. Smoking was normal in the statistical sense, with nothing in custom pushing back.",
+      "q": "they spread the way an infectious disease spreads through a previously isolated population.",
+      "p": "para. 9"
+     },
+     {
+      "t": "Customs changed first, then laws",
+      "l": "As people learned smoking's dangers, it went from glamorous to seedy, and only then could laws follow.",
+      "b": "Movie stars once smoked in publicity photos. Twenty years later, smoking meant small huddles outside office doors. Legislation helped, but Graham argues it couldn't have passed if attitudes hadn't shifted already. Custom is the real defense, and law rides on it."
+     },
+     {
+      "t": "The cure took a century",
+      "l": "Society's immune response to cigarettes worked, but it needed around 100 years.",
+      "b": "That pace was tolerable when new addictions came rarely. With progress throwing off new ones faster each decade, a century-long response leaves people unprotected for most of their lives.",
+      "q": "It took a while though, on the order of 100 years.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Mass-produced customs have side effects",
+      "l": "Some people grab ready-made moral systems to fight addiction, but these block more than drugs.",
+      "b": "Graham suspects the US revival of evangelical Christianity is partly a reaction to drugs. It is a blunt tool. Parents who can't get through to their kids hope God will. The cost is that a code strong enough to refuse drugs may refuse science too.",
+      "q": "In desperation people reach for the sledgehammer; if their kids won't listen to them, maybe they'll listen to God.",
+      "p": "note 3"
+     },
+     {
+      "t": "We can't lean on custom anymore",
+      "l": "Unless social learning speeds up to match technology, customs will increasingly fail to protect us.",
+      "k": "join",
+      "b": "Custom does work, as smoking shows. But it is slow, and the only fast substitutes are crude packages that cost too much. Graham fears a split: a few people find their own way, and everyone else takes a ready-made plan, possibly one the government chooses for them.",
+      "q": "only a few people plot their own itinerary through no-land, while everyone else books a package tour.",
+      "p": "note 3"
+     }
+    ]
+   },
+   {
+    "t": "Old things can turn addictive too",
+    "l": "The danger isn't only new products. Familiar ones can become more addictive while you are already using them.",
+    "c": [
+     {
+      "t": "The Internet changed under him",
+      "l": "Graham avoided most addictions, but the Internet caught him because it grew addictive while he used it.",
+      "b": "He had no warning moment of trying something new. The tool he already relied on kept getting better at holding attention, until it held his. Most people he knows have the same problem.",
+      "q": "the Internet got me because it became addictive while I was using it.",
+      "p": "para. 12"
+     },
+     {
+      "t": "Procrastination is too mild a word",
+      "l": "Calling compulsive Internet use procrastination hides how much it resembles getting drunk instead of working.",
+      "b": "Procrastination suggests merely not doing work. Graham thinks what happens online is more active and more gripping than that, closer to a substance than to idleness.",
+      "q": "We don't call it procrastination when someone gets drunk instead of working.",
+      "p": "note 4"
+     },
+     {
+      "t": "The iPad is a hip flask",
+      "l": "Portable devices let people bring the Internet into places where opening a laptop would look odd.",
+      "b": "Several people told Graham they liked the iPad for exactly this. A hip flask lets a drinker drink discreetly. The iPhone does the same, but it reads as a phone, so nobody notices.",
+      "q": "In other words, it's a hip flask.",
+      "p": "note 5"
+     },
+     {
+      "t": "Watch the familiar, not just the new",
+      "l": "Avoiding new temptations isn't enough, because things you already trust can quietly get stronger.",
+      "k": "join",
+      "b": "Taken together, a habit that grew stronger, a vocabulary that plays it down, and devices that make it portable and invisible show that the risk lies inside everyday tools. Vigilance has to cover what you already use."
+     }
+    ]
+   },
+   {
+    "t": "We'll be defined by what we refuse",
+    "l": "With progress unstoppable and custom too slow, each person must work out their own rules for saying no, and accept looking odd for it.",
+    "k": "join",
+    "b": "Every branch feeds this:\n\n- Progress makes addictions and can't be stopped.\n- It is accelerating.\n- Normal and healthy are splitting.\n- Custom is too slow.\n- Even old tools turn on you.\n\nWhat remains is personal judgment. Where Graham once described someone by what they did, he now expects people to be described by what they decline.",
+    "q": "We'll increasingly be defined by what we say no to.",
+    "p": "para. 14",
+    "c": [
+     {
+      "t": "Suspect everything new",
+      "l": "Distrusting new things by default becomes a more reasonable strategy than it used to be.",
+      "b": "Without customs to warn us, the early users of each new pleasure become the warning for everyone after. Default suspicion is how you avoid being that example.",
+      "q": "Unless we want to be canaries in the coal mine of each new addiction, the people whose sad example becomes a lesson to future generations",
+      "p": "para. 11"
+     },
+     {
+      "t": "Invent your own customs",
+      "l": "Graham builds personal rules, such as not owning an iPhone, to keep the Internet from following him everywhere.",
+      "b": "He and his friends are each trying to work out private habits that do the job society's customs would normally do. Refusing a smartphone keeps the pull confined to his desk.",
+      "q": "the last thing I want is for the Internet to follow me out into the world.",
+      "p": "para. 13"
+     },
+     {
+      "t": "Slowness can be the point",
+      "l": "Long hikes beat running for Graham because the extra time gives him more uninterrupted thinking.",
+      "b": "He once valued running for being quick. Now hiking's slowness is the benefit: hours with no feed and no interruptions. The same trade, giving up efficiency to buy attention, may fit other parts of life.",
+      "q": "the longer I spend on the trail, the longer I have to think without interruption.",
+      "p": "para. 13",
+      "e": "Leaving your phone at home for a long walk so a problem can be thought through to the end."
+     },
+     {
+      "t": "Eccentricity is the price",
+      "l": "Anyone solving these problems without custom to guide them will look strange, and must accept that.",
+      "k": "join",
+      "b": "Suspicion of the new, homemade rules and deliberate slowness all set a person apart from the statistical normal. Graham admits he may just be eccentric, but argues that if addictiveness really is accelerating, this lonely, improvised resistance becomes the standard lot of people who want to get things done.",
+      "q": "this kind of lonely squirming to avoid it will increasingly be the fate of anyone who wants to get things done.",
+      "p": "para. 14"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

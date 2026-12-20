@@ -1,0 +1,201 @@
+{
+ "slug": "pg-equity",
+ "title": "The Equity Equation",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay (paulgraham.com, July 2007). It has no page numbers, so citations name the part of the essay or the footnote.",
+  "url": "https://paulgraham.com/equity.html"
+ },
+ "tree": {
+  "t": "Trade equity only if what you keep grows",
+  "l": "Give away part of your company only when the deal makes the part you keep worth more than the whole company was worth before.",
+  "b": "Founders keep facing the same kind of choice. Should they take an investor's money for a slice of the company? How much stock should a new employee get? Graham argues these are one question with one answer.\n\nGiving up stock is a trade. It pays off only if what comes back raises the company's **average outcome** enough to cover the slice you gave away. That average outcome is roughly what the company is expected to be worth, once you weigh all the ways it could go.",
+  "q": "You should give up n% of your company if what you trade it for improves your average outcome enough that the (100 - n)% you have left is worth more than the whole company was before.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2007 while running Y Combinator, which funds startups in exchange for a small share of stock.",
+    "k": "context",
+    "b": "Y Combinator (YC) was taking about 7% of each startup it funded. Some critics called that a bad deal for founders. The essay gives Graham a way to answer them, and it also hands founders a tool they can use for hiring and fundraising."
+   },
+   {
+    "t": "The break-even test is 1/(1 - n)",
+    "l": "If you give up a fraction n of your company, the deal has to multiply the company's value by more than 1/(1 - n) to leave you ahead.",
+    "c": [
+     {
+      "t": "Selling half means you must double",
+      "l": "If an investor takes half your company, the deal has to more than double the company's average outcome before you come out ahead.",
+      "b": "This is the easy case that shows where the formula comes from. You end up with half of a company, so that company has to be worth more than twice as much for your half to beat the whole thing you had before.\n\nPut n = 0.5 into 1/(1 - n) and you get 2.",
+      "q": "You have half as big a share of something worth more than twice as much.",
+      "p": "Opening"
+     },
+     {
+      "t": "Small slices need small improvements",
+      "l": "Giving up 7% only requires the deal to lift your company's prospects by about 7.5%.",
+      "b": "With n = 0.07, 1/(1 - n) comes to about 1.075. Suppose a deal improves the outcome by 10%. The 93% you keep is then worth 0.93 x 1.1 = 1.023 of the old company, so you are ahead.\n\nThe threshold is a little bigger than the slice you give up, and the gap widens as the slice gets bigger.",
+      "e": "If YC's three months of help makes your startup 10% more likely to succeed or 10% more valuable, its 7% stake has paid for itself."
+     },
+     {
+      "t": "Hires and deals use the same test",
+      "l": "Money from investors, a new employee and a partnership with another company all count as stock traded for something, so one formula judges them all.",
+      "b": "Graham's point is that founders tend to treat fundraising, hiring and deal-making as separate puzzles with separate rules of thumb. The break-even test pulls them together. In each case you are asking whether the thing you get raises the value of the shares you keep.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Top VC money is often a bargain",
+    "l": "Run through the formula, money from an elite venture firm is usually worth far more than the stock it costs.",
+    "c": [
+     {
+      "t": "Sequoia's 30% needs only a 43% lift",
+      "l": "When Sequoia invests alone it takes about 30%, so the deal pays off if it improves your outcome by more than 43%.",
+      "b": "1/(1 - 0.3) is about 1.43. Graham argues that for an average startup, simply being able to say Sequoia backed you would raise its prospects by more than 43%, even if the money never arrived."
+     },
+     {
+      "t": "Top firms charge below market price",
+      "l": "Elite investors deliberately take less stock than they could, so founders still feel the company is theirs.",
+      "q": "They don't even try to get market price for their investment; they limit their holdings to leave the founders enough stock to feel the company is still theirs.",
+      "p": "Main text",
+      "b": "A **market price** is what the stake would fetch if the investor bargained as hard as possible. Top firms hold back, because founders who feel they own their company work harder for it."
+     },
+     {
+      "t": "The money is the least of it",
+      "l": "Investors like YC are worth their stake because of the help they give, not because of the cash.",
+      "q": "If all we did was write checks, YC would be a bad deal. But in fact the money is the least of what we do.",
+      "p": "Note 1",
+      "b": "Graham uses this to answer critics who thought YC took too much. Advice, connections and the Demo Day launch are what lift a startup by more than the 7.5% the formula asks for."
+     },
+     {
+      "t": "Few startups ever get the offer",
+      "l": "Sequoia funds about 20 of the 6000 plans it sees each year, so the bargain is open to roughly 1 startup in 300.",
+      "b": "The companies Sequoia picks are not average startups, so the comparison with an average startup is partly hypothetical. Real VC deals also come with other terms, so they are never just a clean swap of money for stock."
+     },
+     {
+      "t": "A great trade that is rarely available",
+      "l": "Judged purely as stock for value, top-tier money is a bargain, but most founders will never be offered it.",
+      "b": "The low price and the real help make the deal generous. The tiny acceptance rate and the extra deal terms are the catch. Put together, the formula says to take such an offer if it comes, not to plan on getting one.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Pricing a hire runs the formula backward",
+    "l": "To decide stock for an employee, start from how much they raise the company's value and work out the most stock that is still worth giving.",
+    "c": [
+     {
+      "t": "Break-even stake is (i - 1)/i",
+      "l": "If a person multiplies the company's average outcome by i, the most stock you can give them without losing out is (i - 1)/i.",
+      "b": "This is the same equation solved the other way round. A hacker who would lift the whole company's outcome by 20% gives i = 1.2, and (1.2 - 1)/1.2 comes to about 16.7%. That figure is the ceiling, not the offer.",
+      "e": "Two founders who think a great programmer makes the company 20% better would break even giving him about a sixth of the company."
+     },
+     {
+      "t": "Breaking even is no reason to hire",
+      "l": "The company should take a margin on each hire, like a profit, and how big that margin is depends on how hot the company is.",
+      "q": "And if the company merely breaks even on the deal, there's no reason to do it.",
+      "p": "Main text",
+      "b": "Graham calls this margin the **activation energy** for the deal, the extra gain needed to make it worth the trouble. The market sets it. A company people are eager to join can ask for a bigger margin.\n\nIf the company wants a 50% margin, it divides the break-even 16.7% by 1.5, which gives a *retail* price of 11.1%."
+     },
+     {
+      "t": "Salary costs stock too",
+      "l": "Pay and overhead also come out of the company's value, so they should be converted into stock and taken off the grant.",
+      "c": [
+       {
+        "t": "If the startup dies, salary stops",
+        "l": "Most startups either grow fast or fail, and a failed one never pays the future salary at all.",
+        "q": "Most startups grow fast or die; if you die you don't have to pay the guy",
+        "p": "Main text"
+       },
+       {
+        "t": "Growth makes future salary cheaper",
+        "l": "If the company grows, next year's salary is paid out of a valuation about three times higher, so it costs far less stock.",
+        "b": "A startup's **valuation** is what the whole company is judged to be worth. If it triples each year, a dollar paid next year is a much smaller slice of the company than a dollar paid today."
+       },
+       {
+        "t": "Last round's valuation is a low estimate",
+        "l": "The natural value to use for today is the price from your last funding round, but it probably undervalues the company.",
+        "b": "The company has likely grown since that round. Early-round prices also tend to be low because investors bring more than money, so part of what they paid for came as help rather than cash."
+       },
+       {
+        "t": "Count salary as 1.5 years at today's price",
+        "l": "Multiply a hire's yearly salary and overhead by about 1.5, then turn that into a share of today's valuation.",
+        "b": "This figure combines the two forces. Possible death cuts the cost, and fast growth shrinks the stock cost of later payments. Together they make the total cost about one and a half years of pay at the current valuation. The low starting valuation means the real figure may be a bit smaller still.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Every dollar of pay is lost stock",
+      "l": "Early employees who take little salary leave more stock that can be given to them.",
+      "q": "Incidentally, notice how important it is for early employees to take little salary. It comes right out of stock that could otherwise be given to them.",
+      "p": "Main text"
+     },
+     {
+      "t": "Offer equals value minus margin minus pay",
+      "l": "A stock offer is the break-even stake, minus the company's margin, minus the stock-equivalent of salary.",
+      "b": "Graham's worked example:\n\n- break-even stake for a 20% lift: 16.7%\n- after a 50% margin: 11.1%\n- $60k a year in salary and overhead x 1.5 = $90k, which is 4.5% of a $2 million company\n- offer: 11.1% - 4.5% = 6.6%\n\nEach earlier step feeds this one subtraction. The formula sets the ceiling, the margin trims it, and pay uses up part of what is left.",
+      "e": "A strong hacker joining a two-founder startup worth $2 million might fairly get about 6.6% plus a $60k salary.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Know what you're guessing",
+    "l": "The formula won't give exact answers, but it shows which quantities your gut feeling is really estimating.",
+    "c": [
+     {
+      "t": "The numbers are loose",
+      "l": "How much a person or investor improves the company is a guess, so stock grants can't be computed exactly.",
+      "q": "Ultimately you always have to guess. But at least know what you're guessing.",
+      "p": "Main text"
+     },
+     {
+      "t": "Rules of thumb estimate the same things",
+      "l": "A gut number or a VC's table of typical grant sizes is really an estimate of value added, margin and salary cost.",
+      "b": "Graham isn't telling founders to throw out standard grant tables. He wants them to see what those tables quietly assume, so they can tell when a particular case doesn't fit."
+     },
+     {
+      "t": "Explicit guesses beat hidden ones",
+      "l": "Because every equity number is a guess, it helps to name each part of the guess and check it.",
+      "b": "Loose numbers are a reason to make the reasoning visible, not to give up on it. Once a founder knows they are guessing about value added, margin and salary cost, they can argue about each one separately.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Feel richer after every equity trade",
+    "l": "Whether you are raising money, hiring or making a deal, a good trade leaves the shares you keep worth more than before.",
+    "q": "You should always feel richer after trading equity.",
+    "p": "Closing",
+    "b": "Everything comes back to this. The break-even test gives the threshold. The VC case shows it can be beaten by a wide margin. The hiring case shows how to set a price above it. The caution about guessing keeps the test honest.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Run every equity decision through it",
+      "l": "Before any trade of stock, check that it clears 1/(1 - n), however small or routine it seems.",
+      "b": "The check takes seconds and catches trades that feel fine but quietly make founders poorer."
+     },
+     {
+      "t": "A losing trade shouldn't have happened",
+      "l": "If a deal didn't raise the value of your remaining shares enough to put you ahead, it was a mistake to make it.",
+      "b": "Graham presents the test as a definition of a sensible trade, not just a guideline. A rational founder would only give up stock to come out ahead. So any trade that fails the test is one that should have been turned down."
+     },
+     {
+      "t": "Equity is spent only to grow the pie",
+      "l": "Stock is a founder's currency, and the only good reason to spend it is to make what remains worth more than the whole.",
+      "b": "Taken together, the two parts mean founders should treat every slice of the company as a purchase that has to pay for itself, checked each time and refused when it doesn't.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

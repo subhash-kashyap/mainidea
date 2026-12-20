@@ -1,0 +1,155 @@
+{
+ "slug": "pg-know",
+ "title": "How You Know",
+ "author": "Paul Graham",
+ "year": "2014",
+ "kind": "essay",
+ "themes": [
+  "Learning and memory",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, December 2014. No page numbers; citations count paragraphs from the start of the essay, with the Hilbert block quote as paragraph 3.",
+  "url": "https://paulgraham.com/know.html"
+ },
+ "tree": {
+  "t": "Forgotten reading still shapes how you think",
+  "l": "Even when you forget a book, it has already changed your picture of the world, so reading is worth far more than what you can recall.",
+  "b": "Graham starts from a common worry: we forget almost everything we read. His answer is that recall is the wrong place to measure what reading gave us.\n\nWhat a book leaves behind is a change in your **model of the world**, the inner picture you use to understand and predict things. That change stays even after the memory of where it came from is gone. From this he draws practical lessons about rereading books and, one day, reliving our own experiences.",
+  "q": "Your mind is like a compiled program you've lost the source of. It works, but you don't know why.",
+  "p": "para. 6",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham found his answer while reading a biography of the mathematician David Hilbert.",
+    "k": "context",
+    "b": "Graham had read Villehardouin's medieval chronicle of the Fourth Crusade two or three times and could remember barely a page of it. A few months before writing, he was reading Constance Reid's biography of Hilbert. A passage there made him notice how his own beliefs had formed, and that gave him a way to feel better about forgetting."
+   },
+   {
+    "t": "Forgetting makes reading look wasted",
+    "l": "If you judge reading by what you can remember, most of it seems pointless.",
+    "q": "What use is it to read all these books if I remember so little from them?",
+    "p": "para. 1",
+    "c": [
+     {
+      "t": "Even rereading doesn't make it stick",
+      "l": "Graham read one chronicle two or three times and still recalls only about a page of it.",
+      "b": "The example is chosen to be uncomfortable. This was not a book skimmed once. He went through it more than once and still kept almost nothing he could write down."
+     },
+     {
+      "t": "A whole bookshelf becomes a worry",
+      "l": "Multiply that loss by hundreds of books and your shelves start to look like a record of waste.",
+      "e": "Looking at a shelf of books you've finished and realizing you couldn't summarize most of them."
+     },
+     {
+      "t": "Recall is a misleading yardstick",
+      "l": "The unease comes from assuming that what you learned is the same as what you can remember.",
+      "k": "join",
+      "b": "Both observations rest on one hidden assumption: a book's value is the facts you can still retrieve from it. One book barely remembered, and then hundreds like it, only look like a disaster if recall is the measure. The rest of the essay replaces that measure."
+     }
+    ]
+   },
+   {
+    "t": "Reading trains your model of the world",
+    "l": "Books and experiences reshape how you see things, and that reshaping lasts after the memory fades.",
+    "q": "Reading and experience train your model of the world. And even if you forget the experience or what you read, its effect on your model of the world persists.",
+    "p": "para. 6",
+    "c": [
+     {
+      "t": "Beliefs outlive their reasons",
+      "l": "You keep a belief long after you've forgotten the things that convinced you of it.",
+      "b": "Reid writes that Hilbert told students a well-framed problem is half solved. Graham already believed this and felt more sure after seeing Hilbert agree. Then he noticed he couldn't name what had convinced him in the first place, and that he would soon forget Hilbert's part too. The stronger belief would remain all the same.",
+      "q": "But my increased belief in the importance of this idea would remain something I'd learned from this book, even after I'd forgotten I'd learned it.",
+      "p": "para. 5"
+     },
+     {
+      "t": "The mind runs code without its source",
+      "l": "Your mind works like a program that has been turned into a finished, runnable form whose original instructions are gone.",
+      "b": "Programmers write **source code**, readable instructions, and then **compile** it into a form the machine runs. If you lose the source, the program still works, but you can no longer see why it does what it does. Graham's point is that experience is compiled into your judgment the same way, and the record of where it came from gets thrown away."
+     },
+     {
+      "t": "Look for the harvest in your models",
+      "l": "To see what a book taught you, check how you now understand its subjects, not what you can quote.",
+      "q": "The place to look for what I learned from Villehardouin's chronicle is not what I remember from it, but my mental models of the crusades, Venice, medieval culture, siege warfare, and so on.",
+      "p": "para. 7",
+      "e": "You may not remember a single fact from a history of Rome, yet you instantly sense something is off when a film shows Romans acting like modern office workers."
+     },
+     {
+      "t": "The harvest is bigger than it seems",
+      "l": "Once you count what reading did to your models, forgetting stops looking like a total loss.",
+      "k": "join",
+      "b": "Beliefs that outlive their reasons show the effect is real. The compiled-program picture explains why the effect survives without memory. Looking at your models shows where to find it. Together they turn a miserable-seeming harvest into a respectable one.\n\nGraham doesn't use this as an excuse for careless reading; he admits he could have read more attentively. He also says the idea seems obvious once stated, yet it surprised him, and would likely surprise anyone uneasy about forgetting."
+     }
+    ]
+   },
+   {
+    "t": "Each pass compiles anew, so revisit what matters",
+    "l": "Because what you take from something depends on who you are when you meet it, going back to it again teaches you new things.",
+    "k": "join",
+    "b": "The worry about forgetting is answered by the model of the world: reading isn't wasted, because it changes how you think. But that same model has a twist. The change is made by the mind you have at that moment, so the same input can change you differently later.\n\nGraham draws this out in two directions, books and lived experience, and it ends with a guess about whether not knowing how you know is permanent.",
+    "c": [
+     {
+      "t": "Important books deserve rereading",
+      "l": "Rereading a good book isn't a repeat; a later you takes different things from it.",
+      "c": [
+       {
+        "t": "You compile with the mind you have then",
+        "l": "A book is absorbed using whatever your brain already knows and cares about at that time.",
+        "q": "The same book would get compiled differently at different points in your life.",
+        "p": "para. 10",
+        "e": "A novel about a marriage reads one way at twenty and very differently after you've been married for ten years."
+       },
+       {
+        "t": "Rereading isn't redoing botched work",
+        "l": "Graham used to feel rereading was a sign of failure, like a carpenter rebuilding a shelf done wrong.",
+        "q": "I unconsciously lumped reading together with work like carpentry, where having to do something again is a sign you did it wrong the first time.",
+        "p": "para. 10"
+       },
+       {
+        "t": "\"Already read\" stops making sense",
+        "l": "If every reading changes you differently, a book is never simply finished.",
+        "k": "join",
+        "q": "Whereas now the phrase \"already read\" seems almost ill-formed.",
+        "p": "para. 10",
+        "b": "Since a book is compiled with your mind of the moment, a second reading is a new compile, not a correction. That removes the carpentry guilt. Put together, \"I've already read it\" no longer means \"I'm done with it\"."
+       }
+      ]
+     },
+     {
+      "t": "Experiences could be reread too",
+      "l": "The same logic applies to your life, and technology may let you replay it to learn again.",
+      "c": [
+       {
+        "t": "Today we replay to enjoy or to debug",
+        "l": "People now revisit memories mainly for pleasure or to find the hidden cause of a problem.",
+        "b": "Graham gives two current uses. Looking at photos of a trip is replaying for enjoyment. Stephen Fry recovering a childhood trauma that had stopped him from singing is like tracking down a bug in compiled code: going back to the lost source to find out why the program misbehaves."
+       },
+       {
+        "t": "Better recording could make replay a way to relearn",
+        "l": "As we get better at recording and playing back life, we may relive experiences with no special goal, just to learn from them again.",
+        "q": "it may become common for people to relive experiences without any goal in mind, simply to learn from them again as one might when rereading a book.",
+        "p": "para. 11"
+       },
+       {
+        "t": "Experience becomes rereadable like a book",
+        "l": "Replaying life just to absorb it again would treat experience the way a good reader treats a great book.",
+        "k": "join",
+        "b": "Today's replays have a purpose, pleasure or diagnosis. Better technology would add a third use with no purpose beyond learning. Put together, your own past becomes something you can reread, compiling it again with an older, different mind."
+       }
+      ]
+     },
+     {
+      "t": "Not knowing how you know may not be permanent",
+      "l": "If we can someday index and even edit our experiences, the lost source behind our beliefs might be recovered.",
+      "k": "join",
+      "q": "So although not knowing how you know things may seem part of being human, it may not be.",
+      "p": "para. 12",
+      "b": "Rereading books and reliving experiences both mean going back to the inputs that shaped you. Graham pushes one step further. If experiences could be indexed, you could look up where a belief came from. If they could be edited, you could change the source itself.\n\nThat would undo the condition the essay began with, a mind that works without knowing why. The compiled program would come with its source again."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

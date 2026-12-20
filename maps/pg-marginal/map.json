@@ -1,0 +1,283 @@
+{
+ "slug": "pg-marginal",
+ "title": "The Power of the Marginal",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, June 2006. It has no page numbers, so citations give the essay's section heading (\"Opening\" is the untitled first part).",
+  "url": "https://paulgraham.com/marginal.html"
+ },
+ "tree": {
+  "t": "Great new things come from despised outsiders",
+  "l": "Outsiders have real advantages over insiders that they usually fail to see, and if they use them on purpose they can make the best new things.",
+  "b": "Graham starts from an old idea, that new things come from the margins, and asks how it works inside. Why do great ideas come from outsiders, which kinds of ideas, and can we help it happen?\n\nHis answer: being an insider (eminent, approved, established) carries hidden costs. These include fear of looking foolish, no free time, delegating the real work, narrow focus, big projects and heavy duties. Outsiders are free of all of these. Their one big lack, an audience, is now being fixed by the Internet.",
+  "q": "great new things often come from the margins, and yet the people who discover them are looked down on by everyone, including themselves.",
+  "p": "Outsiders",
+  "c": [
+   {
+    "t": "From talks and the Apple garage",
+    "l": "The essay grew out of two 2006 talks and starts from a visit to the garage where Apple began.",
+    "k": "context",
+    "b": "Graham gave versions of this at Usenix 2006 and Railsconf 2006, two gatherings of programmers. He opens with his friend Trevor, who grew up in Saskatchewan, standing at the Apple garage and marveling that Jobs and Wozniak must have been freezing.\n\nGraham notes the garage story is partly a legend. Wozniak says he actually designed the Apple I and II in his apartment or his desk at HP. Jobs and Wozniak were marginal in every sense: two hippie college dropouts whose only business had been illegal phone-hacking boxes."
+   },
+   {
+    "t": "The margin is fertile but feels shameful",
+    "l": "Outsiders have room to try things, yet they look down on their own work.",
+    "c": [
+     {
+      "t": "Spare space makes tinkering cheap",
+      "l": "When there's free, unofficial room to mess around, people try ideas they'd never have to justify first.",
+      "b": "California's mild weather leaves lots of usable marginal space, like garages. In cold places only officially approved projects get a warm room, approved by a company, a parent, a spouse or at least by yourself. That raises the *activation energy*, the push needed before an idea can even start.\n\nHewlett-Packard, Apple and Google all began in garages.",
+      "q": "That raises the activation energy for new ideas. You can't just tinker. You have to justify.",
+      "p": "Opening"
+     },
+     {
+      "t": "Outsiders doubt themselves",
+      "l": "Even founders with world-changing products worry they don't look like a real company.",
+      "b": "In 1976 everyone looked down on a company in a garage, the founders included. One of the first things Jobs did with money was rent an office so Apple would seem real, though Apple already had a superbly designed product.\n\nGraham says founders are always like this. They've built something that will change the world and they fret over not having proper business cards.",
+      "e": "A student who writes brilliant software feels like a fraud because she has no job title."
+     },
+     {
+      "t": "The margin's edge is real, just unseen",
+      "l": "Outsiders win more than their numbers explain, so their shame hides an advantage worth using.",
+      "k": "join",
+      "b": "Part of why so many ideas come from outsiders is simply that there are far more of them. Graham thinks that isn't the whole story. Cheap room to tinker is a real edge, and outsiders' self-doubt keeps them from seeing it. The rest of the essay lists the edges so outsiders can use them deliberately."
+     }
+    ]
+   },
+   {
+    "t": "Official projects collapse under their own weight",
+    "l": "When insiders are formally put in charge of something big, nearly everything pushes the result toward safe, bloated mediocrity.",
+    "b": "Graham imagines the government commissioning an official Great American Novel. Fights over who to pick exclude the best writers. The smart ones refuse. The chosen author is past his prime, buried in advice, and plays it safe. He picks a tragedy, because killing people makes audiences take you seriously, and writes about the Civil War. Twelve years later comes a 900-page imitation of famous novels, a brief bestseller, then forgotten.\n\nThe lessons he draws:\n- the wrong kind of people get chosen\n- the scope is too big\n- no one can take risks\n- the work must seem serious\n- the weight of expectation crushes\n- vested interests push\n- the audience can't tell good from bad\n- the work becomes a duty, not a pleasure",
+    "q": "perhaps most dangerous, the tendency of such work to become a duty rather than a pleasure.",
+    "p": "Insiders"
+   },
+   {
+    "t": "How honest a field's tests are matters most",
+    "l": "Whether being an outsider is a bad sign depends on how fairly the field picks its insiders.",
+    "c": [
+     {
+      "t": "Every test can be gamed",
+      "l": "You can pass a test for the elite by being good at the thing, or by being good at gaming the test.",
+      "b": "So the first question about any field is how honest its tests are. Tests resist gaming when quality standards are consistent and the testers truly care. PhD admissions in hard sciences are fairly honest, because professors must live with the students they admit. Undergraduate admissions are much easier to game.",
+      "q": "there are two ways to pass them: to be good at what they try to measure, and to be good at hacking the test itself.",
+      "p": "Tests"
+     },
+     {
+      "t": "Teachers who can do signal honest standards",
+      "l": "If a field's teachers are also its best practitioners, its standards are probably solid.",
+      "b": "In math and physics nearly all teachers are top practitioners. Medicine, law, history, architecture and computer science are in the middle. In business, literature and visual arts there's almost no overlap.\n\nTwo lessons follow. Study something moderately interesting with someone good at it, rather than something fascinating with someone who isn't. And if you're an amateur who thinks you've solved a famous math problem, check again. If your writing just doesn't interest English professors, that's not necessarily a problem.",
+      "e": "Graham's friend in a math department answered mailed-in proofs of Fermat's last theorem, and it felt more like a mental health hotline than a source of tips."
+     },
+     {
+      "t": "Corrupt tests filter out the good",
+      "l": "A bad enough test becomes an anti-test, rejecting the very people it should pick.",
+      "b": "Where selection is corrupt, most good people end up outsiders. That's why the poor misunderstood genius is the standard image of an artist, but no one would believe it of math or medicine.\n\nHigh school popularity is an anti-test. So is climbing a big company, which demands more attention to office politics than thoughtful people can spare. Graham defines politics as what decides rank when there's no objective test. This is one reason startups blindside big companies.",
+      "q": "People at big companies don't realize the extent to which they live in an environment that is one large, ongoing test for the wrong qualities.",
+      "p": "Anti-Tests",
+      "e": "Bill Gates could grow a company, but it's hard to picture him patiently climbing the ladder at General Electric."
+     },
+     {
+      "t": "Winning a corrupt field goes unrewarded",
+      "l": "Beating a lame elite is easy, but no one will recognize it, and you may do lesser work than in an honest field.",
+      "b": "Chardin skipped the fluffy portraits of countesses with lapdogs that were fashionable in the early 1700s and painted ordinary things as he saw them. He's now seen as the best of his era, yet not the equal of Leonardo, Bellini or Memling, who had honest standards pushing them."
+     },
+     {
+      "t": "Seek honest tests, or corrupt ones that lead to honest ones",
+      "l": "Choose fields where quality is judged fairly, or survive a rigged first round to reach a fair second one.",
+      "k": "join",
+      "b": "Hackable tests tell you when to distrust authorities. The teacher overlap tells you how far to trust your own instincts. Anti-tests show where the good people hide. Chardin warns that corrupt fields cap your work. The way out is to enter corrupt contests only when a fairer one follows.\n\nA startup can lose to a rival's bigger marketing budget, as long as it survives until customers compare actual products. College admissions only buy you a couple of years. By your mid-twenties people judge you by what you've done."
+     }
+    ]
+   },
+   {
+    "t": "Outsiders enjoy freedoms the eminent lose",
+    "l": "Even where tests are honest, outsiders can do things that success makes nearly impossible for insiders.",
+    "c": [
+     {
+      "t": "Free to look like a fool",
+      "l": "Outsiders can take wild risks because nobody notices if they fail.",
+      "b": "Everyone overvalues safety. But if most of your ideas aren't stupid, you're being too conservative, because you're not testing the edges of the problem.\n\nLord Acton said to judge talent at its best and character at its worst. One great book plus ten bad ones still makes a great writer. People wrongly treat ideas as signs of character, as if one stupid idea made you stupid. Old advice like \"even a fool is thought wise if he keeps silent\" suited a slow, simple world. In today's huge space of possibilities, being willing to look foolish is worth more.",
+      "q": "Eminence is like a suit: it impresses the wrong people, and it constrains the wearer.",
+      "p": "Risk"
+     },
+     {
+      "t": "Keep your hands on the work",
+      "l": "The eminent run out of time and hand the work to assistants, so outsiders win by doing it all themselves.",
+      "c": [
+       {
+        "t": "The medium teaches those who touch it",
+        "l": "Working the material yourself feeds you ideas that someone who delegates never gets.",
+        "b": "Eminent people complain most about lack of time. A rich Google friend's only complaint was how much email he got. Busy, scheduled lives are bad for thinking, while outsiders have long uninterrupted blocks of time.\n\nThe eminent respond by becoming managers. But the *resistance of the medium*, the way a material pushes back, is a major source of ideas. Oil paintings look different from watercolors because each medium steers you. Stop doing the work and you stop learning from it. So outsiders should blow their own glass, edit their own films, and notice accidents.",
+        "e": "The famous glass artist Dale Chihuly reportedly hadn't blown glass himself in 27 years."
+       },
+       {
+        "t": "Do a whole vertical slice",
+        "l": "Take on jobs that are usually split among several people, so everything sits in one head.",
+        "b": "Look for the \"grooves in the chocolate bar\", the places where work gets divided between people, and span them. Be writer and editor, or designer and builder.\n\nA great groove to span is between tools and what's made with them. Graham thinks every programming language should be designed alongside a big application, as C was with Unix. In big companies software is designed, built and sold by different people. In a startup one person may do all three, so customer needs and the means to meet them share one head.",
+        "e": "Wozniak did both the hardware and software of the Apple II himself, and claims not one bug was ever found in it."
+       },
+       {
+        "t": "Improvise instead of following a plan",
+        "l": "With the whole job in one head, you can drop the plan and follow what the work shows you.",
+        "k": "join",
+        "b": "Touching the medium gives you surprises, and owning a whole slice means no one else needs a plan to follow. Together they free you to change course on the fly. Graham suggests that planning is often just a cost of delegating, one outsiders don't have to pay.",
+        "q": "Planning is often just a weakness forced on those who delegate.",
+        "p": "Delegation"
+       }
+      ]
+     },
+     {
+      "t": "Go wide and go where it's new",
+      "l": "Experts focus narrowly and cling to the old way, so outsiders win by ranging widely and backing what's new.",
+      "c": [
+       {
+        "t": "Work a horizontal slice",
+        "l": "Without deep expertise yet, cast a wide net and borrow from the overlaps between fields.",
+        "b": "Expert skill is largely the ability to ignore false trails, which is valuable. But focus means you don't learn from other fields, and you may be last to spot a new approach. Just as vertical slices beat delegation, horizontal slices beat specialization.",
+        "e": "Writing a book and also illustrating it yourself."
+       },
+       {
+        "t": "New media are always underrated",
+        "l": "If you're not good at anything yet, pick something so new that nobody else is either.",
+        "b": "A new medium has no prestige, but you get it to yourself. Before Durer, engravings were small religious pictures, basically trading cards of saints. Making masterpieces in them seemed as odd as making masterpieces in comics seems now.\n\nIn computing the new things are platforms: the minicomputer, the microprocessor, the web app. Each was dismissed as not ready for real work. When people say that about a new platform, jump on it."
+       },
+       {
+        "t": "Insiders can't cannibalize themselves",
+        "l": "The established are tied by skill, pride and money to the way things are, so they won't replace their own success.",
+        "b": "The professor famous for an idea rarely discovers its replacement. Companies are worse off, because money anchors them too. Many innovations swap in something cheaper, and no company wants a path that first cuts its own revenue."
+       },
+       {
+        "t": "Steal prestige with undignified ideas",
+        "l": "The best openings are approaches insiders ignore as beneath them, not ones they call impossible.",
+        "k": "join",
+        "b": "Breadth lets you spot what specialists miss, new media give you empty ground, and insiders' ties to the old way stop them from following. So outsiders should pick contrarian projects. Instead of working on what the eminent made prestigious, work on what could steal that prestige.",
+        "q": "The really juicy new approaches are not the ones insiders reject as impossible, but those they ignore as undignified.",
+        "p": "Focus",
+        "e": "HP turned down Wozniak's Apple II partly because it used a TV as a monitor, which seemed too lowbrow."
+       }
+      ]
+     },
+     {
+      "t": "Small and cheap beats big and grand",
+      "l": "Outsiders are forced to make cheap, light things, and those spread and improve faster.",
+      "b": "Wozniak used a TV because he couldn't afford a monitor. The eminent are pushed toward huge projects. They're flattered by them, bulk impresses audiences, and they must keep their staff busy. Nobody can snicker at a giant museum the way they might at a garden shed.\n\nSmall things can be perfect, have more personality, are more fun, and get done fast, maybe tonight. Fast projects mean fast learning, since the key lessons come one project at a time. Making do with less is a game designers can't lose. But the limit has to be self-imposed. Being told to do more with less is being starved, not eating virtuously.",
+      "q": "cheap things spread faster, and lightweight things evolve faster.",
+      "p": "Less"
+     },
+     {
+      "t": "No duties to hide behind",
+      "l": "Responsibilities let the eminent spend whole days not doing real work without feeling guilty.",
+      "b": "Graham calls responsibility an occupational disease of eminence. Like procrastination that looks like work, duties can eat a day without setting off the alarm you'd feel after a day on a park bench.\n\nOutsiders feel their procrastination painfully, which is actually good. They're close enough to real work to be hungry for it, and only one big step from intense, pure effort.",
+      "q": "Work like a dog being taken for a walk, instead of an ox being yoked to the plow.",
+      "p": "Responsibility"
+     },
+     {
+      "t": "Outsider work stays play, not duty",
+      "l": "Taken together, these freedoms let outsiders work out of curiosity and pleasure, which is where good new work comes from.",
+      "k": "join",
+      "b": "Risk-taking lets you try foolish ideas. Direct contact with the medium feeds you surprises. Breadth and newness point you where experts aren't looking. Small cheap projects let you finish and learn fast. Freedom from duties keeps you near the real work. Each one reverses a cost of the commissioned novel, and especially the slide from pleasure into duty. The advice is to enjoy this while you have it, because one day you'll miss it."
+     }
+    ]
+   },
+   {
+    "t": "Insiders' one real edge is an audience",
+    "l": "The true advantage of insiders isn't money but people who want to see their work, and the Internet now hands that to outsiders too.",
+    "c": [
+     {
+      "t": "Don't copy the eminent's flaws",
+      "l": "Many traits of famous people are faults their success let them get away with, so imitating them is a mistake.",
+      "b": "Copying is a fine way to learn, but copy the right things. Graham once imitated the pompous speech of famous professors. That wasn't what made them eminent, so copying it was like faking gout to seem rich. Half the traits that mark the eminent are actually disadvantages, and your models often know it."
+     },
+     {
+      "t": "An audience draws work out of you",
+      "l": "Knowing people want to see what you make keeps you going, which money alone doesn't do.",
+      "b": "Outsiders often think insiders' big advantage is money. But people who inherit money don't seem helped as much as people with an audience. An audience gives morale and pressure in a good way.",
+      "q": "It's good for morale to know people want to see what you're making; it draws work out of you.",
+      "p": "Audience"
+     },
+     {
+      "t": "The Internet makes audiences easy to win",
+      "l": "Online, outsiders can grow real audiences instead of showing work only to a few friends.",
+      "b": "Graham says audiences have become \"liquid\": they can flow to anyone. Outsiders are still learning to steal audiences, and audiences are still learning they can be stolen. They're discovering that bloggers can dig deeper than journalists, that a democratic news site can beat editors, and that kids with webcams can be funnier than mass-produced sitcoms.",
+      "q": "They should worry that people will post their own stuff on YouTube, and audiences will watch that instead.",
+      "p": "Audience"
+     },
+     {
+      "t": "Outsiders now keep both edges",
+      "l": "The marginal can keep all their outsider freedoms while also taking the one thing insiders had to themselves.",
+      "k": "join",
+      "b": "Once you stop copying insiders' flaws, the only advantage worth envying is their audience. The Internet now lets outsiders gain that too. This tilts the field toward the margin more than ever before."
+     }
+    ]
+   },
+   {
+    "t": "Just try hacking something together",
+    "l": "The whole power of the marginal fits in one habit: make something quick and rough, out of curiosity, and see where it leads.",
+    "k": "join",
+    "b": "This phrase pulls the threads together. Freedom to risk failure, hands on the medium, small cheap projects, no duties, and an audience you can now reach all point to the same move: build something rough now instead of planning or worrying.",
+    "q": "If I had to condense the power of the marginal into one sentence it would be: just try hacking something together.",
+    "p": "Hacking",
+    "c": [
+     {
+      "t": "A rough first version leads somewhere",
+      "l": "Hacking means deciding as you go and accepting an ugly result, because its value is where it takes you.",
+      "b": "It's not a subordinate carrying out a boss's plan. It's made fast from poor materials, so it won't be pretty or something the eminent would sign. It may barely solve the problem, or solve a different one you found on the way. That's fine, since the first version matters for what it leads to.",
+      "q": "Insiders who daren't walk through the mud in their nice clothes will never make it to the solid ground on the other side.",
+      "p": "Hacking"
+     },
+     {
+      "t": "\"Try\" turns duty into curiosity",
+      "l": "Calling it a try means failure isn't punished, so you do it gladly and think better.",
+      "b": "Against Yoda, Graham says there is try. With no punishment for failing, the work becomes what you do to avoid other work, so procrastination blows in your favor. You're also in a better mood, and most people have more ideas when they're happy, which matters most for imaginative work.",
+      "q": "There is try. It implies there's no punishment if you fail.",
+      "p": "Hacking"
+     },
+     {
+      "t": "When unsure, make something",
+      "l": "Action is underrated, and building beats worrying about what to do.",
+      "b": "Graham says that if he could redo his twenties he'd spend less time worrying about what to do and more time building. Making things keeps getting easier: fifty years ago no one could hack together a movie, and now you can even hack together distribution by putting it online.",
+      "e": "Raymond Chandler told thriller writers, when in doubt, have a man come through a door with a gun. His books are sometimes cheesy but never boring."
+     },
+     {
+      "t": "Aim at the margin of the margin",
+      "l": "The richest openings are territories only recently taken from insiders, where most work is still undone.",
+      "b": "These areas were either too risky for insiders or too big for the few insiders to cover. Graham's own example is essays. They used to be for people who could get published, and general-topic essays were limited to a handful of well-connected New Yorkers. Now anyone can publish, and the field is barely cultivated, especially the naughtier topics. An essayist needs an audience's resistance, just as an engraver needs the plate's."
+     },
+     {
+      "t": "Be inappropriate",
+      "l": "You know you're on the right track when the only complaints are about who you are, not what you made.",
+      "k": "join",
+      "b": "If people complain at all, you're doing something rather than sitting around. If their complaints are empty, you've probably done something good. Graham calls this the highest goal for the marginal.",
+      "c": [
+       {
+        "t": "\"Unqualified\" means they found nothing else",
+        "l": "If critics can only attack your outsider status, everything else you did must have worked.",
+        "b": "Saying something doesn't work is a real problem. Saying you're unqualified is, in Graham's view, as desperate as a slur. It's a respectable-sounding way of saying \"we don't like your type around here.\""
+       },
+       {
+        "t": "\"Inappropriate\" just means \"I dislike it\"",
+        "l": "Calling work inappropriate is a criticism with no content, only disapproval dressed up.",
+        "q": "\"Inappropriate\" is the null criticism. It's merely the adjective form of \"I don't like it.\"",
+        "p": "Inappropriate"
+       },
+       {
+        "t": "Empty complaints are the homing beacon",
+        "l": "When insiders can only call you unqualified or inappropriate, you're golden, and they're busted.",
+        "k": "join",
+        "b": "Both complaints aim at your standing, not your work. So they confirm the work holds up. Graham heard \"inappropriate\" all his life before realizing it was the sound of being on target."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

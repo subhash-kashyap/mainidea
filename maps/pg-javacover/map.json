@@ -1,0 +1,216 @@
+{
+ "slug": "pg-javacover",
+ "title": "Java's Cover",
+ "author": "Paul Graham",
+ "year": "2001",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, April 2001. No page numbers, so quotes are cited by the essay's numbered points or by paragraph (intro, closing).",
+  "url": "https://paulgraham.com/javacover.html"
+ },
+ "tree": {
+  "t": "Hackers can judge technology by its cover",
+  "l": "Experienced programmers can read outward signs around a technology to guess whether it is worth learning, and Java's signs looked bad.",
+  "b": "Graham calls this skill **hacker's radar**: a nose for good and bad technology that builds up over years. The essay tries to put that nose into words, using Java in 2001 as the test case.\n\nHe is open that he never wrote a line of Java. The point is to look at the signals that surround a language, such as who made it, why, who pushes it and who actually uses it, and to ask what those signals predict.",
+  "q": "I'm not writing here about Java (which I have never used) but about hacker's radar (which I have thought about a lot).",
+  "p": "intro",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay grew out of conversations with other programmers about why Java smelled suspicious.",
+    "b": "Graham wrote it in April 2001, when Java was everywhere in the tech press and Sun Microsystems was pushing it hard. Some early readers liked it as an attempt to write about something nobody had written about. Others warned he would get in trouble for writing about something he didn't understand.\n\nHe treats the piece as a time capsule, a prediction set down on record so it can be checked later.",
+    "k": "context"
+   },
+   {
+    "t": "Outward signs are a fair filter",
+    "l": "Judging a technology before trying it is not lazy, it is a necessary way to spend limited time.",
+    "c": [
+     {
+      "t": "Covers now speak on purpose",
+      "l": "Book covers used to tell you nothing, but today publishers design them to tell you exactly what the book is.",
+      "b": "The saying \"you can't tell a book by its cover\" comes from a time when books were sold in plain cardboard and each buyer had them bound to taste. Modern covers are built to signal genre, audience and quality. Graham says years in bookshops taught him to read those signals, and years at computers taught him to read the equivalent signals around technology.",
+      "q": "present-day publishers work hard to make the cover something you can tell a book by.",
+      "p": "intro",
+      "e": "A paperback with a pastel cover and a script font is telling you it's a light romance before you read a word."
+     },
+     {
+      "t": "Too many technologies to try them all",
+      "l": "There is far more technology than anyone can learn, so every programmer must dismiss most of it without trying.",
+      "b": "Learning a language properly takes months. A programmer who tested everything would never build anything. So everyone already filters by outward signs. Graham's claim is just that this filtering can be done well or badly.",
+      "q": "There are too many technologies out there to learn them all. You have to learn to judge by outward signs which will be worth your time.",
+      "p": "closing"
+     },
+     {
+      "t": "A critique of the cover, not the content",
+      "l": "Graham judges only the signals around Java, not the language itself, which he admits he doesn't know.",
+      "b": "This framing keeps the argument honest. He isn't saying Java's syntax or design is bad. He is explaining why he isn't eager to spend time finding out."
+     },
+     {
+      "t": "Signs tell you where to spend attention",
+      "l": "Reading a technology's surroundings is a cheap, imperfect test that decides what deserves the expensive test of actually using it.",
+      "b": "The book cover shows that signals carry real information. The flood of technologies shows you have to use them. The cover/content distinction shows what such a judgment is: a bet about your time, not a verdict on the thing itself.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Good languages are built by and for their makers",
+    "l": "Languages that win tend to come from small groups making tools they want to use themselves, and Java came from the opposite place.",
+    "c": [
+     {
+      "t": "Aimed low",
+      "l": "Java was deliberately designed not to be too hard for C programmers, a product for people its designers thought less able.",
+      "b": "Gosling's white paper describes Java as C plus a few ideas from more advanced languages, much like C++. Graham compares this to sitcoms, junk food and package tours. Languages designed for other people to use (Cobol, PL/I, Pascal, Ada, C++) have historically been bad. Languages their creators built for themselves (C, Perl, Smalltalk, Lisp) have been good.",
+      "q": "Java's designers were consciously designing a product for people not as smart as them.",
+      "p": "point 2"
+     },
+     {
+      "t": "Too many cooks",
+      "l": "The best languages come from small groups, and Java seems to be run by a committee.",
+      "q": "If it turns out to be a good language, it will be the first time in history that a committee has designed a good language.",
+      "p": "point 6"
+     },
+     {
+      "t": "Bureaucratic",
+      "l": "Java seems to require many set procedures for doing things, while good languages just let you do what you want.",
+      "q": "They let you do what you want and get out of the way.",
+      "p": "point 7"
+     },
+     {
+      "t": "Designed for large organizations",
+      "l": "Java suits big companies that want guardrails for large teams of average programmers, not hackers who want power.",
+      "b": "Big organizations want features that stop people from doing much damage, like the speed limiters fitted to rental trucks. Hackers find that insulting. Languages built for big organizations, like PL/I and Ada, have lost. Hacker languages, like C and Perl, have won.",
+      "q": "Hackers don't like a language that talks down to them. Hackers just want power.",
+      "p": "point 9",
+      "e": "A rental truck that tops out at a fixed speed is safe for any customer, but no one who loves driving would choose it."
+     },
+     {
+      "t": "Hacker languages win in the long run",
+      "l": "Because young hackers grow into the people who make technology decisions, languages built for power outlast languages built for control.",
+      "b": "Aiming low, designing by committee, piling on procedure and serving large organizations all have the same effect. They make a language that restrains its users instead of serving them. That puts off the most capable programmers, and those programmers later run the companies and pick the tools.",
+      "q": "The reason: today's teenage hacker is tomorrow's CTO.",
+      "p": "point 9",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Real merit doesn't need a sales push",
+    "l": "Technologies that are truly good spread on their own, so heavy corporate promotion is a warning sign.",
+    "c": [
+     {
+      "t": "Energetically hyped",
+      "l": "Real standards are usually established before most people hear of them, and nobody had to promote C, Unix or HTML.",
+      "b": "On the hacker radar, Perl looked as big as Java or bigger, purely on its own merits and without an advertising budget.",
+      "q": "Real standards don't have to be promoted.",
+      "p": "point 1"
+     },
+     {
+      "t": "Ulterior motives",
+      "l": "We hear about Java because Sun wants to hurt Microsoft, not because Java has something new to say about programming.",
+      "b": "Graham compares it to people who write a book because they want to have written one, not because they have something to say.",
+      "q": "We hear about Java as part of a plan by Sun to undermine Microsoft.",
+      "p": "point 3"
+     },
+     {
+      "t": "Pseudo-hip",
+      "l": "Sun presents Java as a grassroots open-source effort like Perl or Python, but a giant company controls it.",
+      "b": "Graham expects that whatever a big company controls will share the drab clunkiness of other big-company products, whatever the branding says."
+     },
+     {
+      "t": "Its parent is in trouble",
+      "l": "Sun's business was being undercut, and if Sun stumbled it could drag Java down with it.",
+      "b": "Cheap Intel processors had become fast enough for servers, and the free FreeBSD operating system was at least as good as Sun's Solaris. When Graham worked at Yahoo, the servers were Intel boxes running FreeBSD, not Suns, even though Sun's ads said serious work needed Sun hardware.",
+      "e": "If the biggest web company of the day doesn't buy your servers, your claim that serious sites need them is in trouble."
+     },
+     {
+      "t": "A language tied to a company's strategy",
+      "l": "When a language's visibility comes from one company's marketing and rivalries, its fate depends on that company and not on its own merit.",
+      "b": "The hype shows promotion standing in for merit. The motive shows whose interest the promotion serves. The fake grassroots image hides that control. The parent's troubles show the risk: a language propped up by a company can fall with it.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Watch who uses it, and why",
+    "l": "Who chooses a technology freely, and who is made to use it, tells you more than any feature list.",
+    "c": [
+     {
+      "t": "No one loves it",
+      "l": "Programmers in C, Perl, Python, Smalltalk and Lisp love their languages, but Graham never heard anyone say they loved Java.",
+      "q": "I've never heard anyone say that they loved Java.",
+      "p": "point 4"
+     },
+     {
+      "t": "People are forced to use it",
+      "l": "Many smart people Graham knew used Java because funders, customers or managers pushed them, not because they wanted to.",
+      "q": "These are smart people; if the technology was good, they'd have used it voluntarily.",
+      "p": "point 5",
+      "e": "A startup writes its product in Java because investors keep asking about Java, not because the founders prefer it."
+     },
+     {
+      "t": "The wrong people like it",
+      "l": "Java's fans were mostly people whose opinions follow fashion, while the programmers Graham most admired were unimpressed.",
+      "b": "He names three groups:\n\n- **Suits**, who can't tell languages apart but keep reading about Java in the press.\n- **Big-company programmers**, amazed to find something better than C++.\n- **Job-minded undergrads**, ready to like anything that might get them hired."
+     },
+     {
+      "t": "The Defense Department likes it",
+      "l": "The DoD loves plans and procedures, its culture is the opposite of hacker culture, and it tends to bet wrong on software.",
+      "b": "Graham calls this the most damning sign of all, because the DoD's last favorite language was Ada.",
+      "q": "The last time the DoD really liked a programming language, it was Ada.",
+      "p": "point 12"
+     },
+     {
+      "t": "Free love from good programmers is the strongest signal",
+      "l": "A technology is promising when skilled people pick it up by choice and get attached to it, and Java had the reverse pattern.",
+      "b": "Lack of love, use under pressure, fans who follow fashion and backing from a procedure-loving bureaucracy all point the same way. Java's users were there for reasons other than the language being good.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Java's cover adds up to a stinker",
+    "l": "Put together, the signs make it very unlikely that Java is the clean, powerful language a hacker would love.",
+    "c": [
+     {
+      "t": "Every sign points the same way",
+      "l": "Promoted to hurt a rival, designed by committee for a mainstream audience, hyped and backed by the DoD: each sign makes the others more convincing.",
+      "b": "One bad sign could be bad luck. A dozen that agree is a pattern. For Java to be beautiful despite all of them would be a remarkable exception.",
+      "q": "It could be, but it seems very unlikely.",
+      "p": "closing"
+     },
+     {
+      "t": "The same nose has worked before",
+      "l": "Graham has dismissed Cobol, Ada, Visual Basic, CORBA, ISO 9000 and others the same way, and feels it has saved him from real stinkers.",
+      "q": "They just smelled wrong.",
+      "p": "closing"
+     },
+     {
+      "t": "A hunch on record, open to being wrong",
+      "l": "He sets the judgment down as a prediction that might fail, since forecasting technology is risky.",
+      "q": "making predictions about technology is a dangerous business.",
+      "p": "intro"
+     },
+     {
+      "t": "Java isn't worth learning yet",
+      "l": "The practical result is not hatred of Java but a reasoned choice to spend his time elsewhere until the signs change.",
+      "b": "The agreeing signs make the case strong. The track record makes the method credible. Admitting it could be wrong keeps the bet modest. Together they explain why Graham isn't eager to learn Java, which is exactly what hacker's radar is for.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Read the signals, then decide where to invest",
+    "l": "A good technologist learns to read the motives and the users around a technology and bets their limited time on what makers and hackers freely choose.",
+    "b": "Outward signs are legitimate to use. Good languages come from makers building for themselves. Merit spreads without a sales push. Voluntary love shows real quality. Combined, these give a working radar, and pointed at Java in 2001 it said to stay away.",
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

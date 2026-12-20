@@ -1,0 +1,203 @@
+{
+ "slug": "economics-mental-health-collective-action",
+ "title": "What Has Economics Got to Do With It? The Impact of Socioeconomic Factors on Mental Health and the Case for Collective Action",
+ "author": "Anna Macintyre, Daniel Ferris, Briana Gonçalves and Neil Quinn",
+ "year": "2018",
+ "kind": "paper",
+ "themes": [
+  "Politics and power",
+  "Mental health and therapy"
+ ],
+ "source": {
+  "label": "Palgrave Communications 4:10 (2018), printed journal page numbers 1 to 4, which match the PDF pages",
+  "url": "https://www.nature.com/articles/s41599-018-0063-2",
+  "license": "CC BY"
+ },
+ "tree": {
+  "t": "Fixing mental health means fixing economic inequality",
+  "l": "Poverty and inequality make whole populations mentally unwell, so research and policy must aim at the economy, not just at individual minds.",
+  "b": "The authors start from a simple observation: the poorer and more unequal people's lives are, the worse their mental health tends to be. Yet for decades, research and policy have mostly looked at brains, symptoms and therapies.\n\nTheir argument runs in four steps. First, the evidence linking money and mental health is strong. Second, research has largely ignored it. Third, some action is already happening, but strong forces keep pulling attention back to the individual. Fourth, real change needs collective action across sectors and a different idea of what the economy is for.",
+  "q": "a sharper focus on socioeconomic factors is required in research and policy to address inequalities in mental health",
+  "p": 1,
+  "c": [
+   {
+    "t": "An old idea taking root again",
+    "l": "Linking mental health to social and economic conditions was popular a century ago and is coming back now.",
+    "k": "context",
+    "b": "The historian Smith points out that a focus on socioeconomic factors in mental health had already gained ground in the early 20th century, before medical and psychological models took over from the 1970s on.\n\nThree things revived it: the global economic slowdown after 2008, rising rates of mental illness, and growing disappointment with psychiatric drugs as the main answer. The paper itself came out of a European Union funded partnership on citizenship, recovery and inclusive society, bringing together researchers from Scotland and the United States.",
+    "q": "Today, in the wake of the global economic slowdown, rising rates of mental illness and disaffection with psychopharmacology, the idea that there are social determinants of mental health is taking root once more",
+    "p": 2
+   },
+   {
+    "t": "Money and mental health move together",
+    "l": "At every level, from the person to the whole country, less money and more inequality go with worse mental health.",
+    "b": "Researchers call this a **social gradient**: mental health does not just collapse at the very bottom, it gets steadily worse with each step down the income ladder.\n\nThe scale matters. Worldwide, mental health and substance use disorders account for between one fifth and almost one third of all years people live with disability.",
+    "c": [
+     {
+      "t": "Personal hardship harms the mind",
+      "l": "Unemployment, low income, debt and bad housing are all consistently tied to poorer mental health.",
+      "b": "People facing poverty, debt or insecure housing show more mental health problems and a higher risk of suicidal behaviour.\n\nThe harm stacks up for marginalised groups who also face exclusion, discrimination and trauma. The paper calls this **compound vulnerability**.\n\nWork seems especially important. When researchers account for whether people have a job, much of the link between education and mental health shrinks, which suggests employment is one of the main channels.",
+      "e": "Someone juggling rent arrears and a lost job is carrying a constant background stress that makes anxiety and depression far more likely."
+     },
+     {
+      "t": "Unequal societies are sicker societies",
+      "l": "Countries with bigger gaps between rich and poor have more mental illness overall.",
+      "b": "This is a finding about whole populations, not just poor individuals. Countries with higher income inequality, measured by the **Gini coefficient** (a standard score from 0, everyone equal, to 1, one person has everything), have higher rates of schizophrenia and more mental illness in general.\n\nEconomic recessions have also had devastating effects on population mental health."
+     },
+     {
+      "t": "Neighbourhoods shape how people feel",
+      "l": "Poor areas affect mental health through fear for safety, less exercise and weaker trust between neighbours.",
+      "b": "Low income at the community level can make people worry about safety, which keeps them indoors and less active, and that in turn hurts mental health.\n\nResearchers also measure **social capital** or **collective efficacy**: how much residents trust each other and commit to their neighbourhood. These have been linked to rates of depression, suicide and inward-turned distress in young people."
+     },
+     {
+      "t": "Class, power and race set the odds",
+      "l": "Who gets resources and opportunity is decided by systems of power, and that shapes who becomes unwell.",
+      "b": "American researchers describe how an economic system creates class structures and unequal chances, which then show up as unequal health. Social class at home and in the community predicts health gaps.\n\nDifferences in education and income also explain much of the racial difference in physical and mental health in the US."
+     },
+     {
+      "t": "Distress as a response to injustice",
+      "l": "Taken together, the evidence says much mental distress is a reasonable reaction to deprivation and unfairness, not a personal defect.",
+      "k": "join",
+      "b": "Hardship in a person's life, unfairness across a society, decline in a neighbourhood and the power structures behind all three point the same way. Each level adds to the same gradient.\n\nThat reframes what mental distress in a community means. It becomes something to read as a signal about social conditions, not just a symptom to treat one person at a time.",
+      "q": "levels of mental distress among communities need to be understood less in terms of individual pathology and more as a response to relative deprivation and social injustice",
+      "p": 2
+     }
+    ]
+   },
+   {
+    "t": "Research has looked inward, not outward",
+    "l": "Despite the evidence, mental health research and funding focus on brains and psychology and neglect economic causes.",
+    "c": [
+     {
+      "t": "The medical lens took over",
+      "l": "Since the 1970s, medical, psychiatric and psychological views have dominated and pushed social causes out of view.",
+      "b": "Compared with the huge literature on biology, brain science and psychology, studies of the social causes of mental illness are remarkably thin. Within that smaller field, economic factors get even less attention than things like stigma or stress.",
+      "q": "the social determinants of mental health are strikingly understudied",
+      "p": 2
+     },
+     {
+      "t": "Prevention gets the crumbs",
+      "l": "Very little money goes into preventing mental illness, and even less into studying its economic roots.",
+      "b": "In Europe, research on preventing poor mental health gets comparatively little investment. In the US, prevention is a notoriously small share of health spending, even though the cost of treatment and lost work from mental illness is well documented.\n\nNobody has a clear picture of how much governments and charities spend on prevention, and spending on the social and economic causes is probably smaller still."
+     },
+     {
+      "t": "A research gap that needs filling",
+      "l": "Because the medical view dominates and prevention is underfunded, the field lacks the capacity to study economic causes properly.",
+      "k": "join",
+      "b": "The dominance of the medical lens decides which questions get asked, and the funding pattern decides which get answered. Together they leave the economic side of mental health weak in research. The authors conclude that building research capacity here is a basic need, not an extra."
+     }
+    ]
+   },
+   {
+    "t": "Action has begun on three fronts",
+    "l": "Some policies, community projects and clinicians are already tackling the economic side of mental health.",
+    "b": "The paper argues that more evidence alone is not enough. What is needed is a shift from treating individual psychological states toward social justice and broader economic conditions. Early moves in that direction show up in policy, in communities and in everyday practice.",
+    "c": [
+     {
+      "t": "Policy beyond the health department",
+      "l": "Jobs, welfare and tax policy can protect mental health, and some governments now treat them that way.",
+      "b": "A 2014 World Health Organization report put the social causes of mental health on the international agenda. In Europe, the idea of **Mental Health in All Policies** asks areas like employment and welfare to consider mental health effects.\n\nEvidence is building for specific measures:\n\n- regulating the labour market and allowing part-time sick leave\n- spending on social protection\n- protective employment policies\n- in the US, better population health in states with higher minimum wages and more progressive corporate taxes\n\nSome have suggested a Universal Basic Income might also help."
+     },
+     {
+      "t": "Communities joining up services",
+      "l": "Local projects bring health support to poor areas and link community groups with mental health care.",
+      "b": "In the US, **Community Schools** give children in poor areas medical, dental, vision and counselling services at school, treating education and health as one thing.\n\nNew York City's **ThriveNYC** plan connects community organisations serving the most disadvantaged people with mental health providers, to break down silos and widen access. Efforts to build social capital are also promoted as a buffer against economic hardship.",
+      "e": "A child in a deprived neighbourhood can see a counsellor in the same building where they go to class."
+     },
+     {
+      "t": "Clinicians helping with real-world problems",
+      "l": "Therapists and social workers can help with debt and housing and campaign on the policies that harm their clients.",
+      "b": "The psychologist Kinderman argues that practical help with everyday crises may be part of the clinician's job. Others say mental health professionals should advocate for better public policy, and that social workers have a role in reducing racial gaps.\n\nIn the UK, the group **Psychologists Against Austerity** campaigned on how welfare cuts damage mental health.",
+      "q": "practical help to resolve real-world issues such as debt, employment issues, housing problems and domestic violence",
+      "p": 3
+     },
+     {
+      "t": "Promising, but strongest where it is smallest",
+      "l": "Evidence is good for helping individuals and families but thin for community and cross-sector action, where the causes really lie.",
+      "k": "join",
+      "b": "Policy, community and practice each push upstream in their own way. But the paper notes a lopsided evidence base: there is good evidence for interventions aimed at individuals or families, such as parenting programmes, and much less for community projects or coordinated action across policy areas. The bigger the lever, the less we know about pulling it, which is why the forces holding it back matter."
+     }
+    ]
+   },
+   {
+    "t": "Forces pull attention back downstream",
+    "l": "Several barriers keep dragging research and policy away from economic causes and back toward individual symptoms.",
+    "b": "Public health uses a river image. **Upstream** influences are living and working conditions and how society is organised. **Downstream** risk factors are things like smoking, drinking and biology, closer to the individual.\n\nThe paper says that to act upstream, you have to understand what keeps pulling everyone downstream. It names four such pulls.",
+    "c": [
+     {
+      "t": "An economy built to accept inequality",
+      "l": "The dominant market-first economic thinking treats inequality as normal, which makes tackling it hard.",
+      "b": "**Neoliberalism** here means the belief that markets, competition and growth should guide most decisions, with a smaller role for the state. Health researchers argue this framework produces health inequalities in the first place.\n\nIf the ruling paradigm accepts inequality as fine, then working on the root cause means challenging the paradigm itself, including looking at alternatives to chasing economic growth that also count social and environmental goals.",
+      "q": "the dominant neoliberal paradigm 'actively embraces inequality'",
+      "p": 3
+     },
+     {
+      "t": "Individual framing hides social causes",
+      "l": "Talk of resilience, personal strengths and medical diagnosis can mask the economic roots of distress.",
+      "b": "Focusing on people's psychological strengths or a community's assets sounds positive, but it can quietly move the spotlight away from poverty and inequality, which are the fundamental causes.\n\nIn health research, focusing only on health can **over-medicalise** the problem. Within market-first policy, complex social problems get recast as personal ones, and the biomedical model has often ignored the social and structural barriers people with poor mental health face. Mental health is especially at risk because psychological explanations already dominate it.",
+      "q": "Choosing psycho-analysis over economic analysis has serious consequences for how public health explains and responds to issues of social justice",
+      "p": 3,
+      "e": "Teaching a struggling worker coping skills for stress while their wages stay too low to pay the rent."
+     },
+     {
+      "t": "Structural racism goes unaddressed",
+      "l": "Racism built into institutions shapes education, jobs and mental health, yet research and policy barely touch it.",
+      "b": "Both the US and the UK, despite very different health systems, have large health gaps by race and ethnicity. Most research looks at person-to-person discrimination rather than **structural racism**, the way laws, institutions and resource flows disadvantage some groups.\n\nThe paper argues more mental health funding is needed, but tackling structural racism in education and employment matters at least as much.",
+      "q": "Research on mental health and racial discrimination has largely considered interpersonal discrimination, not structural racism and the link to inequalities",
+      "p": 3
+     },
+     {
+      "t": "Fights over care crowd out prevention",
+      "l": "Urgent battles over funding and insurance for services eat up the attention that could go to root causes.",
+      "b": "Many rich countries struggle to fund mental health services. In the US, debates focus on who gets insurance and what it covers, with almost nothing on prevention, social causes or racism.\n\nAfter the Affordable Care Act, access to mental health care improved, but racial and ethnic gaps did not shrink. The authors say space must be made to talk about prevention alongside service provision."
+     },
+     {
+      "t": "Health inequality is really inequality",
+      "l": "Each barrier shrinks a social problem down to an individual one, so mental health gaps cannot close while wider unfairness stays.",
+      "k": "join",
+      "b": "The economic paradigm accepts inequality, individual framing hides it, the neglect of structural racism leaves part of it unseen, and service battles use up the energy to fight it. Each barrier, in its own way, keeps the root out of view. The lesson is that health equity depends on equity in general.",
+      "q": "We are failing on health equity because we are failing on equity",
+      "p": 3
+     }
+    ]
+   },
+   {
+    "t": "Collective action for an economy of wellbeing",
+    "l": "Only joined-up research, policy across all sectors and a new economic goal can tackle mental health at its roots.",
+    "k": "join",
+    "b": "The evidence shows the problem, the research gap explains why it has been overlooked, existing action shows what is possible, and the barriers show what must be overcome. The paper concludes that diagnosing the problem is not enough. Its answer has three parts, all collective rather than individual.",
+    "q": "Diagnosing problems, however, is not enough.",
+    "p": 4,
+    "c": [
+     {
+      "t": "Research that crosses disciplines",
+      "l": "Mental health research must reach beyond biology and psychology to include economics and social science.",
+      "b": "The authors call for an interdisciplinary research vision that goes past biomedical, brain-based and psychological models. It should study how economic factors and economic policy shape the mental health of whole populations, and which policies work."
+     },
+     {
+      "t": "Bold policy in every sector",
+      "l": "Changes to welfare, tax, jobs and housing matter for mental health as much as health policy does.",
+      "b": "Because the causes sit outside the health system, so must the fixes. The paper lists social protection, taxation, employment and housing policy alongside health policy, and calls for bold action across all of them together."
+     },
+     {
+      "t": "Economics beyond growth",
+      "l": "The economy should aim at shared wellbeing, not just at making GDP bigger.",
+      "b": "Since economics shapes how societies think and decide, the agenda needs economic ideas that move past an exclusive focus on growth. The authors point to thinkers like Kate Raworth, author of *Doughnut Economics*, and Lorenzo Fioramonti, who imagines a world after GDP, and to the idea of **collective wellbeing**: judging a society by how well its people live together.",
+      "q": "Economics is the mother tongue of public policy, the language of public life, and the mindset that shapes society",
+      "p": 2
+     },
+     {
+      "t": "An economy that stops making people ill",
+      "l": "Inequality damages minds by setting people against each other, so the economic system itself must be rebuilt to reduce it.",
+      "k": "join",
+      "b": "Research shows what to change, cross-sector policy changes it, and a new economic goal gives the reason to keep changing it. The deepest point is about mechanism: inequality increases competition over status, wears down the quality of relationships and raises stress, and that is how it reaches people's mental health.\n\nThe poor mental health of modern societies is the warning sign of growth bought at the cost of what Friedli calls social recession. The answer the authors give is to build an economic system that tackles these inequalities directly.",
+      "q": "Socioeconomic inequality may be 'the enemy between us'",
+      "p": 4
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Palgrave Communications",
+ "sub": "Everything is political"
+}

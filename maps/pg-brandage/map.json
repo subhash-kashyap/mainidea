@@ -1,0 +1,267 @@
+{
+ "slug": "pg-brandage",
+ "title": "The Brand Age",
+ "author": "Paul Graham",
+ "year": "2026",
+ "kind": "essay",
+ "themes": [
+  "Design and products",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay, March 2026. No page numbers: quotes are cited as 'essay' for the main text or 'note N' for the numbered endnotes.",
+  "url": "https://paulgraham.com/brandage.html"
+ },
+ "tree": {
+  "t": "Brand rushes in where function disappears",
+  "l": "When technology makes products equally good, companies start selling status instead, and that drags design and good work down with it.",
+  "b": "Graham uses the Swiss mechanical watch as a case study. Quartz made perfect timekeeping cheap, so the surviving watchmakers stopped selling engineering and started selling brand.\n\nHe thinks this is a story of our times, not an oddity. Technology naturally erases the real differences between products, and brand is what fills the gap. Fine art has been in its own brand age since the 1930s, and more fields will follow.",
+  "q": "Brand is what's left when the substantive differences between products disappear.",
+  "p": "essay",
+  "c": [
+   {
+    "t": "Three disasters hit Swiss watches at once",
+    "l": "In the 1970s Japanese rivals, a soaring Swiss franc and cheap quartz clocks all struck the Swiss watch industry together.",
+    "k": "context",
+    "b": "People call it the quartz crisis, but Graham says it was really three disasters:\n\n- **Japan.** By 1968 Japanese makers took all the top spots for mechanical watches at the Geneva Observatory trials. They could already make cheaper watches, and now they could make better ones too.\n- **The franc.** The Bretton Woods system had kept the franc artificially cheap. When it collapsed in 1973 the franc shot up, and by 1978 Swiss watches cost Americans 2.7 times as much.\n- **Quartz.** Quartz movements made exact time a cheap commodity, so the game the Swiss had been playing stopped mattering.\n\nUnit sales fell by almost two thirds over a decade, and most makers went bust or were sold. Revenue tells a different story, though. It flattened, then took off in the late 1980s once the survivors learned to sell brand.",
+    "q": "Something that had been expensive, knowing the exact time, was now a commodity.",
+    "p": "essay"
+   },
+   {
+    "t": "Golden age watches answered a real need",
+    "l": "From 1945 to 1970 the best watchmakers competed on what a watch is actually for: being easy to carry and telling the time well.",
+    "b": "Graham calls 1945 to 1970 the golden age. The Swiss came out of the war on top, and the top makers worked on the core problem of the object.\n\nThe watchmakers themselves now admit this indirectly. When a brand advertises designs inspired by the golden age of watchmaking, it is admitting that the current age is not one.",
+    "q": "A watch is something you carry with you to tell you the time.",
+    "p": "essay",
+    "c": [
+     {
+      "t": "A watch has two jobs: carry and tell",
+      "l": "There are only two basic ways to improve a watch: make it easier to wear, or make it better at telling the time.",
+      "b": "That gives watchmaking its essential tradeoff, thinness against accuracy. A thinner watch has less room for a movement that keeps good time, so doing both at once is the hard part.",
+      "e": "A heavy, thick watch might keep perfect time but snag on your shirt cuff all day."
+     },
+     {
+      "t": "Thinness was the harder, pricier prize",
+      "l": "Making a watch thin was harder than making it accurate, so thinness is what set the expensive watches apart.",
+      "b": "Even in pocket watch days, cheap thick ones were mocked as \"turnips.\" Thinness became more urgent when men's watches moved onto the wrist during World War I.\n\nBecause thinness was harder to achieve, it was the quality that tended to separate expensive golden age watches from cheap ones."
+     },
+     {
+      "t": "Complications were a sideshow",
+      "l": "Extra features like moon phases or chimes mattered little in the golden age, because the best makers stuck to the core tradeoff.",
+      "b": "In the trade, any feature beyond telling the time the usual way is a **complication**, such as showing the moon phase or striking the hour with sound. Complications were popular in the 1800s and are popular again now. In the golden age the only one that really caught on was the practical one, the date."
+     },
+     {
+      "t": "Quartz beat mechanics at both jobs",
+      "l": "Quartz watches were both more accurate and thinner, so makers who sold only performance had nothing left to sell.",
+      "b": "The \"holy trinity\" of Patek Philippe, Vacheron Constantin and Audemars Piguet stood on two legs, prestige and performance. Once quartz won on performance, they had to put all their weight on prestige. Makers who sold only performance did not survive intact.\n\nOmega shows what happened to them. When Japan caught up, Omega tried to out-engineer everyone. Its 1968 high-frequency movement was so fragile that it wrecked their reputation for reliability. They then tried to build a better quartz movement, which only led to a race to the bottom. They were insolvent by 1981.",
+      "q": "Omega were the nerds of Swiss watchmakers.",
+      "p": "essay"
+     },
+     {
+      "t": "Real constraints produced quiet perfection",
+      "l": "Because every top maker chased the same real goals, the best golden age watches converged on one near perfect, almost identical form.",
+      "k": "join",
+      "b": "The two jobs set a clear target, and thinness was the hard edge of that target. Skipping complications kept the makers focused on it, so they all arrived at the same minimal answer. That focus is also why quartz hurt so much: once it won at both jobs, the target the industry had been aiming at was gone.\n\nThe result had a downside for anyone who wanted to show off. Up close the watches were beautiful, but from a few feet away you couldn't tell a Patek from a Vacheron.",
+      "q": "That's the thing about minimalism: there tends to be just one answer.",
+      "p": "essay"
+     }
+    ]
+   },
+   {
+    "t": "Survivors turned the whole watch into a billboard",
+    "l": "The makers that survived stopped selling precision and learned, over about 20 years, to sell visible, expensive status.",
+    "b": "In 1960 an expensive watch cost a lot because it was hard to make, and you got the most accurate timekeeper of its size. Now it costs a lot because of advertising and limited supply, and you get a status symbol.",
+    "q": "Now they cost a lot because brands spend a lot on advertising and use tricks to limit supply, and what the buyer gets in return is an expensive status symbol.",
+    "p": "essay",
+    "c": [
+     {
+      "t": "Designing the case made the brand visible",
+      "l": "Patek's 1968 Golden Ellipse used a distinctive case shape so the whole watch, not just the tiny name on the dial, announced the brand.",
+      "b": "Swiss watchmaking was a network of small specialist firms held in place by regulation. The famous names were mostly the customer-facing edge of that network and often didn't design their own cases or movements.\n\nOn golden age watches the maker's name was under a millimeter tall. With the Golden Ellipse, Patek brought its own case design to the casemakers, a sort of rounded rectangle, and the shape itself became the logo.",
+      "q": "By taking over the case, Patek expanded the size of the brand from 8 square millimeters to 800.",
+      "p": "essay"
+     },
+     {
+      "t": "Ads began bragging about the price",
+      "l": "Makers that had never advertised much began running ads whose main message was how costly their watches were.",
+      "b": "A 1968 Patek ad advised investing \"perhaps half a month's income\" and said only 43 watches a day were released. It still mentioned thinness but not accuracy, a battle Patek seemed to think was already lost.\n\nAudemars Piguet went further with its steel Royal Oak in 1972, describing prices \"from $35,000 and down.\" A 1970 Patek ad called a watch a \"trust fund,\" but Graham works out that it returned about 4.5% a year, against roughly 10% for stocks and over 9% for plain gold.",
+      "q": "You're looking at the costliest stainless steel watch in the world, the Audemars Piguet 'Royal Oak'.",
+      "p": "essay"
+     },
+     {
+      "t": "Bigger, louder shapes covered every surface",
+      "l": "Each new model spread the brand over more of the wrist, until a watch could be recognized from across a room.",
+      "b": "The Royal Oak, designed by Gérald Genta, carried its look into a metal bracelet that wrapped all the way around the wrist. Patek then hired Genta to design the Nautilus in 1976. It was 42 millimeters across, compared with 32 or 33 for top golden age watches, and had knobs sticking out like ears.\n\nThe Nautilus is now Patek's most sought-after watch. In 1976 it was a little too much for buyers.",
+      "q": "But you could recognize one from across the room.",
+      "p": "essay"
+     },
+     {
+      "t": "Yuppie bankers made the bet pay off",
+      "l": "The bet finally paid off in the mid 1980s, when New York investment bankers adopted a branded mechanical watch to show their wealth.",
+      "b": "The hit was the hobnail Calatrava, model 3919, which was basically a golden age dress watch with tiny pyramid studs on the case. René Bittel, head of Patek's ad agency, pushed it in 1984 and built a campaign tying the look to the brand. It became the \"banker's watch.\" Patek stopped hedging with quartz, and by 1987 sales were climbing.\n\nGraham credits the audience more than the ads. A gold watch was the perfect way to show wealth: always on view, and respectable in a way a gold chain was not. It served as jewelry for men, which is partly why rich women never took to mechanical watches. Women could wear actual jewelry.",
+      "q": "If anyone was going to adopt a new way to display wealth, it would be them.",
+      "p": "essay"
+     },
+     {
+      "t": "Rolex was already there",
+      "l": "Rolex had switched from engineering to status around 1960, so the quartz crisis barely touched it.",
+      "b": "Rolex stopped entering precision competitions at the end of the 1950s and largely gave up research. Its patents fell from 16.6 a year in the 1950s to 1.7 a year in the 1960s. It had found that marketing watches as status symbols grew sales faster.\n\nIt already had what Patek and Audemars Piguet later struggled to build, a case that announced the brand at a glance. By the 1970s its buyers didn't care much what was inside, as long as it was clearly a Rolex.",
+      "q": "You can recognize its classic shape, carved out of a block of solid gold, from the other end of the conference table.",
+      "p": "essay"
+     },
+     {
+      "t": "Quality becomes a threshold, not the selling point",
+      "l": "Once brand sells the product, quality only has to be good enough not to embarrass the brand.",
+      "k": "join",
+      "b": "Every move in this branch, the shouting case, the price-bragging ads, the ever louder shapes, the banker buyers and Rolex's head start, shifted the job of selling from performance to brand. Quality stayed, but its role changed.\n\nA 3919 drifted up to 5 seconds a day, while cheap quartz watches were accurate to half a second. That was fine. A watch off by a minute a day would have looked plainly unluxurious, but 5 seconds was close enough. Oddly, being hand wound helped, because each time a forgotten watch ran down and was rewound, its time got reset.",
+      "q": "It no longer has to be so great that it sells the product; brand sells the product; but it does have to be good enough to maintain the brand's reputation.",
+      "p": "essay"
+     }
+    ]
+   },
+   {
+    "t": "Branding is centrifugal, design is centripetal",
+    "l": "Branding pushes products apart to look different, while good design pulls them together toward the same right answer.",
+    "b": "Graham's central point about design: branding is not just unrelated to good design, it works against it. A brand has to be distinctive by definition. Good design seeks right answers, and right answers converge.\n\nThere is some wiggle room, since design for humans has no answers as sharp as math, and doing something distinctive for honest reasons isn't necessarily bad. But the basic conflict can't be escaped.",
+    "q": "Branding isn't merely orthogonal to good design, but opposed to it.",
+    "p": "essay",
+    "c": [
+     {
+      "t": "Good design converges on right answers",
+      "l": "Like math, good design tends to find the one best solution, so well-designed things end up looking alike.",
+      "b": "Watchmakers had long since found the best shape for a case that holds something turning in a circle, and the best shape for the crown you turn to wind it. The Golden Ellipse broke both. To keep its profile clean, Patek made the crown too small, so the watch is annoyingly hard to wind. This is ironic, because Patek's own co-founder Adrien Philippe invented the modern crown.",
+      "q": "But good design, like math or science, seeks the right answer, and right answers tend to converge.",
+      "p": "essay"
+     },
+     {
+      "t": "Standing out means choosing worse options",
+      "l": "If you pick the good option, others will pick it too, so being distinctive forces you to pick the inconvenient one.",
+      "b": "Graham sees the same logic in religion. Customs that mark a group off from everyone else can't be sensible ones, or outsiders would adopt them too. Distinctiveness has to come from things that are inconvenient and unreasonable.",
+      "q": "If you want to set your adherents apart, you have to make them do things that are inconvenient and unreasonable.",
+      "p": "essay"
+     },
+     {
+      "t": "Two escapes: vast or unexplored spaces",
+      "l": "Brand and good design can coexist only when the space of options is huge, or when you are first into new territory.",
+      "b": "- **Huge spaces.** Painting has room for Leonardo to paint as well as possible and still look like himself, especially when there are only about ten painters that good.\n- **Unexplored spaces.** If you arrive first, you can find the right answer and claim it as yours. If it really is right, though, others will converge on it and your advantage will wear away.",
+      "q": "If you're the first to arrive in some new territory, you can both find the right answer and claim it as uniquely yours.",
+      "p": "essay"
+     },
+     {
+      "t": "Distinctive style is not what makes art good",
+      "l": "Art experts focus on what makes an artist recognizable, which feeds a myth that being distinctive is the same as being great.",
+      "b": "For curators and dealers the costliest mistake is getting the attribution wrong, meaning deciding wrongly who made a work. So they talk constantly about the features that tell artists apart. That habit spreads the idea that style is what makes art great.\n\nBecause painting has so much prestige, the myth gives cover to ugly design elsewhere. A brand can do something hideous and call it a distinctive style, and people believe it.",
+      "q": "What makes the line of a woman's cheek in a Leonardo drawing good is how good it looks as the line of a cheek, not how little it looks like lines made by other artists.",
+      "p": "note 4"
+     },
+     {
+      "t": "In watches, brand costs good design",
+      "l": "Watch design is neither huge nor unexplored, so every gain in branding has to be paid for with worse design.",
+      "k": "join",
+      "b": "Design converges, distinctiveness requires worse choices, and neither escape route applies to watches. The art myth only gives the result a respectable excuse. Graham says this one sentence describes the current age of watchmaking well.\n\nIt began with small sacrifices like an undersized crown. As the market grew toward gigantic flashy watches for buyers in places like Hong Kong and Dubai, it became an all-out war on design. Makers that refuse will be replaced by makers that don't.",
+      "q": "Since the space of watch design is neither unexplored nor enormously large, branding can only be achieved at the expense of good design.",
+      "p": "essay"
+     }
+    ]
+   },
+   {
+    "t": "The brand age is a strange world",
+    "l": "Since about 1985, watchmaking has looked bizarre to anyone who remembers when watches were tools.",
+    "b": "Graham names the eras: golden age 1945 to 1970, quartz crisis 1970 to 1985, brand age since 1985. To see what changed, he imagines a golden age watchmaker brought forward by time machine and walking through a luxury shopping district.",
+    "q": "The most striking thing to me about the brand age is the sheer strangeness of it.",
+    "p": "essay",
+    "c": [
+     {
+      "t": "Zombie brands owned by a few conglomerates",
+      "l": "Most old watch names that look independent are now owned by a handful of holding companies that use them to target market tiers.",
+      "b": "Only Patek Philippe, Audemars Piguet and Rolex survived as independent companies. The rest belong to six holding companies, which revived the names once mechanical watches proved profitable again. Like the car brands rolled into the big American automakers, they no longer compete with each other. Longines has been given a lower tier than Omega, which has the same owner.\n\nThis is why so many boutiques look alike, and why luxury shopping streets feel sterile, like a suburb built by one developer. One golden age name, Universal Genève, is due to be revived, no doubt with stories about its long tradition."
+     },
+     {
+      "t": "Watches doubled in size and grew odd parts",
+      "l": "Expensive watches are now more than twice the size of golden age ones, with strange shapes and needless protrusions.",
+      "b": "A fine golden age watch was about 33 mm across and 8 mm thick. Today's is more like 42 by 10. For centuries big had meant cheap: of two equally accurate watches, the larger was usually the cheaper.\n\nShapes went strange too. Panerai crown guards were originally made for diving watches, a job dive computers took over long ago, and now they carry a trademark notice. In the golden age, form followed function.",
+      "q": "It would astonish our visitor to look through the windows of what were clearly very fancy shops and see what seemed to be cheap watches.",
+      "p": "essay"
+     },
+     {
+      "t": "Luxury Jeeps: watches went the way of cars",
+      "l": "Rolex blurred tough tool watches with elegant dress watches, and that is the same move that turned cars into SUVs.",
+      "b": "The golden age had two poles. **Tool watches** were thick, tough and steel. **Dress watches** were thin, elegant and gold. Founder Hans Wilsdorf's obsession with waterproofing made the Rolex Oyster big and tough, and Rolex made it in gold too. The result was a luxury Jeep.\n\nSUVs are the same thing, and a Porsche Cayenne might shock the time traveler even more than the watches. Both also sell aspirational manliness. A 1967 report from Rolex's ad agency said the watch implies its wearer is potentially a hero.",
+      "q": "That's what SUVs are, luxury Jeeps.",
+      "p": "essay"
+     },
+     {
+      "t": "Scarcity is manufactured and policed",
+      "l": "Patek won't simply sell you its most wanted watch, and it hunts down buyers who resell.",
+      "b": "To get a Nautilus you spend years buying lower tier models, then years more on a waiting list. Patek tracks serial numbers in auctions and rebuys hundreds of its own watches a year to trace leaks. If too many leaks come from one retailer's customers, it cuts off the whole retailer, so retailers help police buyers.\n\nThis only works when people want a brand rather than a level of performance. In a normal market, if one maker restricts supply, buyers simply go to a competitor offering something as good.",
+      "q": "The ideal is the watch equivalent of carbon sequestration: for the people who buy their watches to keep them till they die.",
+      "p": "essay"
+     },
+     {
+      "t": "Elite watchmaking is a managed asset bubble",
+      "l": "Because people now buy top watches as investments, Patek must carefully control supply so resale prices never fall to retail.",
+      "b": "Patek needs the resale market. Its prices tell the company how fast it can raise supply. Scarce models must keep reselling above retail, because their scarcity drives sales of everything else. If resale prices sink toward retail, the whole thing could collapse like any bubble.\n\nUnlike an ordinary bubble, this one has a central banker, Patek's CEO, who can cool things down. Graham thinks the bigger danger is the custom itself fading. People won't wear three things on their wrists, so two popular wrist devices could make mechanical watches look like an old guy thing.",
+      "q": "That's the business an elite watchmaker is in now: carefully managing a sustained asset bubble.",
+      "p": "essay"
+     },
+     {
+      "t": "The comb-over effect",
+      "l": "Many small steps, each reasonable on its own, can carry you from slightly off to completely absurd.",
+      "b": "Graham doubts Patek planned its scheme in one go. It probably grew gradually. But the endpoint is strange. In the golden age you bought a Patek by walking into a jeweler and paying. Now Patek polices its own customers to protect a bubble.",
+      "q": "when a series of individually small changes takes you from something that's a little bit off to something that's freakishly wrong.",
+      "p": "essay"
+     },
+     {
+      "t": "With no function, form follows bad psychology",
+      "l": "Brand age watches look strange because they no longer have a practical job, and the only remaining constraint is status seeking.",
+      "k": "join",
+      "b": "Zombie brands, swollen cases, luxury Jeeps, policed scarcity, a managed bubble and the comb-over drift that led there all come from one cause. Golden age makers sometimes built odd watches on purpose, as an exercise to avoid getting into a rut. Brand age watches are odd because nothing practical holds them in shape.\n\nExpressing brand is a constraint, but not the clean kind that produces good things. It rests on some of the worst parts of human psychology, so a world defined only by brand will be a weird, bad world.",
+      "q": "And the reason it's strange is that there's no function for form to follow.",
+      "p": "essay"
+     }
+    ]
+   },
+   {
+    "t": "Follow interesting problems, not brand",
+    "l": "The way to avoid brand work and land in a field's golden age is the same: go where the interesting problems are.",
+    "k": "join",
+    "b": "This is where the whole essay leads. Golden age watches were great because they solved a real problem. Brand took over once quartz solved it, and brand is at war with design. Brand also produced the strangeness of the brand age. The lesson for a person choosing what to work on is to stay close to real problems.",
+    "q": "Follow the problems.",
+    "p": "essay",
+    "c": [
+     {
+      "t": "Don't buy or sell brand",
+      "l": "Avoid paying for brand, and avoid building a career on selling it, because pushing people's status buttons is a poor problem to work on.",
+      "b": "You might make money selling brand, though Graham bets it is harder than it looks. The deeper cost is that good work needs a good problem.\n\nFor anyone who genuinely loves mechanical watches, he suggests buying golden age ones. They keep good time, look better and cost a fraction of new ones. A good dealer gives model numbers, photos with the case back open, measurements, damage history and how accurately the watch runs. A bad dealer talks about prestige and sleek lines.",
+      "q": "pushing people's brand buttons is just not a good problem to work on, and it's hard to do good work without a good problem.",
+      "p": "essay"
+     },
+     {
+      "t": "Fields rise and fall beyond anyone's control",
+      "l": "Every field has natural rhythms that no single person can fight, so it matters a lot which phase you join it in.",
+      "b": "The few independent watchmakers still trying to make good mechanical watches today show how hard it is to do good work when the current runs against you.",
+      "q": "Fields have golden ages and not so golden ages, and you're much more likely to do good work in a field that's on the way up.",
+      "p": "essay"
+     },
+     {
+      "t": "Golden ages get named only afterward",
+      "l": "People inside a golden age don't call it that. It just feels like smart people solving interesting problems.",
+      "b": "Usually taking good fortune for granted is a mistake, but here it isn't. You can't see a golden age directly while you're in it, so trying to optimize for more than its everyday feel would be overfitting.",
+      "q": "What a golden age feels like, at the time, is just that smart people are working hard on interesting problems and getting results.",
+      "p": "essay"
+     },
+     {
+      "t": "Your taste in problems finds the golden age",
+      "l": "If you follow problems that genuinely interest you, other able people will gather there too, and later it will be called a golden age.",
+      "k": "join",
+      "b": "Following problems keeps you out of brand work. Fields rise and fall, and you can't spot a golden age while you're in it. So the one reliable guide is the one almost every past participant used without knowing it. For someone smart, ambitious and honest with themselves, their own taste in problems does the work.",
+      "q": "Go where interesting problems are, and you'll probably find that other smart and ambitious people have turned up there too.",
+      "p": "essay"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

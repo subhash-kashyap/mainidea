@@ -1,0 +1,283 @@
+{
+ "slug": "pg-opensource",
+ "title": "What Business Can Learn from Open Source",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, August 2005, from a talk at OSCON 2005. The text has no page numbers, so citations name the essay's section headings (Introduction, Amateurs, Workplaces, Bottom-Up, Startups).",
+  "url": "https://paulgraham.com/opensource.html"
+ },
+ "tree": {
+  "t": "Open source reveals forces that will remake business",
+  "l": "The same forces that let unpaid hackers and bloggers beat paid professionals will push business away from bosses and employees, toward investors and founders.",
+  "b": "Graham says the real lesson of open source isn't Linux or Firefox. It's the forces underneath, which also show up in blogging. Both are made by people doing what they enjoy, for free, often at home. Both compete with paid professionals and often win. Both check quality by letting the audience sort good from bad. The Web made all of this possible by letting people reach an audience and work together.\n\nHe pulls three lessons out of these forces. Then he argues that they point to a bigger change: replacing the employee relationship with something closer to investment.",
+  "q": "But the biggest thing business has to learn from open source is not about Linux or Firefox, but about the forces that produced them.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham gave this as a talk at the 2005 open source conference, at a time when Linux had just stopped Microsoft from taking over servers.",
+    "k": "context",
+    "b": "Ten years earlier it looked as if Microsoft might stretch its Windows monopoly to servers. By 2005 a survey found that 52% of companies were replacing Windows servers with Linux. The companies doing the switching mattered even more than the number: Google, Yahoo and Amazon all ran on open source.\n\nGraham was a programmer and essayist. He had sold his startup to Yahoo and was now funding startups himself, and the essay draws on both sides of that experience.",
+    "q": "anyone proposing to run Windows on servers should be prepared to explain what they know about servers that Google, Yahoo, and Amazon don't.",
+    "p": "Introduction"
+   },
+   {
+    "t": "People work harder on what they love",
+    "l": "People who work for the love of it often do better than people who work only for pay, but business isn't built around that fact.",
+    "b": "Everyone already knows people try harder on things they enjoy. Graham's point is that the *structure* of business doesn't reflect it. Companies are still organized as if work were something people must be forced into.\n\nOpen source shocked the business world because it showed that amateurs, people working for love, could beat professionals.",
+    "q": "people working for love often surpass those working for money.",
+    "p": "Amateurs",
+    "c": [
+     {
+      "t": "Work as torture is an outdated model",
+      "l": "Business still treats work as suffering, but people are actually built to want work, the way bodies are built to want fiber.",
+      "b": "The French word for working, *travailler*, comes from a Latin name for a torture device. That is the old idea of work, and business still runs on it.\n\nGraham compares work to diet. Rich societies learned that the plain food poor peasants were forced to eat is the healthiest. In the same way, idleness only looks attractive when you can't get enough of it. Once you have plenty, you feel bad without real work to do.",
+      "q": "Like rich food, idleness only seems desirable when you don't get enough of it.",
+      "p": "Amateurs",
+      "e": "Retired people who quickly get restless and take up building furniture or volunteering full time."
+     },
+     {
+      "t": "Amateurs can outbuild paid teams",
+      "l": "Microsoft can't pay enough people to beat what inspired volunteers build for free.",
+      "b": "\"Amateur\" literally means someone who does a thing for love. In the twentieth century it became an insult, because the thing to be was a professional.\n\nYet people switched from Internet Explorer to Firefox simply because it was a better browser. Microsoft badly wanted to control the browser, so the problem wasn't effort. Money just can't buy the kind of work that love produces.",
+      "q": "they can't pay people enough to build something better than a group of inspired hackers will build for free.",
+      "p": "Amateurs"
+     },
+     {
+      "t": "Narrow channels made professionals look superior",
+      "l": "Professionals only seemed so much better because a few narrow channels controlled what reached the public.",
+      "b": "Before the Web, products and information both flowed through \"channels\": distribution channels, TV and radio channels. There were few jobs as a professional journalist, so competition kept the average journalist fairly good. Anyone could give opinions in a bar, so the average amateur sounded like an idiot by comparison.\n\nThe Web lowered the barrier even further than the bar. That made the average amateur look worse still, and the media wrongly concluded blogs were a fad.",
+      "q": "It was the narrowness of such channels that made professionals seem so superior to amateurs.",
+      "p": "Amateurs",
+      "c": [
+       {
+        "t": "No one reads the average blog",
+        "l": "Online, readers pick the best writers, so the low average quality of the Web doesn't matter.",
+        "b": "In the channel era you got the average quality whether you liked it or not, so the average mattered. Now you can read any writer you want. The print media aren't competing against the average blogger. They're competing against the best writing online, and they're losing.\n\nGraham also says \"blogger\" is a fad word for anyone who publishes online. A better word for that person is \"writer\".",
+        "q": "Those in the print media who dismiss the writing online because of its low average quality are missing an important point: no one reads the average blog.",
+        "p": "Amateurs"
+       },
+       {
+        "t": "Picking by interest beats picking by employer",
+        "l": "Sites that collect the most interesting articles from anywhere beat a newspaper's front page, which only lists its own staff's work.",
+        "b": "Graham reads two or three articles on individual people's sites for every one on a newspaper's site. Even the New York Times stories he reads, he finds through aggregators like Google News, Slashdot or Delicious, never through the Times front page. Seeing the two side by side shows how little they overlap.",
+        "q": "The New York Times front page is a list of articles written by people who work for the New York Times. Delicious is a list of articles that are interesting.",
+        "p": "Amateurs"
+       },
+       {
+        "t": "Most news contains nothing new",
+        "l": "Much professional news is predictable speeches or freak disasters that teach you nothing about the world.",
+        "b": "A president giving a speech to rally support is, literally, not news: you could guess every word. Stories about abductions, shark bites and small plane crashes change only the names and places. They grab you because they're rare, and for exactly that reason they tell you nothing about how the world usually works.",
+        "q": "They're outlying data points; what makes them gripping also makes them irrelevant.",
+        "p": "Amateurs"
+       },
+       {
+        "t": "Live by the channel, die by the channel",
+        "l": "Industries protected by a few narrow channels grow bad habits and can't cope when open competition arrives.",
+        "k": "join",
+        "b": "Each part shows the same decay. Readers who can choose skip the average and go for the best. Aggregators show how badly the channel picked. Boring, empty news is what a protected producer gets away with. Newspapers, like Microsoft, leaned on an oligopoly (a market held by a few big players), so when amateurs could suddenly reach readers directly, they had little to fight back with.",
+        "q": "Live by the channel, die by the channel: if you depend on an oligopoly, you sink into bad habits that are hard to overcome when you suddenly get competition.",
+        "p": "Amateurs",
+        "e": "Newspapers that still made readers register to see stories, something Graham notes no blog ever tried."
+       }
+      ]
+     },
+     {
+      "t": "Professionalism was a passing fashion",
+      "l": "Professionalism, with its formality and detachment, was overrated, a product of twentieth century conditions that the Web has ended.",
+      "k": "join",
+      "b": "Put the parts together. People are made to want real work. Love drives better work than pay. The professional's edge came mostly from scarce channels. Once the Web removed the scarcity, professionalism stopped looking like a law of nature and started looking like a fashion of its era, both in the sense of working for money and in its style of formality and distance.",
+      "q": "I think professionalism was largely a fashion, driven by conditions that happened to exist in the twentieth century.",
+      "p": "Amateurs"
+     }
+    ]
+   },
+   {
+    "t": "The standard office is very unproductive",
+    "l": "People working from their own homes outproduce people in buildings designed for work, which shows the office itself is the problem.",
+    "b": "Open source and blogs are often made at home. Companies spend millions on buildings meant only for work, yet homes that weren't designed for it end up more productive.\n\nMuch of what makes offices bad is the very look and behavior we link with professionalism. The sterile style is meant to *suggest* efficiency, which is not the same as being efficient.",
+    "q": "The atmosphere of the average workplace is to productivity what flames painted on the side of a car are to speed.",
+    "p": "Workplaces",
+    "c": [
+     {
+      "t": "Homes beat buildings designed for work",
+      "l": "That home workers beat purpose-built offices should be as shocking as an amateur plane downing a fighter jet.",
+      "b": "Graham insists this result should surprise us. A building whose only job is to be a workplace loses to a living room. That points to something wrong with how offices work, not just how they look.",
+      "q": "It's the architectural equivalent of a home-made aircraft shooting down an F-18.",
+      "p": "Workplaces"
+     },
+     {
+      "t": "Scruffy early startups are the most productive",
+      "l": "A new startup in an apartment, with used furniture, odd hours and rude jokes, is at its most productive stage.",
+      "b": "Startups break every office norm. There are no matching cubicles, no dress code, no worry about whether a website is \"work safe\", and dark humor in place of bland office cheer. Graham suggests this may not be a coincidence: some parts of professionalism may cost more than they give.\n\nHe asks the startups he funds to work from their own apartments. He says this isn't to save money but because it makes their software better.",
+      "q": "The company at this stage is probably the most productive it's ever going to be.",
+      "p": "Workplaces"
+     },
+     {
+      "t": "Fixed hours replace measuring real work",
+      "l": "Companies demand set hours because they can't measure output, so they settle for stopping people from having fun.",
+      "b": "Only a few people really need to be present at set times. Most fixed hours exist because the company can't tell how much each person gets done. The theory is that if you're in the building and banned from non-work, you must be working. In practice people drift in a no-man's land, neither working nor enjoying themselves.\n\nGraham's own company had no fixed hours. That wasn't kindness. It was a demand: get a lot done, and don't try to fool us just by being here.",
+      "q": "The basic idea behind office hours is that if you can't make people work, you can at least prevent them from having fun.",
+      "p": "Workplaces",
+      "e": "Telling someone \"here is what you have to do, do it whenever and wherever you like\" instead of \"be at your desk from nine to five\"."
+     },
+     {
+      "t": "Pretend work breeds meetings",
+      "l": "When people must look busy all day, meetings and email fill the gap and break real work into useless scraps.",
+      "b": "Large organizations put in huge amounts of hours and get little out. Graham thinks meetings soak up that slack. In his one year at a nine to five job, meetings felt cozy and relaxing: they counted as work but only required looking attentive.\n\nThe cost is more than lost time. Meetings and email also cause *fragmentation*, chopping the day into pieces too small to do anything real. He proposes a test for big companies: one meeting-free \"Work Day\" where everyone works alone, uninterrupted.",
+      "q": "Meetings are like an opiate with a network effect.",
+      "p": "Workplaces"
+     },
+     {
+      "t": "Real thinking looks like idling",
+      "l": "The thinking that produces ideas looks like doing nothing, so busy-looking offices make people feel guilty for real work.",
+      "b": "When Graham writes or programs, he spends as much time thinking as typing, often drinking tea or walking around the block. That is where ideas come from. Pretend work often looks better than real work. Open source and blogging matter because they give us something to compare against, showing what real work looks like.",
+      "q": "This is a critical phase, this is where ideas come from, and yet I'd feel guilty doing this in most offices, with everyone else looking busy.",
+      "p": "Workplaces"
+     },
+     {
+      "t": "Work and life shouldn't be kept apart",
+      "l": "Professionalism's rule that work and life stay separate is a mistake, because the best work happens where the two mix.",
+      "k": "join",
+      "b": "Each part shows the same split hurting. Homes and scruffy startups win because life and work blend there. Fixed hours, meetings and looking busy are what you get when work is walled off into a building and a time slot, and the wall even makes real thinking look suspicious. Graham calls the separation a key tenet of professionalism, and a mistake.",
+      "q": "As soon as you get into an office, work and life start to drift apart.",
+      "p": "Workplaces"
+     }
+    ]
+   },
+   {
+    "t": "Bottom-up often beats top-down",
+    "l": "Ideas and quality control can come from the people doing the work, not from bosses above, and the results are better.",
+    "b": "In open source and blogging, people make what they want and the best stuff wins. That is the logic of a market economy. The irony is that these free, unpaid worlds behave like markets, while companies that praise free markets are run inside like centrally planned states.",
+    "q": "Ironically, though open source and blogs are done for free, those worlds resemble market economies, while most companies, for all their talk about the value of free markets, are run internally like communist states.",
+    "p": "Bottom-Up",
+    "c": [
+     {
+      "t": "Two forces steer what gets made",
+      "l": "What gets built depends on who decides what to do next and who checks quality, and in the channel era both came from the top.",
+      "b": "A newspaper shows the old pattern. Editors assigned stories to reporters, then edited what the reporters wrote, so both the ideas and the quality checks flowed down. Open source and blogging show that both can flow up instead.",
+      "q": "There are two forces that together steer design: ideas about what to do next, and the enforcement of quality.",
+      "p": "Bottom-Up"
+     },
+     {
+      "t": "Open scrutiny makes work more reliable",
+      "l": "When anyone can inspect the work, more mistakes get caught, so open work ends up more reliable than closed work.",
+      "b": "Quality here is *Darwinian*: the audience talks among itself, good work spreads and bad work gets ignored, with no need for rules to stop employees from messing up. Feedback also improves the best work.\n\nGraham felt this with his book. An essay with a couple thousand online readers felt tested. Essays that had never been online felt like untested software. Old publishing, with maybe ten readers before print, now seemed like navigating by guesswork after using GPS.",
+      "q": "open source software is more reliable precisely because it's open source; anyone can find mistakes.",
+      "p": "Bottom-Up"
+     },
+     {
+      "t": "Gatekeepers slow and mangle good work",
+      "l": "Publishing yourself lets you write what you want and release it right away, without waiting months for an editor.",
+      "b": "Graham sent an essay to a magazine and caught himself hoping they would turn it down. A rejection meant he could post it at once. Acceptance meant months of delay plus a fight with a young copy editor over every word. In the end the magazine accepted it, but by the time he sent the final version, the section it was meant for had been scrapped in a reorganization.",
+      "q": "I found to my surprise that I was hoping they'd reject it.",
+      "p": "Bottom-Up"
+     },
+     {
+      "t": "Management blocks employees' best ideas",
+      "l": "Employees often offer to build valuable things and get told no, and the only way to prove the boss wrong is to quit.",
+      "b": "Steve Wozniak first wanted to build microcomputers for his employer, HP, and HP turned him down. Graham ranks this with IBM's blunder of taking a non-exclusive license for DOS. He thinks it happens constantly. We rarely hear about it because the employee has to leave and start a company to show they were right.",
+      "q": "because to prove yourself right you have to quit and start your own company, like Wozniak did.",
+      "p": "Bottom-Up"
+     },
+     {
+      "t": "Let the best work rise from anywhere",
+      "l": "When anyone can propose and anyone can judge, better ideas surface and get tested than when a few people at the top decide.",
+      "k": "join",
+      "b": "The parts add up to one picture. Both steering forces, choosing ideas and checking quality, can move to the bottom. Open checking catches more errors, freedom from gatekeepers gets more work out faster, and top-down companies throw away ideas like Wozniak's. A company run from the top is a planned economy losing to a market."
+     }
+    ]
+   },
+   {
+    "t": "Investment will replace employment",
+    "l": "Put together, the three lessons point to a future where companies fund people's own projects instead of hiring them as employees.",
+    "k": "join",
+    "b": "Each lesson feeds this. If people work hardest on what they love, if offices kill output, and if ideas come best from below, then the ideal is someone working wherever they want on a project of their own.\n\nUnder employment, a company pays someone money hoping they'll make something worth more. Graham asks why that money couldn't come as an investment instead of a salary. The employee relationship is the big assumption hiding the future of business.",
+    "q": "finally ditching the old paternalistic employer-employee relationship, and replacing it with a purely economic one, between equals.",
+    "p": "Startups",
+    "c": [
+     {
+      "t": "Business learns the way a gene pool does",
+      "l": "No single company has to get smarter, because companies that ignore these forces will simply die out.",
+      "b": "A manager racing to ship version 3.2 gains almost nothing from knowing his programmers would do better at home on their own projects. Graham agrees. His claim isn't that any one business will learn. It's that business as a whole adapts the way a species does, by the unfit losing out.",
+      "q": "I'm not claiming companies can get smarter, just that dumb ones will die.",
+      "p": "Startups"
+     },
+     {
+      "t": "Employment is paternalism, not trade",
+      "l": "Employment isn't a normal deal between equals, it's a parent and child arrangement left over from masters and servants.",
+      "b": "Customs like this change very slowly, and few of us know an alternative, so we can't see how much better things could be. Graham dislikes both ends of it. He'll work hard for a customer but resents being told what to do by a boss, and being a boss is frustrating too. He'd rather do almost anything than give or get a performance review.\n\nOver time employment has also piled up \"cruft\" (useless built-up junk): endless rules on what you can't ask in interviews, constant fear of lawsuits, and the danger of firing anyone.",
+      "q": "Our employer-employee relationship still retains a big chunk of master-servant DNA.",
+      "p": "Startups",
+      "c": [
+       {
+        "t": "Bosses descend from masters",
+        "l": "The word \"boss\" comes from the Dutch for \"master\", and the job still carries that history.",
+        "b": "Graham traces employment to the master and servant relationship. The name gives it away: \"boss\" comes from Dutch *baas*, meaning master. That origin is why being bossed stirs a resentment that serving a customer doesn't.",
+        "p": "Startups"
+       },
+       {
+        "t": "Firing lawsuits expose the parental bond",
+        "l": "You can be sued for firing someone, but never for switching suppliers, which shows employment isn't a purely economic deal.",
+        "b": "In a purely economic relationship you can change partners without explaining yourself. Nobody can accuse you of unjustly dropping a steel pipe supplier. Talking about \"justice\" in firing assumes a parental duty, and that kind of duty doesn't exist between equals.",
+        "q": "Nothing shows more clearly that employment is not an ordinary economic relationship than companies being sued for firing people.",
+        "p": "Startups",
+        "e": "A company switching pipe suppliers owes no one a reason, but firing a worker can land it in court."
+       },
+       {
+        "t": "Protection turns workers into children",
+        "l": "Laws that make employers responsible for employees, like parents, push employees into the role of children.",
+        "b": "Most legal limits on employers are meant to protect workers. But every action has an equal and opposite reaction. Give the employer a parent's responsibility and you give the employee a child's position. Graham thinks that is a bad road to go down.",
+        "q": "You can't expect employers to have some kind of paternal responsibility toward employees without putting employees in the position of children.",
+        "p": "Startups"
+       },
+       {
+        "t": "Dependence breeds resentment, however comfortable",
+        "l": "Being on the child's end of a parental relationship makes people sullen, even with excellent pay and conditions.",
+        "k": "join",
+        "b": "The parts converge. A master's history, a parent's legal duties and a child's position add up to a relationship nobody enjoys. Graham points to workers at a big city post office. Their union won pay and rules earlier generations would have envied, yet they show the sullen resentment of children made to do chores. Just ask any teenager.",
+        "q": "It's demoralizing to be on the receiving end of a paternalistic relationship, no matter how cozy the terms.",
+        "p": "Startups"
+       }
+      ]
+     },
+     {
+      "t": "Fund people instead of paying them",
+      "l": "Rather than approximate the rewards of owning a project, investors can give people their full time and the real market value of what they make.",
+      "b": "Google was a rare big company in tune with these forces. It made offices less sterile, gave big stock grants to mimic startup rewards, and let engineers spend 20% of their time on their own projects.\n\nGraham pushes further. Why not 100%, with the actual market value instead of an estimate? That isn't a fantasy. It's exactly what venture capitalists already do.",
+      "q": "Why not let people spend 100% of their time on their own projects, and instead of trying to approximate the value of what they create, give them the actual market value?",
+      "p": "Startups"
+     },
+     {
+      "t": "A startup is your own, twice over",
+      "l": "A startup belongs to its founders both creatively and financially, and that ownership makes the pain bearable.",
+      "b": "Graham has been on both sides of the investor and founder relationship. It isn't painless: investors kept him up at night as a founder, and his startups keep him up as an investor. But that pain comes without resentment.\n\nHe had a controlled experiment. After Yahoo bought his startup, he did the same work with bosses, and to his horror he started acting like a child.",
+      "q": "But the pain hurts less when it isn't mixed with resentment.",
+      "p": "Startups"
+     },
+     {
+      "t": "More people should start startups",
+      "l": "Not everyone should found a company, but many more ambitious young people could, because the hard part is making something people love.",
+      "b": "Students leave school thinking they need a job. What they really need is to make something valuable, and a job is only one way. Hackers think business is for MBAs, but a startup isn't business administration. It's business creation, and its first phase is mostly hacking, the genuinely hard part.\n\nRisk is real for someone with kids and a mortgage, but most young hackers have neither. And as open source suggests, you'll enjoy it more even if you fail.",
+      "q": "It's a lot harder to create something people love than to take something people love and figure out how to make money from it.",
+      "p": "Startups"
+     },
+     {
+      "t": "Work as a relationship between equals",
+      "l": "The deepest effect of these forces may be replacing the parent and child bond of employment with a plain economic deal between equals.",
+      "k": "join",
+      "b": "Every part leads here. Selection will weed out companies that resist. Employment's parental nature breeds resentment. Investment gives people their own projects and the real value of their work. Startups offer ownership that makes pain bearable, and more people could take that path. Together they replace the old master and servant model with two equals trading value."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

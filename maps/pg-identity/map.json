@@ -1,0 +1,228 @@
+{
+ "slug": "pg-identity",
+ "title": "Keep Your Identity Small",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, February 2009. No page numbers: cited by paragraph of the main text (para 1 to 12) and by footnote (Note 1, Note 2).",
+  "url": "https://paulgraham.com/identity.html"
+ },
+ "tree": {
+  "t": "What becomes identity stops being thought about",
+  "l": "People cannot think clearly about anything that has become part of who they are, so the fewer things you build your identity on, the better you think.",
+  "b": "Graham starts with a small puzzle: why do arguments about politics and religion go nowhere? His answer is that these topics have become part of people's **identity**, their sense of who they are. Once a belief is part of you, a challenge to it feels like an attack on you, and you defend instead of think.\n\nHe then turns the answer into advice. If identity is what spoils thinking, the way to think better is to keep as little as possible inside it.",
+  "q": "If people can't think clearly about anything that has become part of their identity, then all other things being equal, the best plan is to let as few things into your identity as possible.",
+  "p": "para 11",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay grew out of Graham noticing, in 2009, which online forum threads always turned into fights.",
+    "k": "context",
+    "b": "Graham spent years watching discussions on web forums, including the ones around his own startup community. He wrote this short essay after a sudden realization about why religion and politics threads behave so differently from threads about technical subjects. Friends from that world, including Sam Altman and Robert Morris, read the drafts."
+   },
+   {
+    "t": "Some arguments are uniquely useless",
+    "l": "Talk about religion and politics turns into fights in a way that talk about baking or programming does not, and the obvious explanation for this is wrong.",
+    "c": [
+     {
+      "t": "Religion threads always turn into fights",
+      "l": "Mention religion on an online forum and the thread nearly always becomes a heated religious argument.",
+      "q": "As a rule, any mention of religion on an online forum degenerates into a religious argument.",
+      "p": "para 2",
+      "e": "A cooking forum post that mentions saying grace before dinner gets fifty angry replies about God, none about the recipe."
+     },
+     {
+      "t": "No expertise is needed to join in",
+      "l": "On religion, nobody feels they must know anything first. Strong beliefs are enough, and everyone has those.",
+      "b": "On a topic like Javascript, people hold back unless they know the subject. That unspoken bar, a **threshold of expertise**, keeps threads small and careful. Religion has no such bar, so everyone feels like an expert and threads grow fast.",
+      "q": "people don't feel they need to have any particular expertise to have opinions about it.",
+      "p": "para 3"
+     },
+     {
+      "t": "Politics has the same open door",
+      "l": "Politics works like religion: all you need to post an opinion is strong convictions, not knowledge.",
+      "q": "Politics, like religion, is a topic where there's no threshold of expertise for expressing an opinion.",
+      "p": "para 4"
+     },
+     {
+      "t": "\"No right answer\" does not explain it",
+      "l": "One guess is that these topics have no provable answers, but questions that do have answers break down just the same.",
+      "c": [
+       {
+        "t": "The tempting theory: nothing pushes back",
+        "l": "If no one can be proven wrong, every opinion seems as good as any other, so everyone shares theirs freely.",
+        "b": "Graham calls this missing check **back pressure**: in most subjects, reality pushes back on bad opinions. The theory says religion and politics lack it.",
+        "q": "Since no one can be proven wrong, every opinion is equally valid, and sensing this, everyone lets fly with theirs.",
+        "p": "para 5"
+       },
+       {
+        "t": "Answerable political questions fail too",
+        "l": "Some political questions have exact answers, like what a policy will cost, yet arguments about them sour just as badly.",
+        "q": "But the more precise political questions suffer the same fate as the vaguer ones.",
+        "p": "para 6",
+        "e": "Two people can check the same budget numbers and still end up shouting, because each already knows which side they are on."
+       },
+       {
+        "t": "The cause is not in the question",
+        "l": "Since clear and vague questions end the same way, the trouble must come from something other than whether an answer exists.",
+        "k": "join",
+        "b": "The tempting theory predicts that answerable questions should stay calm. The counterexample shows they don't. So the search has to move away from the questions themselves."
+       }
+      ]
+     },
+     {
+      "t": "The real cause lies outside the subject",
+      "l": "What religion and politics share has to be something about how people relate to them, not about the topics themselves.",
+      "k": "join",
+      "b": "The fights are real and predictable. The missing expertise threshold shows people feel entitled to join. Politics shows the pattern is not special to religion. The failed theory rules out the subject matter as the cause. Together they point at the people taking part."
+     }
+    ]
+   },
+   {
+    "t": "Identity, not topic, poisons discussion",
+    "l": "Arguments go bad when the subject has become part of the speakers' identity, and that depends on who is talking, not on what they are talking about.",
+    "c": [
+     {
+      "t": "You can't argue well about yourself",
+      "l": "When a belief is part of who you are, you defend it like a side in a fight, so the argument cannot lead anywhere useful.",
+      "b": "**Partisan** means taking a side and sticking with it. If a view is part of your identity, you are partisan about it by definition: giving it up would mean giving up part of yourself.",
+      "q": "people can never have a fruitful argument about something that's part of their identity. By definition they're partisan.",
+      "p": "para 7"
+     },
+     {
+      "t": "It depends on the people present",
+      "l": "The same kind of topic can be explosive or calm depending on whether anyone in the room feels it is about them.",
+      "q": "Which topics engage people's identity depends on the people, not the topic.",
+      "p": "para 8",
+      "e": "A talk about a recent war with citizens of the countries involved turns political. A talk about a Bronze Age battle stays calm, because no one knows which side to be on."
+     },
+     {
+      "t": "\"Religious war\" means identity has taken over",
+      "l": "When people say a discussion became a religious war, they really mean it is now driven by who people are rather than by the question.",
+      "q": "When people say a discussion has degenerated into a religious war, what they really mean is that it has started to be driven mostly by people's identities.",
+      "p": "para 8"
+     },
+     {
+      "t": "Once it tips, it spreads fast",
+      "l": "When a discussion becomes about identity, it runs away like a chain reaction, pulling in more people and angrier replies.",
+      "b": "Graham compares it to a nuclear core **going critical**, where each reaction sets off more. The bar for joining drops to zero, so more people pile in. They tend to say inflammatory things, which draw angrier counterarguments, which draw still more people.",
+      "q": "When that happens, it tends to happen fast, like a core going critical.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Good talk needs no identity at stake",
+      "l": "A discussion can only be fruitful if the topic does not touch the identity of anyone taking part.",
+      "k": "join",
+      "b": "If identity makes people partisan, and identity depends on the people present, and a single identity-driven voice can set off a chain reaction, then the rule follows: one person arguing from identity is enough to spoil it. A useful discussion needs every participant to be free of that stake.",
+      "q": "you can have a fruitful discussion about a topic only if it doesn't engage the identities of any of the participants.",
+      "p": "para 10"
+     }
+    ]
+   },
+   {
+    "t": "Heated questions can still have answers",
+    "l": "A question that sparks fights is not unanswerable. It just has people who identify with the answers.",
+    "c": [
+     {
+      "t": "Fighting is not proof of no answer",
+      "l": "It is a mistake to decide a question has no answer just because it keeps causing religious wars.",
+      "q": "it's a mistake to conclude that because a question tends to provoke religious wars, it must have no answer.",
+      "p": "para 9"
+     },
+     {
+      "t": "Programmers identify with their languages",
+      "l": "Arguments about programming languages turn into holy wars because many programmers think of themselves as a Python person or a Java person.",
+      "b": "Because the fights never end, some people conclude that all languages are equally good. Graham says the fights only show that identity got involved, not that the question is empty.",
+      "e": "Someone who calls themselves \"a Java developer\" may hear criticism of Java as criticism of their career and skills."
+     },
+     {
+      "t": "Made things can be better or worse",
+      "l": "Everything else people build can be well or badly designed, so programming languages surely can be too.",
+      "q": "anything else people make can be well or badly designed; why should this be uniquely impossible for programming languages?",
+      "p": "para 9"
+     },
+     {
+      "t": "Minefields differ from person to person",
+      "l": "You could discuss politics usefully with some people, while a harmless-looking topic can blow up with others.",
+      "q": "there are other topics that might seem harmless, like the relative merits of Ford and Chevy pickup trucks, that you couldn't safely talk about with others",
+      "p": "para 10",
+      "e": "A truck fan who has driven Fords for thirty years may take a Chevy comparison personally."
+     },
+     {
+      "t": "Leave out those arguing from identity",
+      "l": "Remove the people who answer from who they are, and even a holy-war topic becomes a real, productive discussion.",
+      "k": "join",
+      "b": "Fights don't prove a question is empty. Programming languages show how identity creates the fight. Design quality shows the question still has an answer. And since the minefield is in the people, the fix is to choose who takes part, not to drop the topic."
+     }
+    ]
+   },
+   {
+    "t": "Keep your identity small",
+    "l": "Since identity blocks clear thinking, the best plan is to let as few things as possible become part of who you are.",
+    "k": "join",
+    "b": "This is where the three branches meet. The useless arguments show something beyond the topic is at work. Identity turns out to be that something. And because heated questions still have answers, the loss is real: identity hides answers that exist. So the remedy is personal: keep identity from swallowing your beliefs in the first place.",
+    "c": [
+     {
+      "t": "The theory reaches past forums",
+      "l": "The same idea that tells you which discussions to avoid also tells you how to think better yourself.",
+      "b": "If identity stops groups from reasoning together, it also stops one person reasoning alone. Every belief you attach to your sense of self becomes a belief you can no longer examine fairly.",
+      "q": "it explains not merely which kinds of discussions to avoid, but how to have better ideas.",
+      "p": "para 11"
+     },
+     {
+      "t": "Go a step past tolerance",
+      "l": "Being an X who tolerates Y is good, but better still is not thinking of yourself as an X at all.",
+      "q": "there is a step beyond thinking of yourself as x but tolerating y: not even to consider yourself an x.",
+      "p": "para 12",
+      "e": "Instead of \"I'm a vegan who respects meat eaters\", simply holding that eating less meat seems right for reasons you can revisit."
+     },
+     {
+      "t": "Each label costs some clarity",
+      "l": "Every label you take on for yourself is one more subject you can no longer think about clearly.",
+      "q": "The more labels you have for yourself, the dumber they make you.",
+      "p": "para 12"
+     },
+     {
+      "t": "A scientist identity can be safe",
+      "l": "Some identities may be worth keeping because they don't commit you to any particular belief.",
+      "c": [
+       {
+        "t": "A placeholder, not a real label",
+        "l": "\"Scientist\" is less a label than a blank, like writing NMI (no middle initial) on a form.",
+        "b": "Writing **NMI** fills the box without actually giving a middle initial. Calling yourself a scientist fills the identity slot without tying you to any conclusion."
+       },
+       {
+        "t": "It commits you to no conclusion",
+        "l": "A scientist is not bound to a belief the way a believer is bound to rejecting it.",
+        "b": "A **biblical literalist**, someone who reads the Bible as exact fact, must reject evolution. A scientist is not bound in the mirror image way to accept it. They would drop it if the evidence changed.",
+        "q": "A scientist isn't committed to believing in natural selection in the same way a biblical literalist is committed to rejecting it.",
+        "p": "Note 2"
+       },
+       {
+        "t": "A sign that keeps the cupboard empty",
+        "l": "Calling yourself a scientist is like putting a sign in a cupboard that says it must stay empty: technically something is inside, but not really.",
+        "k": "join",
+        "b": "The placeholder fills the slot, and the lack of commitment keeps it from holding any belief. Together they make an identity whose whole content is to protect the space from being filled."
+       }
+      ]
+     },
+     {
+      "t": "Commit to method, not conclusions",
+      "l": "The only identity worth holding is one that ties you to how you think, following the evidence, rather than to what you believe.",
+      "k": "join",
+      "b": "If identity spoils thinking in groups and alone, the goal is a mind that has nothing to defend. Going past tolerance and shedding labels empties the cupboard. The scientist exception shows what can safely stay: a commitment to follow the evidence wherever it goes, which can never turn into a side to defend.",
+      "q": "All he's committed to is following the evidence wherever it leads.",
+      "p": "Note 2"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

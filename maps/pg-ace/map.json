@@ -1,0 +1,258 @@
+{
+ "slug": "pg-ace",
+ "title": "Billionaires Build",
+ "author": "Paul Graham",
+ "year": "2020",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, December 2020 (also known as How to Ace Your YC Interview). No page numbers; quotes are cited by the part of the essay they come from.",
+  "url": "https://paulgraham.com/ace.html"
+ },
+ "tree": {
+  "t": "Billionaires get rich by building, not exploiting",
+  "l": "The people who become billionaires by starting companies do it by making things users truly want, and the skill of exploiting people actually works against them.",
+  "b": "Paul Graham sets out to answer two questions at once: how to do well in a Y Combinator interview, and whether it's true that the only way to become a billionaire is to exploit people.\n\nHis answer to both is the same. YC partners are, in effect, professional billionaire scouts. If exploiting people were the key trait, they would look for it. Instead they look for founders who understand a group of users and can make what those users want, and who care about the work so much they won't stop.",
+  "q": "But aptitude for exploiting people is not what Y Combinator looks for at all. In fact, it's the opposite of what they look for.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Two planned essays turned out to be one",
+    "l": "Graham meant to write one essay on acing the YC interview and another rebutting politicians, and realized they were the same essay.",
+    "b": "For years he had wanted to correct the \"nonsense\" written about YC interviews. Separately, he wanted to answer politicians who say billionaires can only get rich by exploiting people.\n\nHis claim to authority: his job at Y Combinator, the startup investor he co-founded, was to predict which founders would become billionaires. He compares himself to an NFL scout, who looks for speed in wide receivers because speed is what makes them succeed. Whatever a billionaire scout looks for should reveal what really makes billionaires.",
+    "k": "context"
+   },
+   {
+    "t": "A startup must make something people want",
+    "l": "Unlike a big company, a new startup only survives if it builds something people actually want, and that thing must be new and uncertain.",
+    "q": "Make something people want.",
+    "p": "The market",
+    "c": [
+     {
+      "t": "Startups can't force products on anyone",
+      "l": "A big company can push mediocre products on customers, but a tiny startup has no such power, so it must truly delight people.",
+      "q": "A startup must sing for its supper, by making things that genuinely delight its customers.",
+      "p": "The market",
+      "e": "A giant software company can bundle a clumsy app into a product everyone already uses; a two-person startup with a clumsy app just gets ignored."
+     },
+     {
+      "t": "The want must be new and uncertain",
+      "l": "In a market economy, any known need that can be met is already being met, so a startup must offer a new need or a new way to meet one, with no guarantee it will work.",
+      "b": "This is what Graham calls the great thing about market economies: they fill obvious gaps fast. So a startup's idea has to be something others haven't seen or can't yet do.\n\nIt also has to be uncertain. If it were certain, the company would already have big, fast-growing revenue and wouldn't need seed money, the small first investment YC makes.",
+      "q": "If other people both knew about this need and were able to satisfy it, they already would be, and there would be no room for your startup.",
+      "p": "The market"
+     },
+     {
+      "t": "Investors become professional guessers",
+      "l": "Because the idea is new and unproven, YC partners must guess whether the need is real and whether the founders can meet it.",
+      "b": "Partners have many rules of thumb for this. Graham shares the most important ones because, he says, they can't be gamed. In a footnote he adds that partners don't play skeptical buyers; they often spot paths to a big market that the founders hadn't seen."
+     },
+     {
+      "t": "The only way to game the test is to do the job",
+      "l": "The signals YC looks for can't be faked, so preparing for the interview is the same as being a good founder.",
+      "q": "these can't be faked; the only way to \"hack\" them would be to do what you should be doing anyway as a founder.",
+      "p": "The market",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "There must be a path to a huge market",
+    "l": "The first question is whether the product can eventually be something huge numbers of people want, even if few want it today.",
+    "b": "The product and the market change together over time, so it doesn't need to be big now. But in the end there has to be a very large market. Sometimes that's obvious: if Boom ships a supersonic airliner, airlines will have to buy it. Usually it isn't, and the path runs through a small market that grows.",
+    "c": [
+     {
+      "t": "Big markets start as larval markets",
+      "l": "Most huge markets begin as small groups of eager users that grow over time.",
+      "q": "let's call one of these small but growable markets a \"larval market.\"",
+      "p": "The market",
+      "e": "In 1976 few people wanted their own computer, Apple's early market. Now every 10 year old wants one, and calls it a phone."
+     },
+     {
+      "t": "Live in the future, build what you want",
+      "l": "The best founders are at the leading edge of some change and build what they and their friends want, which more people will want later.",
+      "b": "Wozniak wanted a computer. Zuckerberg wanted to connect online with college friends. Larry Page and Sergey Brin wanted to find things on the web. Because they were early, their own wants predicted everyone's future wants.\n\nThis isn't the only kind of larval market. It can also be regional: serve one city, then expand to others."
+     },
+     {
+      "t": "The first users must already exist",
+      "l": "Some people must want the product urgently right now, bugs and all, or there's nothing to grow from.",
+      "b": "Graham calls the lack of this the biggest flaw in most startup ideas. You don't need many early users, but you need some. Once you have a seed group, growing it is straightforward: add features they ask for, find more people like them, get them to tell friends.",
+      "q": "If I had to decide whether to fund startups based on a single question, it would be \"How do you know people want this?\"",
+      "p": "The market"
+     },
+     {
+      "t": "Deep user knowledge can stand in for proof",
+      "l": "The ideal answer is a crude prototype spreading among your friends, but a deep, first-hand understanding of users is usually enough.",
+      "b": "If founders can honestly say \"we and our friends want it, and it's spreading by word of mouth,\" partners switch from default no to default yes.\n\nAirbnb didn't meet that bar. The founders wanted their product, but it wasn't spreading. Yet they had been the first hosts and could answer any question about what drove hosts and guests. The partners weren't excited as users, but knew that proved nothing. The product started growing about three weeks into YC.",
+      "e": "If Airbnb couldn't hit the gold standard, Graham says, the standard must be too high, so don't feel bad if you miss it."
+     },
+     {
+      "t": "Founders serve as experts on their own idea",
+      "l": "If founders clearly know their users and aren't lying, partners can trust them as the experts on whether the market is real.",
+      "b": "Typical investors send an idea to an outside expert for an opinion. YC has no time for that. So the partners check two things: does this founder know what they're talking about, and are they honest? If yes, the founder's knowledge becomes the evidence. That's why the best preparation is to go talk to your users.",
+      "q": "The best thing you can do in a YC interview is to teach the partners about your users.",
+      "p": "The market",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The interview is answers, not a pitch",
+    "l": "A YC interview is a quick round of questions, so doing well means answering them well and honestly.",
+    "c": [
+     {
+      "t": "Ten minutes needs random access",
+      "l": "Interviews are kept short so more founders get a chance, which means partners must jump straight to whatever they need to know.",
+      "b": "A pitch delivers information in a fixed order, which Graham calls sequential access. Partners need random access: to ask about whatever matters most for this particular team. Sometimes that's the founders, sometimes the idea, sometimes one narrow part of it. Founders who complain they didn't explain everything usually explained enough. A footnote adds that 7 minutes would really do.",
+      "q": "There's not enough time for sequential access. They need random access.",
+      "p": "The interview"
+     },
+     {
+      "t": "Taking control of the interview backfires",
+      "l": "The worst advice is to steer the interview toward your prepared message, because dodging questions with a canned pitch wastes the little time there is.",
+      "b": "Only current or former YC partners can really advise on interviews. Even people who were interviewed successfully don't see how much the format varies."
+     },
+     {
+      "t": "Don't bluff, partners detect it",
+      "l": "If you don't know an answer, say so and explain how you'd find out, because experienced investors spot bluffing and may never tell you.",
+      "q": "The partners, like most experienced investors, are professional bullshit detectors, and you are (hopefully) an amateur bullshitter.",
+      "p": "The interview"
+     },
+     {
+      "t": "Name the risks and the competitors",
+      "l": "Saying nothing could go wrong, or that you have no competitors, makes you look like a fool or a liar.",
+      "b": "Experts asked what could go wrong answer in gruesome detail. Partners already know the idea is risky.\n\nOn competitors: they rarely kill startups; poor execution does. So partners won't hold competitors against you much. They will hold it against you if you seem unaware of them or play down the threat.",
+      "q": "That's what a good bet looks like at this stage: a tiny probability of a huge outcome.",
+      "p": "The interview"
+     },
+     {
+      "t": "Thoughtful honesty beats a perfect-looking idea",
+      "l": "Partners expect promising guesses, not perfection, so faking a flawless idea trades away the honesty they need for a polish they don't.",
+      "q": "At this stage, all they can expect are promising hypotheses.",
+      "p": "The interview",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Founders must be able to find the path",
+    "l": "Once a big market seems possible, the question is whether these particular founders can reach it.",
+    "b": "That depends on three things: the founders' general qualities, their expertise in the field, and their relationship with each other. Are they determined, good at building, resilient when things go wrong? How strong is their friendship?",
+    "c": [
+     {
+      "t": "Small stories reveal founder quality",
+      "l": "An odd anecdote can be the best evidence of determination and teamwork.",
+      "b": "The Airbnb founders paid their bills by selling Obama- and McCain-themed breakfast cereal. To them it seemed irrelevant. To the partners it was the single most important reason to fund them.",
+      "q": "It showed they were resourceful and determined, and could work together.",
+      "p": "The founders"
+     },
+     {
+      "t": "Real interest is the strongest motive",
+      "l": "The most powerful driver in any ambitious project is being genuinely interested in what you're building.",
+      "b": "Airbnb's founders weren't in it for the money or because startups were cool. They had found an interesting idea and couldn't let it go. Graham says this is what drives founders who become billionaires.",
+      "q": "The company is their project.",
+      "p": "The founders"
+     },
+     {
+      "t": "Billionaires could all have stopped sooner",
+      "l": "Every billionaire founder could have sold or handed off the company, and the ones who got very rich simply kept going.",
+      "b": "Many founders do sell early. The ones who become billionaires keep working, and money isn't what keeps them at it. It's the same thing that keeps anyone working when they don't have to.",
+      "q": "that there's nothing else they'd rather do.",
+      "p": "The founders"
+     },
+     {
+      "t": "Money and coolness are weak motives",
+      "l": "Founders usually have mixed motives, but those driven only by money or status quit early.",
+      "b": "The four common motives are: making money, seeming cool, real interest in the problem, and not wanting to work for someone else. The last two are stronger.\n\nMoney-driven founders take the first big enough acquisition offer. Status-driven ones find easier ways to look cool. Graham admits in a footnote that he took the first big offer for his own first startup, and sees nothing wrong with it; those just aren't the startups that get really big."
+     },
+     {
+      "t": "Authenticity defines billionaire founders",
+      "l": "What YC looks for, and what really marks those who become billionaires, is caring about the work for its own sake.",
+      "q": "That, not exploiting people, is the defining quality of people who become billionaires from starting companies.",
+      "p": "The founders",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Bad people make bad founders",
+    "l": "Exploitative founders do apply to YC, but they get rejected, and they would fail anyway.",
+    "q": "Fortunately they don't, because bad people make bad founders.",
+    "p": "Exploiters",
+    "c": [
+     {
+      "t": "Exploiters chase shortcuts",
+      "l": "People whose method is exploiting others are drawn to YC for its brand, treating it as one more shortcut.",
+      "b": "If bad people made good founders, partners would face a moral dilemma. They don't, because people who always take shortcuts don't build things that succeed, even on a small scale."
+     },
+     {
+      "t": "They exploit cofounders, then users",
+      "l": "Exploitation usually starts with cofounders and moves on to users, and both destroy the company.",
+      "b": "The cofounders' relationship is the foundation of the company, so poisoning it is fatal. And the early adopters a startup most needs are the people least likely to be fooled.",
+      "q": "the sort of early adopters a successful startup wants as its initial users are the hardest to fool.",
+      "p": "Exploiters"
+     },
+     {
+      "t": "Deception caps out at a small sale",
+      "l": "The best an exploitative founder can hope for is to keep a shaky deception going until some buyer can be tricked into a small acquisition.",
+      "b": "Graham notes these sales are never big today, though during the Internet Bubble some were, along with some big public offerings.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Politicians mistake a feeling for a fact",
+    "l": "Discomfort at huge inequality is natural, but it doesn't prove that every big fortune is illegitimate.",
+    "c": [
+     {
+      "t": "Unease at inequality is natural",
+      "l": "Feeling bad that one person has vastly more than another is understandable, even built into us and other species.",
+      "b": "Graham shares the feeling and says people who make a lot of money have a moral duty to use it for the common good."
+     },
+     {
+      "t": "The jump to illegitimacy is false",
+      "l": "The error is leaping from that feeling to the factual claim that there's no honest way to make a fortune.",
+      "b": "Some people do get rich by doing bad things. But plenty behave badly and earn little from it. Graham says this is a claim that can be tested, and it fails.",
+      "q": "There is no correlation in fact, probably an inverse correlation between how badly you behave and how much money you make.",
+      "p": "Politicians"
+     },
+     {
+      "t": "The myth wrecks social mobility",
+      "l": "The worst harm is that it misleads poor kids about how wealth is made, while rich kids learn the truth at home.",
+      "q": "Can you imagine a better way to destroy social mobility than by telling poor kids that the way to get rich is by exploiting people",
+      "p": "Politicians",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "It's all about users",
+    "l": "The real recipe for building a huge company, and the truth worth telling your kids, is to keep delighting users.",
+    "c": [
+     {
+      "t": "Fast growth comes from making what users want",
+      "l": "The most reliable route to a billion is a company that grows fast, and fast growth comes from building what users want.",
+      "b": "New startups have no choice: delight users or never get rolling. The interview, the market test and the founder test all circle back to this."
+     },
+     {
+      "t": "Users stay the guiding star at any size",
+      "l": "Even big companies that stop delighting users will eventually lose them to someone who does.",
+      "q": "Stop delighting users, and eventually someone else will.",
+      "p": "Closing"
+     },
+     {
+      "t": "Billionaire founders still talk about users",
+      "l": "When Graham meets founders YC funded who are now billionaires, what they're eager to discuss is what users want and what to build next.",
+      "k": "join"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

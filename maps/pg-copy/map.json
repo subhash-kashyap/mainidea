@@ -1,0 +1,186 @@
+{
+ "slug": "pg-copy",
+ "title": "Copy What You Like",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Story, art and craft",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Online essay, July 2006. It has no page numbers, so citations give the paragraph number of the essay body (para. 1 to 9).",
+  "url": "https://paulgraham.com/copy.html"
+ },
+ "tree": {
+  "t": "Copy what you genuinely like, not what's admired",
+  "l": "When you learn by imitating others, pick models you actually enjoy, not ones you're told are impressive.",
+  "b": "Everyone learns a craft partly by copying. Graham's point is that the choice of *what* to copy decides whether the copying helps you or wastes years.\n\nHis test is simple. Ask whether you really enjoy the thing, learn from it, or use it. Its reputation doesn't count. Admiration is a poor guide, because whole fields can admire work that is empty, faddish or just old.",
+  "q": "How do you avoid copying the wrong things? Copy only what you genuinely like.",
+  "p": "para. 4",
+  "e": "A young programmer who copies the code of tools she uses every day learns more than one who copies a famous framework she has never needed.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2006, looking back on years spent copying the wrong models in school, college and grad school.",
+    "k": "context",
+    "b": "The essay is autobiographical. Each mistake he describes is one he made himself, as a high school writer, a philosophy major and a computer science grad student. Then a stint trying to become a painter finally changed how he judged things.\n\nIt opens with Samuel Johnson's dry line on Milton's *Paradise Lost*: \"None ever wished it longer than it is.\" That is a famous admired work that nobody actually enjoys reading to the end, which is the essay's theme in one joke."
+   },
+   {
+    "t": "Admiration misled him three times",
+    "l": "In high school, college and grad school, Graham copied things only because they were admired, and each time it was a dead end.",
+    "b": "The three stories have the same shape. Something carries prestige. He assumes the prestige means quality. He imitates it. Years later he sees there was little or nothing there.",
+    "c": [
+     {
+      "t": "School fiction taught four false lessons",
+      "l": "His high school English classes gave him a warped idea of what good writing is.",
+      "b": "Graham counts four separate mistakes he absorbed from what was taught, each one an accident of what fit a classroom, not of what was good.",
+      "c": [
+       {
+        "t": "Fiction isn't the highest form of writing",
+        "l": "Because English class was mostly fiction, he assumed fiction was writing at its best.",
+        "b": "What a school happens to teach says more about the syllabus than about the ranking of kinds of writing. He calls this mistake number one."
+       },
+       {
+        "t": "Fun and gripping work isn't suspect",
+        "l": "The admired stories were about complicated suffering, so anything funny or exciting seemed lowbrow.",
+        "b": "The exception was old work like Shakespeare or Chaucer, which got a pass because it was hard to understand. Difficulty and gloom were treated as signs of seriousness. Mistake number two."
+       },
+       {
+        "t": "The short story wasn't flourishing",
+        "l": "Short stories filled the syllabus because they fit a class period, not because the form was thriving.",
+        "b": "Graham later learned the short story had a fairly brief life, roughly matching the peak of magazine publishing. Reading so many in school made it look alive and central. Mistake number three."
+       },
+       {
+        "t": "Nothing happening isn't advanced",
+        "l": "Because stories were short, a plotless slice of life could pass as sophisticated.",
+        "b": "A randomly cut-off scene where nothing happens was treated as advanced technique, when it might just be the absence of a story. Mistake number four."
+       },
+       {
+        "t": "He wrote stories about deep-seeming unhappiness",
+        "l": "Copying those models, he produced plotless stories whose only event was someone being sad.",
+        "k": "join",
+        "b": "Each false lesson fed the result. Fiction looked like the top form, suffering looked serious, the short story looked like the medium, and plotlessness looked advanced. Put together, they produced exactly the kind of story he went on to write.",
+        "q": "I wrote a lot of stories in which nothing happened except that someone was unhappy in a way that seemed deep.",
+        "p": "para. 1"
+       }
+      ]
+     },
+     {
+      "t": "Philosophy papers weren't saying anything",
+      "l": "In college he imitated philosophy journals he didn't understand, and they turned out to have no definite content.",
+      "b": "He was won over by the surface: beautiful typesetting and a tone that swung between chatty and extremely technical. He jokes that a man walking down the street would be ambushed by \"modality qua modality\", meaning the abstract study of possibility and necessity treated for its own sake.\n\nHe assumed he'd understand the papers later. In fact there was little to understand, so his imitations said nothing either.",
+      "q": "No philosopher ever refuted another, for example, because no one said anything definite enough to refute.",
+      "p": "para. 2"
+     },
+     {
+      "t": "Expert systems were just a fad",
+      "l": "In grad school he chased a fashionable kind of AI software that looked impressive but led nowhere.",
+      "b": "**Expert systems** were programs meant to copy a specialist's decisions using rules, run by an \"inference engine\" that applied those rules. Graham thought he could write one in a thousand lines. Since professors wrote books on them and startups sold them for a year's salary, he concluded he must be sharp.\n\nThe real explanation was that the field was a fashion. The books are ignored now, and the buyers were largely government agencies known for overpaying.",
+      "q": "It was simply a fad.",
+      "p": "para. 3",
+      "e": "Like the same agencies paying thousands of dollars for screwdrivers and toilet seats, a high price showed only who was buying."
+     },
+     {
+      "t": "He believed they were good because admired",
+      "l": "In all three cases he never enjoyed, learned from or used the thing he was copying.",
+      "k": "join",
+      "b": "The school stories taught him to trust syllabus and gloom, the philosophy papers to trust polish and tone, and the expert systems to trust price and professors. Each was a different kind of prestige standing in for quality.\n\nThe common thread: he didn't enjoy the stories, didn't learn from the papers, and didn't use expert systems himself. His own experience was a better signal than everyone's admiration, and he ignored it every time.",
+      "q": "I believed these things were good because they were admired.",
+      "p": "para. 4"
+     }
+    ]
+   },
+   {
+    "t": "Separate liking from being impressed",
+    "l": "Being impressed by something feels like liking it, so you need tricks to tell the two apart.",
+    "b": "Graham admits the hard part. Prestige gets mixed into your own reactions, especially when you're young and ambitious. He offers two practical tests.",
+    "c": [
+     {
+      "t": "Strip away the presentation",
+      "l": "Imagine finding the impressive thing with no frame, no label and no famous name, and ask what it's worth then.",
+      "b": "Museums, typesetting and price tags all add an aura. Mentally removing them shows how much of your reaction came from the work itself.\n\nGraham says that doing this around a museum gives startling results, and that you shouldn't dismiss a surprising answer just because it disagrees with the consensus.",
+      "q": "how much would I pay for this if I found it at a garage sale, dirty and frameless, and with no idea who painted it?",
+      "p": "para. 5",
+      "e": "A famous painting you'd walk past at a yard sale, and an unknown one you'd happily buy there, tell you more about your taste than the wall labels do."
+     },
+     {
+      "t": "Trust your guilty pleasures",
+      "l": "What you enjoy when you're not trying to be virtuous shows your real taste.",
+      "b": "Many things are liked mostly for the feeling of virtue in liking them. Graham's example: most people reading *Ulysses*, James Joyce's famously difficult novel, are mainly aware that they are reading *Ulysses*.\n\nThe test is which books make you sad there's only half left, rather than proud you're halfway through.",
+      "q": "A guilty pleasure is at least a pure one.",
+      "p": "para. 6"
+     },
+     {
+      "t": "What you'd enjoy unobserved is real taste",
+      "l": "Taking away the frame and the virtue both leave the same thing: your honest pleasure in the work.",
+      "k": "join",
+      "b": "The garage sale test removes the outside signals of status. The guilty pleasure test removes the inside reward of feeling cultured. What survives both is what you genuinely like, and that is what's worth copying."
+     }
+    ]
+   },
+   {
+    "t": "Copy what makes it good, not its flaws",
+    "l": "Even with a good model, you can end up imitating its defects instead of its strengths.",
+    "b": "Picking the right model is only half the job. Within the model you still have to choose which features to copy.",
+    "c": [
+     {
+      "t": "Flaws are easier to see and copy",
+      "l": "Defects stand out and are simple to reproduce, while real strengths are subtle and hard.",
+      "b": "This is why imitators drift toward flaws. The visible, copyable surface of a great work is often its weakest part."
+     },
+     {
+      "t": "Painters copied the dirt on old masters",
+      "l": "Later painters used brownish colors because the Renaissance paintings they admired had gone brown with grime.",
+      "b": "In the eighteenth and nineteenth centuries, most painters used brownish palettes in imitation of the great Renaissance painters. But the brown was dirt, not the original artists' choice.",
+      "q": "Those paintings have since been cleaned, revealing brilliant colors; their imitators are of course still brown.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Look past the surface to the source of quality",
+      "l": "Imitate the cause of a work's greatness, not whatever happens to be easy to notice about it.",
+      "k": "join",
+      "b": "Because flaws are the easiest thing to spot and copy, imitators pick them up by default. The brown paintings show how far that can go, with a whole era copying grime. So copying well means asking what actually makes the thing good, and deliberately ignoring the incidental."
+     }
+    ]
+   },
+   {
+    "t": "Figure out for yourself what's good",
+    "l": "In the end you have to judge quality with your own eyes, because the authorities in a field won't reliably tell you.",
+    "k": "join",
+    "b": "This is what the essay adds up to. The three failures show that admiration misleads. The two tests show how to find your real taste. The brown paintings show you must judge even inside good work. All of it rests on one habit: deciding for yourself what is good.\n\nGraham learned this habit from painting.",
+    "c": [
+     {
+      "t": "The art world broke his trust",
+      "l": "Trying to become a painter showed him a field so plainly corrupt that he stopped believing whatever was admired.",
+      "b": "He says the art world made philosophy professors look as careful as mathematicians. It was so obvious that he couldn't keep up his habit of assuming prestige meant merit.",
+      "q": "the art world was so manifestly corrupt that it snapped the leash of credulity.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Good work versus being an insider",
+      "l": "In painting he faced a clear either-or: do good work or play the insider game.",
+      "b": "Graham uses the programmer's word **xor** (exclusive or: one or the other, not both). The choice was so stark that he was forced to see that doing good work and being accepted are different things.",
+      "q": "It was so clearly a choice of doing good work xor being an insider that I was forced to see the distinction.",
+      "p": "para. 8"
+     },
+     {
+      "t": "The split exists in nearly every field",
+      "l": "Painting only made it obvious; most fields have some gap between real quality and insider approval.",
+      "b": "Graham admits he had managed to avoid facing this gap until then, though it had been there in fiction, philosophy and AI too. Painting just showed it in its plainest form."
+     },
+     {
+      "t": "Authorities will mislead you about quality",
+      "l": "On the question of what's good, don't take the experts' word, since their incentives aren't the same as yours.",
+      "k": "join",
+      "b": "The corruption he saw broke his trust. The good-work-versus-insider choice gave him a name for the gap. Seeing that gap in every field made it general. Together they lead to the lesson he calls one of the most valuable he learned from painting: quality is something you must judge yourself.",
+      "q": "You can't trust authorities. They'll lie to you on this one.",
+      "p": "para. 9"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

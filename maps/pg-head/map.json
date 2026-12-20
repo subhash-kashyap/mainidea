@@ -1,0 +1,249 @@
+{
+ "slug": "pg-head",
+ "title": "Holding a Program in One's Head",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, August 2007. It has no page numbers, so quotes are cited by the part of the essay they come from (opening, a named habit, or the closing argument).",
+  "url": "https://paulgraham.com/head.html"
+ },
+ "tree": {
+  "t": "Great programs live whole in one head",
+  "l": "The best programming happens when one person holds the entire program in their mind, and most organizations are set up in ways that make this impossible.",
+  "b": "Graham's claim is that a good programmer working hard on their own code can keep all of it in mind at once, the way a mathematician keeps a problem in mind. From there they can reshape it freely.\n\nThe essay explains why this matters, lists eight habits that make it possible, and then argues that big organizations get all eight wrong by design. Startups can take advantage of that.",
+  "q": "At its best programming is the same. You hold the whole program in your head, and you can manipulate it at will.",
+  "p": "opening",
+  "c": [
+   {
+    "t": "Holding a program means understanding it",
+    "l": "Having the whole program in your head is what it means to really understand the problem, and getting it there is hard.",
+    "c": [
+     {
+      "t": "Walk around a problem like a house",
+      "l": "Mathematicians do most of their work in their heads, knowing a problem so well they can move around inside it, and good programmers do the same.",
+      "b": "Schoolchildren learn to grind out answers on paper. Working mathematicians do something else. They build a mental model of the problem that they can explore from any angle.\n\nGraham says programming at its best works the same way. The program becomes a place you know by heart.",
+      "q": "they try to understand a problem space well enough that they can walk around it the way you can walk around the memory of the house you grew up in.",
+      "p": "opening",
+      "e": "You can picture which stair creaks in your childhood home without going there. A programmer in this mode can picture what happens if one function changes without opening the file."
+     },
+     {
+      "t": "Your code is your understanding",
+      "l": "Code is how you think through a problem, so you only understand the problem once the code is in your head.",
+      "b": "This turns the usual picture around. Code is more than the output of understanding. It is where the understanding is stored. If the code isn't loaded in your mind, neither is your grasp of the problem.",
+      "q": "Your code is your understanding of the problem you're exploring.",
+      "p": "opening"
+     },
+     {
+      "t": "Early on, you may change the problem itself",
+      "l": "At the start of a project the most valuable thing is being free to change direction, even to decide you're solving a different problem.",
+      "b": "Early in a project you don't yet know what you should be building. Holding the whole program in mind lets you reshape it quickly as you learn. You can try a new solution, and you can also try a new question.",
+      "q": "Not just to solve the problem in a different way, but to change the problem you're solving.",
+      "p": "opening"
+     },
+     {
+      "t": "Loading a program is slow and fragile",
+      "l": "Getting a program back into your head can take days after a break and half an hour every morning, and many programmers never manage it at all.",
+      "b": "Leave a project for a few months and it can take days to understand it again. Even during active work there is a warm-up each day. That's the best case.\n\nGraham's harsher point is that programmers in typical office conditions never reach this state. So they never fully understand what they're building.",
+      "q": "ordinary programmers working in typical office conditions never really understand the problems they're solving.",
+      "p": "opening"
+     },
+     {
+      "t": "Real understanding is costly, so protect it",
+      "l": "Understanding exists only in a loaded head, and loading is expensive, so anything that helps get a program in and keep it there is worth a lot.",
+      "k": "join",
+      "b": "The mathematician comparison shows what the state looks like. The point that code is understanding shows why it matters. The freedom to change the problem shows what it buys you. The slow, fragile loading shows what it costs.\n\nTogether they make holding a program in your head a scarce resource. The rest of the essay is about how to protect it."
+     }
+    ]
+   },
+   {
+    "t": "Eight habits help you load and keep it",
+    "l": "Graham lists eight practical habits, and they fall into three kinds: guard your attention, shrink what you must hold, and keep each piece of code in a single mind.",
+    "c": [
+     {
+      "t": "Guard your attention",
+      "l": "Since loading a program into your head is costly, avoid what wipes it out and work in long enough sessions to make the cost worth paying.",
+      "c": [
+       {
+        "t": "Distractions harm by scrambling, not by length",
+        "l": "A long break can leave your mental model intact, while the wrong short interruption can erase it in seconds.",
+        "b": "Programmers work at the edge of how much detail they can handle, so they are especially sensitive to distraction. What matters is not how long an interruption lasts but what it does to your thinking.",
+        "q": "The danger of a distraction depends not on how long it is, but on how much it scrambles your brain.",
+        "p": "Avoid distractions",
+        "e": "Walking out to buy a sandwich leaves the code in your head. A colleague asking about an unrelated bug can wipe it in 30 seconds."
+       },
+       {
+        "t": "Scheduled interruptions kill hard work in advance",
+        "l": "A meeting you know is coming can be worse than a surprise, because it stops you from starting anything hard beforehand.",
+        "q": "If you know you have a meeting in an hour, you don't even start working on something hard.",
+        "p": "Avoid distractions",
+        "e": "A 3pm meeting can quietly ruin the whole early afternoon, which you spend on email because a deep problem isn't worth opening."
+       },
+       {
+        "t": "Work long stretches, but not to exhaustion",
+        "l": "Each session has a fixed start-up cost, so a few long sessions beat many short ones, though rest has its own benefits.",
+        "b": "Every time you sit down you pay to reload the program, so long sessions waste less. Tiredness sets a limit. Graham says he managed about 18 hours at most and works best in chunks of no more than 12.\n\nThe best length is not the most you can endure. Breaking off has an upside too: after rest, your unconscious mind sometimes hands you the answer."
+       },
+       {
+        "t": "Pay the loading cost rarely",
+        "l": "Avoiding scrambling interruptions and working in long, rested sessions both mean you reload the program as seldom as possible.",
+        "k": "join",
+        "b": "Avoiding the wrong kind of distraction keeps the loaded program from being wiped. Avoiding scheduled interruptions frees up long blocks of time. Long but sensible sessions spread the start-up cost over more real work. All three protect the expensive mental state described above."
+       }
+      ]
+     },
+     {
+      "t": "Make the program small enough to hold",
+      "l": "The smaller and clearer the program is in your mind, the easier it is to load and keep there.",
+      "c": [
+       {
+        "t": "Succinct languages shorten what you hold",
+        "l": "Powerful languages make programs shorter, and since programmers partly think in their language, shorter programs are easier to keep in mind.",
+        "b": "A **succinct** language lets you say more with less code. Graham thinks programmers picture their programs at least partly in the language they write them in. So a language that shrinks the code also shrinks the mental load."
+       },
+       {
+        "t": "Bottom-up layers hide what's below the top",
+        "l": "Build the program in layers, each one acting as a language for the layer above, so you only need to think about the top layer.",
+        "b": "In **bottom-up programming**, you first write tools that make your particular problem easy to express. Then you write the program using those tools. Done well, the lower layers become reliable building blocks you no longer have to think about.",
+        "q": "If you do this right, you only have to keep the topmost layer in your head.",
+        "p": "Use succinct languages"
+       },
+       {
+        "t": "Rewriting forces full understanding",
+        "l": "Rewriting a program usually improves the design, but more importantly you can't rewrite something without understanding all of it.",
+        "q": "you have to understand a program completely to rewrite it, so there is no better way to get one loaded into your head.",
+        "p": "Keep rewriting your program"
+       },
+       {
+        "t": "Write code you can reread yourself",
+        "l": "You are the most important reader of your own code, and code meant for quick reloading by you should be brief rather than spelled out for strangers.",
+        "b": "Code written for others may be best spread out, like a beginner's textbook. Code written so that you can reload it fast is often best kept short and dense. That matters most early on, when nobody else is reading.",
+        "q": "a prototype is a conversation with yourself.",
+        "p": "Write rereadable code"
+       },
+       {
+        "t": "Start with a small prototype, not a spec",
+        "l": "Begin with a prototype that solves part of the problem, because a problem too big to grasp at first may never fit in your head.",
+        "b": "A program gets easier to hold as you learn it, because you can treat explored parts as **black boxes**: pieces you trust without looking inside. At the very start you have to see everything at once. So starting small beats writing a full plan first.",
+        "q": "Whatever the advantages of planning, they're often outweighed by the advantages of being able to keep a program in your head.",
+        "p": "Start small"
+       },
+       {
+        "t": "Less to hold, held more firmly",
+        "l": "Short code, layers, constant rewriting, terse notes to yourself and a small start all reduce what must fit in your mind and deepen your grip on it.",
+        "k": "join",
+        "b": "Succinct languages and bottom-up layers cut the size of what you hold. Rewriting and rereadable code make the hold stronger. Starting small keeps the job within reach from day one. The result is a program that fits in one head."
+       }
+      ]
+     },
+     {
+      "t": "Keep each piece of code in one mind",
+      "l": "Ownership matters, because you can only fully understand and freely reshape code that is yours alone.",
+      "c": [
+       {
+        "t": "Your vision stops where your code ends",
+        "l": "When you picture a program you mostly see the parts you own, so the fewer people on a project, the more completely it can change.",
+        "b": "Parts written by others you understand less well, and you can't take liberties with them. With one programmer, as is common at the start, the whole program can be redesigned from top to bottom."
+       },
+       {
+        "t": "Reading code is not writing it",
+        "l": "However carefully you read someone else's code, you never understand it as well as code you wrote, so code with many authors is understood fully by none of them.",
+        "q": "No matter how thoroughly you've read it, you've only read it, not written it.",
+        "p": "Don't have multiple people editing the same piece of code"
+       },
+       {
+        "t": "Shared code can't be freely redesigned",
+        "l": "You don't even let yourself imagine redesigning code that others are working on, while code you alone own can flip into a new shape in a flash.",
+        "q": "Redesigning code with several authors is like changing laws; redesigning code you alone control is like seeing the other interpretation of an ambiguous image.",
+        "p": "Don't have multiple people editing the same piece of code",
+        "e": "Like the drawing that is either a duck or a rabbit: alone, you can suddenly see your program the other way. In a team, the same switch needs meetings and agreement."
+       },
+       {
+        "t": "Split work into components, one owner each",
+        "l": "If several people must work on a project, give each a separate piece to own outright, so every piece still lives whole in one head.",
+        "k": "join",
+        "b": "Limited vision means fewer people allow bigger changes. Reading is weaker than writing, so each piece needs a true author. Shared code freezes redesign. Together these give the rule: divide the project into components and give each to one person."
+       }
+      ]
+     },
+     {
+      "t": "A cheap, compact, owned program can change freely",
+      "l": "With attention guarded, the program kept small and each part owned by one mind, the programmer can reshape the whole thing at will.",
+      "k": "join",
+      "b": "Guarding attention makes the loaded state cheap to keep. Shrinking the program makes it fit. Single ownership gives you permission to change it. The eight habits add up to the freedom described at the start: changing not only the solution but the problem."
+     }
+    ]
+   },
+   {
+    "t": "Organizations are built to prevent this",
+    "l": "Big organizations get all eight habits wrong, and that follows from what an organization is.",
+    "c": [
+     {
+      "t": "Side projects get all eight right by accident",
+      "l": "An unofficial pet project naturally ends up following every one of the eight habits without anyone planning it.",
+      "b": "Graham sketches the typical case:\n\n- It's done in off hours, which have no distractions.\n- Enthusiasm drives long stretches of work.\n- Being \"just an experiment\", it uses a supposedly lesser scripting language that is really more powerful.\n- It gets rewritten several times out of love.\n- Comments are notes to self.\n- Nobody else is on it, or it changes too fast to share.\n- It starts small because the idea is small."
+     },
+     {
+      "t": "Official projects get all eight wrong",
+      "l": "Sanctioned projects in most organizations break every habit, almost as if on purpose.",
+      "b": "Meetings, short sessions, heavyweight languages, no rewriting of working code, many hands on the same files, big specs up front. Graham says it looks deliberate, and in a sense it is."
+     },
+     {
+      "t": "Organizations treat people as interchangeable",
+      "l": "Organizations have always worked by making individuals replaceable parts, which suits tasks like war but fails for producing ideas.",
+      "b": "A drilled army of ordinary soldiers usually beats a band of brave individual warriors, because fighting splits well across many people. Ideas don't split that way, and a program is an idea.",
+      "q": "But having ideas is not very parallelizable. And that's what programs are: ideas.",
+      "p": "closing argument"
+     },
+     {
+      "t": "\"Software company\" is a contradiction",
+      "l": "Not depending on individual genius is part of what an organization is, so the two words in \"software company\" pull against each other.",
+      "b": "Graham calls it a **tautology**, something true by definition: an organization in our current sense is a way to avoid depending on any one person. Good programming depends on exactly that. So any good programmer in a big organization will clash with it.",
+      "q": "There is a contradiction in the very phrase \"software company.\" The two words are pulling in opposite directions.",
+      "p": "closing argument"
+     },
+     {
+      "t": "Good programmers must rebel to do great work",
+      "l": "Because organizations are designed against what programmers need, doing great work inside one often takes something close to rebellion.",
+      "k": "join",
+      "b": "Side projects show the habits arise naturally. Official projects show organizations suppress them. Interchangeable parts explain why, and the contradiction in \"software company\" shows it is built in. A good programmer can still get a lot done, but usually by working against the employer."
+     }
+    ]
+   },
+   {
+    "t": "Bet on the one big brain",
+    "l": "Once you see why programmers need to hold programs in their heads, their behavior makes sense, and startups gain a clear way to beat big companies.",
+    "k": "join",
+    "b": "The value of a loaded program, the habits that protect it and the organizations that prevent it combine into a practical conclusion. Respect the single mind at work, and if you're small, compete exactly where big companies cannot.",
+    "c": [
+     {
+      "t": "Programmers' odd habits have one explanation",
+      "l": "Binge working, skipping specs, rewriting working code and growling at visitors aren't irresponsibility or rudeness but what the work demands.",
+      "b": "To managers these habits look like a random set of bad manners. Graham argues they all come from protecting the mental model: long binges keep it loaded, skipping specs lets it form, rewriting refreshes it, and turning away visitors guards it.",
+      "q": "This apparently random collection of annoying habits has a single explanation: the power of holding a program in one's head.",
+      "p": "closing argument"
+     },
+     {
+      "t": "Big companies can only hack around it",
+      "l": "A truly new kind of organization may be out of reach, so the best fix is probably to run programming differently or simply buy ideas from outside.",
+      "b": "Graham considers an organization that combines individuals without making them interchangeable. A **market** might count, though he calls it a degenerate case: what you get when real organization isn't possible.\n\nMore realistic options are a hack, like making the programming parts of a company work differently from the rest, or not developing ideas in house at all and buying them. Either way, the first step is admitting the problem exists."
+     },
+     {
+      "t": "Startups should attack where big companies are weakest",
+      "l": "Big companies' worst flaw is that they don't let individual programmers do great work, so a startup should pick problems only one deep mind can solve.",
+      "k": "join",
+      "b": "Seeing the habits as necessary tells a small team to protect them. Seeing that big companies can only patch the problem shows the gap will stay open. Put together, a startup's best strategy is to choose problems that need a whole program held in one head, which is exactly what large organizations cannot do.",
+      "q": "Take on the kind of problems that have to be solved in one big brain.",
+      "p": "closing argument"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

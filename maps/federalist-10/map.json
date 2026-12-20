@@ -1,0 +1,307 @@
+{
+ "slug": "federalist-10",
+ "title": "The Federalist No. 10",
+ "author": "James Madison (as Publius)",
+ "year": "1787",
+ "kind": "essay",
+ "themes": [
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Avalon Project online text of the New York Packet essay of 23 November 1787. It has no page numbers, so citations give paragraph numbers, counted from the opening paragraph (para. 1) to the closing one (para. 23).",
+  "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+  "license": "public domain"
+ },
+ "tree": {
+  "t": "A large republic cures faction without killing liberty",
+  "l": "You can't stop people from forming selfish groups, but a big union governed by elected representatives can stop any one group from taking over.",
+  "b": "Madison's essay answers one question: how can government by the people survive its worst habit, groups ganging up on everyone else?\n\nHis answer is that faction can't be uprooted without destroying freedom. So instead of fighting its causes, you design a system that blunts its effects. Two features do this: **representation**, where citizens elect a smaller body to decide for them, and **size**, where a country is big enough to hold many competing interests. The new federal Union, he argues, has both features at a larger scale than any single state.",
+  "q": "In the extent and proper structure of the Union, therefore, we behold a republican remedy for the diseases most incident to republican government.",
+  "p": "para. 23",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Madison wrote this as a newspaper essay in 1787, urging New Yorkers to approve the proposed federal Constitution.",
+    "k": "context",
+    "b": "It appeared in the New York Packet on 23 November 1787, signed with the pen name Publius. It is one of a series of essays known as the Federalist Papers, written to win support for ratifying the new Constitution. It continues the subject of the previous paper: the Union as a guard against internal conflict and revolt.\n\nThe backdrop was real discontent with the state governments of the day. Citizens complained that laws kept changing, that the public good was lost in party fights, and that majorities ran over the rights of minorities, especially over debts and property."
+   },
+   {
+    "t": "Faction is popular government's fatal disease",
+    "l": "Groups that put their own passions or interests above others' rights have wrecked every past government by the people.",
+    "c": [
+     {
+      "t": "Faction means a group against others' rights",
+      "l": "A faction is any group of citizens, big or small, driven by a shared passion or interest that works against other people's rights or the long-term good of everyone.",
+      "b": "Two things stand out in this definition. First, a faction can be a **majority** as well as a minority. Being the larger number doesn't make a group right. Second, what defines a faction is its aim, not its size: it goes against individual rights or against the *permanent and aggregate* interests of the community, meaning the good of the whole over time.",
+      "q": "a number of citizens… united and actuated by some common impulse of passion, or of interest, adversed to the rights of other citizens, or to the permanent and aggregate interests of the community.",
+      "p": "para. 2",
+      "e": "A town majority votes to pave only its own streets using taxes collected mostly from the minority's side of town."
+     },
+     {
+      "t": "Instability and injustice already plague America",
+      "l": "Chaotic, unjust lawmaking killed earlier popular governments, and the American states are showing the same symptoms.",
+      "b": "Madison grants that the American state constitutions improved on ancient and modern models, but not enough. Thoughtful citizens complain that governments are unstable, that the public good is ignored in party battles, and that decisions follow the force of an *interested and overbearing majority* rather than justice.\n\nHe admits some of the country's troubles are wrongly blamed on government. But the spreading distrust of public promises and fear for private rights, he says, come mainly from the factious spirit in public affairs.",
+      "q": "The instability, injustice, and confusion introduced into the public councils, have, in truth, been the mortal diseases under which popular governments have everywhere perished",
+      "p": "para. 1"
+     },
+     {
+      "t": "The cure must keep popular government intact",
+      "l": "Faction is a deadly danger, so the right cure is one that stops it without giving up government by the people.",
+      "k": "join",
+      "b": "The definition shows what the danger is, and the history shows how deadly it is. Together they set the test every proposed remedy must pass. Madison writes as a *friend of popular governments*: he wants a cure that leaves their principles in place, not one that trades freedom for order. Opponents of liberty use faction as their favorite argument against self-rule, so solving it is also the way to defend self-rule."
+     }
+    ]
+   },
+   {
+    "t": "Faction's causes can't be removed",
+    "l": "The only ways to eliminate the roots of faction either destroy freedom or are simply impossible.",
+    "b": "Madison lays out the options like a decision tree. You can cure faction by removing its **causes** or by controlling its **effects**. To remove its causes, you would have to either abolish liberty or make every citizen think, feel and want the same things. He rejects both, and then shows that ordinary lawmaking keeps faction alive anyway.",
+    "c": [
+     {
+      "t": "Abolishing liberty is worse than the disease",
+      "l": "Freedom feeds faction the way air feeds fire, but you don't get rid of air to stop fires.",
+      "b": "Liberty is what makes factions possible. Without it they would die at once. But liberty is also what makes political life worth having, just as air makes animal life possible. Destroying it to prevent faction would be a cure that kills the patient.",
+      "q": "Liberty is to faction what air is to fire, an aliment without which it instantly expires.",
+      "p": "para. 5"
+     },
+     {
+      "t": "People can never be made to think alike",
+      "l": "Making everyone share the same opinions and interests is impossible, because human nature keeps producing differences.",
+      "c": [
+       {
+        "t": "Fallible reason breeds different opinions",
+        "l": "As long as people can make mistakes and are free to think, they will reach different conclusions.",
+        "b": "Reason is also tied to **self-love**, our concern for ourselves. So opinions and passions shape each other: people grow attached to their views, and their feelings push their thinking. Disagreement isn't a flaw that education will fix. It comes with having free, imperfect minds.",
+        "q": "As long as the reason of man continues fallible, and he is at liberty to exercise it, different opinions will be formed.",
+        "p": "para. 6"
+       },
+       {
+        "t": "Unequal talents produce unequal property",
+        "l": "People have different abilities to earn, so protecting their freedom means they end up owning different amounts and kinds of property.",
+        "b": "Madison calls protecting people's different *faculties*, their abilities, the first job of government. Once those abilities are protected, some people acquire more property than others, and different kinds. Owners then see the world through their holdings, and society splits into interest groups.\n\nHe names the classic divides: those with property and those without, creditors and debtors, and the landed, manufacturing, trading and money interests.",
+        "q": "But the most common and durable source of factions has been the various and unequal distribution of property.",
+        "p": "para. 7",
+        "e": "People who lend money want debts repaid in full. People who owe money may want relief. Each side sincerely thinks its view is fair."
+       },
+       {
+        "t": "Even trivial differences spark hatred",
+        "l": "People divide over religion, politics and rival leaders, and when there is nothing real to fight about, they invent something.",
+        "b": "History shows humans so ready to quarrel that the flimsiest distinctions have set off violent conflict. That makes faction a constant of social life, not an accident of particular times.",
+        "q": "the most frivolous and fanciful distinctions have been sufficient to kindle their unfriendly passions and excite their most violent conflicts",
+        "p": "para. 7"
+       },
+       {
+        "t": "Division is built into human nature",
+        "l": "Different opinions, different property and a taste for conflict mean the seeds of faction are part of being human.",
+        "k": "join",
+        "b": "Fallible reason guarantees differing opinions. Protected talents guarantee differing property and interests. The habit of quarreling turns those differences into hostility. Put together, they show that uniformity could only be forced, and forcing it would mean destroying the liberty already ruled out.",
+        "q": "The latent causes of faction are thus sown in the nature of man",
+        "p": "para. 7"
+       }
+      ]
+     },
+     {
+      "t": "Lawmaking makes factions judges in their own cause",
+      "l": "Many laws decide disputes between groups, and the lawmakers are themselves members of those groups.",
+      "c": [
+       {
+        "t": "No one should judge his own case",
+        "l": "We don't let a person decide a case he's part of, yet a legislature often decides cases between the very groups its members belong to.",
+        "b": "Madison points out that big laws are really court rulings, not about single people but about whole classes of citizens. And legislators are not neutral judges. They are advocates for the sides they come from.",
+        "q": "No man is allowed to be a judge in his own cause, because his interest would certainly bias his judgment",
+        "p": "para. 8"
+       },
+       {
+        "t": "Debts, tariffs and taxes are such cases",
+        "l": "Laws about debts, about protecting local industry and about who pays taxes pit groups directly against each other.",
+        "b": "A debt law sets creditors against debtors. A tariff on foreign goods sets farmers against manufacturers. Dividing taxes among kinds of property seems to call for perfect fairness, yet it tempts the dominant party most of all, because whatever they shift onto others they save themselves.",
+        "q": "Every shilling with which they overburden the inferior number, is a shilling saved to their own pockets.",
+        "p": "para. 8"
+       },
+       {
+        "t": "Wise statesmen won't always be in charge",
+        "l": "You can't count on enlightened leaders to balance all interests fairly, because they won't always hold power.",
+        "b": "Even when wise leaders are in office, a fair balance often depends on distant, indirect considerations. Those rarely beat a group's immediate gain from ignoring others' rights.",
+        "q": "Enlightened statesmen will not always be at the helm.",
+        "p": "para. 9"
+       },
+       {
+        "t": "The most numerous faction will tend to win",
+        "l": "Because groups judge their own disputes and good leaders can't be relied on, the biggest group usually gets its way.",
+        "k": "join",
+        "b": "The judge-in-his-own-cause problem makes the bias structural. The examples show it reaches into the most ordinary laws. The absence of reliable wise leaders removes the safety net. The result is that lawmaking itself keeps faction at work.",
+        "q": "the most numerous party, or, in other words, the most powerful faction must be expected to prevail",
+        "p": "para. 8"
+       }
+      ]
+     },
+     {
+      "t": "Relief lies only in controlling effects",
+      "l": "Since faction's causes can't be removed, the only hope is a system that limits the damage factions can do.",
+      "k": "join",
+      "b": "Abolishing liberty is unwise. Uniform minds are impossible. Lawmaking guarantees that interest groups will contest every major decision. That closes the door on curing causes and turns the whole question into one of design: how to contain what you can't prevent.",
+      "q": "the CAUSES of faction cannot be removed, and that relief is only to be sought in the means of controlling its EFFECTS",
+      "p": "para. 10"
+     }
+    ]
+   },
+   {
+    "t": "Majority faction is the real threat",
+    "l": "A small faction can be outvoted, but when a majority becomes a faction, government by the people hands it the power to oppress.",
+    "b": "Here Madison names the hard case. Popular government already handles minority factions: the majority simply votes them down. Its weakness is that the same rule of numbers lets a majority faction sacrifice both the public good and the rights of others. Protecting rights while keeping popular government is, he says, the great goal of the inquiry.",
+    "c": [
+     {
+      "t": "Minority factions are beaten by the vote",
+      "l": "A faction smaller than a majority can cause trouble, but regular voting stops it from passing its schemes into law.",
+      "b": "Madison calls this the **republican principle**: the majority rules through regular votes. A minority faction may jam the works or stir up unrest, but it can't dress up its aims as lawful acts.",
+      "q": "It may clog the administration, it may convulse the society; but it will be unable to execute and mask its violence under the forms of the Constitution",
+      "p": "para. 11"
+     },
+     {
+      "t": "Morality and religion can't restrain crowds",
+      "l": "Conscience doesn't reliably stop individuals from doing wrong, and it works even worse on large groups, which is exactly when it's needed most.",
+      "b": "If a group has both the urge and the chance to oppress, Madison says, moral or religious motives won't hold it back. Their pull weakens as more people join together, so they fail in precisely the situations where restraint matters most.",
+      "q": "neither moral nor religious motives can be relied on as an adequate control",
+      "p": "para. 12"
+     },
+     {
+      "t": "Pure democracy has no cure",
+      "l": "A small society where citizens govern directly in person lets a majority faction form, organize and crush the weak with nothing in its way.",
+      "b": "By **pure democracy** Madison means a small community whose citizens gather and run the government themselves. There, a shared passion usually grips a majority, the assembly itself lets them coordinate, and nothing checks the urge to sacrifice the weaker side.\n\nSuch democracies, he says, have been turbulent and unsafe for persons and property. Their defenders made a mistake: they assumed that equal political rights would also make people equal in possessions, opinions and passions.",
+      "q": "have in general been as short in their lives as they have been violent in their deaths",
+      "p": "para. 13"
+     },
+     {
+      "t": "Stop majorities from sharing or acting on a passion",
+      "l": "The only defenses are to keep a majority from sharing one oppressive aim, or to make it too spread out to act on that aim together.",
+      "k": "join",
+      "b": "Minority factions are already handled, so the problem is majorities. Conscience won't restrain them, and direct democracy helps them organize. That leaves two structural options, and they set the design brief for everything that follows. Either prevent the same passion from gripping a majority at once, or arrange things so that a majority with such a passion can't coordinate.",
+      "q": "the existence of the same passion or interest in a majority at the same time must be prevented, or the majority… must be rendered… unable to concert and carry into effect schemes of oppression.",
+      "p": "para. 12"
+     }
+    ]
+   },
+   {
+    "t": "A large republic filters and divides",
+    "l": "A republic differs from a democracy by using elected representatives and by covering more people and territory, and both features work better the bigger it gets.",
+    "b": "By **republic** Madison means government through representation. He names its two differences from pure democracy: power is delegated to a small number of elected citizens, and the system can stretch over a much larger population and area. Each difference does work against faction.",
+    "c": [
+     {
+      "t": "Representatives refine the public's views",
+      "l": "Passing public opinion through an elected body can make decisions wiser than the crowd's, especially in a large republic.",
+      "c": [
+       {
+        "t": "Elected bodies can filter passions, or betray",
+        "l": "Good representatives can see the country's true interest beyond the passions of the moment, but bad ones can win office and then sell out the people.",
+        "b": "The hope is that representatives with wisdom, patriotism and a love of justice will put the long-term good ahead of short-term or partial interests. Then the people's voice, spoken through them, may serve the public good better than the people speaking directly.\n\nMadison admits it can go the other way. Schemers with local prejudices or bad intentions may use intrigue or bribery to get elected and then betray their voters. So the real question is which kind of republic picks better representatives.",
+        "q": "to refine and enlarge the public views, by passing them through the medium of a chosen body of citizens",
+        "p": "para. 16"
+       },
+       {
+        "t": "A larger pool offers more fit candidates",
+        "l": "Legislatures can't grow in step with population, so a big republic chooses its few representatives from a much larger pool of capable people.",
+        "b": "A small republic still needs enough representatives to avoid control by a clique. A large one must cap the number to avoid a chaotic crowd. So representatives are proportionally more numerous in a small republic. If capable people are just as common in both, the large republic has more good candidates for each seat, and better odds of a good pick.",
+        "p": "para. 17",
+        "e": "Picking a team of 10 from a town of 1,000 or from a city of 100,000: the city has far more strong players competing for each spot."
+       },
+       {
+        "t": "Big electorates resist electoral tricks",
+        "l": "When each representative is chosen by many more voters, it's harder to win by bribery or manipulation, so voters tend to choose people of real, widely known merit.",
+        "q": "it will be more difficult for unworthy candidates to practice with success the vicious arts by which elections are too often carried",
+        "p": "para. 18"
+       },
+       {
+        "t": "Federal layers balance local and national",
+        "l": "Districts that are too big lose touch with local needs, and ones too small lose sight of national ones, so the Constitution splits the work between nation and states.",
+        "b": "Madison concedes there is a middle point with problems on both sides. Too many voters per representative, and the representative doesn't know local conditions. Too few, and he is captured by them and can't grasp national aims. The federal design handles this by sending the big shared interests to Congress and the local ones to state legislatures.",
+        "q": "the great and aggregate interests being referred to the national, the local and particular to the State legislatures",
+        "p": "para. 19"
+       },
+       {
+        "t": "Large republics choose better guardians",
+        "l": "Representation can either filter or betray, and a large republic tips the odds toward filtering.",
+        "k": "join",
+        "b": "Representation brings both a promise and a risk. A bigger pool raises the chance of good candidates, and bigger electorates make corruption harder. The federal split keeps size from cutting representatives off from local life. Together these make the large republic the better setting for electing *proper guardians of the public weal*, trustworthy keepers of the common good."
+       }
+      ]
+     },
+     {
+      "t": "A bigger sphere multiplies interests",
+      "l": "The more people and territory a republic covers, the more different interests it holds, and the harder it is for any one to dominate.",
+      "b": "Madison says this second difference, size, is the main reason factions are less dangerous in a republic than in a democracy.",
+      "q": "Extend the sphere, and you take in a greater variety of parties and interests",
+      "p": "para. 20",
+      "c": [
+       {
+        "t": "Small societies form majorities easily",
+        "l": "A small society has few interests, so one group often makes up a majority, and its members are close enough to plan oppression together.",
+        "b": "Madison chains it step by step: smaller society, fewer distinct interests. Fewer interests, more often a single party forms a majority. A small majority packed into a small area can easily coordinate and carry out its plans.",
+        "p": "para. 20"
+       },
+       {
+        "t": "Variety and distance block united action",
+        "l": "In a large republic, a majority rarely shares one oppressive motive, and those who do share it find it hard to discover each other and act as one.",
+        "b": "With many interests, it is less likely that most citizens want to violate the same rights. Even when they do, spreading them across a large territory makes it harder for them to see their own strength and coordinate.\n\nThere is also a moral brake. People with an unjust or shameful aim become wary of one another, and the more of them have to agree, the more that distrust chokes communication.",
+        "q": "communication is always checked by distrust in proportion to the number whose concurrence is necessary",
+        "p": "para. 20",
+        "e": "A small club can quietly agree to push out one member. Getting thousands of strangers across a country to secretly coordinate the same scheme almost never works."
+       },
+       {
+        "t": "Many interests block any one from dominating",
+        "l": "Diversity itself becomes the safeguard: in a big republic interests check each other, so no single faction can outnumber the rest.",
+        "k": "join",
+        "b": "In small societies majorities form and organize easily. In large ones variety prevents shared motives, and distance plus distrust prevent coordination. This fulfils both options from the design brief at once: majorities rarely share an oppressive passion, and when they do, they can't act on it."
+       }
+      ]
+     },
+     {
+      "t": "The Union outdoes the states on both counts",
+      "l": "Whatever makes a republic better than a democracy against faction makes a large republic better than a small one, so the Union beats the separate states.",
+      "k": "join",
+      "b": "Madison runs through the advantages one by one. Better representatives? The Union is most likely to have them. More parties to stop one from oppressing the rest? The Union holds more variety. More obstacles to a secret unjust majority? The Union's size is the clearest advantage of all. Representation and size each favor bigness, and the Union is bigger than any state.",
+      "q": "the same advantage which a republic has over a democracy, in controlling the effects of faction, is enjoyed by a large over a small republic, is enjoyed by the Union over the States composing it.",
+      "p": "para. 21"
+     }
+    ]
+   },
+   {
+    "t": "Faction stays local in an extended Union",
+    "l": "In a large union, a faction can take over one state or district, but it can't spread to capture the whole nation.",
+    "k": "join",
+    "b": "This is where the argument lands. Faction is permanent and its causes can't be removed. The real danger is a majority faction. A large republic filters opinion through better representatives and splits the population into too many interests to unite. In the Union, that means outbreaks of faction get contained where they start, like a disease kept from becoming an epidemic.",
+    "q": "The influence of factious leaders may kindle a flame within their particular States, but will be unable to spread a general conflagration through the other States.",
+    "p": "para. 22",
+    "c": [
+     {
+      "t": "Factious leaders can't spread the flame",
+      "l": "A demagogue may stir up one state, but the other states won't catch fire with it.",
+      "b": "Leaders who build their power by inflaming passions work best where people are close together and share grievances. Across many states with different concerns, their appeal runs out at the border.",
+      "p": "para. 22"
+     },
+     {
+      "t": "Many sects shield national councils",
+      "l": "One religious group may turn political in part of the country, but the sheer number of sects nationwide keeps any one from controlling the national government.",
+      "p": "para. 22",
+      "e": "If one church dominates a single county's politics, it still holds only a small share of the national legislature, where dozens of other faiths sit beside it."
+     },
+     {
+      "t": "Wicked schemes infect parts, not the whole",
+      "l": "Movements for paper money, cancelling debts or dividing up property are less likely to sweep the whole Union than one state.",
+      "b": "Madison calls these *improper or wicked* projects, the kinds of majority measures that alarmed creditors and property owners in the states. His point is about proportion: such a craze grips a whole Union less easily than one state, just as it grips a whole state less easily than a single county or district.",
+      "p": "para. 22"
+     },
+     {
+      "t": "Proud republicans should back the Constitution",
+      "l": "Since the Union is the republican answer to republican dangers, anyone who loves self-government should support the new federal system.",
+      "k": "join",
+      "b": "Contained demagogues, divided sects and localized crazes all show the same thing: the Union keeps faction from going national without suppressing liberty. That turns the argument into a call to action. Supporting the Constitution isn't a retreat from republican ideals but their best defense, so the more you value being a republican, the more you should be a Federalist.",
+      "q": "according to the degree of pleasure and pride we feel in being republicans, ought to be our zeal in cherishing the spirit and supporting the character of Federalists",
+      "p": "para. 23"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "The Federalist",
+ "sub": "How groups govern themselves"
+}

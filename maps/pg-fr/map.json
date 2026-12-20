@@ -1,0 +1,297 @@
+{
+ "slug": "pg-fr",
+ "title": "How to Raise Money",
+ "author": "Paul Graham",
+ "year": "2013",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, September 2013. No page numbers; citations give the essay's section headings.",
+  "url": "https://paulgraham.com/fr.html"
+ },
+ "tree": {
+  "t": "Raise money quickly, then get back to work",
+  "l": "Fundraising is a dangerous distraction, so follow a few strict rules that get you the money you need and send you back to building the company.",
+  "b": "Graham treats raising a startup's early round as something to get through, not something to excel at. Investors behave in confusing and often misleading ways, and first-time founders tend to believe what they want to hear.\n\nHis answer is a set of rules that keep you safe from both problems. The rules boil down to a short recipe, and the point of the recipe is to finish fast and return to the work that actually makes a company succeed.",
+  "q": "Fundraising is not what will make you successful. It's just a means to an end.",
+  "p": "Don't make things complicated",
+  "c": [
+   {
+    "t": "Advice given to startups on Demo Day",
+    "l": "This is the advice Y Combinator gives its startups when they pitch investors after the program, about the middle stage of fundraising.",
+    "b": "Graham sketches a typical path in three phases:\n\n- **Phase 1:** a few tens of thousands from an incubator like Y Combinator or from individual angels (wealthy individuals who invest their own money).\n- **Phase 2:** a few hundred thousand to a few million to build the company.\n- **Phase 3:** later, larger rounds once the company is clearly working.\n\nReal companies wander around this path, but it is the line they wander around. The essay is about phase 2.",
+    "q": "This essay focuses on phase 2 fundraising.",
+    "p": "Introduction",
+    "k": "context"
+   },
+   {
+    "t": "Investors are squeezed by two fears",
+    "l": "Investors fear backing a flop and fear missing a winner, and that squeeze explains most of their strange behavior.",
+    "b": "To understand the pressures on founders, Graham says, look first at the pressures on investors. Almost everything confusing they do comes from being caught between these two fears.",
+    "c": [
+     {
+      "t": "Fast growth forces early, risky bets",
+      "l": "Winning startups grow so fast that investors must bet before it's clear who will win, so they are always nervous.",
+      "b": "If you wait until a startup is obviously succeeding, its price has already gone up and the big returns are gone. So the money is made by investing while things are still uncertain, which means many bets turn out to be flops.",
+      "q": "Investors are pinched between two kinds of fear: fear of investing in startups that fizzle, and fear of missing out on startups that take off.",
+      "p": "Forces"
+     },
+     {
+      "t": "They wait, then stampede together",
+      "l": "Each investor holds off as long as possible to learn more, and once a few commit, the rest rush in.",
+      "b": "In a young startup, every week brings real new information, so waiting is valuable. But waiting too long lets someone else take the deal. The result is herding: the biggest factor in an investor's opinion of you is what other investors think.\n\nThis is why the first serious commitment can be half the total difficulty of raising. A modest check from a well-known investor usually sets things rolling. Money from friends and family doesn't count, however large.",
+      "q": "So what tends to happen is that they all wait as long as they can, then when some act the rest have to.",
+      "p": "Forces"
+     },
+     {
+      "t": "They lead you on",
+      "l": "Investors often act interested right up to the moment they say no, or simply stop replying.",
+      "b": "Staying warm but uncommitted gives them a free option: if you later become a hot deal, they can act as though they were about to invest all along. Some use language that sounds like a commitment but isn't.\n\nMuch of this isn't deliberate. The customs of the venture business grew up to suit investors. Still, it combines badly with founders' wishful thinking, and the two meet each other halfway.",
+      "q": "They seem like they're about to invest right up till the moment they say no.",
+      "p": "Hear no till you hear yes"
+     },
+     {
+      "t": "Trust rules, not your instincts",
+      "l": "Because investors are opaque and founders are hopeful, inexperienced founders survive only by following outside rules.",
+      "b": "The fear of fizzling makes investors stall. The fear of missing out makes them herd. Stalling plus hope produces the 'yes' that is really a 'no'. Put together, these forces push hard against good judgment.\n\nGraham's 'rule number zero' is that his rules exist because of these forces. Whenever you feel tempted to break one, that temptation is the force at work.",
+      "q": "You wouldn't need a rule to keep you going in one direction if there weren't powerful forces pushing you in another.",
+      "p": "Forces",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Guard your attention fiercely",
+    "l": "Fundraising takes over your mind, so either do it fully and quickly or don't do it at all.",
+    "c": [
+     {
+      "t": "Raise only if you want it and can get it",
+      "l": "Raise money only when it will help you grow faster and you can actually convince investors.",
+      "b": "Raising money is not what defines a startup. Rapid growth is. Most fast-growing companies raise because outside money speeds them up and their growth makes money easy to attract.\n\nIf extra money wouldn't help, don't raise. And if you can't yet convince investors, trying anyway wastes time and damages your reputation with the very people you'll need later.",
+      "q": "Rapid growth is what makes a company a startup.",
+      "p": "Don't raise money unless you want it and it wants you."
+     },
+     {
+      "t": "Be in fundraising mode or not",
+      "l": "When you're not fundraising, take only money that needs no convincing and no negotiating, and decline everything else politely.",
+      "b": "An early startup grows mostly because its founders push it. When their minds are on investors, growth drops.\n\nOutside fundraising mode, you can still accept a reputable investor's money on standard paperwork, for example a convertible note (a loan that later turns into shares). The condition is that it costs zero meetings and zero haggling. Investors try to lure you in early so they get first shot. They never 'just want to chat'. Ignore cold emails from associates, junior staff who can't make decisions.",
+      "q": "The problem is not the time fundraising consumes but that it becomes the top idea in your mind.",
+      "p": "Be in fundraising mode or not",
+      "e": "An investor says they're ready to invest but wants you to come in once to meet the partners. If you aren't fundraising, say no. That meeting is fundraising."
+     },
+     {
+      "t": "One founder carries the fundraising",
+      "l": "The CEO should handle investors alone and shield the other founders, so the company keeps moving.",
+      "b": "The CEO should also be the most formidable founder. The fundraiser should deliberately keep the details out of the others' heads.\n\nBeing alone in the room also lets you avoid negotiating on the spot: 'I need to circle back with my co-founder.' Bring the whole team only for a big investor's final meeting, like introducing a partner to your parents once things are serious.",
+      "e": "If your numbers rise between two investor meetings, investors get eager. If they're flat, they get cold feet. So someone has to keep growth going."
+     },
+     {
+      "t": "Stop when the straw sucks air",
+      "l": "When your options start running dry, quit raising rather than grinding on in hope.",
+      "b": "Some startups have kept going through hopeless-looking raises and succeeded. But usually, like the end of a drink through a straw, you can feel the leads thinning out, and pushing harder won't help.",
+      "q": "Don't keep sucking on the straw if you're just getting air.",
+      "p": "Stop fundraising when it stops working."
+     },
+     {
+      "t": "Fundraising is a bounded sprint",
+      "l": "Treat raising as a short, clearly marked stretch of time with a start and an end, while the company keeps growing.",
+      "b": "Deciding whether to raise at all sets the start. Fundraising mode keeps the work contained. A single founder keeps the rest of the team building. Knowing when to quit sets the end. Together they turn an all-consuming distraction into a defined episode you can get through and leave behind.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Search wide, weighted by expected value",
+    "l": "Talk to all likely investors at once, but give the most attention to those most likely to say yes and most valuable if they do.",
+    "c": [
+     {
+      "t": "Get introduced the right way",
+      "l": "At this stage you need introductions, and the best come from investors who have just backed you.",
+      "b": "The next best intros come from founders an investor has funded, then from others in the startup world like lawyers and reporters. When someone commits, ask them to introduce you to investors they respect. Don't ask investors who said no; their intro reads as a warning.\n\nOnline funding sites are a backup. Raise first from leads you find yourself, which also makes the sites easier later."
+     },
+     {
+      "t": "Talk to everyone in parallel",
+      "l": "Meeting investors one at a time is too slow and removes the pressure that makes them act.",
+      "b": "Running conversations side by side saves time. More importantly, each investor knows others are looking, which pushes them to decide. Some founders deliberately start with a few weak prospects to work the bugs out of their pitch."
+     },
+     {
+      "t": "Expected value is odds times payoff",
+      "l": "Rank each investor by how likely they are to say yes multiplied by how good their yes would be.",
+      "b": "A famous investor who is hard to convince can rank the same as a small angel who is easy. The worst prospect is a small angel who wants many meetings. Meet them last, if ever. Some of the least useful investors are also the most demanding.\n\nThe discipline is to estimate honestly. Wanting an investor badly doesn't make them more likely to want you.",
+      "q": "You can't let how much you want an investor influence your estimate of how much they want you.",
+      "p": "Do breadth-first search weighted by expected value."
+     },
+     {
+      "t": "Investors who won't lead are worth zero",
+      "l": "Investors who will only put in money after others have are useless at the start, so talk to them last.",
+      "b": "Since the first commitment is the hardest part, an investor's chance of being *first* matters as much as their chance of saying yes. Quick deciders are extra valuable early.\n\n'Lead' once meant the investor who negotiated terms for a whole group. Before the Series A (the first big formal round), there are now rarely real leads, so 'I don't lead' just disguises plain herd-following as policy. What it really means is the default view of every investor about every startup, so it tells you nothing.",
+      "q": "No, except yes if you turn out to be a hot deal.",
+      "p": "Avoid investors who don't lead"
+     },
+     {
+      "t": "Flaky investors fade away on their own",
+      "l": "With weighted parallel search, investors who stall automatically get less of your time, so their flakiness can't trap you.",
+      "b": "Good introductions fill the pool. Parallel talks create pressure and save time. Expected value tells you where to spend effort. Ignoring non-leads removes a whole class of time-wasters.\n\nThe combined effect works like a system that keeps running when some computers in it fail. An investor who stops replying or keeps requesting meetings without moving toward an offer drops in priority, and you drift away from them as fast as they drift from you.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Judge by actions, then close",
+    "l": "Investors sound more positive than they are, so count only definite commitments and get the money in hand fast.",
+    "c": [
+     {
+      "t": "Hear no till you hear yes",
+      "l": "Treat every investor as a no until they make a definite offer with no conditions attached.",
+      "b": "If you think someone has committed, ask them to confirm it in writing. Whether the gap comes from their vagueness or your hope, the request flushes it out. One founder called this the most important section: assume interest is feigned until it is a commitment.",
+      "q": "Treat investors as saying no till they unequivocally say yes, in the form of a definite offer with no contingencies.",
+      "p": "Hear no till you hear yes"
+     },
+     {
+      "t": "Always ask what happens next",
+      "l": "End every meeting by learning what the investor still needs to decide and how long it will take.",
+      "b": "Every investor has a track from first conversation to wiring the money. Know what it is, where you are on it, and how fast you're moving. Serious investors are happy to discuss this because they're already planning it. Vagueness means assume the worst.\n\nIf you're new at this, just say so and ask how their process works. Being a beginner at fundraising doesn't hurt you; Google's founders were too. Another sign of serious interest is that the investor starts helping you before committing.",
+      "e": "It's the same move a car dealer makes: always know the next step toward the sale."
+     },
+     {
+      "t": "It's not a deal till it's banked",
+      "l": "Investors often get buyer's remorse, so after a yes, chase the money until it actually arrives.",
+      "b": "The same fears that make investors jump early also make them regret it, and startups are full of surprises around fundraising: a new competitor, a legal threat, a cofounder quitting. Inexperienced investors back out most, but even top firms have.\n\nLearn the timetable for the money and watch it closely. Large firms have staff who send the money; with angels you may have to collect the check in person.",
+      "q": "It's not a deal till the money's in the bank.",
+      "p": "Close committed money.",
+      "e": "Founders say 'We've raised $800,000' when none of it has reached their account yet."
+     },
+     {
+      "t": "Take acceptable offers greedily",
+      "l": "If an offer is good enough, take it now rather than gambling on a better one later.",
+      "b": "A 'greedy' algorithm, in programming, picks the best option in front of it without trying to predict the future. That fits fundraising, because the future is unpredictable and you want to be done.\n\nIf an offer would crowd out others, tell the rest you have one worth taking and give them a few days. An offer that expires in under three working days usually signals a sketchy investor; call the bluff. Holding out for a top investor is usually a bad trade, since the best are the most selective and reject nearly everyone.",
+      "q": "Don't reject an acceptable offer in the hope of getting a better one in the future.",
+      "p": "Accept offers greedily."
+     },
+     {
+      "t": "A sure thing beats a hopeful maybe",
+      "l": "Only definite, banked money counts, and a certain acceptable offer is worth more than a possible better one.",
+      "b": "Hearing no until yes filters out fake interest. Asking about next steps measures real progress. Babysitting the money stops last-minute retreats. Accepting greedily turns certainty into finished business. Each step swaps hope for something you can actually count.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Raise from strength, not need",
+    "l": "Investors want you more when you don't desperately need them, so build a position where money speeds you up rather than saves you.",
+    "c": [
+     {
+      "t": "Not needing money is the best pitch",
+      "l": "Raising when you could survive without it is far easier than raising to stay alive.",
+      "b": "Graham names two modes. **Type A** fundraising: you don't need money and take some to grow faster. **Type B**: you need it, or people get fired or the company dies.\n\nFounders read about famous Type A raises, copy them without a path to profit, and are shocked by how hard Type B is. Like dating, no one wants you if you seem desperate. Hence YC's push to reach 'ramen profitability', earning just enough to cover the founders' basic living costs.",
+      "q": "if you want to raise money, the best thing you can do is get yourself to the point where you don't need to.",
+      "p": "Be profitable if you can."
+     },
+     {
+      "t": "Have a plan for every amount",
+      "l": "Instead of one target, know what you'd do with nothing, with a little and with a lot.",
+      "b": "Investors ask 'how much are you raising?' the way a shop clerk asks your budget: to see if you fit and to size you up, not because you should have a fixed number.\n\nShow the plan that matches the investor: your biggest plan to a firm that only writes large checks, your smallest to a small angel. A rough upper limit is the number of people you'd hire, times $15k a month, times 18 months.",
+      "e": "'We can reach profit with no more money. With a few hundred thousand we hire two friends. With a couple million we build a whole engineering team.'"
+     },
+     {
+      "t": "Start with a low target",
+      "l": "Announce less than you hope for, so you look nearly done early and can always raise more.",
+      "b": "Aim for $500k but say $250k, and at $150k you're more than half done. That tells investors you're doing well and they must hurry. At a stated $500k you'd be under a third done, and a pause would make you look like a failure. A low start doesn't cap you; successful raises often end above their first target. This isn't lying, just lowering your opening expectations.",
+      "q": "If you try to fly at too steep an angle of attack, you just stall.",
+      "p": "Underestimate how much you want."
+     },
+     {
+      "t": "Look like you'll win anyway",
+      "l": "The strongest stance is that you'll succeed regardless, and money just gets you there sooner.",
+      "b": "Profitability supplies the 'no money' plan. A range of plans shows you're flexible rather than desperate. A low starting target makes early progress look strong. Together they let you speak to investors as someone choosing to accelerate, not someone asking to be rescued.",
+      "q": "We'll succeed no matter what, but raising money will help us do it faster.",
+      "p": "Be profitable if you can.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Valuation is at best third priority",
+    "l": "First get the money you need, then get good investors, and only then worry about the price.",
+    "c": [
+     {
+      "t": "Valuation is a test that doesn't matter",
+      "l": "A high price is an empty trophy, because the real test is whether the company succeeds.",
+      "b": "Valuation is the company's price when investors buy in. Because it is often the only public number, competitive founders race to raise it.\n\nDropbox and Airbnb, YC's biggest hits at the time, raised at $4 million and $2.6 million. Most startups now raise at higher prices than that, so let that satisfy your pride.",
+      "q": "Being proud of how well you did at fundraising is like being proud of your college grades.",
+      "p": "Don't optimize for valuation."
+     },
+     {
+      "t": "Get a yes before naming a price",
+      "l": "Settle whether an investor wants in before discussing price, and let the first investor have a low one if that's what it takes.",
+      "b": "Your first committed investor sets the price for everyone after, so closing them is what matters. If pushed to name a number early, say valuation isn't your main concern and talk first about whether they want to invest at all.\n\nAvoid letting an over-eager first investor set a price you can't sustain. One fix is a convertible note with no price cap plus a clause letting the next investors set the terms. Lower prices are easier to raise at, even though investors arguably shouldn't care."
+     },
+     {
+      "t": "Save the hagglers for last",
+      "l": "Investors who call themselves 'valuation sensitive' will drag your price down, so approach them only once the price is set.",
+      "b": "If one turns up early, slow down your dealings with them. Near the end you can say: this is what everyone else paid, take it or leave it. A surprise lowball offer should be treated as a backup and answered slowly; only good-faith offers deserve a prompt reply."
+     },
+     {
+      "t": "Leave room for a Series A",
+      "l": "Sell no more than about a quarter of the company in phase 2, so later investors still want in.",
+      "b": "Once founders have sold more than about 40% in total, big investors worry the founders own too little to stay motivated. Graham's rule: under 15% in phase 1, no more than 25% in phase 2. With uncapped notes, guess the eventual price conservatively."
+     },
+     {
+      "t": "Raising too much is a trap",
+      "l": "Huge rounds set a price the next round must beat and tempt you to overspend.",
+      "b": "Each round's price is expected to rise. If you raise at a $30 million valuation, the next must be at least $50 million, which requires doing extremely well.\n\nThe money itself may be worse. Spending mostly means hiring, and more people make you slower to change course and harder to make profitable.",
+      "q": "So if you do raise a huge amount of money, don't spend it.",
+      "p": "Don't raise too much."
+     },
+     {
+      "t": "A price that keeps the future open",
+      "l": "A modest valuation and stake get money moving now without creating a bar the next round can't clear.",
+      "b": "Dropping valuation as a trophy frees you to give the first investor whatever price gets things rolling. Putting yes before price keeps the focus on closing. Delaying hagglers stops them from setting an artificially low price. The 25% limit and the warning against raising too much both protect the next round. Each one trades a bigger number today for room to raise tomorrow.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A simple recipe, then back to the work",
+    "l": "Avoid investors until you decide to raise, then talk to all in parallel by expected value, take offers greedily and return to building.",
+    "b": "Graham admits his long list is really one short recipe with many edge cases. Each branch above supplies one piece. Understanding investor fear explains why you need rules. Guarding attention sets when you raise. Weighted parallel search sets whom you talk to. Closing greedily sets how you finish. Raising from strength and keeping the price modest set your stance. Don't add clever optimizations, and don't let investors add complications.\n\nWhat remains is what happens around and after the raise.",
+    "q": "Avoid investors till you decide to raise money, and then when you do, talk to them all in parallel, prioritized by expected value, and accept offers greedily.",
+    "p": "Don't make things complicated",
+    "k": "join",
+    "c": [
+     {
+      "t": "Don't get hooked on fundraising",
+      "l": "Raising can feel more glamorous than real work, and founders who love it can lose their taste for the grind.",
+      "b": "Startup work is mostly 'schleps', tedious unglamorous tasks. Fundraising going well means famous investors offering millions over a nice lunch. The danger is worst for people who are good at it. They may start to feel already successful and stop doing what success requires.\n\nThe opposite risk is real too: the sheer amount of rejection can demoralize you.",
+      "q": "When I see a startup with young founders that is fabulously successful at fundraising, I mentally decrease my estimate of the probability that they'll succeed.",
+      "p": "Don't get addicted to fundraising."
+     },
+     {
+      "t": "The next round's bar is much higher",
+      "l": "Assume this is the last money you'll ever raise, because later investors will demand proof the experiment worked.",
+      "b": "Investors now spread small bets widely and then ruthlessly cut most companies at the next stage. In phase 2 you only need to be a promising experiment. In phase 3 it must have worked, which usually means profit, so it has to be Type A fundraising.\n\nStartups ruin themselves between rounds in two ways. They put off making money until not making money is a habit, or they hire too fast. Many investors urge heavy hiring. Don't listen."
+     },
+     {
+      "t": "Be nice while playing hardball",
+      "l": "Following these rules will annoy investors, so soften every refusal and stay gracious even when rejected.",
+      "b": "Refusing meetings, slowing down slow investors and treating vague offers as no are all ways of playing hardball back. Cushion them: blame YC or Graham, and admit you're new and playing it safe. Arrogance is risky because investors differ in what they tolerate, and the startup world is small.\n\nInvestors who reject you are often warm leads later. Anyone who spent real time deciding nearly said yes.",
+      "q": "This is a domain where it's more true than usual that pride goeth before a fall.",
+      "p": "Be nice."
+     },
+     {
+      "t": "Making things and talking to users",
+      "l": "What actually makes a startup succeed is building the product and listening to users, and fundraising only buys time for that.",
+      "b": "Resisting the thrill of raising keeps you doing the real work. Expecting a higher bar next time forces you toward profit with the money you have. Staying gracious keeps doors open without pulling your focus. All three point the same way: finish fundraising and spend your attention on the product and the people who use it.",
+      "q": "Listening to users complain about bugs in your software is what will make you successful.",
+      "p": "Don't get addicted to fundraising.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

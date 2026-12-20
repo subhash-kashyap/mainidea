@@ -1,0 +1,186 @@
+{
+ "slug": "pg-airbnbs",
+ "title": "The Airbnbs",
+ "author": "Paul Graham",
+ "year": "2020",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, December 2020. No page numbers, so quotes are cited by paragraph (para. 1 is the opening line).",
+  "url": "https://paulgraham.com/airbnbs.html"
+ },
+ "tree": {
+  "t": "Earnestness made Airbnb, not the idea",
+  "l": "Airbnb's founders stood out because they did nothing halfway, kept going after having seen something new, and pushed until people started using it.",
+  "b": "Paul Graham, who funded Airbnb through Y Combinator (YC), says the special thing about the company was its founders, not its idea. He and his partners didn't even like the idea much, and it had no users growing.\n\nWhat they had was **earnestness**: total, serious commitment. The essay traces where it came from (an experience that showed them the future), how it survived conditions that should have killed the company, and how it turned into real growth.",
+  "q": "What was special about the Airbnbs was how earnest they were. They did nothing half-way",
+  "p": "para. 2",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this when Airbnb went public, to explain to future founders what he had seen when YC funded the company in early 2009.",
+    "k": "context",
+    "b": "Graham co-founded Y Combinator, a program that gives young startups a little money and three months of intense advice. Airbnb's three founders, Brian Chesky, Joe Gebbia and Nate Blecharczyk, joined the batch that began in January 2009.\n\nThe essay is a look back from Airbnb's IPO (its first sale of shares on the stock market) in December 2020."
+   },
+   {
+    "t": "Their energy was relentless and real",
+    "l": "From the first meeting to ten years later, the founders worked with a force that people around them could feel at once.",
+    "c": [
+     {
+      "t": "It showed even in the interview",
+      "l": "The YC partners liked the founders right away, even though they didn't like the idea and the company had no growth.",
+      "b": "Some interviews left the partners unsure and needing to talk it over. Airbnb's interview was the other kind, where they just looked at each other and smiled.\n\nThe idea itself didn't win them over, and users weren't convinced yet either. The founders' energy made them impossible not to like.",
+      "e": "Like a hiring manager who isn't sold on a candidate's plan but hires them anyway because they clearly won't let anything stop them."
+     },
+     {
+      "t": "They acted on advice, then added more",
+      "l": "Any suggestion got done by the next meeting, along with two new ideas of their own.",
+      "b": "Chesky's nickname during the batch was The Tasmanian Devil, after the cartoon tornado of energy. All three founders were like that. They took notes when you talked to them, and no one in YC ever worked harder.",
+      "q": "If you suggested an idea to them in office hours, the next time you talked to them they'd not only have implemented it, but also implemented two new ideas they had in the process.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Ten years on, still the same",
+      "l": "At a dinner in 2018, Chesky was still filling a page of notes with new things Airbnb could do.",
+      "b": "By then the company was ten years old and huge. The habit of taking notes and chasing new ideas hadn't faded with success, which showed the earnestness was a trait and not a phase."
+     },
+     {
+      "t": "Attitude can outweigh the idea",
+      "l": "Investors can sense founders who will do whatever it takes, and that matters more early on than whether the idea looks good.",
+      "k": "join",
+      "b": "The quick impression from the interview, the speed in office hours and the notes a decade later all point to the same quality. Graham bet on that quality when the idea itself looked weak, and the first impression turned out to be right.",
+      "q": "They probably have the best attitude of any startup we've funded",
+      "p": "para. 3"
+     }
+    ]
+   },
+   {
+    "t": "Extreme conditions revealed their nature",
+    "l": "Everything said quit, and the fact that they didn't is the clearest clue to what drove them.",
+    "c": [
+     {
+      "t": "Everything said quit",
+      "l": "A year with no growth, maxed-out credit cards, unimpressed investors and the worst recession in decades.",
+      "b": "The founders had been funding the company on credit cards and kept a whole binder of maxed-out ones. Investors weren't interested. One walked out of a cafe meeting partway through and never came back. Chesky remembered that he didn't even finish his smoothie.\n\nAll this was in late 2008, with the stock market in free fall."
+     },
+     {
+      "t": "YC was their last shot",
+      "l": "Graham didn't know it then, but the founders had agreed that if YC didn't work, they would give up.",
+      "b": "The company looked lively from the outside. In fact it was on its last legs, and the three months of YC were a final deadline they had set themselves."
+     },
+     {
+      "t": "It wasn't for the money",
+      "l": "As a way to get rich it looked terrible, so money can't explain why they kept going.",
+      "b": "A year's work had produced nothing but debt. Someone chasing money would have stopped long before. Something else had to be holding them to it."
+     },
+     {
+      "t": "Ask why someone didn't give up",
+      "l": "When a person keeps going where most would stop, the reason shows you what really drives them.",
+      "k": "join",
+      "b": "The bad odds, the self-imposed deadline and the missing money all make the same question sharp: why were they still here? Graham treats that question as a useful tool. Hard times strip away easy motives and expose the real one.",
+      "q": "People, like matter, reveal their nature under extreme conditions.",
+      "p": "para. 7"
+     }
+    ]
+   },
+   {
+    "t": "They had seen the future first-hand",
+    "l": "Being the first hosts showed them something new that worked for everyone, and they knew it.",
+    "c": [
+     {
+      "t": "A forced experiment turned out great",
+      "l": "They rented airbeds on their floor just to make rent, and both they and their guests loved it.",
+      "b": "During a design convention, hotels were full and the founders needed rent money. So they put airbeds on their floor for three guests. Both sides did it out of necessity, yet everyone had a great time.",
+      "e": "Like inviting a stranger to share your table at a packed cafe only because there's no room, and ending up having the best conversation of the week."
+     },
+     {
+      "t": "New value on both sides",
+      "l": "Hosts got a way to earn money that was right under their noses, and guests got a way to travel that beat hotels.",
+      "b": "The insight had two halves. A spare room or floor was an unused asset hosts had never thought to sell. For travellers, staying in someone's home was in many ways better than a hotel, not just cheaper."
+     },
+     {
+      "t": "The only problem was getting people to try",
+      "l": "They believed anyone who stayed in an airbnb would see it was the future, but almost no one was trying it.",
+      "b": "The product didn't need convincing arguments, it needed a first experience. So the task during YC was simple to name and hard to do: get growth started."
+     },
+     {
+      "t": "A glimpse they couldn't let go",
+      "l": "Having seen first-hand that something new worked, they couldn't walk away from it, whatever the numbers said.",
+      "k": "join",
+      "b": "The happy first guests, the value on both sides and the confidence that trying it was convincing all added up to certainty. That certainty, not money, is what kept them going when everything said quit.",
+      "q": "They'd seen a glimpse of the future, and they couldn't let it go.",
+      "p": "para. 9"
+     }
+    ]
+   },
+   {
+    "t": "They forced growth to start",
+    "l": "Belief became growth through a clear target, a narrow focus and hands-on work with real users.",
+    "c": [
+     {
+      "t": "Ramen profitability is the first threshold",
+      "l": "The key early goal is earning enough to cover the founders' basic living costs, because then no one can shut you down.",
+      "b": "**Ramen profitability** means the company makes enough to pay the founders' living expenses if they live on cheap ramen noodles. It isn't the final goal, but it's the point where a startup is \"airborne\".\n\nFor the Airbnbs it was $4000 a month: $3500 for rent and $500 for food. They taped that number to their bathroom mirror.",
+      "q": "This is the point where you no longer need investors' permission to continue existing.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Focus on the hottest part of the market",
+      "l": "Start growth where demand is strongest, and it will spread from there.",
+      "b": "Graham asked where demand was highest. The founders knew from their search data: New York City. So they put their effort there instead of spreading it thin.",
+      "q": "The way to get growth started in something like Airbnb is to focus on the hottest subset of the market.",
+      "p": "para. 12"
+     },
+     {
+      "t": "Do it yourself, by hand",
+      "l": "They flew to New York, visited hosts and took better photos of their homes with a rented professional camera.",
+      "b": "Listings looked unappealing, and much of that came down to bad pictures. Instead of building a tool or writing a guide, Joe and Brian showed up in person and did the photography themselves.",
+      "e": "Like a new restaurant owner standing at the door handing out samples instead of waiting for reviews."
+     },
+     {
+      "t": "Hands-on work teaches you your users",
+      "l": "Visiting hosts showed the founders that many of them, like the founders, needed the money for rent.",
+      "b": "The recession had hit New York first. Discovering that hosts depended on Airbnb gave the founders a stronger sense of mission: people needed what they were building. The trips improved the product and also deepened the drive behind it."
+     },
+     {
+      "t": "Growth became real",
+      "l": "About three weeks into YC the numbers began to climb, and by February they were ramen profitable.",
+      "k": "join",
+      "b": "The target told them what to aim for, the New York focus told them where, and the hands-on visits both fixed listings and fuelled their motivation. At first it was hard to tell growth from random noise. Then weekly fees went from $460 to $897 to $1428 in February 2009.\n\nOn February 22, Chesky emailed Graham to say they were ramen profitable."
+     }
+    ]
+   },
+   {
+    "t": "Earnest founders treat success as a start",
+    "l": "When they finally hit their goal, the founders' reaction was to speed up, which is the earnestness the whole essay is about.",
+    "k": "join",
+    "b": "The energy, the refusal to quit, the glimpse of the future and the forced growth all meet in one exchange at the end. Reaching the threshold didn't make them relax. It became the new floor.",
+    "c": [
+     {
+      "t": "Each milestone sets next week's bar",
+      "l": "Once you've shown fast growth, you've committed yourself to keep growing just as fast.",
+      "b": "Graham's dry reply to the good news pointed out the catch. Hitting a growth rate is not a finish line; next week, people will expect the same again.",
+      "q": "I assume you know what you've now set yourself up for next week,",
+      "p": "para. 15"
+     },
+     {
+      "t": "Their answer was to accelerate",
+      "l": "Chesky replied in seven words that they would keep pushing just as hard.",
+      "q": "We are not going to slow down.",
+      "p": "para. 16"
+     },
+     {
+      "t": "Be founders who won't stop",
+      "l": "The lesson for future founders is that relentless commitment, aimed at something you've truly seen work, is what turns a failing startup into a company.",
+      "k": "join",
+      "b": "Graham's raised bar and Chesky's answer show the same trait that was visible in the interview and at the 2018 dinner. The company that went public was built by the same refusal to slow down that got it airborne in a recession."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,217 @@
+{
+ "slug": "pg-superangels",
+ "title": "The New Funding Landscape",
+ "author": "Paul Graham",
+ "year": "2010",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, October 2010. It has no page numbers, so citations give the essay's section heading (Super-Angels, Rounds, Valuation, Prognosis) or its endnote number.",
+  "url": "https://paulgraham.com/superangels.html"
+ },
+ "tree": {
+  "t": "Investor competition hands founders the advantage",
+  "l": "A new kind of investor, the super-angel, has broken the old split between angels and VCs, and the fight that follows lets founders raise money faster, at better prices and on their own terms.",
+  "b": "For decades startup funding barely changed. Then a third type of investor appeared between the two old ones, and the two old ones started reacting to it.\n\nGraham's argument is that the details of who wins matter less than the fact that there is now a fight at all. Competition between investors changes the price of deals, their **shape**, how long they take and how much control founders keep. Almost every change points in the founders' favor.",
+  "q": "Whatever the outcome, the conflict between VCs and super-angels is good news for founders.",
+  "p": "Rounds",
+  "c": [
+   {
+    "t": "Seen first from inside Y Combinator",
+    "l": "Graham writes in 2010 from Y Combinator, which funds so many well-connected startups that it spots funding trends before everyone else does.",
+    "b": "YC's startups are deeply plugged into Silicon Valley and quick to use anything new. YC also funds enough of them to have real data rather than anecdotes.\n\nSo Graham presents these trends as a preview, not a YC quirk. What YC saw in 2010 he expected every founder to see within a couple of years.",
+    "k": "context"
+   },
+   {
+    "t": "Super-angels fill the gap between angels and VCs",
+    "l": "A new hybrid investor has appeared to serve the funding size that neither angels nor VCs wanted to serve.",
+    "c": [
+     {
+      "t": "The old market had a hole in the middle",
+      "l": "Angels wrote small checks and VCs wrote huge ones, and most startups needed an amount in between.",
+      "b": "**Angels** are rich individuals investing their own money, typically $20k to $50k each. **VCs** (venture capitalists) work for funds investing other people's money, usually a million dollars or more.\n\nAn angel round added up to maybe $200k. A VC **series A** round, the first big institutional round, was $1 to 5 million. Startups leaving YC's Demo Day mostly wanted around $400k. Stitching that together from angels was painful, and VCs found it too small to bother with.",
+      "q": "The no man's land between angels and VCs was a very inconvenient one for startups, because it coincided with the amount many wanted to raise.",
+      "p": "Super-Angels",
+      "e": "A founder needing $400k would have to chase a dozen angels at $30k each, because no VC would write a check that small."
+     },
+     {
+      "t": "An angel's speed with a fund's money",
+      "l": "Super-angels act like individual angels but invest pooled money from others, so they can write bigger checks and do many more deals.",
+      "b": "Super-angels are usually individuals, and many began as ordinary angels. Like VCs, though, they invest other people's money. That lets them put in about $100k per deal.\n\nThey decide quickly, like angels, and each partner makes up to ten times as many investments as a VC partner. Graham notes they were also called mini-VCs or micro-VCs, and that a few earlier funds had worked this way.",
+      "q": "What super-angels really are is a new form of fast-moving, lightweight VC fund.",
+      "p": "Super-Angels"
+     },
+     {
+      "t": "Super-angels threaten VCs twice over",
+      "l": "Super-angels compete with VCs both for the best startups and for the money that funds the funds.",
+      "b": "Because super-angels raise money from outside investors, they can take investors away from VCs as well as deals. In tech, something described as a faster, lighter version of an incumbent usually ends up replacing it.\n\nThe startups that take super-angel money are mostly just postponing VC money, not refusing it. That still hurts VCs. Some will do so well on angel money that they never raise more. The rest will raise VC rounds later at much higher valuations. A tenfold higher valuation could cut a VC's return on a winner roughly tenfold, though Graham admits the true effect on overall returns is hard to predict."
+     },
+     {
+      "t": "A few big winners may still save top VCs",
+      "l": "Almost all startup returns come from a handful of huge successes, so VCs can lose most deals and still win if they land those few.",
+      "b": "Startup outcomes are extremely uneven. That means super-angels could win nearly every contest for individual startups and still lose overall, if they miss the rare giant.\n\nTop VCs have two edges there. One is a stronger **brand**, built from past winners. The other is more hands-on help. Graham expects the brand edge to erode, because getting the best startups requires recognizing them, not just being wanted by them.",
+      "q": "The expected value of a startup is the percentage chance it's Google.",
+      "p": "Super-Angels"
+     },
+     {
+      "t": "VC help finally gets a market price",
+      "l": "Now that founders can choose, they will reveal how much a VC's advice and attention are actually worth.",
+      "b": "A super-angel spreads one partner across many companies, so each gets less attention than a VC board member would give. Whether that attention matters varies enormously from partner to partner.\n\nBefore, VCs' claims about the value they added were like a government's. You had no choice if you needed money on their scale. Now founders do have a choice, and nobody, not even the investors themselves, yet knows what the help is worth.",
+      "q": "Now that VCs have competitors, that's going to put a market price on the help they offer.",
+      "p": "Super-Angels"
+     },
+     {
+      "t": "The line between angel and VC dissolves",
+      "l": "With super-angels in the middle and VCs reacting, the old two-tier funding world is becoming one competitive market.",
+      "b": "Each part feeds this:\n\n- The hole in the middle created demand that someone had to meet.\n- The hybrid model met it with speed and volume.\n- That threat pushed VCs to start making angel-sized bets themselves.\n- The power-law outcomes keep VCs in the game.\n- The new choice puts a price on what each side offers.\n\nThe result is investors who used to stay in separate lanes now competing for the same deals.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Angel rounds now beat early series A rounds",
+    "l": "Raising a medium-sized angel round costs founders less ownership, less control and less stress than a traditional first VC round.",
+    "c": [
+     {
+      "t": "Board seats force VCs to take a third",
+      "l": "Because each VC partner can only sit on about ten boards, VCs need to buy a big slice of every company they back.",
+      "b": "In a traditional series A, a VC partner joins your **board** (the group that oversees the company). Board seats last about five years, and a partner can manage only about ten at once. That works out to roughly two series A deals per partner per year.\n\nWith so few slots, VCs want around a third of each company and care less about price. Angels and super-angels take no board seats, so they are happy owning just a few percent.",
+      "q": "You'd have to be a very promising startup indeed to get a VC to use up one of his 10 board seats for only a few percent of you.",
+      "p": "Rounds"
+     },
+     {
+      "t": "Much less of the company given away",
+      "l": "A big angel round might cost founders about 13% of the company, compared with 30 to 40% for an early series A.",
+      "b": "A typical big angel round might be $600k on a **convertible note**, a loan that turns into shares later, with a **valuation cap** of $4 million. The cap is the highest company value at which the note converts. When it converts, those investors get 0.6 out of 4.6, about 13%.\n\nA series A often takes more than the stock VCs buy, because they also make founders set aside an **option pool** of shares for future hires. Graham predicted that habit would fade.",
+      "e": "Selling 13% instead of 35% is like keeping almost three times as much of the cake you are still baking."
+     },
+     {
+      "t": "Founders keep control of their company",
+      "l": "After an angel round founders still run things, while a series A usually hands investors board power and vetoes.",
+      "b": "The standard post-series-A board is two founders, two VCs and a supposedly neutral fifth member. Series A terms also usually give investors a **veto** over major decisions, including selling the company.\n\nFounders often keep practical control while things go well. That is still not the same as simply doing what you want. Graham notes VCs were starting to accept smaller boards, which also helps founders keep control."
+     },
+     {
+      "t": "Raising is faster and fails gently",
+      "l": "An angel round comes together piece by piece with constant feedback, instead of a long VC process that can end in a sudden no.",
+      "b": "A series A used to take weeks or months and ended in a **full partner meeting**, where the whole firm voted. About 25% of startups were rejected even at that last stage, and at some firms over half. VCs had sped up to about two weeks, but the best angels decide in hours.\n\nAn angel round is built from many investors. You start with the most committed and work outward to the hesitant ones, who warm up as the round fills. If interest cools, you raise a bit less. If it runs hot, convertible notes let you raise the price.",
+      "q": "when investors in an angel round turn cold the process at least degrades gracefully, instead of blowing up in your face and leaving you with nothing",
+      "p": "Rounds",
+      "e": "It's like selling tickets one by one and watching sales, instead of betting everything on one judge's verdict at the end."
+     },
+     {
+      "t": "Sell the company in slices, not one chunk",
+      "l": "Founders can now take half the money for half the stock, grow, and then sell the next slice at a higher price.",
+      "b": "Founders always disliked giving up a third of the company in one go, but VCs never offered anything smaller. The board-seat math explains why. Angel investors without board seats remove that limit.\n\nLess dilution, kept control and a gentler process all add up to a new default: raise a medium angel round, use it to raise the company's value, and sell later shares for more. Graham predicted most startups would take this path.",
+      "q": "Most founders doing series A deals would prefer to take half as much money for half as much stock",
+      "p": "Rounds",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Valuation is where the two camps fight",
+    "l": "VCs use high prices to compete with super-angels, while super-angels push for low ones, and the reason reveals what each is betting on.",
+    "c": [
+     {
+      "t": "VCs in angel rounds barely care about price",
+      "l": "VCs now join angel rounds with small checks, and because they see these as recruiting for later, they accept high valuations.",
+      "b": "An **angel round** describes the structure of a round, not who is in it. More and more VCs were putting in $100k or $200k. They are fairly price-insensitive in general, and they treat these small bets mainly as a way to get first dibs on the later series A.\n\nThat pushes prices up beyond what angels and super-angels want to pay. VCs can even accept **uncapped notes**, which convert at whatever the next round's price turns out to be. Super-angels hate these, because they can't know how much of the company they are buying.",
+      "q": "by agreeing to uncapped notes, VCs who don't care about valuations in angel rounds can make offers that super-angels hate to match.",
+      "p": "Note 6"
+     },
+     {
+      "t": "Picky super-angels looked irrational",
+      "l": "Some super-angels turned down startups for being too expensive, which seemed foolish if returns come from picking the rare giant.",
+      "b": "After Demo Day, several super-angels passed on YC startups because the valuations were too high. That didn't hurt the startups, since a high valuation by definition means enough investors accepted it.\n\nIt puzzled Graham. If nearly all returns come from a few huge successes, which company you pick should matter far more than the price you pay."
+     },
+     {
+      "t": "Return per year beats return multiple",
+      "l": "A quick 10x in one year beats any multiple a VC could realistically get over the six years a company takes to go public.",
+      "b": "If you are hunting the next Google, a $20 million valuation is irrelevant. If you are hunting companies that will be bought for $30 million, investing at $20 million gets you only 1.5x, no better than buying Apple stock.\n\nA $30 million sale is a failure for a VC but can be a fast 10x for an early angel. To match 10x in one year over six years, a VC would need a millionfold return. Not even Google came close.",
+      "q": "Rate of return is what matters in investing, not the multiple you get, but the multiple per year.",
+      "p": "Valuation"
+     },
+     {
+      "t": "Super-angels may be betting on early exits",
+      "l": "Super-angels who care about price are probably aiming at startups that get bought quickly, so they bargain harder but welcome early sales.",
+      "b": "Putting the parts together:\n\n- VCs drive prices up because angel rounds are recruiting tools for them.\n- Super-angels resist, which only makes sense given what they are after.\n- The rate-of-return math shows what that is: fast acquisitions.\n\nThis is the only rational explanation Graham finds for focusing on the right price rather than the right company. For founders it means super-angels will be tougher on valuation, but far more accommodating than VCs if you want to sell early.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Fast, high-priced rounds for a few good years",
+    "l": "In the near term, founders get the best of both camps, quick closes and high valuations, as long as their startup looks big enough to interest VCs.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Each camp will copy the other",
+      "l": "Super-angels will grow their checks and VCs will learn to make more small, fast bets, so in a decade they will be hard to tell apart.",
+      "b": "Graham expects neither side to win outright. Each will drift toward the other's model.\n\nThe catch for founders is that today's high valuations are partly driven by price-insensitive VCs. If VCs become as careful about price as super-angels, valuations will fall again. That shift would take years, though.",
+      "q": "A decade from now the players will be hard to tell apart, and there will probably be survivors from each group.",
+      "p": "Prognosis"
+     },
+     {
+      "t": "Speed versus price, a perfect combination",
+      "l": "Super-angels compete by deciding faster and VCs compete by paying more, so founders get rounds that are both quick and expensive.",
+      "b": "Each camp attacks the other with its own weapon. Super-angels undercut VCs on speed. VCs undercut super-angels on valuation. Founders caught in the middle benefit from both at once.",
+      "q": "funding rounds that close fast, with high valuations.",
+      "p": "Prognosis"
+     },
+     {
+      "t": "Only possible giants get both",
+      "l": "To use VCs to push up an angel round's price, your startup has to look like it could one day go public.",
+      "b": "VCs join angel rounds only to recruit future big companies. If your startup doesn't look capable of an IPO, the stock market listing that big winners reach, VCs won't show up, and you lose the lever that raises your price."
+     },
+     {
+      "t": "Signalling risk is mostly a false worry",
+      "l": "Having VCs in your angel round carries the risk that their not reinvesting later looks bad, but Graham suspects this rarely matters.",
+      "c": [
+       {
+        "t": "A VC passing later can look like a verdict",
+        "l": "If a VC invested early only to back you more later and then doesn't, other investors may read that as a sign you're failing.",
+        "b": "This is **signalling risk**: the worry that your existing investors' choices send a message to everyone else. Because VCs in angel rounds are there mainly to recruit you for later, their silence when you raise again can look like a judgment against you."
+       },
+       {
+        "t": "Traction drowns out any signal",
+        "l": "If you can show revenue or users rising month after month, nobody cares what your earlier investors do.",
+        "b": "The risk depends on how far along you are. With clear growth charts, your results speak for themselves. Without concrete results by the next raise, you may need to think more about the message investors send.\n\nThe risk also vanishes if you never need to raise again, though Graham warns startups are often wrong about that.",
+        "e": "A startup whose traffic has tripled in six months will find new investors regardless of whether one early VC chose to sit out."
+       },
+       {
+        "t": "Startups mostly kill themselves",
+        "l": "Good startups almost never die from outside forces like competitors or investor signals, but from their own mistakes.",
+        "b": "Graham puts signalling risk in the same category as competitor fear: something founders worry about that is rarely the real problem. He admits VC angel investing was too new to be sure.",
+        "q": "As a rule, the only thing that can kill a good startup is the startup itself.",
+        "p": "Prognosis"
+       },
+       {
+        "t": "Spread VC money thin",
+        "l": "YC startups limit the risk by not taking too much from any one VC in the angel round.",
+        "b": "If no single VC holds a big piece, their later decision carries less weight. This option is open only to startups with enough demand to turn some money down."
+       },
+       {
+        "t": "Build results instead of managing signals",
+        "l": "The real protection against signalling risk is progress, because strong growth makes investor signals irrelevant.",
+        "b": "The signal only matters when there's no evidence to look at. Traction removes the need for it. Startups mostly fail from their own mistakes, not this one. Spreading VC money is a modest hedge for those who can afford to. So the worry points back to the one thing founders control: making the company work.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Real competition means more startups get born",
+      "l": "After decades of cozy, inward-looking competition, funding is finally a contested market, and easier money means many more startups will exist.",
+      "b": "Convergence sets the time limit. The race between speed and price gives founders their best terms. Looking like a possible giant is the price of admission. Signalling risk turns out to be no serious barrier.\n\nTogether these make the coming years, barring a market crash, an unusually good time to raise. More founders will have the luxury of turning money down. For Graham the deepest payoff isn't better terms for existing startups. It's the startups that will now exist at all.",
+      "q": "And that's exciting because it means lots more startups will happen.",
+      "p": "Prognosis",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

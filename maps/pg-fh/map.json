@@ -1,0 +1,226 @@
+{
+ "slug": "pg-fh",
+ "title": "Haters",
+ "author": "Paul Graham",
+ "year": "2020",
+ "kind": "essay",
+ "themes": [
+  "Humans and cultures",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, January 2020. No page numbers: quotes cite the paragraph of the main text (the opening parenthetical counts as para 1) or the numbered note.",
+  "url": "https://paulgraham.com/fh.html"
+ },
+ "tree": {
+  "t": "Haters are fanboys with the sign flipped",
+  "l": "The people who obsessively hate a famous person are the same kind of creature as the people who obsessively adore them, just pointed the other way.",
+  "b": "Graham spent years puzzled by haters before seeing that they are not a separate mystery. They have the same obsession and the same blindness as over-devoted fans, with love swapped for hate.\n\nOnce you see that, you don't need a new theory of haters, and you don't need to take them personally. You already know how to treat obsessive fans, and the same approach works.",
+  "q": "Haters are just fanboys with the sign switched.",
+  "p": "para 8",
+  "c": [
+   {
+    "t": "Written for founders who suddenly get attention",
+    "l": "Graham first meant this for startup founders surprised by the attention that comes as their companies grow, but it fits anyone who becomes famous.",
+    "b": "Founders often go from unknown to widely discussed quite fast and aren't ready for strangers who care intensely about them. Graham had watched this for years, and had his own share of attention, before he worked out what haters are.",
+    "q": "it applies equally to anyone who becomes famous.",
+    "p": "para 1",
+    "k": "context"
+   },
+   {
+    "t": "Fanboys are obsessive and uncritical admirers",
+    "l": "A fanboy is not just someone who likes your work but someone who has made liking you part of who they are.",
+    "b": "Graham dislikes the word \"fanboy\" but needs some name for it, because this is different from ordinary appreciation. Ordinary fans can still judge each thing you do. Fanboys can't.",
+    "q": "A fanboy is obsessive and uncritical.",
+    "p": "para 3",
+    "c": [
+     {
+      "t": "Liking you becomes their identity",
+      "l": "The fanboy builds an image of you in their head that is much better than the real you.",
+      "b": "Because the admiration is part of how they see themselves, the image they carry is a story about you, not you. It is flattering, and it doesn't change when the facts do.",
+      "e": "Someone who tells everyone they are a fan of a certain tech CEO and treats any criticism of him as an attack on themselves."
+     },
+     {
+      "t": "Everything you do counts as good",
+      "l": "If you do something bad, the fanboy finds a way to see it as good, because you did it.",
+      "b": "Judgment runs backwards. The fanboy doesn't decide whether the act was good and then rate you. They start from you and work out that the act must be good."
+     },
+     {
+      "t": "Their devotion is loud, not private",
+      "l": "Fanboys want everyone else to know how great you are.",
+      "b": "This is what makes them noticeable. Quiet admirers don't come up in the famous person's life. Fanboys do, because they keep pushing their view on others."
+     },
+     {
+      "t": "A blind loyalty that makes the fan smaller",
+      "l": "Put together, identity, reversed judgment and loudness make a fanboy so predictable that he is diminished by it.",
+      "b": "Graham says the word \"fanboy\" captures something real: someone this slavishly predictable is less than a full adult. Identity supplies the obsession, reversed judgment removes any criticism, and loudness spreads it. This is the template haters will match exactly.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Haters are the exact mirror image",
+    "l": "A hater has every feature of a fanboy, with good and bad swapped.",
+    "b": "Graham makes the point on the page. His description of haters is his description of fanboys, word for word, with \"good\" turned into \"bad\" and \"better\" into \"worse\".",
+    "q": "A hater is obsessive and uncritical.",
+    "p": "para 6",
+    "c": [
+     {
+      "t": "Disliking you becomes their identity",
+      "l": "The hater builds an image of you in their head that is much worse than the real you.",
+      "b": "As with the fanboy, the person they react to is a story they made up, and the story is part of how they see themselves. So nothing the real you does can easily change it."
+     },
+     {
+      "t": "Good deeds get reread as bad",
+      "l": "Everything you do is bad to a hater because you did it, and anything good gets twisted into something bad.",
+      "b": "This is the fanboy's backward judgment flipped. They start from you and reason that whatever you did must be bad, and they find a story to support that.",
+      "e": "A founder gives money to charity and the hater announces it is a cynical PR stunt."
+     },
+     {
+      "t": "Not trolls, but a long obsession",
+      "l": "Haters aren't people who say something mean once and move on, but a much smaller group who keep at it for years.",
+      "b": "A troll's insult is a one-off. A hater comes back again and again. The obsession over time is what defines them.",
+      "q": "I'm talking about the much smaller group of people for whom this becomes a kind of obsession and who do it repeatedly over a long period.",
+      "p": "para 9"
+     },
+     {
+      "t": "Same mechanism, opposite sign",
+      "l": "Since identity, distortion and loudness all match, a hater is just a fanboy whose feelings have a minus sign in front.",
+      "b": "Each feature of the hater, the identity, the bent image, the reversed reading of your actions, lines up with a fanboy feature. Graham's identical paragraphs show the match directly. That means whatever explains or handles fanboys also explains and handles haters.",
+      "q": "The second and fifth paragraphs are identical except for \"good\" being switched to \"bad\" and so on.",
+      "p": "para 7",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Fame fuels haters, and \"fraud\" is their mark",
+    "l": "Haters come with fame and grow on it, and their telltale belief is that the famous person has fooled everyone.",
+    "b": "The hater's anger isn't really caused by anything the famous person did. It is caused by hearing about them all the time.",
+    "c": [
+     {
+      "t": "Haters come automatically with fame",
+      "l": "Anyone famous enough will have haters, just as they will have fans.",
+      "b": "You don't have to do anything to get them. Being widely known is enough.",
+      "q": "Like fans, haters seem to be an automatic consequence of fame.",
+      "p": "para 10"
+     },
+     {
+      "t": "Hearing the name keeps the anger going",
+      "l": "A hater keeps running into the famous person's name, and each mention makes them angrier.",
+      "b": "If the target were obscure, the hater would forget them. Fame means constant reminders, so a mild dislike turns into an obsession.",
+      "e": "Someone hears a pop song they find so-so. If the singer were unknown they'd forget it, but they keep hearing her name everywhere and start insisting she's no good."
+     },
+     {
+      "t": "\"Fraud\" settles a contradiction in their head",
+      "l": "The hater blows up both how famous the person is and how untalented they are, and the only way to fit those together is to decide they tricked everyone.",
+      "b": "Graham calls calling someone a fraud the \"spectral signature\" of a hater, meaning the mark that gives them away. The hater can't deny the fame. They see it everywhere. So the fame must be undeserved, which means it was faked.",
+      "q": "the only way to reconcile those two ideas is to conclude that she has tricked everyone.",
+      "p": "para 11"
+     },
+     {
+      "t": "Check neutral opinion to spot real frauds",
+      "l": "Some people really are frauds, so to tell a real one from a hater's target, look at what thoughtful, uninvolved people think.",
+      "b": "Real frauds usually stand out, and careful people rarely fall for them. If some thoughtful people like the person, you can usually assume they're not a fraud.",
+      "q": "Actual frauds are usually pretty conspicuous.",
+      "p": "Note 1"
+     },
+     {
+      "t": "The hate tracks fame, not anything you did",
+      "l": "Because haters appear automatically, feed on mentions, and explain it all with \"fraud\", their hatred grows with how famous you are, not with your behaviour.",
+      "b": "Each piece points the same way. Fame produces haters, repeated mentions keep them going, and the fraud story protects their view from evidence. So the cause sits in the hater's reaction to your fame, not in some wrong you can find and undo.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Haters are people who haven't achieved much",
+    "l": "Graham notices that haters are usually people who never accomplished much, even when they have some talent.",
+    "b": "He says he isn't sure about this, but the pattern is strong. Haters are \"losers\" in one narrow sense: they have not achieved much.",
+    "c": [
+     {
+      "t": "The famous know fame is random",
+      "l": "Someone who has become famous rarely calls another famous person a fraud, because they've seen how much luck is involved.",
+      "b": "People who have been through it know that fame doesn't line up neatly with talent. So one person's fame being bigger than their talent doesn't look like trickery to them. It looks normal.",
+      "q": "anyone famous knows how random fame is.",
+      "p": "para 12"
+     },
+     {
+      "t": "Frustrated talent can turn into hate",
+      "l": "Some haters have real ability, and the sense that they deserved recognition they didn't get is what drives them.",
+      "b": "Not every hater is the cliché of the guy in his mom's basement. Graham suspects some feel cheated: the complaint is not only that someone else is famous but that they themselves are not.",
+      "q": "It's unfair that so-and-so is famous, and not me.",
+      "p": "para 13"
+     },
+     {
+      "t": "Haters and great work never overlap",
+      "l": "People who do great work never become haters, and haters never go on to do great work.",
+      "b": "So asking whether a hater would be cured by success is beside the point, Graham says, because they won't succeed. He makes one exception: teenagers, who can act so extremely they aren't themselves and may grow out of it. He doesn't extend this to anyone over 25.",
+      "q": "not only do people who do great work never become haters, haters never do great work.",
+      "p": "para 14"
+     },
+     {
+      "t": "Haters are even smaller than fanboys",
+      "l": "Graham can picture himself as a fanboy of someone he admires, but he cannot picture being a hater.",
+      "b": "Low achievement, ignorance of how random fame is, and bitterness about missed recognition add up to someone more diminished than a fanboy. Being a fanboy at least comes from gratitude. Graham says he could see himself as a P. G. Wodehouse fanboy if Wodehouse were alive. Hating has no such redeeming root.",
+      "q": "But I could not imagine being a hater.",
+      "p": "para 15",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Treat haters like obsessive fans and ignore them",
+    "l": "Since haters are just reversed fanboys, the best way to deal with them is the way you deal with obsessive fans: don't think much about them.",
+    "b": "This is where the whole argument leads. The mirror shows haters work like fanboys, the fame analysis shows their anger isn't about you, and the portrait shows who they are. So the practical rule is simple. Already-known methods for handling over-devoted fans apply, and the main one is to give them little attention.",
+    "q": "We don't need a separate theory of haters.",
+    "p": "para 16",
+    "k": "join",
+    "c": [
+     {
+      "t": "The first reaction is confusion",
+      "l": "Newly famous people usually wonder why this person has it in for them and what they did to set it off.",
+      "b": "Typical questions: where does the obsessive energy come from, why is this person so nasty, and is it something I can fix? These feel like the right questions, but they rest on a mistake."
+     },
+     {
+      "t": "A hater is not a dispute to settle",
+      "l": "With a real dispute you try to understand the other side and fix it, but a hater isn't someone you have a dispute with.",
+      "b": "Fixing disputes makes sense because they're distracting and usually have a fixable cause. A hater's fixation isn't that kind of thing. Thinking of it as a dispute is an understandable error if you've never met haters before.",
+      "q": "it's a false analogy to think of a hater as someone you have a dispute with.",
+      "p": "para 18"
+     },
+     {
+      "t": "You don't ask why fans adore you",
+      "l": "Nobody spends time wondering what makes their obsessive fans love them so much, so they shouldn't spend it on haters either.",
+      "b": "With fans you think \"some people are kind of crazy\" and move on. Applying the same shrug to haters is the direct payoff of seeing them as mirror images.",
+      "e": "A singer whose fan sends hundreds of letters doesn't analyse the fan's childhood. She just accepts that some people get carried away."
+     },
+     {
+      "t": "Even fair disputes are mostly wasted time",
+      "l": "Graham thinks most disputes aren't worth it even when you're right, and that forgetting grudges is a good thing.",
+      "b": "He says his memory for other people's misdeeds is much worse than his wife Jessica's, and he doesn't wish it were better. If you can't remember why you were angry, making peace is easy.",
+      "q": "it's easy to bury the hatchet with someone if you can't remember why you were mad at them.",
+      "p": "Note 3"
+     },
+     {
+      "t": "When they rally mobs, lean toward silence",
+      "l": "A skilled hater may stir up crowds against you with a false claim, and you might rebut it, but usually you shouldn't bother.",
+      "b": "Graham allows that sometimes it is worth refuting the bogus claim used to rouse a mob. But he advises erring toward not responding, because in the end it probably won't matter.",
+      "q": "But err on the side of not, because ultimately it probably won't matter.",
+      "p": "Note 4"
+     },
+     {
+      "t": "It's not you, it's them",
+      "l": "Whatever set the hater off wouldn't have set off a normal person, so the cause lies in them, and there's nothing for you to fix.",
+      "b": "The confusion fades once you drop the dispute model. The fan comparison tells you how to react, the low value of disputes makes ignoring them cheap, and even mobs rarely deserve an answer. All of it lands on one conclusion: the problem belongs to the hater, so spend your attention on your work.",
+      "q": "It's not you, it's them.",
+      "p": "para 19",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

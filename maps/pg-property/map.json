@@ -1,0 +1,208 @@
+{
+ "slug": "pg-property",
+ "title": "Defining Property",
+ "author": "Paul Graham",
+ "year": "2012",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Web essay, March 2012. No page numbers; quotes are cited by paragraph number in the main text (para 1 to 14) or by endnote number.",
+  "url": "https://paulgraham.com/property.html"
+ },
+ "tree": {
+  "t": "Property is whatever works to treat as property",
+  "l": "What counts as owned stuff isn't fixed by nature; it depends on what a society can sensibly treat as owned, and that shifts as technology shifts.",
+  "b": "Graham's essay starts from a simple point: we call some things property and not others because of what works in practice, not because of some timeless rule.\n\nHe applies this to music and movies in the internet age. Networks have changed what can sensibly be owned and sold, and the record labels and film studios are trying to hold on to an old definition by bending the law. His answer is that property should be upgraded, not frozen.",
+  "q": "What counts as property depends on what works to treat as property.",
+  "p": "para 6",
+  "c": [
+   {
+    "t": "A judge, a food shop and stolen smells",
+    "l": "The essay grew out of a childhood story about a shop owner who wanted a poor student to pay for smelling his cooking.",
+    "b": "As a child Graham read stories about Ooka Tadasuke, a famous judge in eighteenth century Japan. In one case a food shop owner sued a poor student who ate plain rice while enjoying the smells from the shop, and demanded payment for the smells.\n\nGraham says the story comes to mind whenever the RIAA (the US recording industry group) and the MPAA (the US film industry group) accuse people of stealing music and movies. The essay is his attempt to explain why the two accusations feel alike.",
+    "k": "context"
+   },
+   {
+    "t": "Property definitions are tools that change",
+    "l": "What a society treats as ownable has changed before and keeps changing, even if slowly enough that it looks permanent.",
+    "c": [
+     {
+      "t": "Smells aren't property because it wouldn't work",
+      "l": "Charging for smells sounds silly only because on Earth it can't be done sensibly; on a moon base it could.",
+      "b": "Graham imagines living on a moon base where everyone buys air by the liter. There, an air supplier could easily add scents and charge extra for them.\n\nSo the silliness isn't built into smells. It comes from our conditions: on Earth air is free and smells drift everywhere, so there's no workable way to sell them.",
+      "q": "The reason it seems ridiculous to us to treat smells as property is that it wouldn't work to.",
+      "p": "para 5",
+      "e": "Bottled water is sold everywhere, but nobody tries to charge for the rain falling on their neighbor's garden."
+     },
+     {
+      "t": "Land wasn't always owned",
+      "l": "Hunter gatherers treated small personal items as property but didn't own land the way we do.",
+      "b": "Humans have probably always treated the small things they carry as their own. Owning land came later. It is a definition of property that suited farming societies, not wandering foragers.\n\nSo the definition has already changed in big ways over history.",
+      "q": "But hunter gatherers didn't treat land, for example, as property in the way we do.",
+      "p": "para 6"
+     },
+     {
+      "t": "Slow change makes property look fixed",
+      "l": "People think property has one eternal meaning only because its meaning usually shifts too slowly to notice.",
+      "q": "The reason so many people think of property as having a single unchanging definition is that its definition changes very slowly.",
+      "p": "para 7"
+     },
+     {
+      "t": "Property is a social design that gets redesigned",
+      "l": "Taken together, these show that property is an arrangement fitted to circumstances, so new circumstances call for a new fit.",
+      "b": "The moon base shows that conditions decide what can be owned. The hunter gatherers show that the definition really has changed. The slowness explains why we forget this.\n\nTogether they set up the essay's key move: if conditions change fast, the definition of property has to change too, and we are living through such a change right now.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Networks made data move like smells",
+    "l": "The internet turned movies and music from goods shipped in tubes into something that drifts freely, like a smell.",
+    "c": [
+     {
+      "t": "Old media was air in tubes",
+      "l": "Labels and studios used to control their products the way a moon base controls air, through physical channels they owned.",
+      "b": "Before networks, getting a song or a film meant buying a physical copy or going through a channel the company controlled. That made charging per copy easy and natural, like selling air by the liter."
+     },
+     {
+      "t": "Now we breathe an open atmosphere",
+      "l": "With networks, copying and sharing data is as effortless as smelling the air, so per-copy control no longer fits.",
+      "b": "Graham's metaphor: it's as if we moved from the moon base to a planet with breathable air. Data spreads the way smells spread, without anyone handing it over piece by piece.",
+      "q": "Data moves like smells now.",
+      "p": "para 7"
+     },
+     {
+      "t": "The studios became the food shop owner",
+      "l": "By calling file sharing theft, labels and studios put themselves in the place of the man suing over smells.",
+      "b": "Graham blames a mix of wishful thinking and short-term greed. Instead of adapting, the companies insist the old definition still holds and accuse everyone of stealing what now floats freely."
+     },
+     {
+      "t": "Bonuses, not ownership, drive the resistance",
+      "l": "Executives paid by yearly bonuses squeeze old products for revenue instead of building new businesses that use the new technology.",
+      "b": "**Equity** means owning a share of the company, so you gain if its long-term value grows. A **bonus** rewards this year's numbers.\n\nGraham argues that people with equity would look for ways to profit from technological change. But building new things takes years, and bonuses depend on this year's revenue, so the easiest path is to extract more money from what already exists.",
+      "q": "the people who run them are driven by bonuses rather than equity.",
+      "p": "para 8"
+     },
+     {
+      "t": "The content industry is defending an obsolete definition",
+      "l": "The labels and studios are fighting to keep an old idea of property that the new technology has already made unworkable.",
+      "b": "The tube-to-atmosphere shift explains why the old definition broke. The food shop comparison shows how absurd the accusations look. The bonus incentives explain why the companies fight change instead of using it.\n\nThis raises the practical question of the essay: when, then, is it fair to charge for content at all?",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Working means not warping society",
+    "l": "Charging for something is legitimate when it can be done without twisting laws and society to force it.",
+    "c": [
+     {
+      "t": "Charge for content when it works",
+      "l": "There's no blanket yes or no on paying for content; the answer depends on whether charging works in that case.",
+      "q": "People should be able to charge for content when it works to charge for content.",
+      "p": "para 9"
+     },
+     {
+      "t": "Not the same as getting away with it",
+      "l": "A company that forces payment by passing laws that keep everyone in an artificial setup hasn't shown that charging works.",
+      "b": "Graham extends the moon base: the smell sellers could keep selling smells on Earth if they lobbied for laws making everyone breathe through tubes, even though nobody needs tubes anymore. They'd be getting away with it, but only by warping how everyone lives.",
+      "q": "I mean when people can charge for content without warping society in order to do it.",
+      "p": "para 10"
+     },
+     {
+      "t": "Extreme measures reveal a broken definition",
+      "l": "If you have to sue random people as examples or push laws that would break the internet, your idea of property doesn't work.",
+      "b": "Graham calls this common sense. Mass lawsuits against randomly chosen people, meant as **exemplary punishment** (punishing a few to scare everyone else), and lobbying for laws that would break the internet are not signs of a healthy right being defended. They are signs of a rule that no longer fits reality.",
+      "q": "that's ipso facto evidence you're using a definition of property that doesn't work.",
+      "p": "para 12"
+     },
+     {
+      "t": "Declining gracefully versus fighting",
+      "l": "Newspapers and magazines are as badly hit as music and film, but they shrink with dignity instead of trying to rewrite the law.",
+      "q": "The RIAA and MPAA would make us breathe through tubes if they could.",
+      "p": "para 11"
+     },
+     {
+      "t": "Distortion is the test that a definition fails",
+      "l": "The amount of force needed to keep a kind of property alive tells you whether it still works.",
+      "b": "The case-by-case answer says there's no universal rule. The tube laws show that being able to collect money isn't the test. The lawsuits and internet-breaking bills show what failure looks like, and the newspapers show the alternative.\n\nThis leaves a danger: a powerful industry might simply buy the distorting laws it wants.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Many centers of power block capture",
+    "l": "Democracies and multiple independent countries stop any one industry from buying whatever definition of property it likes.",
+    "c": [
+     {
+      "t": "One autocratic government could be bought",
+      "l": "If the world had a single ruler, the studios could pay to make property mean whatever suited them.",
+      "q": "the labels and studios could buy laws making the definition of property be whatever they wanted.",
+      "p": "para 13"
+     },
+     {
+      "t": "Other countries and voters push back",
+      "l": "Some nations refuse to follow US copyright demands, and US politicians still fear large numbers of angry voters.",
+      "b": "A **copyright colony** is a country that adopts US copyright rules under pressure, as if it were ruled from abroad. Graham credits the term to Myles Peterson. Countries that resist, plus voters who can punish politicians, act as brakes on industry lobbying.",
+      "q": "there are still some countries that are not copyright colonies of the US",
+      "p": "para 13"
+     },
+     {
+      "t": "No single point of attack",
+      "l": "Spreading power around means nobody trying to bend the law for themselves can win everywhere at once.",
+      "b": "US leaders may dislike it when voters or foreign governments refuse to go along, but that refusal protects everyone. Lobbyists would need to capture many independent systems, not just one.",
+      "q": "it's in all our interest that there's not a single point of attack for people trying to warp the law to serve their own purposes.",
+      "p": "para 14"
+     },
+     {
+      "t": "Divided power lets the working definition win",
+      "l": "Because no one industry can rewrite property rules everywhere, the definition that actually fits reality gets a chance to take hold.",
+      "b": "The autocracy thought experiment shows what would happen without checks: property would mean whatever the richest lobby paid for. Independent countries and fearful politicians show that real checks still exist. The point about attack surfaces explains why that spread matters to everyone, not just to those resisting.\n\nTogether they mean the distortion test from the previous branch can actually be enforced. A definition that only survives by warping the law will run into somewhere that refuses to warp.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Upgrade property, don't freeze it",
+    "l": "Because property is a valuable invention that must keep fitting new technology, society should adopt each new definition rather than cling to an obsolete one.",
+    "b": "This is where the whole argument lands. Property depends on what works. Networks changed what works for content. Distortion shows when a definition has failed. Spread-out power keeps a few players from freezing the old version in place.\n\nGraham's conclusion uses a software image: property gets new versions, and refusing to upgrade has real costs.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Each new version brought more wealth",
+      "l": "Private property is one of humanity's best inventions, and every past redefinition has made people richer.",
+      "b": "Graham isn't against property. He calls it arguably one of our greatest inventions. His point is that it has kept improving through new definitions, and he expects the internet-era version to do the same.",
+      "q": "Private property is an extremely useful idea, arguably one of our greatest inventions.",
+      "p": "para 14"
+     },
+     {
+      "t": "Property and technology shape each other",
+      "l": "The rules of ownership and the state of technology constrain one another, so tampering with property rules can damage progress.",
+      "b": "Technology changes what can be owned, and what can be owned changes how technology develops. Graham points to the Soviet Union as a vivid case of what happens when a society messes with the definition of property.",
+      "q": "you can't mess with the definition of property without affecting (and probably harming) the state of technology.",
+      "p": "note 4"
+     },
+     {
+      "t": "Change will come faster and faster",
+      "l": "Since technology drives changes in property and technology is speeding up, redefinitions will come more often, so adapting gracefully matters more.",
+      "q": "since technological progress is accelerating, so presumably will the rate of change in the definition of property.",
+      "p": "note 2"
+     },
+     {
+      "t": "Don't run an obsolete version for a few",
+      "l": "It would be a disaster to keep everyone on an outdated idea of property just because a few powerful people won't adapt.",
+      "b": "The wealth record shows upgrades pay off. The link between property and technology shows that freezing the definition holds back progress. The speeding up of change means the cost of freezing grows over time.\n\nSo the essay ends where its first story began: the shop owner should stop billing for smells and find a business that fits the air we actually breathe.",
+      "q": "It would be a disaster if we all had to keep running an obsolete version just because a few powerful people were too lazy to upgrade.",
+      "p": "para 14",
+      "e": "Like a company forcing every employee to keep using a decades-old operating system because one manager profits from the old license.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

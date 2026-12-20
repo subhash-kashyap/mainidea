@@ -1,0 +1,272 @@
+{
+ "slug": "pg-re",
+ "title": "The Refragmentation",
+ "author": "Paul Graham",
+ "year": "2016",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, January 2016. The text has no page numbers, so quotes are located by the part of the essay or by endnote number.",
+  "url": "https://paulgraham.com/re.html"
+ },
+ "tree": {
+  "t": "Fragmentation is lost glue, not new pressure",
+  "l": "America is splitting apart because the unusual forces that once pressed people together have faded, not because something new is pulling them apart.",
+  "b": "Graham notices several trends at once: politics is more polarized, culture has less common ground, creative people cluster in a few cities, and the gap between rich and poor keeps widening. He proposes that these are all one phenomenon.\n\nThe mid-20th century was held together by two forces, **total war** (above all World War II) and **giant national corporations**. Both were a one-time anomaly. As they wore off from the 1970s on, the country slid back toward its normal, more varied state.",
+  "q": "the cause is not some force that's pulling us apart, but rather the erosion of forces that had been pushing us together.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham grew up in the 1970s at the tail end of mid-century conformism, and tried and failed to escape it.",
+    "k": "context",
+    "b": "At 13 he decided the ideas on TV were rubbish and stopped watching, the season *Dallas* premiered. He then went looking for something else and found almost nothing. There was no internet, only the chain bookstore in his local mall, the Monroeville Mall, where *Dawn of the Dead* was later filmed.\n\nHe bought a copy of *The Atlantic*, found it boring, and kept it anyway as proof that a wider world existed somewhere. He didn't actually find that world until college. Having lived inside the old cohesion is what lets him describe it, and also what makes him doubt it was a golden age.",
+    "e": "A teenager who skips the one show everyone discusses at school and has no idea what his classmates are talking about the next day."
+   },
+   {
+    "t": "World War II flattened American life",
+    "l": "The war squeezed differences in pay, wealth and background into near sameness, and its effects lasted for decades.",
+    "c": [
+     {
+      "t": "The war economy ran on fixed, flat pay",
+      "l": "Soldiers were paid by rank, and from 1942 to 1945 a federal board set every wage in the country, mostly keeping them close together.",
+      "b": "Inside the military, higher ranks got more, but the amount was fixed by rank and not bargained for. The civilian economy was effectively drafted too: the **National War Labor Board** set all wages and leaned toward flatness.\n\nThose wage gaps became so normal that people still saw them as fair thirty years later. Graham also notes a side effect: employer-paid health insurance in America began as a way for firms to get around the wage controls and attract workers.",
+      "q": "Like all modern armed forces, America's were socialist economically.",
+      "p": "On the war"
+     },
+     {
+      "t": "No one was allowed to profit from war",
+      "l": "Huge taxes on extra profits and top incomes were meant to make sure the rich didn't get richer from the war.",
+      "b": "Roosevelt promised there would be \"not a single war millionaire.\" Company profits above prewar levels were taxed at 85%, and what reached individuals was taxed again at a top rate of 93%.\n\nGraham adds a caveat in his notes. Loopholes were everywhere, and since the war, tax receipts have stayed near 18% of GDP whatever the official rates were. If the rich paid a lot during the war, it was partly because they chose to."
+     },
+     {
+      "t": "Sixteen million people lived the same life",
+      "l": "The war put people from every background into identical uniforms and routines, working under stress toward one goal.",
+      "b": "Nearly 80% of men born in the early 1920s served. Farm boys, city kids, rich and poor were mixed together in a way of life that was, as Graham puts it, literally uniform. Shared hardship bound them more tightly still."
+     },
+     {
+      "t": "The war didn't really end in 1945",
+      "l": "Wartime taxes, federal power, defense spending, the draft and nationalism carried on into the Cold War.",
+      "b": "Wars make central governments stronger, and governments are slow to give powers back. The Depression and the New Deal had already been a kind of rehearsal for this. After 1945 the enemy simply changed to the Soviet Union, so in many ways the postwar decades looked more like wartime than like the peace before it."
+     },
+     {
+      "t": "Veterans came home to something like the army",
+      "l": "Flat pay, shared experience and lasting state power added up to a generation used to ranks and conformity, ready for a world built the same way.",
+      "k": "join",
+      "b": "Flat wages made people economically alike. No war millionaires kept the top from pulling away. Shared service made them socially alike. The long Cold War kept all of this going.\n\nSo the young man pulled off a West Virginia farm didn't simply go back to the farm. A big organization with ranks and uniforms was waiting for him, and that sets up the second force."
+     }
+    ]
+   },
+   {
+    "t": "Giant corporations made Americans alike",
+    "l": "The rise of huge national companies pushed people toward the same products, the same manners and the same pay.",
+    "c": [
+     {
+      "t": "A Duplo economy of a few giant blocks",
+      "l": "By mid-century, thousands of founder-run firms had been merged into a few hundred giants that dominated each market.",
+      "b": "Starting in the late 19th century, financiers led by J. P. Morgan rolled companies up into huge corporations run by professional managers. New tools in finance, transport, communications and manufacturing made sheer **scale** the goal.\n\nGraham calls this a **low-resolution** world, like Duplo, the big toddler version of Lego: a handful of chunky blocks per industry. At the time it looked permanent.",
+      "q": "The day of combination is here to stay. Individualism has gone, never to return.",
+      "p": "Rockefeller, 1880, quoted in the essay",
+      "e": "General Electric, General Foods, General Motors: even the names said the companies covered everything."
+     },
+     {
+      "t": "Everyone got the same few choices",
+      "l": "Consumers got two or three nearly identical versions of most things, all aimed at the middle of the market.",
+      "b": "TV was the clearest case. There were three networks with interchangeable shows, pushed to the center by conservative local stations and by whole families watching one set together. Tens of millions watched the same thing at the same moment.\n\nWhen firms in an **oligopoly** (a market run by a few sellers) can't compete on price, they compete on surface details. That gave you brands differing only in their labels, fake colonial house fronts, and apples that were red but barely apples.",
+      "q": "What happens now with the Super Bowl used to happen every night. We were literally in sync.",
+      "p": "On TV",
+      "e": "Cars with feet of useless chrome tailfins that started falling apart after a couple of years."
+     },
+     {
+      "t": "One model of how to look and act",
+      "l": "Big employers pressed workers toward a single corporate style, and almost everyone else tried to copy it.",
+      "b": "IBM was famous for this, but other big companies differed only a little, and their models matched each other. The pressure also reached people outside the corporate world who wanted in, which in mid-century meant most people. Working-class families tried hard to look middle class, and almost no adult wanted to look dangerous in 1950."
+     },
+     {
+      "t": "Pay was squeezed from both ends",
+      "l": "Big companies overpaid ordinary workers and underpaid their top people, which shrank the gap between them.",
+      "c": [
+       {
+        "t": "Unions were paid above market",
+        "l": "Giant firms paid unionized workers more than market rates because they could safely pass the cost on.",
+        "b": "National corporations faced national unions, which were legally allowed monopolies on labor. Since every rival in an oligopoly paid the same, the extra cost could go straight into prices. Firms focused on growing their scale also treated a labor premium the way startups treat paying for cloud servers: a price worth paying so they could put their attention elsewhere."
+       },
+       {
+        "t": "Executives took loyalty instead of market pay",
+        "l": "Top managers stayed at one company for decades, so there was no market setting their price, and they didn't push for one.",
+        "b": "Part of executive pay was hidden in perks and job security that never showed up in tax figures. Still, Graham argues the best people really were paid below their value. Their work was **illiquid**: hard to sell anywhere else. Squeezing the company also meant squeezing the colleagues of a lifetime, and promotion on the one ladder you had was the only way up.\n\nTo men who had served in the war, being a well-fed senior officer of the company felt normal enough.",
+        "q": "You needed to take care of the company so it could take care of you.",
+        "p": "On executive pay"
+       },
+       {
+        "t": "Overpaid bottom and underpaid top compressed incomes",
+        "l": "Lifting the bottom and holding down the top together made incomes look far more equal than markets would have.",
+        "k": "join",
+        "b": "Union premiums pushed the lowest corporate wages up. Loyalty and the lack of any job market for executives held the highest wages down. Corporate employment flattened income from both sides at once, which is the economic half of mid-century cohesion."
+       }
+      ]
+     },
+     {
+      "t": "Ambition meant joining, not founding",
+      "l": "Educated people aimed to climb a prestigious institution, and starting your own company seemed like settling for less.",
+      "b": "Your prestige was the prestige of the place you belonged to. A small business stayed small and dodged the giants, so it was more impressive to be an executive. Big companies seemed to have always existed, and their founders, when there were any, were uneducated tinkerers whose world college graduates didn't expect to join.\n\nThe two forces met in the **GI Bill**, which sent 2.2 million veterans to college. College graduates grew from about 2% of the population in 1900 to about 25% in 2000.",
+      "q": "a world in which it was socially acceptable to work for Henry Ford, but not to be Henry Ford.",
+      "p": "On ambition"
+     },
+     {
+      "t": "Version 1 of the economy made us uniform",
+      "l": "Few products, one corporate style, compressed pay and a single career path together made a low-resolution, conformist society.",
+      "k": "join",
+      "b": "The Duplo structure produced the sameness. Identical choices made people alike as consumers. Corporate manners made them alike as workers. Squeezed pay made them alike economically. The joining-not-founding ideal pointed everyone ambitious toward the same ladders.\n\nThis was the second source of cohesion, and it depended on companies staying big and stable. Once that stopped, the cohesion went with it."
+     }
+    ]
+   },
+   {
+    "t": "The Duplo economy broke into pieces",
+    "l": "From the 1970s, big companies lost their grip as size turned from an advantage into a burden.",
+    "c": [
+     {
+      "t": "Networks of suppliers beat doing everything",
+      "l": "Companies split apart because a chain of specialist suppliers works better than one firm doing every step.",
+      "b": "Henry Ford's River Rouge plant took in iron ore at one end and sent cars out the other, with 100,000 workers. Car makers today mostly assemble parts made along a long supply chain, where each supplier does what it knows best and can be replaced if it slips.\n\nFord couldn't do this in 1917 because supplier networks take time to grow and are hard to coordinate. Computers cut those coordination costs, which the economist Ronald Coase argued are the very reason corporations exist."
+     },
+     {
+      "t": "Upstarts began beating giants",
+      "l": "New markets and new technology let small newcomers outmaneuver incumbents that once seemed unbeatable.",
+      "b": "Markets went global and innovation began to matter more than scale. In microcomputers, Apple pioneered the market. IBM entered expecting to take it over, but it accepted a non-exclusive license for DOS. Cheap clones followed, and Microsoft, coming in sideways from software, ended up owning the PC standard and the customer.",
+      "q": "Basically, Apple bumped IBM and then Microsoft stole its wallet.",
+      "p": "On microcomputers"
+     },
+     {
+      "t": "Deregulation really meant breaking oligopolies",
+      "l": "The government stopped protecting cozy industry cartels, letting competition and takeovers in.",
+      "b": "Many mid-century oligopolies had been protected by federal policy, on the reasoning that two parties were enough competition in politics, so it should work in business too. Starting under Carter, these protections came off one industry at a time, and air travel and long-distance calls got much cheaper.\n\nThe hostile takeovers of the 1980s followed. Before, a company only had to be no worse than its rivals. Now any public company earning poor returns could have its managers replaced, often by people who broke it into parts worth more separately.",
+      "q": "The word used for this process was misleadingly narrow: deregulation. What was really happening was de-oligopolization.",
+      "p": "On deregulation"
+     },
+     {
+      "t": "Version 2 is a higher-resolution economy",
+      "l": "The result was many more companies of many sizes, doing more kinds of things, and changing faster.",
+      "b": "Version 1 was settled in back rooms by a few executives, politicians, regulators and union leaders. Version 2 left more to markets, which sped up the splitting even more.\n\nGraham suspects computers drove this the way steam engines drove the industrial revolution, and he is sure they at least sped it up.",
+      "e": "Companies in the S&P 500 in 1958 had been on the list for an average of 61 years. By 2012 the average was 18."
+     },
+     {
+      "t": "Company life became fluid and temporary",
+      "l": "Once firms could split, shrink, be replaced or be bought, no job or company could be counted on to last.",
+      "k": "join",
+      "b": "Supply chains broke companies up from the inside. Upstarts attacked them from outside. Deregulation and takeovers took away their protection. Together these produced a higher-resolution, faster-moving economy.\n\nThat fluidity is what changed the deal between people and employers, and that change is what pulled incomes apart."
+     }
+    ]
+   },
+   {
+    "t": "Pay drifted back to market price",
+    "l": "When jobs stopped being for life, pay began to follow what each person was worth, so incomes spread apart at both ends.",
+    "c": [
+     {
+      "t": "Careers became a series of jobs",
+      "l": "People stopped climbing one ladder and moved between companies, which made salaries compete.",
+      "b": "Why climb a ladder that might be pulled out from under you? More movement between firms, or even the chance of it, meant more competition for salaries. Smaller companies also made it easier to see how much each person added to revenue. Since people differ hugely in how much they produce, paying market price meant salaries diverged."
+     },
+     {
+      "t": "Yuppies broke the underpay-the-young deal",
+      "l": "In the early 1980s, young professionals began demanding full pay now instead of paying their dues.",
+      "b": "Being underpaid early had been part of what being a professional meant, with the rewards coming later. Yuppies in law, finance and consulting wanted market price immediately. These were fields where it was easy to measure what someone produced.\n\nOnce one employer pays young people properly, the rest must follow or lose good people. Because young people can switch industries easily, the change spread through the whole economy.",
+      "q": "Underpaying people at the beginning of their career only works if everyone does it.",
+      "p": "On yuppies"
+     },
+     {
+      "t": "You could make your fortune again",
+      "l": "Getting rich became a real option, which forced ambitious people to choose and pushed even big-company CEO pay up.",
+      "b": "Some fortunes came from creating wealth and some from zero-sum games, but either way the choice now existed. A physicist who picked physics over Wall Street in 1990 gave up something a physicist in 1960 never had to think about.\n\nCEOs of big companies, once the winners of the only game in town, now looked small next to athletes and startup and hedge fund stars. Graham thinks wanting to keep their prestige is much of why they started taking more.",
+      "e": "A 1960 executive admired at the country club would, at the same real salary today, earn less than a mid-level startup engineer."
+     },
+     {
+      "t": "Workers' wages fell to market too",
+      "l": "Weaker oligopolies could no longer pass labor costs on, and a scattered economy made union monopolies hard to keep.",
+      "b": "Without guaranteed prices, companies were less willing to overpay. With work spread across many firms, some overseas, unions couldn't hold the line. Wages at the bottom moved toward market price, which was lower, sometimes much lower where automation had reduced the need for the work."
+     },
+     {
+      "t": "Incomes pulled apart at both ends",
+      "l": "The forces that once squeezed pay together worked in reverse, lifting the top and lowering the bottom.",
+      "k": "join",
+      "b": "Job mobility and yuppie pay lifted the most productive young people. The return of fortune-making raised the ceiling, even for CEOs. Weaker unions lowered the floor.\n\nThis is the mid-century squeeze running backward. It is the economic face of refragmentation."
+     }
+    ]
+   },
+   {
+    "t": "Social life spread apart too",
+    "l": "As the old model broke up, people started dressing, eating, believing and living in more varied ways.",
+    "b": "The creative class became more mobile. People who didn't care for religion stopped going to church for appearances, and devout people chose more colorful forms of it. Graham separates this from the rebellion of the late 1960s. Rebellion can happen in any era. Fragmentation means people breaking away in opposite directions at once.",
+    "q": "You're not seeing fragmentation unless you see people breaking off to both left and right.",
+    "p": "Note 20",
+    "e": "Some switched from meat loaf to tofu, others to Hot Pockets. Some swapped Ford sedans for small imports, others for SUVs."
+   },
+   {
+    "t": "Fragmentation is back to stay",
+    "l": "Since it is the normal state and not a passing cause, we should ease its harms instead of trying to restore the old cohesion.",
+    "k": "join",
+    "b": "War and the Duplo economy explain why America was once so cohesive. Their breakup explains why company life, pay and social habits came apart together. Put side by side, the parts show that the mid-century was the strange exception, and fragmentation is the default it slid back to.",
+    "c": [
+     {
+      "t": "The old cohesion can't be rebuilt",
+      "l": "Mid-century unity came from war and an early stage of the economy, and we can't and wouldn't want to recreate either.",
+      "b": "It would be insane to start a war just to unite the country, and the low-resolution Version 1 economy was a stage that has already passed. That cohesion happened more or less naturally. Getting it now would take deliberate effort, and it isn't clear how."
+     },
+     {
+      "t": "Technology is a lever that keeps lengthening",
+      "l": "Technology multiplies what individuals can produce, so the gaps between people's output, and their incomes, keep growing faster.",
+      "b": "This trend goes back to the stone age. Mid-century conditions hid it by making everyone march in step in big organizations that couldn't have measured each person's value anyway. Once that constraint wore off in the 1970s, the underlying force came back into view.",
+      "q": "Technology is a lever. It magnifies work.",
+      "p": "On inequality",
+      "c": [
+       {
+        "t": "Wealth creators drag their peers' pay up",
+        "l": "When some people get rich by creating value, employers must raise pay for similar people or lose them.",
+        "b": "This is the **Baumol Effect**: wages in one area rise because of rising pay somewhere else that competes for the same people. Graham isn't saying productivity is the only cause of inequality, but it is a big one, and it grows to fill any gap left when other routes to wealth are closed.",
+        "e": "Google pays some engineers millions a year just to keep them from leaving to start or join startups."
+       },
+       {
+        "t": "Taxes can only slow the spread",
+        "l": "Subsidies at the bottom and taxes at the top soften inequality but can't stop it without discouraging wealth creation itself.",
+        "b": "As long as it is possible to get rich by creating wealth, inequality tends to rise by default. Taxes high enough to stop that would also stop people from building things, so short of that, redistribution is a losing battle against ever more varied productivity."
+       },
+       {
+        "t": "Inequality rises by default",
+        "l": "Growing productivity gaps, spread by competition for talent, mean inequality keeps rising unless we accept a heavy cost.",
+        "k": "join",
+        "b": "The ever-longer lever widens the gaps between people. The Baumol Effect spreads those gaps across whole groups. The limits of taxation mean policy can only blunt them. The kind of fragmentation people worry about most is therefore the one hardest to undo."
+       }
+      ]
+     },
+     {
+      "t": "Fragmentation is a reversion to the mean",
+      "l": "Fragmentation has no single cause to remove: it is just the ordinary state returning after a strange century.",
+      "b": "Because it doesn't rest on any one cause, it should last longer than most things. Rockefeller was right that individualism was gone, for about a hundred years. Now it is back, probably for longer.",
+      "q": "It's simply a reversion to the mean.",
+      "p": "Closing"
+     },
+     {
+      "t": "The cohesive past was no utopia",
+      "l": "Graham won't call fragmentation good or bad, but he insists the conformist world it replaced was crushing in its own way.",
+      "b": "We take the kinds of fragmentation we like for granted and worry only about the ones we don't. The old world gave you crap products, a fake picture of the world on TV, and one acceptable way to be ambitious. Seen globally, the trend is actually the reverse: the world as a whole is becoming less fragmented, mostly in good ways.",
+      "q": "I can tell you it was no utopia.",
+      "p": "Closing"
+     },
+     {
+      "t": "Mitigate consequences, don't chase lost cohesion",
+      "l": "Believing a few policy tweaks broke cohesion leads to wasted effort on countertweaks, so we should handle the effects instead.",
+      "k": "join",
+      "b": "Cohesion can't be rebuilt, technology keeps widening gaps, fragmentation is the normal state, and the old unity had real costs. Put together, these point to one practical conclusion. If we wrongly think cohesion vanished because of a few policy changes, we'll expect to win it back, minus the bad parts, with a few changes the other way, and we'll waste our time. The better use of effort is to treat the symptoms, and that may be enough.",
+      "q": "we'd be better off thinking about how to mitigate its consequences.",
+      "p": "Closing"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

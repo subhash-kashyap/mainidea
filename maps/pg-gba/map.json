@@ -1,0 +1,243 @@
+{
+ "slug": "pg-gba",
+ "title": "The Word \"Hacker\"",
+ "author": "Paul Graham",
+ "year": "2004",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Essay as published online, April 2004 (later collected in Hackers & Painters). The text has no page numbers, so citations give the paragraph number counted from the start of the essay.",
+  "url": "https://paulgraham.com/gba.html"
+ },
+ "tree": {
+  "t": "Rule breakers are America's real strength",
+  "l": "The unruly streak that makes hackers good at their work is also what makes America rich and inventive, so laws that crush it hurt the country they mean to protect.",
+  "b": "Graham starts with a puzzle about a word and ends with an argument about nations. Hackers break rules, and that habit is tied to their talent.\n\nHe argues that this same rule breaking is the core of American success. New laws on copying and on surveillance, passed out of fear, threaten that spirit. Hackers object loudly because they feel the threat first.",
+  "q": "They remind us that it is the people who break rules that are the source of America's wealth and power.",
+  "p": "para. 29",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2004, a time of new copy-protection laws and post-9/11 security measures that programmers widely protested.",
+    "b": "The essay came out in April 2004 and was collected in his book *Hackers & Painters*. In those years the US had passed laws making it a crime to get around copy protection, and the government had expanded surveillance in the name of national security.\n\nGraham, a programmer and startup founder, had also recently lived in Florence. That gave him an outsider's view of what is distinctive about America.",
+    "k": "context"
+   },
+   {
+    "t": "Hacking means beating the system",
+    "l": "Both meanings of \"hacker\" and both meanings of \"hack\" come down to making a system do what you want by breaking its rules.",
+    "c": [
+     {
+      "t": "Intruder and expert are one meaning",
+      "l": "The press uses \"hacker\" to mean a computer burglar and programmers use it to mean a great programmer, but both describe total mastery over a machine.",
+      "q": "someone who can make a computer do what he wants, whether the computer wants to or not.",
+      "p": "para. 1"
+     },
+     {
+      "t": "Ugly and brilliant hacks share a root",
+      "l": "A \"hack\" can be a clumsy fix or a stroke of genius, and both are rule breaking at different points on one scale.",
+      "b": "Most hacks are ugly, which is why the insulting sense of the word is more common. But between duct-taping something to a bike and throwing out Euclidean space there is a smooth range. Each step on it ignores some expected way of doing things.",
+      "q": "Ugly and imaginative solutions have something in common: they both break the rules.",
+      "p": "para. 3",
+      "e": "Holding a broken bike part together with duct tape is a hack, and so is a mathematician dropping an assumption everyone else took for granted."
+     },
+     {
+      "t": "Hacking is older than computers",
+      "l": "The urge to get past barriers just to see if you can goes back well before programming.",
+      "b": "Richard Feynman cracked safes holding secret documents while working on the Manhattan Project, purely for fun. Graham's grad-school friend carried his own lock-picking kit and later ran a hedge fund, which Graham calls \"a not unrelated enterprise.\"",
+      "e": "Feynman opening colleagues' safes at Los Alamos to show how weak the security was."
+     },
+     {
+      "t": "Mastery through broken rules",
+      "l": "Whether a hack is crude or clever, whether a hacker is a burglar or an expert, the common thread is getting your way by refusing the rules you were handed.",
+      "b": "The intruder sense of \"hacker\" feeds this because breaking in is the clearest case of making a system obey you. The two senses of \"hack\" feed it because they show rule breaking can be ugly or brilliant. Feynman shows it is a temperament, not a technology.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Disobedience comes bundled with talent",
+    "l": "The attitude that annoys bosses is the same attitude that solves hard problems, and you cannot keep one while killing the other.",
+    "c": [
+     {
+      "t": "Same laugh, two targets",
+      "l": "Hackers mock empty corporate talk for the same reason they refuse to accept that a problem is impossible.",
+      "q": "They may laugh at the CEO when he talks in generic corporate newspeech, but they also laugh at someone who tells them a certain problem can't be solved.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Curiosity is a motive authorities miss",
+      "l": "Officials expect wrongdoing to have a motive like money or revenge, so they can't make sense of people who break in just to understand how something works.",
+      "b": "A friend of Graham's was investigated for breaking into computers soon after it became a crime. The FBI's usual method starts with a motive, and its short list had no slot for wanting to know.",
+      "q": "Intellectual curiosity was not one of the motives on the FBI's list.",
+      "p": "para. 5"
+     },
+     {
+      "t": "Fake rebels slow things down",
+      "l": "Some young programmers copy famous hackers' quirks to look smart, and that put-on prickliness actually gets in the way of new ideas.",
+      "e": "A junior developer who sneers at every suggestion because that is how they think geniuses act."
+     },
+     {
+      "t": "Unruliness is a net win",
+      "l": "Even counting the posers and the irritation, the disobedient attitude pays for itself because it is inseparable from the ability to innovate.",
+      "b": "Laughing at the CEO and laughing at \"impossible\" come from one source. Curiosity explains why hackers break things that look pointless to outsiders. The posers are a real cost, but a small one. So suppressing disobedience means suppressing good programming too.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Strict copy laws choke the next generation",
+    "l": "New ideas come from taking apart current technology, and the latest intellectual property laws make that a crime.",
+    "c": [
+     {
+      "t": "Poking inside is how ideas start",
+      "l": "Hackers get their ideas for the next thing by digging into the current thing to see how it works.",
+      "b": "Part of hackers' interest in copyright is reflex: show one a lock and he wants to pick it. The deeper reason is that ever stronger \"intellectual property\" rules threaten the freedom to study things, which is the raw material of their work."
+     },
+     {
+      "t": "Outsiders build what comes next",
+      "l": "Breakthroughs in computing have often come from people outside the official projects, not from the companies that owned the old technology.",
+      "b": "In 1977 IBM surely had a team working on the next business computer, but the real one was being built by Steve Jobs and Steve Wozniak in a garage. The official next operating system was Multics, while two programmers who found it too complex wrote their own and jokingly called it Unix.",
+      "q": "The next generation of computer technology has often, perhaps more often than not, been developed by outsiders.",
+      "p": "para. 11",
+      "e": "The Apple computer coming from a Los Altos garage rather than from IBM."
+     },
+     {
+      "t": "Taking things apart became a crime",
+      "l": "Patents used to stop you selling copies, but new laws go further and forbid even opening a product up to learn how it works.",
+      "q": "How are we to develop new technology if we can't study current technology to figure out how to improve it?",
+      "p": "para. 13"
+     },
+     {
+      "t": "Computers created the fear",
+      "l": "As products' value moved from gears into software and data, which are easy to copy and share online, companies panicked and lawmakers overreacted.",
+      "b": "Graham calls this ironic, because hackers made the problem themselves. A machine's \"brains\" used to be physical. Now they are data, and data copies for free. The Internet spreads copies instantly. Fear is understandable, but it led to laws that may do more harm than good.",
+      "q": "A song on an LP is physically stamped into the plastic. A song on an iPod's disk is merely stored on it.",
+      "p": "para. 14"
+     },
+     {
+      "t": "Hackers' squawking is an alarm",
+      "l": "When a whole group of smart people agree loudly that a law is harmful, lawmakers should treat it like noise from a hen house at night and go check.",
+      "b": "Studying existing technology is where new ideas start. History shows outsiders do that studying. The new laws ban it, and they were written in a panic over easy copying. Put together, programmers' near-unanimous anger is evidence, not just complaining.",
+      "q": "Hackers are not stupid, and unanimity is very rare in this world.",
+      "p": "para. 16",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Unruliness is the essence of Americanness",
+    "l": "The rule breaking that defines hackers is also what defines America, and it explains why the tech industry grew there.",
+    "c": [
+     {
+      "t": "Feynman's pranks were very American",
+      "l": "It is hard to picture authorities in 1940s Germany tolerating a scientist who cracked secret safes for fun, and Graham doubts that's a coincidence.",
+      "q": "Hackers are unruly. That is the essence of hacking. And it is also the essence of Americanness.",
+      "p": "para. 18"
+     },
+     {
+      "t": "Silicon Valley needed coloring outside lines",
+      "l": "Silicon Valley grew up in America and not in France, Germany, England or Japan because people in those places tend to stay inside the lines."
+     },
+     {
+      "t": "Florence in 1450 was New York",
+      "l": "Great places in history were full of restless, ambitious people, and after months in Florence Graham saw that what he wanted was back in America.",
+      "q": "The reason Florence is famous is that in 1450, it was New York.",
+      "p": "para. 19"
+     },
+     {
+      "t": "The best hacks resemble practical jokes",
+      "l": "Hackers often can't tell at first if a solution is brilliant or cheesy, and the good ones have a playful \"right sort of wrongness.\"",
+      "b": "If hackers had a national holiday it would be April 1st. Programming looks precise, but that's the computer. The hacker's own move is often a trick, like Michael Rabin solving a problem by redefining it as an easier one, or the DOS licensing deal that surprised IBM.",
+      "q": "Computers are precise and methodical. Hacking is something you do with a gleeful laugh.",
+      "p": "para. 20",
+      "e": "Microsoft licensing DOS to IBM while keeping the right to sell it to others, which turned out to matter far more than IBM expected."
+     },
+     {
+      "t": "A home for smart-alecks",
+      "l": "America's great advantage is that it welcomes not just clever people but cheeky ones who poke fun at rules, and that is exactly the hacker type.",
+      "b": "Feynman shows the tolerance, Silicon Valley shows the payoff, Florence shows the pattern in history, and the joke-like hacks show what that cheekiness produces. Graham adds a warning: smart-alecks sense how much they can get away with, and lately they feel hackerliness is frowned upon.",
+      "q": "it is a home not just for the smart, but for smart-alecks.",
+      "p": "para. 20",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Civil liberties make countries rich",
+    "l": "Freedom is not just a nice tradition; it drives wealth by letting the best solutions win instead of the best-connected ones.",
+    "c": [
+     {
+      "t": "Freedom causes wealth, not just follows it",
+      "l": "Countries with more civil liberties tend to have higher income per person, and Graham thinks freedom is a cause of that.",
+      "q": "Civil liberties are not just an ornament, or a quaint American tradition. Civil liberties make countries rich.",
+      "p": "para. 24"
+     },
+     {
+      "t": "Free societies pick efficient solutions",
+      "l": "Where people can say and do what they want, the most efficient ideas win rather than the ones backed by powerful people."
+     },
+     {
+      "t": "Authority slides into weakness",
+      "l": "Concentrated power breeds corruption, corruption breeds poverty, and poverty makes a country weak.",
+      "q": "Authoritarian countries become corrupt; corrupt countries become poor; and poor countries are weak.",
+      "p": "para. 24"
+     },
+     {
+      "t": "Too much power can't be undone",
+      "l": "Like taxes, government power probably has a point past which more of it backfires, but unlike a tax hike you can't easily reverse a slide into tyranny.",
+      "b": "Graham borrows the idea of a Laffer curve, the claim that past some tax rate, raising taxes brings in less money. He suggests government power works the same way. The difference is that a bad tax can be repealed, so testing the limit of power is too risky to try.",
+      "q": "Unlike high tax rates, you can't repeal totalitarianism if it turns out to be a mistake.",
+      "p": "para. 24"
+     },
+     {
+      "t": "Surveillance leads to bad ideas winning",
+      "l": "Government spying doesn't make code worse directly, but over time it builds a world where bad ideas beat good ones, and hackers sense that coming like animals sensing a storm.",
+      "b": "If freedom lets efficient solutions win, and power drifts toward corruption and poverty, and the drift is hard to reverse, then shrinking liberties threatens the very contest of ideas hackers live on. That is why programmers care more about civil liberties than dentists or salesmen do.",
+      "q": "It just leads eventually to a world in which bad ideas win.",
+      "p": "para. 25",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Rule makers should listen to rule breakers",
+    "l": "Measures meant to protect America's security and property may be aimed right at what makes America succeed, and hackers are the best warning system.",
+    "b": "Hackers' talent depends on disobedience. Copy laws ban the tinkering that produces new technology. Unruliness is what made America inventive, and civil liberties are what make it rich. Together these mean that clamping down on rule breakers attacks the source of national strength.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Hackers are the best focus group",
+      "l": "Because hackers embody Americanness more than any other group, their reaction shows whether a policy will nurture or crush it.",
+      "b": "Graham says living abroad taught him Americanness is real. He thinks hackers come closer to it than the men running the government, who remind him more of Richelieu or Mazarin, scheming royal ministers, than of Jefferson or Washington."
+     },
+     {
+      "t": "The founders sounded like hackers",
+      "l": "America's founders openly praised resistance to government, something no modern president would dare say.",
+      "b": "Graham compares their words to an outspoken grandmother's, which embarrass later, less confident generations but remind them where they came from.",
+      "q": "The spirit of resistance to government, Jefferson wrote, is so valuable on certain occasions, that I wish it always to be kept alive.",
+      "p": "para. 28"
+     },
+     {
+      "t": "Panic measures backfire",
+      "l": "Laws passed in fear often produce the opposite of what they intend, and these may hit America's own source of success.",
+      "q": "measures taken in an atmosphere of panic had the opposite of the intended effect.",
+      "p": "para. 26"
+     },
+     {
+      "t": "Be careful what you ask for",
+      "l": "Those in charge naturally want obedience, but if they get a nation that truly obeys, they lose the rule breakers who made it rich and powerful.",
+      "b": "Hackers show where the danger lies. The founders show that resistance is part of the national inheritance. Panic shows how easily leaders forget it. The last turn is a warning to authority itself: full compliance is a trap.",
+      "q": "But be careful what you ask for. You might get it.",
+      "p": "para. 30",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

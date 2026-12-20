@@ -1,0 +1,248 @@
+{
+ "slug": "pg-colleges",
+ "title": "News from the Front",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Learning and memory",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, September 2007. No page numbers, so quotes are cited by paragraph of the main text (para 1 to 27) or by endnote number.",
+  "url": "https://paulgraham.com/colleges.html"
+ },
+ "tree": {
+  "t": "You are what you make, not where you studied",
+  "l": "Which college you went to says very little about you; what you learn and build says almost everything.",
+  "b": "Paul Graham runs Y Combinator, a firm that bets on very young founders and finds out fast whether the bet was right. That gave him a rare way to check a belief most people hold without testing: that a prestigious college marks someone as better.\n\nThe data said no. The school label turned out to be close to noise. So the real story about a person is what they do with themselves, and that should change how we judge others, how we judge ourselves, and what we tell kids to aim for.",
+  "q": "People aren't what some admissions officer decides about them at seventeen. They're what they make themselves.",
+  "p": "para 26",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham grew up treating a good college as the point of life, then noticed he had quietly stopped believing it.",
+    "k": "context",
+    "b": "As a middle class kid, the logic ran in a loop: be a good student, get good grades, get into a good college, and everything after will be better.\n\nWhat jolted him was a new fashion of parents fretting over which kindergarten their child attends. That seemed absurd, and it made him ask how much the college itself really means.",
+    "q": "College was a bottleneck through which all your future prospects passed; everything would be better if you went to a better college.",
+    "p": "para 2",
+    "e": "A parent paying for tutoring so a four year old gets into the right kindergarten, in the hope it leads to Harvard."
+   },
+   {
+    "t": "Startups give a pure test of judging people",
+    "l": "Y Combinator picks many young founders and learns quickly and clearly whether it picked well.",
+    "c": [
+     {
+      "t": "The bet is on people, not ideas",
+      "l": "Startup ideas change, so the funding decision rests mostly on the founders.",
+      "b": "Y Combinator invests when a company is a couple of people and an idea. The average founder is about three years out of college, so the firm is in the same seat as a graduate school or an employer hiring new grads."
+     },
+     {
+      "t": "The market grades the choice",
+      "l": "A startup lives or dies by whether users like what it makes, usually within a year.",
+      "b": "Unlike a hire inside a big company, a startup's fate is visible and blunt: success or failure. It depends almost entirely on the founders' efforts, and the judges are users, who have no interest in anyone's credentials.",
+      "q": "And users don't care where you went to college.",
+      "p": "para 6"
+     },
+     {
+      "t": "Lots of choices, lots of data",
+      "l": "Funding about 40 companies a year from about 900 applications gives many results to learn from.",
+      "b": "A traditional venture fund makes a few big bets. Y Combinator makes many small ones, judging around 2000 people a year. Volume plus a fast, clear outcome makes it an unusually good lab for learning what predicts success."
+     },
+     {
+      "t": "The thing measured is worth measuring",
+      "l": "Getting rich from a tech startup takes real brains, not just energy.",
+      "b": "Graham anticipates the objection that startup success is a narrow test. You can get rich by being pushy and unscrupulous, he grants, but a technology startup demands intellect on the level of medicine, the kind of work the upper middle class itself prizes."
+     },
+     {
+      "t": "A lab that can't afford illusions",
+      "l": "Because every pick is tested soon and in public, the firm has to find what truly predicts success.",
+      "k": "join",
+      "b": "Betting on founders makes people the thing being judged. The market makes the verdict honest and quick. The volume makes the lesson statistical rather than anecdotal. The worthiness of the test means the lesson applies to smart people in general. Together they force the firm to drop comfortable beliefs, and one of the first to go is the value of a famous school."
+     }
+    ]
+   },
+   {
+    "t": "An elite admission is a weak signal",
+    "l": "Getting into a top college tells you surprisingly little about how able someone is.",
+    "c": [
+     {
+      "t": "Admission is a rushed, gameable judgment",
+      "l": "The decision is made quickly by admissions staff from a pile of similar applications by teenagers.",
+      "b": "Look at the inputs: a standardized test that can be gamed, an essay that says what the reader wants to hear, an interview with a random alumnus, and a school record that mostly measures how well a kid obeys. No one would design a test of ability this way.",
+      "q": "a high school record that's largely an index of obedience",
+      "p": "para 11"
+     },
+     {
+      "t": "Even skeptics overrate elite graduates",
+      "l": "Graham's team kept giving Harvard, MIT and Stanford applicants the benefit of the doubt until they learned to trust their own eyes.",
+      "b": "Graham thought grad school at Harvard had cured him of any awe for the average Harvard undergraduate. Yet in interviews the brand still pulled on him, and it took several rounds to correct for it.",
+      "q": "We'd interview people from MIT or Harvard or Stanford and sometimes find ourselves thinking: they must be smarter than they seem.",
+      "p": "para 9"
+     },
+     {
+      "t": "You can't tell schools apart by the people",
+      "l": "Without asking, you can't distinguish graduates of one school from those of a school far lower in the rankings.",
+      "b": "Graham's test: try to guess whether someone went to a top school or one three times further down the US News list. In aggregate, you can't. That suggests the schools aren't producing noticeably different people."
+     },
+     {
+      "t": "Rankings just echo conventional wisdom",
+      "l": "The US News list is tuned until the usual famous schools come out on top.",
+      "b": "There's no outside measure to set how much each statistic should count, so the editors adjust the weights until the list looks right to them. The ranking therefore reports what people already believe, and has to keep being retuned as schools learn to game it.",
+      "q": "what the US News list tells us is what the editors think the top schools are",
+      "p": "Note 3"
+     },
+     {
+      "t": "Individuals swamp schools",
+      "l": "The differences between people are so much bigger than the differences between schools that the school barely counts.",
+      "k": "join",
+      "b": "A noisy admissions process, the team's own corrected bias, the fact that graduates of different schools look alike, and rankings that only mirror reputation all point the same way. The college label is at best a faint hint of ability. YC treats it mainly as a source of error and tries to ignore it, learning more from a minute of talking with someone.",
+      "q": "the variation between schools is so much smaller than the variation between individuals that it's negligible by comparison.",
+      "p": "para 18"
+     }
+    ]
+   },
+   {
+    "t": "Big companies hire brands to stay safe",
+    "l": "Companies lean on college names for the same reason buyers once picked IBM: a safe choice protects the chooser.",
+    "c": [
+     {
+      "t": "No one got fired for buying IBM",
+      "l": "People spending a big organization's money pick whatever will look prudent if it fails.",
+      "b": "It isn't their money, so they don't mind paying a lot for mediocre software. They want a supplier with a known name, confident salespeople and fancy offices. A whole class of enterprise software firms exists to serve that need."
+     },
+     {
+      "t": "Recruiters aren't judged on who they reject",
+      "l": "Recruiters are rewarded for hires that look safe and are never checked on the good people they turn away.",
+      "q": "No one ever measures recruiters by the later performance of people they turn down.",
+      "p": "para 14",
+      "c": [
+       {
+        "t": "A famous school is a safe bet",
+        "l": "A Stanford graduate who isn't obviously crazy looks like a hire no one will blame you for.",
+        "b": "A recruiter is in the same seat as the IBM buyer. The goal isn't finding the best person but avoiding a choice that looks reckless later, and a famous school name does that job. For the recruiter, a safe bet is enough."
+       },
+       {
+        "t": "The Lotus experiment",
+        "l": "When Lotus sent its recruiters the disguised resumes of its first 40 employees, none got an interview.",
+        "b": "Freada Kapor, who ran HR at the software company Lotus, worried it was turning into a big company. She tested the hiring process on the very people who had made Lotus a star. The process rejected all of them.",
+        "q": "Not one got an interview.",
+        "p": "Note 2"
+       },
+       {
+        "t": "A filter that can't see its own misses",
+        "l": "Because rejected candidates are never tracked, a credential-based filter can keep failing without anyone noticing.",
+        "k": "join",
+        "b": "Recruiters reach for the safe-looking credential, and nobody counts the people they wrongly reject. Lotus is the rare case where someone did count, and the result showed how badly the filter can miss. Together they explain how a weak signal survives: its failures stay invisible."
+       }
+      ]
+     },
+     {
+      "t": "Elite graduates suit big organizations",
+      "l": "They're good at doing what they're asked, and the school name makes them confident.",
+      "b": "Pleasing the adults who judge you at seventeen trains you to follow instructions. Inside a large firm, where individual output is hard to measure, that obedience is useful and self-confidence becomes the seed of a reputation. In the era of lifelong jobs at one company, this fit was genuinely valuable."
+     },
+     {
+      "t": "Startups remove the safety net",
+      "l": "When the market is the judge, looking like a safe choice is worth nothing; only making something people want counts.",
+      "k": "join",
+      "b": "The safe-supplier habit, the recruiter who is never measured on rejects, and graduates built for compliance and confidence all fit together inside big organizations, where results are hard to see. A startup breaks that arrangement. Users ignore charm and pedigree, so the protections a brand offers disappear.",
+      "q": "And being charming and confident counts for nothing with users.",
+      "p": "para 17"
+     }
+    ]
+   },
+   {
+    "t": "What you learn depends on you",
+    "l": "How much someone learns in college depends far more on the student than on the school.",
+    "c": [
+     {
+      "t": "Drive beats the institution",
+      "l": "A party animal can learn nothing at the best school, and a curious student can find smart people anywhere.",
+      "q": "A determined party animal can get through the best school without learning anything.",
+      "p": "para 21"
+     },
+     {
+      "t": "Smart friends can be found almost anywhere",
+      "l": "The best part of an elite college is the other students, but most colleges have a handful of smart ones, and a handful is all most people befriend.",
+      "b": "Graham says you learn more from classmates than from professors. You can rebuild that advantage elsewhere by deliberately seeking out smart friends. It isn't easy: a smart student at a party school will feel like something of an outcast, much as in high school.",
+      "q": "The other students are the biggest advantage of going to an elite college; you learn more from them than the professors.",
+      "p": "para 22"
+     },
+     {
+      "t": "Good professors are spread widely",
+      "l": "Talent among faculty drops off much more slowly across colleges than talent among students.",
+      "b": "This is especially true in math and the hard sciences. Plenty of strong researchers teach at schools with no particular prestige.",
+      "q": "you have to go pretty far down the list of colleges before you stop finding smart professors in the math department.",
+      "p": "para 22"
+     },
+     {
+      "t": "The school can't hand you an education",
+      "l": "Since the key ingredients exist at most colleges, the difference lies in whether the student uses them.",
+      "k": "join",
+      "b": "If drive matters most, and both smart peers and smart teachers can be found widely, then a top school offers little that a motivated student couldn't get elsewhere. Add the randomness of admissions, and the college someone attended says very little about them."
+     }
+    ]
+   },
+   {
+    "t": "The worst harm is judging yourself by it",
+    "l": "The biggest cost of missing your dream school is the feeling that you're lacking something.",
+    "c": [
+     {
+      "t": "Most people carry college insecurity",
+      "l": "Probably most Americans feel some unease about where, or whether, they went to college.",
+      "q": "the greatest liability of not having gone to the college you'd have liked is your own feeling that you're thereby lacking something.",
+      "p": "para 25"
+     },
+     {
+      "t": "Exclusive clubs look better from outside",
+      "l": "Insiders know they'd miss little if left out; outsiders can only imagine the benefits, and imagine them too large.",
+      "q": "When you're excluded, you can only imagine the advantages of being an insider. But invariably they're larger in your imagination than in real life.",
+      "p": "para 25",
+      "e": "Someone rejected from a famous university pictures endless doors opening for its graduates, while a graduate mostly remembers ordinary classes."
+     },
+     {
+      "t": "A false stamp of destiny",
+      "l": "Colleges differ, but they don't decide who you become, so the insecurity rests on an illusion.",
+      "k": "join",
+      "b": "Widespread insecurity is fed by the outsider's inflated picture of the club. Once you see the benefits are smaller than imagined, the self-judgment loses its basis. The real damage of the college myth is internal, and so is the cure."
+     }
+    ]
+   },
+   {
+    "t": "Tell kids to learn and do",
+    "l": "Instead of grades for admission's sake, the goal should be learning and making things, which is also becoming the road to success.",
+    "k": "join",
+    "b": "Each part feeds this. The startup lab gives honest evidence. The weak admissions signal shows the label is noise. The big company habit explains why the myth lasted, and why it fades as more work is judged by results. Learning depending on the student puts the power back with the individual. The insecurity shows what the myth costs. What remains is a new instruction for kids.",
+    "c": [
+     {
+      "t": "Probably not just a startup quirk",
+      "l": "People have likely always overrated college; startups simply made it measurable.",
+      "b": "Graham doubts the finding is special to founders. The startup world is just the first place with a clear enough scoreboard to expose a long-standing overestimate."
+     },
+     {
+      "t": "Stop judging by surface marks",
+      "l": "Dropping the college label frees you to stop judging others, and yourself, by a shallow test.",
+      "q": "It is to some degree a predictor of ability, but so weak that we regard it mainly as a source of error and try consciously to ignore it.",
+      "p": "para 23"
+     },
+     {
+      "t": "Focus on what you make of yourself",
+      "l": "With the label set aside, attention goes to the thing that actually matters: what a person learns and builds.",
+      "e": "An employer who asks to see a project you built, rather than where you studied, is looking at what really matters."
+     },
+     {
+      "t": "Doing is becoming the route to success",
+      "l": "Learning and making things is more rewarding, and as results matter more, it is increasingly how people get ahead.",
+      "k": "join",
+      "b": "If the bias was always there and is only now measurable, and if dropping it lets us look at what people actually do, then the advice follows. The old loop of grades for college for success breaks. The new aim pays off twice: it is more satisfying in itself, and in a world judged by results like the startup market, it is also the practical path.",
+      "q": "Their job isn't to get good grades so they can get into a good college, but to learn and do.",
+      "p": "para 27"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

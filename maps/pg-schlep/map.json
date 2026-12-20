@@ -1,0 +1,208 @@
+{
+ "slug": "pg-schlep",
+ "title": "Schlep Blindness",
+ "author": "Paul Graham",
+ "year": "2012",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, January 2012. It has no page numbers, so citations give the paragraph number counted from the start of the essay text.",
+  "url": "https://paulgraham.com/schlep.html"
+ },
+ "tree": {
+  "t": "Great ideas hide behind work we flinch from",
+  "l": "Some of the best startup ideas go unnoticed because our minds quietly refuse to look at problems that come with tedious, unpleasant work.",
+  "b": "Graham names a blind spot. A *schlep* is a tedious, unpleasant task, and *schlep blindness* is the way your mind skips over ideas that would need a lot of them.\n\nHis argument runs in four steps. Schleps are unavoidable in business. Our dislike of them works below awareness. Because of that, ambitious ideas are left lying around with few rivals. And there are ways to see them anyway.",
+  "q": "There are great startup ideas lying around unexploited right under our noses. One reason we don't see them is a phenomenon I call schlep blindness.",
+  "p": "para. 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this as a cofounder of Y Combinator, a program that funds and coaches startups, after learning the lesson himself in 1995.",
+    "k": "context",
+    "b": "At Y Combinator, part of his job is teaching programmers that they cannot build a company by writing code alone. He says he went through the same realization himself in 1995, while he was still trying to convince himself that code would be enough.\n\n*Schlep* is originally a Yiddish word that passed into everyday American English."
+   },
+   {
+    "t": "Schleps are what business is made of",
+    "l": "The dull, painful tasks are not a detour from building a company. They are most of the job.",
+    "c": [
+     {
+      "t": "Hackers dream of code without people",
+      "l": "Programmers who start companies often hope to write clever software, put it online and watch money arrive, without ever dealing with anyone.",
+      "b": "The dream leaves out talking to users, negotiating with other companies and fixing other people's broken code. Graham's verdict is short: maybe that is possible, but he has never seen it.",
+      "e": "A coder builds a slick app and expects sign-ups, then learns that every customer wants a phone call before paying."
+     },
+     {
+      "t": "A company is defined by its schleps",
+      "l": "What makes a business distinct is the unpleasant work it is willing to take on.",
+      "q": "schleps are not merely inevitable, but pretty much what business consists of. A company is defined by the schleps it will undertake.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Treat schleps like a cold pool",
+      "l": "The way to handle unpleasant work is to jump straight in instead of hovering at the edge.",
+      "b": "This is not advice to go looking for misery. The point is narrower: never back away from hard, dull work when it lies on the path to something great.",
+      "e": "Dreading a pile of paperwork for weeks hurts more than spending one afternoon getting it done."
+     },
+     {
+      "t": "Unpleasant work is the price of greatness",
+      "l": "Since schleps can't be avoided and they shape what a company is, the only real choice is whether you will face them.",
+      "k": "join",
+      "b": "The dream of pure code shows what people want to avoid. Defining a company by its schleps shows why they can't avoid it. Jumping in like a cold pool is the attitude that follows. Together they make schleps the normal cost of anything worth building."
+     }
+    ]
+   },
+   {
+    "t": "The flinch happens unconsciously",
+    "l": "The worst part of disliking schleps is that we don't notice we're doing it. Our minds simply don't show us the painful options.",
+    "c": [
+     {
+      "t": "Your mind hides painful ideas",
+      "l": "Ideas that would involve painful work never even reach your conscious attention.",
+      "q": "The most dangerous thing about our dislike of schleps is that much of it is unconscious. Your unconscious won't even let you see ideas that involve painful schleps.",
+      "p": "para. 4"
+     },
+     {
+      "t": "It happens far beyond startups",
+      "l": "Most people never actually decide against being as fit as an Olympic athlete. Their unconscious decides for them by shrinking from the work.",
+      "e": "You never weigh up training five hours a day and turn it down. The option just never feels real."
+     },
+     {
+      "t": "You never get to say no",
+      "l": "Because the filtering is unconscious, the hard idea is never weighed and rejected. It simply never comes up.",
+      "k": "join",
+      "b": "The mind hiding painful ideas is the mechanism, and the athlete example shows how ordinary it is. Put together, they explain why smart people can miss obvious opportunities: there was never a moment of choice to get wrong."
+     }
+    ]
+   },
+   {
+    "t": "Stripe shows a problem everyone saw past",
+    "l": "Online payments were a famous pain for over a decade, yet almost no founder thought of fixing them until Stripe.",
+    "b": "Stripe is a company that made it easy for websites to accept payments. Graham calls the idea behind it the most striking example of schlep blindness he knows.",
+    "c": [
+     {
+      "t": "Everyone knew payments were painful",
+      "l": "Every programmer who had ever processed payments online knew how bad the experience was.",
+      "b": "Thousands of people must have known about the problem, and it sits in one of the most important parts of the world's infrastructure."
+     },
+     {
+      "t": "Founders built recipe sites instead",
+      "l": "People who knew the payments problem went on to start recipe sites and local event listings, which few care about and no one will pay for.",
+      "q": "Probably no one who applied to Y Combinator to work on a recipe site began by asking \"should we fix payments, or build a recipe site?\" and chose the recipe site.",
+      "p": "para. 7"
+     },
+     {
+      "t": "The hidden list of scary complications",
+      "l": "Fixing payments meant dealing with banks, fraud, attacks on your servers and a heap of regulations.",
+      "b": "Each item is a schlep in its own right:\n\n- making deals with banks, with no idea how to start\n- fighting fraud, since you are moving money\n- defending against people trying to break into your servers\n- complying with all sorts of rules\n\nThat makes such a startup far more intimidating than a recipe site."
+     },
+     {
+      "t": "The bigger the schlep, the more invisible the idea",
+      "l": "The very difficulties that make an idea important are what keep founders from seeing it.",
+      "k": "join",
+      "b": "Wide awareness of the pain shows the idea was in plain sight. The recipe sites show where founders went instead. The list of complications shows what their minds were shrinking from. Together they show schlep blindness working on a huge scale."
+     }
+    ]
+   },
+   {
+    "t": "Scary ideas are undervalued ideas",
+    "l": "Because frightening ideas scare off most founders, they are worth more than they look.",
+    "c": [
+     {
+      "t": "Ambitious ideas are valuable in themselves",
+      "l": "Solving a big, hard problem like payments matters more to the world than another small website.",
+      "b": "This is the first source of value: the problem itself is important and people will pay to have it solved."
+     },
+     {
+      "t": "Few founders compete for them",
+      "l": "Like a stock most investors overlook, a scary idea attracts few founders, so whoever takes it faces little competition.",
+      "q": "they're like undervalued stocks in the sense that there's less demand for them among founders.",
+      "p": "para. 8",
+      "e": "A bargain stock is cheap because others are nervous about it, not because it is worth little."
+     },
+     {
+      "t": "Fear makes ambitious ideas doubly valuable",
+      "l": "An ambitious idea pays twice: once for the problem it solves and once for the rivals it scares away.",
+      "k": "join",
+      "b": "Intrinsic value and low demand add up. Graham notes the same holds for starting a startup at all, since most people are put off by how hard it seems."
+     }
+    ]
+   },
+   {
+    "t": "See past the flinch to find what's broken",
+    "l": "If you can get around schlep blindness, there are still plenty of broken things in the world worth fixing.",
+    "k": "join",
+    "b": "This is where the parts meet. Schleps are unavoidable, the mind hides them, Stripe proves the cost of that, and fear leaves such ideas undervalued. So the real skill is learning to see. Graham offers two remedies: ignorance, and taking yourself out of the picture.",
+    "q": "It's too late now to be Stripe, but there's plenty still broken in the world, if you know how to see it.",
+    "p": "para. 12",
+    "c": [
+     {
+      "t": "Not knowing lets you start",
+      "l": "The strongest cure for schlep blindness is often simply not knowing how hard the road will be.",
+      "c": [
+       {
+        "t": "Founders would have balked if they'd known",
+        "l": "Many successful founders say that if they had foreseen all the obstacles, they might never have started.",
+        "q": "Frankly, the most valuable antidote to schlep blindness is probably ignorance.",
+        "p": "para. 9"
+       },
+       {
+        "t": "Founders grow with the problems",
+        "l": "In practice, founders become able to handle bigger challenges as those challenges arrive, but nobody can foresee that growth.",
+        "b": "Even older, experienced founders fail to predict how much they will grow."
+       },
+       {
+        "t": "Young founders make two errors that cancel",
+        "l": "Young founders underrate how much they can grow but also underrate how much they'll need to, so they start anyway.",
+        "b": "Older founders make only the first mistake. They know how hard it will be but don't believe they can grow enough, so they hold back. This may be one reason the most successful startups so often have young founders.",
+        "q": "They don't know how much they can grow, but they also don't know how much they'll need to. Older founders only make the first mistake.",
+        "p": "para. 10"
+       },
+       {
+        "t": "Ignorance gets you in, growth gets you through",
+        "l": "Not knowing the obstacles gets you to start, and growing on the job carries you past them.",
+        "k": "join",
+        "b": "Founders who would have balked show what knowledge costs. Growing with the problems shows why the fear was overblown. The two cancelling mistakes explain why youth helps. Together they make ignorance a useful blindness that offsets the harmful one."
+       }
+      ]
+     },
+     {
+      "t": "Ask what you wish someone else would fix",
+      "l": "To spot ideas whose schleps are too obvious to ignore, stop asking what you should do and ask what you wish others would do for you.",
+      "c": [
+       {
+        "t": "Some schleps are too obvious to miss",
+        "l": "Ignorance can't help when an idea's alarming difficulties are plain for anyone to see.",
+        "b": "For these ideas you need a different trick, because you already know how painful they would be."
+       },
+       {
+        "t": "Take yourself out of the picture",
+        "l": "Asking what problem you wish someone would solve for you skips the part of your mind that pictures doing the work.",
+        "q": "Instead of asking \"what problem should I solve?\" ask \"what problem do I wish someone else would solve for me?\"",
+        "p": "para. 11",
+        "e": "Anyone processing payments before Stripe, asked what they wished someone would fix, would have named payments almost at once."
+       },
+       {
+        "t": "Wishing shows what fear hides",
+        "l": "When the work is someone else's, your mind stops flinching and the valuable problem comes into view.",
+        "k": "join",
+        "b": "Obvious schleps defeat ignorance. Removing yourself from the job removes the fear that causes the blindness. So the question about others brings back exactly the ideas your own flinch was hiding."
+       }
+      ]
+     },
+     {
+      "t": "Two routes around one blind spot",
+      "l": "Either don't know how hard it is, or imagine it's someone else's job, and the hidden broken things start to show.",
+      "k": "join",
+      "b": "Ignorance works on schleps you haven't noticed yet. The wish question works on schleps you already see. Between them they cover both cases, which is why Graham can end by saying plenty is still broken for anyone who knows how to look."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,292 @@
+{
+ "slug": "pg-say",
+ "title": "What You Can't Say",
+ "author": "Paul Graham",
+ "year": "2004",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, January 2004. It has no page numbers, so quotes are cited by the essay's own section headings (\"Opening\" is the part before the first heading).",
+  "url": "https://paulgraham.com/say.html"
+ },
+ "tree": {
+  "t": "Our era forbids some true ideas too",
+  "l": "Every age has had beliefs it punished people for questioning that later looked silly, so ours almost certainly has some, and it pays to find them in your own head.",
+  "b": "Graham's starting point is history. In every period people held some beliefs so firmly that contradicting them could ruin you, and many of those beliefs now look ridiculous. It would be an odd coincidence if ours were the first era to get everything right.\n\nThe essay does three things. It gives recipes for finding the ideas we can't say. It argues that hunting for them is worth it. And it advises what to do once you have found them: think them freely, but mostly keep them to yourself.",
+  "q": "It would be a remarkable coincidence if ours were the first era to get everything just right.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2004, because the Web had turned everyone into a publisher who now has to decide what to say in public.",
+    "k": "context",
+    "b": "Until recently, only a small elite of writers and public figures had to think about what happens when you publish an unpopular idea. Graham notes that the Web changed this: anyone with a blog now faces the same choice.\n\nHe opens with Galileo, who got into serious trouble for saying the earth moves. Graham has already said the same thing in the essay without a second thought, which shows how far moral fashions can shift."
+   },
+   {
+    "t": "Moral fashions are invisible and dangerous",
+    "l": "Our sense of right and wrong follows fashions just as clothes do, and we can't see them from inside, but breaking them costs far more.",
+    "c": [
+     {
+      "t": "Fashion can't be seen from inside",
+      "l": "You only notice how silly an old outfit looked years later, because while you wear it, it just looks normal.",
+      "b": "Graham compares fashion to the movement of the earth. We are all riding on it, so none of us feels it. Fashion only becomes visible from a distance, when a newer fashion makes the old one look strange.",
+      "e": "Looking at a photo of yourself from ten years ago and wondering why you ever thought that haircut was a good idea."
+     },
+     {
+      "t": "Moral fashion passes for goodness",
+      "l": "Rules about what is acceptable to think are often just as arbitrary as clothing trends, but people mistake them for real morality.",
+      "b": "A clothing trend feels like good design to the people following it. A moral trend feels like simple decency. That disguise is what makes it dangerous.\n\nThe stakes differ too. Odd clothes get you laughed at. Breaking a moral fashion can get you fired, shunned, jailed or even killed.",
+      "q": "Fashion is mistaken for good design; moral fashion is mistaken for good.",
+      "p": "Opening"
+     },
+     {
+      "t": "If you agree with everything, you're copying",
+      "l": "If none of your opinions would make your peers uncomfortable, you probably absorbed them instead of thinking them through.",
+      "b": "Graham calls this the conformist test. If every belief you hold happens to be the approved one, either you reasoned your way to exactly the approved answers or you just took them on board.\n\nThe first is unlikely, because the approved answers almost certainly contain some mistakes, and you would have had to make the very same mistakes on your own. Mapmakers plant small deliberate errors in their maps for this reason: when a rival map has the same errors, it was copied.",
+      "e": "Someone who claims they independently decided in 1972 that bell-bottom jeans were a great idea."
+     },
+     {
+      "t": "You'd have fit in anywhere",
+      "l": "A person who believes everything they're supposed to now would probably have believed whatever was expected in any other time and place too.",
+      "b": "Graham asks the conformist to imagine growing up among slave-owning planters before the American Civil War, in 1930s Germany, or among the Mongols in 1200. Someone who goes along with today's consensus has little reason to think they would have resisted those."
+     },
+     {
+      "t": "Unsayable thoughts are a sign of health",
+      "l": "Having thoughts you don't dare say out loud is not a flaw but evidence that you are actually thinking.",
+      "k": "join",
+      "b": "This is where the parts lead. Fashion is invisible, moral fashion looks like goodness, and agreeing with all of it means you copied the map, errors included. So the old ideal of being \"well-adjusted\", where any unspoken thought counted as a problem, gets things backward.\n\nThe real warning sign is having no such thoughts at all.",
+      "q": "Almost certainly, there is something wrong with you if you don't think things you don't dare say out loud.",
+      "p": "The Conformist Test"
+     }
+    ]
+   },
+   {
+    "t": "Five ways to find what you can't say",
+    "l": "Graham offers practical recipes for spotting the forbidden ideas of any era, so you don't have to rely on luck or a time machine.",
+    "c": [
+     {
+      "t": "Notice what gets people in trouble",
+      "l": "Look at statements people are punished for and ask whether they might be true, because obviously false claims rarely make anyone angry.",
+      "b": "The goal is not just forbidden ideas but forbidden ideas that are true, or at least open questions. Trouble is a good filter. Nobody is punished for saying 2 + 2 is 5. People get angry at claims they worry others might believe.\n\nHad Galileo said the people of Padua were ten feet tall, he would have been an amusing eccentric. Saying the earth goes round the sun was different, because the church knew it would set people thinking.",
+      "q": "I suspect the statements that make people maddest are those they worry might be true.",
+      "p": "Trouble"
+     },
+     {
+      "t": "Start from the labels",
+      "l": "Words like \"heresy\" or \"divisive\" are used to shut down an idea without saying it's false, so they point straight at ideas worth testing.",
+      "b": "Every era has labels that kill a statement before anyone asks whether it's true: \"blasphemy\" and \"heresy\" in the past, \"unamerican\" and \"improper\" later, \"inappropriate\" and \"divisive\" now. Once they lose their force they are only used ironically, but in their time they are weapons. In 1940, any argument against Churchill's war policy could be dismissed as \"defeatist\".\n\nThe method: take a current label, list the ideas it would be pinned on, and ask of each whether it might be true. Graham thinks the first ideas that come to mind won't be random. They are things you already noticed but didn't let yourself think. In one study, radiologists who missed a tumour on a scan had usually still paused their eyes on it.",
+      "e": "A politician who calls an opponent's claim \"divisive\" instead of showing it's wrong."
+     },
+     {
+      "t": "Compare with other times and places",
+      "l": "An idea that most societies thought harmless but ours treats as taboo is a good candidate for one of our mistakes.",
+      "b": "Some changes from the past are real progress, especially in hard sciences like physics. But on social questions much of the change is just fashion. Graham notes that the age of consent rises and falls like hemlines.\n\nPeople in the past were neither heroes nor barbarians. Their ideas were ideas reasonable people could hold. So comparing our beliefs against theirs, and against other living cultures (best done by visiting), turns up candidates.",
+      "q": "Any idea that's considered harmless in a significant percentage of times and places, and yet is taboo in ours, is a candidate for something we're mistaken about.",
+      "p": "Time and Space",
+      "e": "In the early 1990s Harvard told staff it was inappropriate to compliment a colleague's clothes, a rule that would seem odd in most cultures, where praising someone's outfit is polite."
+     },
+     {
+      "t": "Subtract the sheltered from the worldly",
+      "l": "Compare what a well-behaved, sheltered teenager believes with what a well-travelled adult knows, and the gap is roughly what we can't say.",
+      "b": "Adults give children a picture of the world that is not just simplified but cleaned up: no swear words, Santa Claus, a sense of how things ought to be. The result is that a well-raised teenager holds a nearly complete set of the current taboos in mint condition, untouched by experience.\n\nNow imagine someone who has been a mercenary, a doctor in Nepal and a nightclub manager. Ask what he believes that would shock her.",
+      "q": "He knows the world; she knows, or at least embodies, present taboos. Subtract one from the other, and the result is what we can't say.",
+      "p": "Prigs"
+     },
+     {
+      "t": "Understand how taboos get made",
+      "l": "If you know the machinery that produces moral fashions, you can predict what it is making unsayable right now.",
+      "c": [
+       {
+        "t": "Nervous groups create taboos",
+        "l": "Taboos come from groups strong enough to enforce them but insecure enough to need them.",
+        "b": "Clothing fashions often start by accident, as when Charles VIII's six-toed foot made broad shoes fashionable. Moral fashions are more often made on purpose, by a group that doesn't want something said.\n\nA confident group needs no protection, which is why mocking the English is fine. A tiny group can't enforce anything. The sweet spot is in between. Copernicus dedicated his book to the pope without trouble, but Galileo was punished for the same ideas because by then the church, in the Counter-Reformation, felt under threat.",
+        "q": "That's where you'll find a group powerful enough to enforce taboos, but weak enough to need them.",
+        "p": "Mechanism"
+       },
+       {
+        "t": "Losers' ideas become wrong",
+        "l": "Power struggles get dressed up as battles of ideas, so whatever the losing side believed becomes discredited along with it.",
+        "b": "It's easier to get people to fight for an idea than for wealth, so struggles are always presented as being about principles. The English Reformation was mostly about money and power but was framed as saving English souls from Rome.\n\nWhen a side wins, its ideas are treated as proven right. We remember World War II as freedom defeating totalitarianism and forget the Soviet Union also won. The reverse also holds.",
+        "q": "there is nothing so wrong as the principles of the most recently defeated opponent.",
+        "p": "Mechanism",
+        "e": "Realistic painting fell out of favour partly because both Hitler and Stalin approved of it."
+       },
+       {
+        "t": "Ambition starts it, fear spreads it",
+        "l": "Cool early adopters take up a moral fashion to stand out, then a much larger crowd follows because they're afraid of standing out.",
+        "b": "Here moral fashion works like clothing fashion. The first wave is self-consciously cool people who want to set themselves apart from the herd, often from their parents. The second, far bigger wave joins not to be noticed but to avoid being noticed."
+       },
+       {
+        "t": "Predict what the machine would forbid",
+        "l": "Ask which nervous groups want what silenced, which ideas lost recently, and what conformists are scared to say, and you find today's taboos.",
+        "k": "join",
+        "b": "The three parts become questions you can ask about the present:\n\n- From nervous groups: who is powerful but anxious, and what would they suppress?\n- From losers' ideas: what got tainted by ending up on the losing side of a recent struggle?\n- From ambition and fear: what would a cool person reject to differ from the previous generation, and what are ordinary people afraid of saying?\n\nGraham admits this misses taboos rooted deep in the past, but it catches many recent ones."
+       }
+      ]
+     },
+     {
+      "t": "Together the methods expose many taboos",
+      "l": "No single recipe finds everything, but combined they turn up a good number of ideas our era treats as unthinkable.",
+      "k": "join",
+      "b": "Each method covers a different blind spot. Trouble finds ideas someone has already been punished for. Labels find ideas too risky for anyone to voice yet. Comparing eras and cultures shows what is merely local. The sheltered teen shows the full set of current taboos in one place. Understanding the mechanism lets you predict new ones. Graham's aim is general recipes that would work in any era, not just a list of today's shocking opinions."
+     }
+    ]
+   },
+   {
+    "t": "Hunting heresies pays off",
+    "l": "Looking for forbidden ideas is worth the discomfort because it feeds curiosity, keeps you from being wrong, and trains the kind of mind that does great work.",
+    "c": [
+     {
+      "t": "Curiosity and not wanting to be wrong",
+      "l": "Graham wants to see forbidden things and decide for himself, and if his era believes nonsense he wants at least not to share it.",
+      "b": "His first two reasons are personal. He looked under rocks as a kid out of plain curiosity, and forbidden things make him most curious of all. And if our era, like every other, holds beliefs that will later seem ridiculous, he would like to know which ones, so he can avoid holding them."
+     },
+     {
+      "t": "Great ideas hide in the unthinkable",
+      "l": "Big breakthroughs often come from ideas others overlooked, and nothing is overlooked so thoroughly as an idea people are afraid to think.",
+      "b": "Natural selection is so simple that it's striking nobody proposed it earlier. Graham suggests the reason is obvious: it was dangerous to think. Even Darwin stepped carefully around what his theory implied, because he wanted to do biology, not fight charges of atheism.",
+      "q": "Great work tends to grow out of ideas that others have overlooked, and no idea is so overlooked as one that's unthinkable.",
+      "p": "Why"
+     },
+     {
+      "t": "Good scientists go looking for trouble",
+      "l": "The best scientists don't just ignore conventional wisdom, they hunt for where it breaks, because that's where new theories come from.",
+      "b": "Graham thinks scientists are bolder than other scholars, perhaps because truth is easier to check in science, or because the job demands brains rather than politics. Whatever the reason, he sees a link between intelligence and willingness to consider shocking ideas, partly because convention has less hold on smart people to begin with.",
+      "q": "A good scientist, in other words, does not merely ignore conventional wisdom, but makes a special effort to break it.",
+      "p": "Why"
+     },
+     {
+      "t": "In any field, the unsaid is an edge",
+      "l": "In every competitive field there are truths nobody dares say, and whoever sees them first can win big.",
+      "b": "Graham's example is the US car industry, which worried in public about its falling market share. To any outsider the cause was obvious: they made bad cars, for so long that the brands had become reasons not to buy. He suspects nobody inside dared say it, or they would have fixed it.",
+      "e": "Cadillac stopped being \"the Cadillac of cars\" around 1970, yet that was the one thing nobody in Detroit would say aloud."
+     },
+     {
+      "t": "A mind that can go anywhere",
+      "l": "Practising forbidden thoughts stretches the mind so that ordinary bold thinking becomes easy.",
+      "k": "join",
+      "b": "The reasons add up to one payoff. Curiosity keeps you looking, the wish not to be wrong keeps you honest, and the examples from Darwin, scientists and Detroit show that the biggest openings sit where others won't look.\n\nGraham compares it to stretching before a run: you push your body into positions more extreme than the run will need. If you can think thoughts that would make people's hair stand on end, the small steps people call \"innovative\" come easily."
+     }
+    ]
+   },
+   {
+    "t": "Think it, but don't say it",
+    "l": "Once you find something you can't say, usually the wise move is to keep it in your head and pick your public battles carefully.",
+    "c": [
+     {
+      "t": "Public fights become a distraction",
+      "l": "Defending a forbidden idea in public gets you labelled and dragged into endless arguments that eat your time.",
+      "b": "Graham imagines a future movement to ban the colour yellow, where anyone who likes yellow is denounced as a \"yellowist\". If you say there's nothing wrong with yellow, you become a yellowist too and spend your life arguing with anti-yellowists. That's fine if rehabilitating yellow is your life's work. Otherwise it just pulls you away from your real work.",
+      "q": "Argue with idiots, and you become an idiot.",
+      "p": "Pensieri Stretti"
+     },
+     {
+      "t": "Draw a line between thought and speech",
+      "l": "Anything goes inside your head, and nothing has to come out, because feeling you must say everything you think stops you from thinking freely.",
+      "b": "The key freedom is freedom to think, not to speak. If you believe you must voice every thought, you will avoid improper thoughts. So Graham does the opposite: he encourages the most outrageous thoughts he can imagine, and treats his head like a secret society whose doings stay inside.\n\nWhen Milton went to Italy in the 1630s, the diplomat Sir Henry Wootton advised him: *i pensieri stretti e il viso sciolto*, closed thoughts and an open face. Smile at everyone and keep your thoughts to yourself.",
+      "q": "The most important thing is to be able to think what you want, not to say what you want.",
+      "p": "Pensieri Stretti"
+     },
+     {
+      "t": "Silence isn't cowardice, it's triage",
+      "l": "Keeping quiet can feel cowardly, but there are so many forbidden things that saying all of them would leave no time for anything else.",
+      "b": "Graham admits that reading about groups harassing their critics makes part of him want to shout back. The problem is volume: every era has many heresies, and even when you aren't jailed for them, fighting them all would consume you. You'd have to turn into Noam Chomsky, a full-time dissenter."
+     },
+     {
+      "t": "Keep a few friends you can tell",
+      "l": "Secrecy costs you the ideas that come from discussion, so have a few trusted friends you can speak openly with.",
+      "b": "Talking about an idea produces more ideas, so total silence has a price. The fix is a small circle where heresy is safe. Graham adds that this doubles as a good test for choosing friends.",
+      "q": "The people you can say heretical things to without getting jumped on are also the most interesting to know.",
+      "p": "Pensieri Stretti"
+     },
+     {
+      "t": "Free in thought, selective in speech",
+      "l": "Protect your freedom to think by being choosy about what you say, and spend your public energy only on the battles that matter to you.",
+      "k": "join",
+      "b": "Each part feeds this rule. Public fights distract, so you choose few. The line between thought and speech keeps your thinking unafraid. Seeing silence as triage removes the guilt. Trusted friends give back the benefits of discussion that secrecy would cost."
+     }
+    ]
+   },
+   {
+    "t": "Fight zealots from a distance",
+    "l": "If you do want to push back against a moral panic, avoid a head-on clash and attack sideways, the way skirmishers harass an army with arrows.",
+    "c": [
+     {
+      "t": "Refuse the litmus test",
+      "l": "When zealots demand \"are you with us or against us?\", you can answer \"I haven't decided\", because hard questions don't need quick answers.",
+      "b": "Graham thinks the closed thoughts matter more than the open face. It may be enough to make clear you don't share the current zealotry without saying exactly where you differ. You don't owe zealots an answer on their terms.\n\nLarry Summers, put on the spot by a group, said he hadn't decided, and later explained, \"I don't do litmus tests.\" Many questions people get heated about are genuinely complicated."
+     },
+     {
+      "t": "Go up a level of abstraction",
+      "l": "Argue against censorship or labelling in general, and you can't be accused of the specific heresy being censored.",
+      "b": "Defending a banned book on principle avoids defending its contents. In the same way you can fight labels with meta-labels, words that name the habit of using labels to stop discussion.",
+      "q": "The spread of the term \"political correctness\" meant the beginning of the end of political correctness",
+      "p": "Viso Sciolto?"
+     },
+     {
+      "t": "Use metaphor",
+      "l": "Attack the thing through a story about something else, so your target has no way to answer back.",
+      "b": "Arthur Miller wrote *The Crucible*, a play about the Salem witch trials, to undermine the House Un-American Activities Committee, which was hunting suspected communists. He never mentioned the committee, so it couldn't respond. What could it do, defend the witch trials?",
+      "e": "To this day the committee's work is called a \"witch-hunt\", thanks to Miller's play."
+     },
+     {
+      "t": "Best of all, use humour",
+      "l": "Zealots have no sense of humour and can't answer a joke, so ridicule is the most effective weapon against them.",
+      "b": "Graham thinks Victorian prudishness was defeated mainly by being treated as a joke, and that political correctness, its later form, met the same fate. Miller himself later wished he had written an absurd comedy instead.",
+      "q": "They're as unhappy on the territory of humor as a mounted knight on a skating rink.",
+      "p": "Viso Sciolto?"
+     },
+     {
+      "t": "Never meet the main army head-on",
+      "l": "Every effective counterattack works by refusing the zealots' framing, so they can never pin you with their label.",
+      "k": "join",
+      "b": "The four tactics share one move: step outside the battlefield the zealots chose. Refusing the litmus test denies them a side to attack. Abstraction fights the practice, not the specific idea. Metaphor fights through a stand-in. Humour fights on ground where they can't fight back."
+     }
+    ]
+   },
+   {
+    "t": "Step back from the mob, and from yourself",
+    "l": "The only real defence against invisible moral fashion is to deliberately create distance, from the crowd and from your own reactions, and keep asking what can't be said.",
+    "b": "This is where the whole essay leads. The problem was fashion you can't see from inside. The methods for finding taboos, the reasons to look, and the advice on silence and skirmishing all depend on one skill: getting far enough outside your own era to see its fashions as fashions.",
+    "c": [
+     {
+      "t": "Open-minded people can't tell they aren't",
+      "l": "Everyone believes they're open-minded, so valuing open-mindedness is no proof you have it.",
+      "b": "A Dutch friend suggested Holland as a model of tolerance. It has long been a refuge for unpopular ideas, and Descartes did much of his thinking there. Yet the Dutch live surrounded by rules, and Graham wonders whether there is truly nothing they can't say.\n\nEven the prim suburban teenager thinks she's open-minded; she was taught to be. Everyone draws the line only at things that are \"really wrong\", and that line is exactly where fashion hides.",
+      "q": "When people are bad at math, they know it, because they get the wrong answers on tests. But when people are bad at open-mindedness they don't know it.",
+      "p": "ABQ"
+     },
+     {
+      "t": "Time gives distance, now you must make it",
+      "l": "Old fashions look absurd because time separates us from them, and to see current ones you have to stand back from the crowd on purpose.",
+      "b": "A new fashion makes the old one look ridiculous, like the far end of a pendulum's swing. For your own time there is no free distance, so you must create it. Stand as far from the mob as you can, watch what it does, and pay special attention when an idea is being suppressed.\n\nLabels are the biggest outside clue. If a statement is false, saying so is enough. If it isn't false, it shouldn't be suppressed. So a statement attacked as \"x-ist\" instead of as false signals that something is wrong.",
+      "q": "If a statement is false, that's the worst thing you can say about it.",
+      "p": "ABQ",
+      "e": "Web filters that block \"hate speech\": Graham asks what exactly that phrase covers, and who decides."
+     },
+     {
+      "t": "Discount society's moods like your own",
+      "l": "Just as adults learn to say \"never mind, I'm just tired,\" you can learn to recognise and discount moral fashion acting on your own thoughts.",
+      "b": "Watching the mob isn't enough; you have to watch yourself, especially when you hear yourself reaching for a label. A child angry from tiredness doesn't know why he's angry, while an adult can step back and see it. Graham thinks the same move can be extended to the moods of a whole society.\n\nIt's harder, because now you're working against social customs instead of with them.",
+      "q": "Few encourage you to continue to the point where you can discount society's bad moods.",
+      "p": "ABQ"
+     },
+     {
+      "t": "Always be questioning",
+      "l": "Since you can't escape your own era, the only defence is to keep asking what can't be said, and why.",
+      "k": "join",
+      "b": "The parts close the loop. Because open-mindedness is blind to itself, you can't trust your feeling of being fair. Because time won't give you distance, you must build it by watching the crowd and its labels. Because fashion works on you too, you must watch your own reactions. What remains is a habit, not a conclusion: keep asking the two questions the essay ends on.",
+      "q": "How can you see the wave, when you're the water? Always be questioning.",
+      "p": "ABQ"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

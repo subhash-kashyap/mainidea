@@ -1,0 +1,274 @@
+{
+ "slug": "pg-notnot",
+ "title": "Why to Not Not Start a Startup",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2007, based on talks at Startup School and the Berkeley CSUA. The text has no page or section markers, so citations name the essay's introduction, its sixteen numbered reasons (shown as §1 to §16), or its closing.",
+  "url": "https://paulgraham.com/notnot.html"
+ },
+ "tree": {
+  "t": "Most reasons not to start a startup are bogus",
+  "l": "If you split your hesitation about starting a company into its separate reasons, most fall apart, and the job you'd take instead turns out to be just a habit.",
+  "b": "Graham notices a puzzle. Almost everyone Y Combinator funds prefers the startup to a regular job, and a good share get rich, yet most capable programmers still go **straight from college to cubicle**.\n\nHis answer is that people carry a tangle of doubts they never examine. So he goes through sixteen of them one at a time. He sorts them into ones that are mostly imagined, a few that are real, and the biggest one of all, which is that a job is simply the default.",
+  "q": "Instead of telling you \"come on, you can do it\" I'm going to consider all the reasons you aren't doing it, and show why most (but not all) should be ignored.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Two years into Y Combinator, Graham had data showing that founders rarely regret trying, even when they fail.",
+    "k": "context",
+    "b": "Y Combinator's first batch, in summer 2005, had eight startups. About half did well: Reddit merged with Infogami, another company was acquired, and Loopt was thriving.\n\nThe failures weren't grim either. Kiko was crushed by Google Calendar, sold its software on eBay, and its founders went on to start Justin.TV. Graham turned these observations into talks at Startup School and Berkeley's computer science club in 2007.",
+    "q": "So here is an even more striking statistic: 0% of that first batch had a terrible experience.",
+    "p": "Introduction"
+   },
+   {
+    "t": "Break uncertainty into its parts",
+    "l": "A vague feeling of not being sure is really several separate reasons mixed together, and you can only judge it by pulling them apart.",
+    "q": "The way to deal with uncertainty is to analyze it into components.",
+    "p": "Introduction",
+    "c": [
+     {
+      "t": "Hesitating is normal, even a good sign",
+      "l": "Many of the best founders were unsure, and some only applied at the last minute.",
+      "b": "Larry Page and Sergey Brin hesitated before Google, and so did Jerry Yang and David Filo before Yahoo. Several of YC's most successful startups decided to apply only hours before the deadline. Being unsure puts you in good company.",
+      "q": "I'd guess the most successful startups are the ones started by uncertain hackers rather than gung-ho business guys.",
+      "p": "Introduction"
+     },
+     {
+      "t": "Weigh each doubt separately",
+      "l": "Some of your reasons are justified and some are bogus, and you can't tell which kind dominates until you list them.",
+      "b": "Most reluctant people have about eight reasons swirling together and don't know which are biggest. Unless you know the proportion of real to imagined, you can't tell whether your overall doubt deserves respect.",
+      "e": "Someone nervous about a new city might find that 'too expensive' is real while 'I won't make friends' is just fear."
+     },
+     {
+      "t": "An honest pep talk runs in reverse",
+      "l": "Graham has a reason to be truthful, so he argues by knocking down objections rather than cheering you on.",
+      "b": "Most confidence sellers are paid once you buy the book or the seminar. Graham's incentive is the opposite: if he talks the wrong people into applying, he has to read their applications and fund their failures. So he works through the negatives and admits which ones are real.",
+      "q": "Whereas if I encourage people to start startups who shouldn't, I make my own life worse.",
+      "p": "Introduction"
+     },
+     {
+      "t": "A checklist to test your own doubts",
+      "l": "Taken together, these steps turn a fog of reluctance into a list you can check, one reason at a time.",
+      "k": "join",
+      "b": "Knowing that doubt is normal makes it safe to look at. Splitting it into parts lets you weigh each one. Graham's honest, negative approach supplies a verdict on each part, so readers can mark their own doubts as real or bogus."
+     }
+    ]
+   },
+   {
+    "t": "Doubts about yourself mostly don't hold",
+    "l": "Feeling too young, green, unmotivated, dim or ignorant of business is usually not a real barrier.",
+    "c": [
+     {
+      "t": "Adulthood counts, not age",
+      "l": "You're old enough once you've crossed the line into acting like an adult, whatever your birthday says.",
+      "b": "Sam Altman was 19 when YC funded him and seemed to have \"a 40 year old inside him.\" Graham names two tests adults use:\n\n- **No kid flake reflex.** Kids can say \"I can't do it\" and get let off. Adults can't.\n- **Calm under challenge.** A kid answers \"that's a stupid idea\" by slinking off or rebelling, and both admit the other person is in charge. An adult just asks why.",
+      "q": "The adult response to \"that's a stupid idea,\" is simply to look the other person in the eye and say \"Really? Why do you think so?\"",
+      "p": "§1 Too young"
+     },
+     {
+      "t": "A startup cures inexperience fastest",
+      "l": "If you're too inexperienced to start a startup, starting one is the quickest way to gain experience.",
+      "b": "Graham once advised waiting until 23 and working somewhere first. The Kiko founders changed his mind: they made many mistakes, but a year later they were formidable. A normal job can make you a **tame animal** who thinks he needs an office and a product manager to tell him what to build.",
+      "q": "So, paradoxically, if you're too inexperienced to start a startup, what you should do is start one.",
+      "p": "§2 Too inexperienced"
+     },
+     {
+      "t": "Determination grows once you start",
+      "l": "Determination is the best predictor of success, and most hackers have more of it than they think.",
+      "b": "Founders who would once have been thrilled to sell for $2 million become set on world domination as they get used to running a company. The test is whether you already drive your own projects instead of only doing what you're told.",
+      "q": "I'd say the test is whether you're sufficiently driven to work on your own projects.",
+      "p": "§3 Not determined enough"
+     },
+     {
+      "t": "Effort beats brains for most startups",
+      "l": "Most companies need hard work far more than genius, so worrying you're not smart enough is usually a sign you are.",
+      "b": "Some products, like Mathematica, need deep math. Most do mundane things. Silicon Valley's cult of smartness hides this, though a visit to the rich parts of New York or LA would cure it. If in doubt, write enterprise software: those companies are really sales companies, and sales runs on effort.",
+      "q": "If you're smart enough to worry that you might not be smart enough to start a startup, you probably are.",
+      "p": "§4 Not smart enough"
+     },
+     {
+      "t": "Build what people want, money follows",
+      "l": "You don't need business knowledge at first, because almost every startup that makes something popular finds a way to make money from it.",
+      "b": "Acquirers say privately that they buy startups for strategic value, meaning users love the product, not for revenue. Critics call Graham a pied piper, and he takes the controversy as a good sign. Truths most people reject are like **undervalued stocks**: start with them and you have the field to yourself. So seek ideas that would be popular but look hard to profit from.",
+      "q": "The most valuable truths are the ones most people don't believe. They're like undervalued stocks.",
+      "p": "§5 Know nothing about business"
+     },
+     {
+      "t": "Be an adult who makes things",
+      "l": "Strip away the self-doubts and what's left is one question: do you act on your own and keep building when it's hard?",
+      "k": "join",
+      "b": "Age reduces to adult behaviour. Experience is something the startup gives you. Determination shows up as self-started projects. Smarts matter less than effort, and business skill matters less than making something people love. All five point to the same trait: an independent person who builds things and doesn't flake."
+     }
+    ]
+   },
+   {
+    "t": "Outside obstacles are mostly imagined",
+    "l": "Fears about lacking an idea, running out of room, failing in public or upsetting your parents shrink under a close look.",
+    "c": [
+     {
+      "t": "Founders matter more than ideas",
+      "l": "Startups change their idea so much that the people count far more than the plan they begin with.",
+      "b": "In an average YC startup, Graham guesses 70% of the idea is new after three months. So YC began letting people apply with no idea at all, judged mainly on what cool things they'd made.\n\nIf you do need an idea, find something missing in your own life and fix it, however narrow it seems. Steve Wozniak built a computer for himself.",
+      "q": "A need that's narrow but genuine is a better starting point than one that's broad but hypothetical.",
+      "p": "§7 No idea"
+     },
+     {
+      "t": "There's no limit on startups",
+      "l": "Human wants keep growing, so there is always more work for small companies to do.",
+      "b": "Nobody thinks there's a cap on jobs at 1000-person companies, so why a cap on 5-person ones? Medieval kings would have found central heating an effeminate luxury, and our descendants will take for granted things we'd find shocking. As for \"Google can only buy so many,\" acquirers buy value, and markets evolve to absorb whatever value exists.",
+      "q": "There is no absolute standard for material wealth.",
+      "p": "§8 No room for more startups"
+     },
+     {
+      "t": "Failing costs little and carries no stigma",
+      "l": "Expect the startup to fail, because a serious attempt that fails still looks good to employers and investors.",
+      "b": "Big company managers told Graham they'd rather hire someone who tried a startup and failed than someone who spent the same years at a big company. Investors don't mind either, unless you failed through laziness. In America companies are disposable.",
+      "q": "Hope for the best, but expect the worst. In the worst case, it will at least be interesting.",
+      "p": "§13 Fear of uncertainty"
+     },
+     {
+      "t": "Parents fight the last war",
+      "l": "Parents push safe careers partly from excess caution and partly from outdated ideas of prestige.",
+      "b": "Parents share more of their kids' bad luck than good, so they lean cautious. But reward tracks risk, so shielding kids from risk also shields them from reward. And \"be a doctor\" dates from an era when doctors, Mercedes 450SLs and tennis formed a golden triangle.\n\nGraham's fix: treat parental wishes like **feature requests**. Work out what they actually need, then find a better way to give it.",
+      "q": "So by protecting their kids from risk, parents are, without realizing it, also protecting them from rewards.",
+      "p": "§15 Parents want you to be a doctor"
+     },
+     {
+      "t": "The world leaves plenty of room to try",
+      "l": "Ideas can be found or changed, demand never runs out, failure is forgiven, and parents mostly want you to thrive.",
+      "k": "join",
+      "b": "Each outside barrier turns out to be softer than it looks. The idea is the most changeable part, the market is unlimited, the downside is mild, and family objections can be met by giving parents what they really want. Together they mean the world is not what stands in the way."
+     }
+    ]
+   },
+   {
+    "t": "A few reasons are real",
+    "l": "Lacking a cofounder, supporting a family, already being rich, wanting freedom, or needing to be told what to do are genuine reasons to wait.",
+    "c": [
+     {
+      "t": "Get a cofounder before anything else",
+      "l": "A startup is too heavy for one person, and every investor agrees you need a partner.",
+      "b": "If no one near you wants to start a company, move. If no one likes your idea, switch ideas. You need to have worked with someone to know if they'd make a good cofounder, which is why school, full of potential partners, is the best place to find one.",
+      "q": "A startup is too much for one person to bear.",
+      "p": "§6 No cofounder"
+     },
+     {
+      "t": "A family makes the risk too big",
+      "l": "Graham won't advise parents with dependents to found startups, but there are safer partial routes.",
+      "b": "Two options: start a consulting business and slowly turn it into a product company (rarely works, but you're never without income), or join a young startup as an early employee, which carries a share of a founder's highs and lows.",
+      "q": "You'll be roughly 1/n^2 founder, where n is your employee number.",
+      "p": "§9 Family to support"
+     },
+     {
+      "t": "Wealth removes the reason to suffer",
+      "l": "If you don't need the money, the years of stress and grind are hard to justify.",
+      "b": "This is Graham's own excuse. A startup can't be done half-heartedly. Still, rich people who like to work find that interesting colleagues need paid work, which Graham thinks drives many serial entrepreneurs and is part of why he loves YC.",
+      "q": "What makes a good startup founder so dangerous is his willingness to endure infinite schleps.",
+      "p": "§10 Independently wealthy"
+     },
+     {
+      "t": "Not ready to commit for years",
+      "l": "A successful startup takes three or four years, though a job usually swallows as much time.",
+      "b": "Graham valued freedom above all in his twenties, and travelling or playing in a band is a fine reason to skip a startup. But people who take a regular job often stay as long as a startup would last, with less spare time than expected.",
+      "q": "So if you're ready to clip on that ID badge and go to that orientation session, you may also be ready to start that startup.",
+      "p": "§11 Not ready for commitment"
+     },
+     {
+      "t": "Needing to be told what to do",
+      "l": "In a good small startup nobody gives orders, so people who need structure should stay away.",
+      "b": "Until about twelve people, everyone just does what needs doing. Think of a soccer team: David Beckham said Real Madrid's players from eight countries had no language trouble because they were all so good they never had to talk.",
+      "q": "If you'd bristle at the suggestion that you aren't, then you probably are.",
+      "p": "§12 Need for structure"
+     },
+     {
+      "t": "The real limits argue for starting young",
+      "l": "The genuine obstacles mostly grow with age, so the answer is to start while you're young and free.",
+      "k": "join",
+      "b": "Cofounders are plentiful in school and scarce a few years later. Families arrive with time. Wealth, the urge for freedom and the need for structure belong to particular people or phases. Graham draws the same lesson twice: start when partners are around and nobody depends on you.",
+      "q": "The real lesson to draw from this is not how to find a cofounder, but that you should start startups when you're young and there are lots of them around.",
+      "p": "§6 No cofounder"
+     }
+    ]
+   },
+   {
+    "t": "A job is just the default",
+    "l": "The strongest reason people take jobs is that nobody really chooses to: it's what everyone does.",
+    "c": [
+     {
+      "t": "Graduates don't know what they're avoiding",
+      "l": "Summer internships hide what real jobs are like: boring work and having to show up and pretend.",
+      "b": "Tech companies hire students to recruit them, not to get work out of them. A real job means earning your keep on mostly dull work, and worst of all being present at set hours even when you have no wish to work. In a startup work and life blend. Nap at your desk and your cofounders just assume you were tired.",
+      "q": "But you never have to pretend to.",
+      "p": "§14 Don't realize what you're avoiding"
+     },
+     {
+      "t": "Defaults act without our choosing",
+      "l": "Defaults are powerful exactly because they slip past conscious decision.",
+      "q": "Defaults are enormously powerful, precisely because they operate without any conscious choice.",
+      "p": "§16 A job is the default",
+      "e": "Most people keep their phone's preinstalled apps not because they compared them, but because they were already there."
+     },
+     {
+      "t": "The job is only a century old",
+      "l": "Earning a living through employment has been the norm for only about a hundred years, after ages of farming.",
+      "b": "To nearly everyone, \"need money, get a job\" feels like a law of nature. Historically it's young, and young customs change fast.",
+      "q": "It's a bad plan to treat something only a hundred years old as an axiom.",
+      "p": "§16 A job is the default"
+     },
+     {
+      "t": "An unchosen, recent habit can be broken",
+      "l": "Because the job feels natural but is neither chosen nor ancient, it is open to change.",
+      "k": "join",
+      "b": "People drift into jobs without knowing their downsides, through the pull of a default, following a custom that's barely a century old. Seen this way, a job is not the safe baseline it seems but a habit that might be ending."
+     }
+    ]
+   },
+   {
+    "t": "Startups may be the next great economic shift",
+    "l": "Startups may mark a change in how wealth is created as big as the move from farming to manufacturing.",
+    "k": "join",
+    "b": "Each part above clears ground for this. Once the doubts are sorted, the remaining barrier is the default of the job, and Graham suggests that default may be giving way, just as farming once did. That's why he cares about startups beyond the money they make.",
+    "q": "They may represent one of those rare, historic shifts in the way wealth is created.",
+    "p": "§16 A job is the default",
+    "c": [
+     {
+      "t": "Leaving the farm once seemed insane",
+      "l": "Medieval serfs could have run to the cities but mostly stayed, because leaving felt wildly risky.",
+      "b": "Around the year 1000 in Europe, no guards kept serfs on their manors. What held them was fear: leave your land and everyone you know for a city of three or four thousand strangers? How would you eat? Today living by our wits is normal. Even Larry and Sergey, who urge you to work for them, never took jobs themselves.",
+      "q": "What prevented most serfs from leaving was that it seemed insanely risky.",
+      "p": "§16 A job is the default"
+     },
+     {
+      "t": "Jobs may someday look like serfdom",
+      "l": "Future people may pity office workers the way we pity peasants tied to their fields.",
+      "b": "Commuting to a cubicle, obeying a boss who says \"take a seat\" and you sit, asking permission to ship software: Graham imagines these looking as grim as owing your surplus to lords and priests.",
+      "q": "Imagine being sad on Sunday afternoons because the weekend was almost over, and tomorrow you'd have to get up and go to work.",
+      "p": "§16 A job is the default"
+     },
+     {
+      "t": "Speeding the shift is the real hack",
+      "l": "Graham's deeper goal at Y Combinator is not money but helping a rare historic change happen sooner.",
+      "b": "Making money through speculation interests him only as a puzzle. Startups matter because they may be one of the handful of great economic shifts in human history. YC needs to make money so it can keep going, but that isn't the main goal.",
+      "q": "It would be an amazing hack to make one happen faster.",
+      "p": "Closing"
+     },
+     {
+      "t": "Young hackers can join history early",
+      "l": "If startups are the new way to make a living, a hesitant young hacker who leaps is an early mover, not a reckless one.",
+      "k": "join",
+      "b": "Serfs who left looked crazy and turned out to be ahead of their time. If jobs may come to look grim, and YC is trying to hurry the change along, then the person starting a startup today is like the serf heading for the city: taking what feels like a wild risk that later generations will see as the obvious move."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

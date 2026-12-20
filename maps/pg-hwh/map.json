@@ -1,0 +1,288 @@
+{
+ "slug": "pg-hwh",
+ "title": "How to Work Hard",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, June 2021. The text has no page numbers, so quotes are cited by part of the essay (Opening, Real work, Hours, Aiming, Choosing, Closing) or by endnote number.",
+  "url": "https://paulgraham.com/hwh.html"
+ },
+ "tree": {
+  "t": "Hard work is a system tuned by honesty",
+  "l": "Doing great work takes enormous effort, but effort only pays off when you keep honestly adjusting what you work on, how hard, and for how long.",
+  "b": "Graham starts from something that sounds obvious: great work needs hard work. What he has learned since childhood is that working hard on your own goals is far harder than working hard at school.\n\nThe essay walks through the pieces: knowing what real work is, how many hours to put in, where to aim, and what kind of work suits you. Each piece only works if you are honest with yourself about it.",
+  "q": "Working hard is not just a dial you turn up to 11.",
+  "p": "Closing",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham, a programmer, startup founder and essayist, looks back on what he has learned about effort since he was a schoolboy.",
+    "k": "context",
+    "b": "Graham co-founded Viaweb, an early startup, and later Y Combinator. By 2021 he spent his working days writing essays. He draws on both kinds of work, plus examples like Bill Gates, Lionel Messi, the novelist P. G. Wodehouse, the mathematician G. H. Hardy and Stripe founder Patrick Collison.\n\nIn an endnote he ties this essay to an earlier one, \"The Bus Ticket Theory of Genius\", where he named determination and interest as ingredients. Those two, he says, are what produce practice and effort."
+   },
+   {
+    "t": "Talent cannot replace effort",
+    "l": "There is no way to dodge hard work by being brilliant; the very best have both talent and huge effort.",
+    "c": [
+     {
+      "t": "Great work needs three ingredients",
+      "l": "Natural ability, practice and effort all matter, and the top work needs all three at once.",
+      "b": "With two of the three you can do pretty well. But the best work comes from people who are very able, have practiced a lot, and are trying very hard right now.",
+      "q": "There are three ingredients in great work: natural ability, practice, and effort.",
+      "p": "Opening"
+     },
+     {
+      "t": "Masters only look effortless",
+      "l": "When famous people seem to do things easily, it is because of years of practice and relentless work.",
+      "b": "As a kid Graham wondered if some people just glided. They don't. Bill Gates says he never took a day off in his twenties. Messi's coaches remember his dedication more than his talent. Wodehouse, who made writing look easier than anyone, rewrote sentences again and again into his seventies.\n\nSchool subjects that felt easy only felt that way because standards were low.",
+      "q": "makes one rewrite every sentence ten times. Or in many cases twenty times.",
+      "p": "Opening (Wodehouse at 74)",
+      "e": "A pianist who plays a hard piece casually has usually practiced it thousands of times."
+     },
+     {
+      "t": "Talent and drive are not opposites",
+      "l": "People half believe you have either talent or work ethic, but that is only because having both is so rare.",
+      "b": "Popular culture likes the gifted slacker and the plodding hard worker. Graham calls this a \"faint xor\", meaning a hidden sense that you get one or the other. The real reason is arithmetic: if each trait is rare, people with both are much rarer, so most people you meet have more of one than the other.",
+      "q": "If great talent and great drive are both rare, then people with both are rare squared.",
+      "p": "Opening"
+     },
+     {
+      "t": "Effort is the lever you control",
+      "l": "Since you can't change your natural talent, doing great work comes down in practice to working very hard.",
+      "k": "join",
+      "b": "The three ingredients say you need ability. The masters show that even the most able still work enormously. The false choice between talent and drive falls away. What is left in your hands is effort, so that is where the rest of the essay goes.",
+      "q": "in practice doing great work, insofar as you can, reduces to working very hard.",
+      "p": "Opening"
+     }
+    ]
+   },
+   {
+    "t": "Learn to work without being told",
+    "l": "School teaches effort toward clear goals set by others, but great work means driving yourself toward real goals you choose.",
+    "c": [
+     {
+      "t": "School discipline is the easy part",
+      "l": "Working hard toward set goals just means not lying to yourself, not procrastinating, not drifting and not quitting.",
+      "b": "Graham thinks even young children can manage this level of discipline if they want it. He notes that putting things off is itself a way of lying to yourself, a thread the whole essay picks up later.",
+      "q": "not to procrastinate (which is a form of lying to yourself)",
+      "p": "Opening"
+     },
+     {
+      "t": "Idleness should feel wrong",
+      "l": "The first step is feeling you should be working even when nobody is asking you to.",
+      "b": "For Graham, not working now sets off alarm bells. The childhood pleasure of learning something new turned, as he grew, into disgust at not achieving anything. His one dateable moment was giving up TV at 13. Patrick Collison remembers wondering at 13 or 14 why he was wasting his summer.\n\nIn a note he adds that this holds over days, not hours: an idea may arrive in the shower, but only because you worked hard the day before.",
+      "q": "I can't be sure I'm getting anywhere when I'm working hard, but I can be sure I'm getting nowhere when I'm not, and it feels awful.",
+      "p": "Real work"
+     },
+     {
+      "t": "School gives a fake picture of work",
+      "l": "Subjects get so distorted when taught to kids that they barely resemble what real practitioners do.",
+      "b": "This was the biggest obstacle to Graham getting serious: school made work look boring and pointless. Hardy only learned what mathematics really was when he read a serious textbook in college. Before that, maths meant exams and beating other boys.\n\nSports, Graham notes, are the one school activity that matches the adult version.",
+      "q": "I thought of mathematics in terms of examinations and scholarships: I wanted to beat other boys",
+      "p": "Real work (Hardy)"
+     },
+     {
+      "t": "Some work is bogus by nature",
+      "l": "Apart from school, some jobs and even whole fields are busywork, and you have to learn to see through them.",
+      "b": "This is the second kind of fakeness. It isn't caused by simplifying for children. It is built into certain kinds of work, even in college, where Graham says whole departments are pointless.",
+      "q": "you have a choice of pretending to do something serious, or seriously doing something pretend.",
+      "p": "Note 3"
+     },
+     {
+      "t": "Desire fits real work once you see it",
+      "l": "Once you learn what real work looks like, the wish to work clicks into place.",
+      "k": "join",
+      "b": "Discipline is easy, the inner pull to work grows on its own, and once you discount school's distortions and inherently bogus jobs, you can see real work. Graham says it has a kind of solidity: it isn't all grand, but it all feels necessary. Most people must learn what work is before they can love it.\n\nKnowing what you want to work on doesn't mean you can do it right away, but it tells you which way to nudge your life.",
+      "q": "my desire to do it slotted into it as if they'd been made for each other.",
+      "p": "Real work"
+     }
+    ]
+   },
+   {
+    "t": "Tune the daily dose",
+    "l": "More hours is not always better, so you have to keep finding how much work keeps the quality high.",
+    "c": [
+     {
+      "t": "Find the limit by crossing it",
+      "l": "Past a certain number of hours the work gets worse, and you only learn where that point is by going past it.",
+      "b": "The limit depends on the person and the kind of work. For hard writing or programming, Graham's limit is about five hours a day. Running a startup, he could work all the time, at least for three years.\n\nIn a note he points out a side effect: if intense work has a lower daily limit, parents with less time can switch to harder problems.",
+      "q": "The only way to find the limit is by crossing it.",
+      "p": "Hours"
+     },
+     {
+      "t": "Overworking is a form of showing off",
+      "l": "Working past your limit is nothing to admire; it gives worse results for vanity's sake.",
+      "b": "You need honesty both ways: noticing when you are lazy and when you are overdoing it. Graham dislikes cultures of performative hard work because they mock something important and wear people out on things that don't matter.",
+      "q": "You're not merely getting worse results, but getting them because you're showing off",
+      "p": "Hours"
+     },
+     {
+      "t": "Judge effort and quality constantly",
+      "l": "Finding the right level is not done once; you keep checking how hard you're trying and how well it's going.",
+      "b": "Both the difficulty of the task and your own ability change from hour to hour. So the check is continuous, like a driver watching the road instead of setting a speed once and closing their eyes.",
+      "q": "Finding the limit of working hard is a constant, ongoing process, not something you do just once.",
+      "p": "Hours"
+     },
+     {
+      "t": "Push to start, then momentum carries",
+      "l": "Trying hard rarely means forcing yourself all day; you mostly push at the start or when stuck, then something keeps you going.",
+      "b": "What keeps you going depends on the work. At Viaweb it was fear of failure, a beast always chasing him, so he barely procrastinated. Startups fail in a way that is decisive and public. With essays, it's the flaws: once he starts, some error or gap is always pulling him on.\n\nBetween essays he dithers for days, like a dog circling before it lies down.",
+      "q": "there's always some error or omission already pushing me.",
+      "p": "Hours"
+     },
+     {
+      "t": "Effort is measured by quality, not hours",
+      "l": "The right amount of work is the most you can do without the results getting worse.",
+      "k": "join",
+      "b": "The limit tells you where quality drops. Refusing to overwork keeps you below it. Constant checking tracks it as it moves. Momentum means you don't burn willpower getting there. Together they turn hard work from a number of hours into a steady watch on the quality of what you make."
+     }
+    ]
+   },
+   {
+    "t": "Aim at the hard core",
+    "l": "Most problems have a difficult, important center ringed by easier stuff, and working hard means heading toward that center.",
+    "c": [
+     {
+      "t": "Each day, aim near the center",
+      "l": "On any single problem, work as close to its hard heart as you can without getting stuck.",
+      "b": "Some days you can only manage the easy edges, and that's fine. The point is the direction you keep leaning in.",
+      "q": "you should always be aiming as close to the center as you can without stalling.",
+      "p": "Aiming",
+      "e": "Writing a program, you fix the core algorithm before polishing the button colors."
+     },
+     {
+      "t": "Across a life, choose ambitious problems",
+      "l": "Deciding what to do with your life also has a hard core, so now and then you make big moves toward more ambitious work.",
+      "b": "The same rule works at two scales: small daily adjustments within a problem, and rare lifetime adjustments about which kind of work to do at all."
+     },
+     {
+      "t": "The real center, not the consensus",
+      "l": "What experts agree is most important is often wrong, and seeing that correctly is a chance to do something new.",
+      "q": "By center, though, I mean the actual center, not merely the current consensus about the center.",
+      "p": "Aiming"
+     },
+     {
+      "t": "Look for hard things that are easy for you",
+      "l": "If an ambitious problem happens to be easier for you, through your skills, a new approach or sheer excitement, take it.",
+      "b": "Ambitious work is usually harder, and you shouldn't pretend otherwise. But difficulty is not a perfect guide. A problem that is a bargain for you is a great find.",
+      "q": "Some of the best work is done by people who find an easy way to do something hard.",
+      "p": "Aiming"
+     },
+     {
+      "t": "Ambition, not difficulty, sets direction",
+      "l": "Point yourself at what truly matters most, and treat difficulty as a cost to face rather than a goal.",
+      "k": "join",
+      "b": "Daily aim and lifetime choice both lean toward the center. Doubting the consensus makes sure it is the real center. Looking for bargains stops you mistaking pain for importance. The result is effort spent where it counts most."
+     }
+    ]
+   },
+   {
+    "t": "Find the work you are suited for",
+    "l": "You also need to work out which kind of real work fits you, and that depends more on your interests than your talents.",
+    "c": [
+     {
+      "t": "Interest beats talent",
+      "l": "Being suited to work depends more on what grips you than on what you happen to be good at.",
+      "b": "Being 7 feet tall doesn't mean you must play basketball. Deep interest drives effort that discipline alone can't.",
+      "q": "A deep interest in a topic makes people work harder than any amount of discipline can.",
+      "p": "Choosing"
+     },
+     {
+      "t": "Interests are slow and easily faked",
+      "l": "Interests can take until your twenties to show up, and money, status or parents can pass for them.",
+      "b": "Talents are fewer and get judged early. Interests are subtle, and the topic may not even exist yet when you're young. Ask whether you really like x, or want money, admiration, or to please your parents.\n\nIn a note Graham says aiming to make lots of money is fine, even wanting money for itself. The danger is letting money quietly bend your sense of what you find interesting.",
+      "q": "The thing to avoid is unconsciously letting the need for money warp your ideas about what kind of work you find most interesting.",
+      "p": "Note 8"
+     },
+     {
+      "t": "Not everyone has a calling",
+      "l": "Some people know their work from childhood, but others wander all their lives, and that's normal.",
+      "b": "Movies and simplified biographies suggest everyone has a calling waiting to be found. Mozart fits that story. Newton doesn't: he moved restlessly between maths, physics, alchemy and theology. Looking back we can pick out his calling, but that is hindsight bias, the habit of seeing past outcomes as obvious.",
+      "q": "There was no voice calling to him that he could have heard.",
+      "p": "Choosing"
+     },
+     {
+      "t": "Whether to switch is part of working",
+      "l": "For people whose lives don't settle, deciding whether to stay in a field is a constant third check alongside effort and results.",
+      "b": "The rule sounds simple: if you work hard and don't get good enough results, switch. Doing it is very hard.",
+      "c": [
+       {
+        "t": "Give it time, but how much?",
+        "l": "You shouldn't quit after one bad day, yet there's no clear rule for how long to wait, even when good work turns bad.",
+        "q": "If you're working hard but not getting good enough results, you should switch.",
+        "p": "Choosing"
+       },
+       {
+        "t": "Determination fights itself",
+        "l": "The more determined you are, the harder it is to quit, because your instinct says to just try harder.",
+        "b": "Dropping one project at a dead end is easier than abandoning a whole type of work. Graham compares this to the Spanish Flu, where the body's own defenses did the damage. And who can say trying harder isn't right?",
+        "q": "Like a Spanish Flu victim, you're fighting your own immune system",
+        "p": "Note 9"
+       },
+       {
+        "t": "Good results are hard to recognize",
+        "l": "In new territory you may not even know what success looks like, and history is full of people who misjudged their own work.",
+        "p": "Choosing"
+       },
+       {
+        "t": "Direction stays an open equation",
+        "l": "Where to work gets solved alongside how hard and how well, never fully settled in advance.",
+        "k": "join",
+        "b": "Patience, stubbornness and uncertain results each blur the decision. So for restless people, choosing the work is not a step before hard work but one of several equations solved together, all the time."
+       }
+      ]
+     },
+     {
+      "t": "Interest is the best test of worth",
+      "l": "Whether you find something interesting is the most accurate guide to whether it's worth working on.",
+      "k": "join",
+      "b": "Interest drives effort better than talent. Once you strip out fake motives, admit that callings are rare and that switching is always on the table, you need some test for what to keep doing. It sounds subjective, but you are the one closest to the work, and interest is the best predictor of importance you have. It works only if you are honest about it.",
+      "q": "what's a better predictor of its importance than whether it's interesting?",
+      "p": "Choosing"
+     }
+    ]
+   },
+   {
+    "t": "Honesty keeps the whole system tuned",
+    "l": "Every part of working hard depends on seeing yourself clearly, and if you do, the rest falls into place.",
+    "k": "join",
+    "b": "Effort is the lever you control. Learning what real work is, dosing it by quality, aiming at the true core and following real interest are the settings on that lever. Each setting only works if you tell yourself the truth.",
+    "c": [
+     {
+      "t": "Not a dial but a network",
+      "l": "Working hard means tuning many linked settings at once, not just turning effort up.",
+      "b": "Graham's list: understand the shape of real work, see what kind suits you, aim at its true core, judge moment to moment what you can do and how it's going, and work as many hours as you can without hurting quality."
+     },
+     {
+      "t": "Honesty at every checkpoint",
+      "l": "At each step, from procrastinating to overworking to choosing a field, the trap is lying to yourself.",
+      "b": "Procrastination is self-deception. Finding the hours limit needs honesty about both laziness and showing off. Real interest must be told apart from money and status. Even the interest test fails if you fool yourself.",
+      "q": "how at each point it depends on being honest with yourself.",
+      "p": "Closing"
+     },
+     {
+      "t": "Too complicated to trick",
+      "l": "You can't game so many linked judgments with a simple rule or a show of effort.",
+      "b": "A single dial could be faked with long hours. A web of quality checks, aim and interest can't.",
+      "q": "This network is too complicated to trick.",
+      "p": "Closing"
+     },
+     {
+      "t": "Clear sight lets it shape itself",
+      "l": "If you stay honest and clear-eyed, the system settles into its best form on its own, and you become unusually productive.",
+      "k": "join",
+      "b": "Because the network has too many parts to manage by force, you don't manage them one by one. Honesty at each checkpoint keeps each setting right, and the whole thing finds its own best shape.",
+      "q": "if you're consistently honest and clear-sighted, it will automatically assume an optimal shape",
+      "p": "Closing"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

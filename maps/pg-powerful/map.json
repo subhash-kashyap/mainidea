@@ -1,0 +1,296 @@
+{
+ "slug": "pg-powerful",
+ "title": "Making Startups Powerful",
+ "author": "Paul Graham",
+ "year": "2026",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay with no page numbers. Citations give the paragraph number in the main text (para. N) or the endnote number (note N).",
+  "url": "https://paulgraham.com/powerful.html"
+ },
+ "tree": {
+  "t": "Make startups powerful, not merely profitable",
+  "l": "The most useful question for a startup is not how to earn more but how to become more powerful, and the only way a startup can gain power is by making customers' lives better.",
+  "b": "Graham contrasts two questions. \"How could this company make more money?\" tends to produce small, step-by-step improvements. \"How could this company be more powerful?\" sometimes reveals a version of the business that is worth a hundred times more.\n\n**Power** here means a strong position: being the place customers, money, data and other companies have to go through, and not being boxed in by anyone else. The essay lists many ways to get it, then names the one rule they all have to obey.",
+  "q": "Whereas thinking about how to make it more powerful will sometimes make it orders of magnitude more valuable.",
+  "p": "para. 1",
+  "e": "A small payments tool asks not \"how do we raise our fee?\" but \"could we become the marketplace where these payments happen?\"",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay collects the questions Graham asks founders during office hours at Y Combinator.",
+    "k": "context",
+    "b": "Graham co-founded Y Combinator (YC), which funds very young startups. In **office hours** a partner sits with founders and pushes on their idea. This essay is his list of the moves he keeps reaching for, with examples from YC companies like Stripe, Rippling and PayPal. He notes that YC itself turned out to have network effects nobody planned."
+   },
+   {
+    "t": "Become the hub others' effort feeds",
+    "l": "Arrange things so that customers, money and other companies all pass through you, and their activity adds to your value.",
+    "c": [
+     {
+      "t": "Own the customer, carry the money",
+      "l": "A company that deals with the end customer and handles the payments is stronger than one that just supplies a part.",
+      "b": "A **component supplier** makes one piece of someone else's product, and that other company controls the customer and the cash. Graham asks whether a startup can flip this so it holds the customer relationship and money flows through it.\n\nIn a note he applies this to AI: a company that routes **tokens** (the units AI models charge by) to customers is in effect putting money through itself, with the model makers as its suppliers. The open risk is that those model makers could swallow it, or swallow its customers.",
+      "q": "It's always good when money flows through you.",
+      "p": "para. 2",
+      "e": "A checkout service that sits between shoppers and stores sees every sale, while a company selling the store's card reader does not."
+     },
+     {
+      "t": "Let others build on you",
+      "l": "If other companies can build products on top of yours, all their work makes you more valuable too.",
+      "b": "The model is the **app store**: one company provides the base, and thousands of others create things that only make the base more useful. It works best combined with owning the customer and carrying the money.\n\nIf a full app store is out of reach, Graham suggests a smaller version: propose the **standard** for how products in a new field connect. Early in a field nobody has one yet, people badly want one, and the first proposal tends to win whoever made it.",
+      "q": "Then all their efforts to create valuable things make you more valuable too.",
+      "p": "para. 3",
+      "e": "Every new game made for a console gives people another reason to buy that console."
+     },
+     {
+      "t": "Hunt for network effects everywhere",
+      "l": "Look for ways each new user makes the product better for the others, even in businesses that don't seem to allow it.",
+      "b": "A **network effect** means a product gets more valuable as more people use it. Graham treats finding one as a challenge and says it works surprisingly often. When it does, it can change the whole idea.",
+      "q": "I treat it as a kind of challenge to see if there's a way to get network effects even in things you wouldn't expect to have them.",
+      "p": "para. 4",
+      "c": [
+       {
+        "t": "Let users share something",
+        "l": "Even a simple opt-in that pools users' information can make the product better for everyone who joins.",
+        "b": "If there's no more direct route, let users share data. One version: users opt in to see how they compare with others. The AI version: users opt in to letting the model learn from their conversations. Many will refuse, but those who agree get a model that does better than the plain one.",
+        "q": "if you opt in, we'll tell you how you're doing compared to other users.",
+        "p": "para. 4",
+        "e": "A fitness app that shows how your running pace ranks against other runners your age."
+       },
+       {
+        "t": "Generalize the idea into a marketplace",
+        "l": "Widening what the product does can link users to each other, so a service becomes a market.",
+        "b": "Graham's example is a startup that lets AI agents pay for things. His first question would be whether agents could also pay each other. If so, the company becomes a **marketplace**, which is worth so much that it's worth spending real time finding what agents might trade. It might even be worth acting as a **market maker**, a party that does trades itself to get the market going.",
+        "q": "If they can do that, you become a marketplace.",
+        "p": "para. 5",
+        "e": "A tool for paying freelancers becomes a place where freelancers also hire each other."
+       },
+       {
+        "t": "A service can turn into a marketplace",
+        "l": "Sharing and generalizing both turn isolated customers into a connected crowd, and that crowd is what makes the company hard to replace.",
+        "k": "join",
+        "b": "Sharing makes users improve the product for each other. Generalizing lets users trade with each other. Either way the company stops serving people one at a time and starts connecting them, and generalizing gives a double gain because the idea gets both bigger and stickier."
+       }
+      ]
+     },
+     {
+      "t": "Be the point everything passes through",
+      "l": "Owning the customer, hosting other builders and connecting users all make you the center that everyone else's activity strengthens.",
+      "k": "join",
+      "b": "Owning the customer and the money puts you where value changes hands. Letting others build on you turns their work into your gain. Network effects turn your users into a reason for more users to come. Together they move a company from the edge of a market to its middle."
+     }
+    ]
+   },
+   {
+    "t": "Reshape the idea until the real business shows",
+    "l": "Treat a startup idea like something physical you can stretch and bend, because one version of it may be much bigger than the first.",
+    "c": [
+     {
+      "t": "Go full stack",
+      "l": "Instead of selling your technology to companies in a field, use it yourself and compete with them.",
+      "b": "Going **full stack** means swallowing your customer's business. Graham says idea-work can feel almost physical, the way programming does, and this move feels most physical of all: the idea stretches to cover the company that used to buy from you. You now face the end customer directly, so what you offer them changes too.",
+      "q": "You can almost see the idea stretch as it engulfs what had been the customer.",
+      "p": "para. 7",
+      "e": "Rather than selling route-planning software to delivery firms, run your own delivery firm on it."
+     },
+     {
+      "t": "Do the customer's hardest work",
+      "l": "Take over more and more of your customer's difficult thinking until they are just carrying out your decisions.",
+      "b": "This is a slow version of going full stack. You eat your way through the customer one hard task at a time. At the extreme you do all the brainwork and they just run errands, so the people who really matter are your customer's own customers.",
+      "q": "the initial customer is now just a kind of hand puppet.",
+      "p": "para. 8",
+      "e": "Software that first drafts a law firm's contracts, then checks them, then decides strategy, until the firm mostly signs off."
+     },
+     {
+      "t": "Watch for tails that wag the dog",
+      "l": "A side project built for some other purpose can turn out to be the real business.",
+      "b": "PayPal began as security software for handheld devices and built a payments demo to show it off. eBay sellers started using the demo to take payments, and within a couple of months the founders admitted that payments was now their business. So when founders build something off to the side, Graham asks whether it might be the main thing.",
+      "q": "could this be the real product?",
+      "p": "para. 9",
+      "e": "A team builds an internal chat tool to coordinate a game they're making, and the chat tool becomes the company."
+     },
+     {
+      "t": "Treat misuse as a message",
+      "l": "When users bend your product to do something you never meant, they are pointing at a need they badly want met.",
+      "b": "People only abuse a tool for a new job when they want that job done so much that any rough solution will do. Graham says this is exciting, not annoying. Instead of correcting users, work out what they are telling you.",
+      "q": "listen for the message they're sending, because it could be valuable.",
+      "p": "para. 10",
+      "e": "People keep using a note-taking app as a shared to-do list, which suggests building a real one."
+     },
+     {
+      "t": "Bend ideas on purpose",
+      "l": "Stretching, absorbing, swapping and listening are all ways of reshaping an idea, and even failed attempts teach you what it really is.",
+      "k": "join",
+      "b": "Going full stack and doing the hardest work grow the idea outward into the customer. Tails and misuse show where the idea wants to move. Graham admits most of these transformations go nowhere, but trying them is always worth it, because pushing on an idea shows its shape.",
+      "q": "trying to transform an idea helps you understand it better.",
+      "p": "para. 6"
+     }
+    ]
+   },
+   {
+    "t": "Give more than you take",
+    "l": "Patience and generosity look like weakness in business, but they are among the surest routes to a strong position.",
+    "c": [
+     {
+      "t": "Play the long game",
+      "l": "Because most rivals and partners think short term, moves that only pay off in ten years are cheap for you to make.",
+      "b": "Competing startups are often run by people hoping for a quick sale. Big companies are run by executives who expect to leave in a few years and watch the quarter's numbers. So long-term trades are **underpriced**: few others bid for them.\n\nThe classic move is offering great terms to win users: sell cheaply, get everyone, worry about margins later. Graham warns in a note not to overdo it. If you sell a $10 bill for $5, your growth tells you nothing, because paying customers no longer signal that they truly value the product.",
+      "q": "So tradeoffs that only pay off in 10 years will usually be underpriced.",
+      "p": "para. 12",
+      "e": "Pricing low for the first years to sign up nearly everyone, while a rival squeezes each customer for this quarter's profit."
+     },
+     {
+      "t": "Create more value than you capture",
+      "l": "Squeezing customers gets you a little more, while inventing new things for them can get you far more.",
+      "b": "Graham takes this rule from Tim O'Reilly and says it is not soft idealism but the way to get really rich. Squeezing returns at most double. Finding something new to make for customers can return ten or a hundred times.\n\nIn a note he adds that founders tend to think this way and hired managers don't. Founders can build new things, and they remember when the company was so weak it had to delight users to survive. Companies often switch to squeezing once managers take over.",
+      "q": "Squeezing every last penny out of customers is a distraction. It gets you 2x returns at most.",
+      "p": "para. 13",
+      "e": "A software company that adds a feature customers never asked for, instead of adding a new fee."
+     },
+     {
+      "t": "Open source wins by giving it away",
+      "l": "Giving away your software can make it the standard and earn trust, so it spreads far more than a paid product would.",
+      "b": "**Open source** means publishing the code for anyone to use and change. The company gives away the product itself. In return it becomes the standard, users trust it because they can inspect it, and it spreads widely. The company keeps a smaller share of a much larger market.",
+      "q": "they end up with a small piece of a much, much bigger pie.",
+      "p": "para. 14",
+      "e": "A free, open database becomes what everyone learns on, and its maker sells hosting and support."
+     },
+     {
+      "t": "Open the doors with extensions and APIs",
+      "l": "Letting anyone extend your product or call it from their own code gives up control but grows a bigger ecosystem.",
+      "b": "Between closed and open source sits **extensibility**: letting others add to your product. An app store is one end, but if you don't restrict or charge for add-ons, the ecosystem may grow larger. Graham guesses this openness could one day be how someone beats Apple, which keeps tight control.\n\nThe furthest step is an **API**, a way for other software to use your product directly. Companies resist because they want their product used only as planned. Graham thinks that's usually wrong, especially now that AI agents are becoming users whose needs nobody can predict, and especially for tiny startups with nothing to lose.",
+      "q": "Especially now that agents are replacing human users. Who knows what they'll want to do?",
+      "p": "para. 16",
+      "e": "A mapping service that lets any app request directions ends up inside thousands of products it never designed."
+     },
+     {
+      "t": "Help users make money",
+      "l": "A product that earns its users money gets adopted fast and can charge a lot, so revenue grows doubly fast.",
+      "b": "Graham says PayPal grew so quickly because it let eBay sellers get paid. People adopt that kind of tool quickly and will pay well for it. He notes that most of YC's biggest successes, and YC itself, help users make money.",
+      "q": "When you help users make money, they're (a) quick to adopt your product and (b) will pay a lot for it.",
+      "p": "para. 11",
+      "e": "A tool that helps small shops sell online pays for itself, so shop owners sign up gladly."
+     },
+     {
+      "t": "Generosity compounds into reach",
+      "l": "Waiting, giving away value, opening up and making users richer all trade a smaller cut now for a far bigger position later.",
+      "k": "join",
+      "b": "The long game lets you accept slow payoffs others skip. Creating more value than you capture aims at new value instead of squeezing. Open source and APIs give up control to spread wider. Helping users earn gives them every reason to adopt you. Each one gives first, and the payoff is size and trust that a grasping rival can't match."
+     }
+    ]
+   },
+   {
+    "t": "Get upstream",
+    "l": "Win customers, relationships and data at the earliest possible point, before anyone else has a chance.",
+    "c": [
+     {
+      "t": "Sell to companies at birth",
+      "l": "Signing up startups at their very start, and charging by usage, lets your revenue grow as fast as they do.",
+      "b": "Founders are surprised by this, because young startups have little money. But with **usage-based pricing** (paying for how much you use), your income rises with theirs. Stripe signs companies up at the first possible moment, and since payment systems that work never get replaced, those customers never leave. Startup founders also decide quickly and pick the best product.\n\nIn a note Graham reframes the choice. Targeting big companies is just targeting a given company later. Selling to the fastest-growing customers gives the fastest growth.",
+      "q": "If you think in quarters, it seems like potential customers have fixed sizes. If you think in decades, you can see they have trajectories.",
+      "p": "note 7",
+      "e": "A payments company signs a two-person startup that later becomes a giant, and still handles all its payments."
+     },
+     {
+      "t": "Fast deciders choose the best",
+      "l": "Customers who decide quickly tend to decide on quality, which is where startups are strongest.",
+      "b": "A product that only sells to companies with 500 people forces **enterprise sales**: slow, fragile, and not won by the best product. Hospitals and school districts are worse. Since startups usually make the best things (small and mediocre companies don't survive), they do best where quality decides quickly.\n\nGraham advises starting with a faster-deciding slice of the market. In a note he adds that slow customers are usually a chance to go full stack and replace them, but with hospitals and schools you mostly can't, though you can sometimes go around schools to serve students directly.",
+      "q": "selling to customers like hospitals and school districts is like walking through mud.",
+      "p": "para. 20",
+      "e": "A coding tool sold to a few founders who try it in an afternoon, versus a year-long hospital approval process."
+     },
+     {
+      "t": "Capture the data where it begins",
+      "l": "Starting where a kind of data is first created lets you later build everything that uses it.",
+      "b": "Rippling wanted to be both the base layer for software that handles employee data and most of the apps on top. Not knowing the exact shape yet, it started with **onboarding** (signing up new hires), because that is where employee data first appears. With so much riding on it, its onboarding software was far better than it needed to be, and it spread quickly.",
+      "q": "because that's where the life of employee data begins.",
+      "p": "para. 21",
+      "e": "Owning the form a new hire fills in on day one, then offering payroll, benefits and laptops from the same records."
+     },
+     {
+      "t": "Upstream is almost always good",
+      "l": "Whether it's money, the customer, the customer's age or the data, getting there first gives you the stronger position.",
+      "k": "join",
+      "b": "Selling at birth puts you upstream of the customer's growth. Fast deciders put you upstream of slow, political buying. Early data puts you upstream of every later use of it. The same rule links them to owning the customer and carrying the money: whoever stands earliest in the flow controls what comes after.",
+      "q": "Upstream is almost always good, whether it's with money or user relationship or customer stage or data.",
+      "p": "para. 22"
+     }
+    ]
+   },
+   {
+    "t": "Remove what holds the company back",
+    "l": "Much of becoming powerful is noticing what is constraining you, from other companies or from yourself, and getting free of it.",
+    "c": [
+     {
+      "t": "Avoid mafia markets or flank them",
+      "l": "In industries controlled by entrenched gatekeepers, the best product doesn't win, so attack only from the side.",
+      "b": "Startups are strongest on **level playing fields** where quality decides. They are weakest where markets are run by what Graham calls mafia, like record labels or **PBMs** (pharmacy benefit managers, middlemen in US drug pricing). There a startup may exist only as long as the gatekeepers allow.\n\nThey can be beaten, but not head on. You win in some other dimension that makes them irrelevant. A note adds a warning sign: such industries seem to be full of lawyers.",
+      "q": "In these worlds you don't win by having the best product.",
+      "p": "para. 23",
+      "e": "Musicians reaching fans through a new platform rather than fighting labels for radio play."
+     },
+     {
+      "t": "Escape other companies' boxes",
+      "l": "Ask in what ways other companies are holding your idea back, then find a way out.",
+      "b": "Many of the moves in the essay are escapes. A component supplier living in another firm's box escapes by owning the customer. A startup stuck selling to slow giants escapes by selling to them while they're small, or by competing with them directly. The pattern is common enough to use as a way to generate bigger ideas.",
+      "q": "In what ways is the current idea being held back by other companies?",
+      "p": "para. 24",
+      "e": "A maker of a phone accessory that depends on one phone brand's rules starts selling its own device."
+     },
+     {
+      "t": "Just stand up straight",
+      "l": "Startups often hold themselves back with leftover parts or fearful, timid plans, and the fix is to drop them.",
+      "b": "Much of Graham's advice takes the form \"You don't need to do x. Just do y.\" Ideas get tangled when they grow out of an older idea and keep a part they no longer need. In very young startups the tangle is often fear: the company is quietly cowering by aiming lower than it could. Removing that makes it bigger at once.",
+      "q": "Just y is often, in effect, just stand up straight.",
+      "p": "para. 25",
+      "e": "A team building elaborate tools to avoid talking to big customers, when it could simply call them."
+     },
+     {
+      "t": "Freedom of movement is power",
+      "l": "Whether the limit is a gatekeeper, another firm's box or your own fear, a startup gets stronger by finding where it is held back and stepping free.",
+      "k": "join",
+      "b": "Mafia markets show limits you shouldn't fight head on. Other companies' boxes show limits you can escape by changing position. Self-imposed limits show that some of the strongest moves cost nothing but nerve. Asking \"what is holding this back?\" turns all three into a way to find a bigger idea."
+     }
+    ]
+   },
+   {
+    "t": "Power must be earned by serving customers",
+    "l": "Every one of these strategies only works when it makes things better for the customer, which is also why startups are good for the world.",
+    "k": "join",
+    "b": "The five families of moves, becoming the hub, reshaping the idea, giving generously, getting upstream and getting free, all obey one rule. You can't add a network effect or take over the money just because it would help you. Customers must be better off, or they won't come.",
+    "c": [
+     {
+      "t": "No uptake without customer benefit",
+      "l": "A move that makes you stronger but not your customers better off simply won't be adopted.",
+      "b": "Graham calls this the one constraint all the strategies share. Going full stack, routing money through you or building a marketplace only work when the result is genuinely better for the people using it. Otherwise nobody switches.",
+      "q": "You can only do these things when the result is better for the customer. Otherwise you won't have any uptake.",
+      "p": "para. 26",
+      "e": "A marketplace that only adds a middleman fee gets ignored, while one that finds buyers sellers couldn't reach fills up."
+     },
+     {
+      "t": "Weakness keeps startups honest",
+      "l": "New startups are too weak to force anything on anyone, so the only power they can get is by helping people.",
+      "b": "These strategies build power over the long run, but a startup using them usually has none yet. That early weakness is why startups are good for the world overall: they can't coerce, so they must earn their way by improving customers' lives. This links back to why founders, who remember being weak, tend to create more value than they capture.",
+      "q": "Newly founded startups are too weak to force anything on anyone.",
+      "p": "para. 27",
+      "e": "A three-person company can't lock anyone into a contract, so it wins only if people prefer its product."
+     },
+     {
+      "t": "Run the constraint backwards",
+      "l": "Imagine the perfect world from the customer's point of view, then turn your startup into a piece of it.",
+      "k": "join",
+      "b": "The rule is strict enough to work in reverse as an idea generator. Since power only comes from making customers better off, start from the customer's ideal and ask which part of it the startup could become. If there is one, Graham says, it probably should become it. Customer benefit is the limit, and weakness is why that limit holds. Run backwards, they show where to aim.",
+      "q": "What would the perfect world look like, from the customer's point of view?",
+      "p": "para. 27",
+      "e": "Picturing a world where small shops get paid instantly by anyone, then building the piece that makes that happen."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

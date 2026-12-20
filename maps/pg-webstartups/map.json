@@ -1,0 +1,224 @@
+{
+ "slug": "pg-webstartups",
+ "title": "The Future of Web Startups",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2007, based on a keynote talk. It has no page numbers, so citations name the essay's own section headings.",
+  "url": "https://paulgraham.com/webstartups.html"
+ },
+ "tree": {
+  "t": "Cheap startups will make performance the only test",
+  "l": "Starting a web startup has become so cheap that startups are going through the same change cheap technology always does, and the result will be a world where people are judged by what they actually make.",
+  "b": "Graham's starting point is a pattern from economic history. Something expensive gets cheap, many more get made, and they get used in new ways. He argues this is now happening to startups themselves.\n\nHe then follows ten consequences: more founders, different founders, standardized deals, routine acquisitions, persistent hubs, changed colleges, more competition and faster progress. At the end he ties them together in one image, a big straight pipe that carries the pressure of real performance all the way back to school.",
+  "q": "Startups are undergoing the same transformation that technology does when it becomes cheaper.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "A keynote from Y Combinator's founder",
+    "l": "Graham gave this as a keynote at the Future of Web Apps conference in 2007, speaking as a cofounder of Y Combinator, a small firm that funds very early startups in batches.",
+    "b": "Most of his evidence comes from inside Y Combinator: founders who applied after hearing friends had done it, applications growing toward thousands a year, and teams who moved to work together for three months. At the time Y Combinator had only four people, and that shapes his interest in standardizing everything.",
+    "k": "context"
+   },
+   {
+    "t": "Cheapness changes what a thing is for",
+    "l": "Over and over, when something expensive and rare becomes cheap, many more get made and people find completely new uses for it.",
+    "b": "Graham lists turning points in economic history that fit this pattern: cheap cloth in the thirteenth century, whose wealth later fed the Renaissance, cheap power in the 1780s, cheap steel in the 1850s, and agriculture itself. Computers are the example from his own lifetime. They went from big machines built one at a time to a commodity you can put in anything.\n\nThe new step is that startups, which used to produce this pattern, are now going through it.",
+    "e": "Once computers were huge and custom built. Now there is one in a doorbell."
+   },
+   {
+    "t": "More and different people will found startups",
+    "l": "When a startup no longer needs permission from investors, many more people start them, and they are younger, more technical and more willing to take risks.",
+    "c": [
+     {
+      "t": "The only barrier left is courage",
+      "l": "Starting a startup used to need an investor's approval, and now it mostly needs the nerve to try.",
+      "b": "Even that barrier is falling. People see friends take the plunge and survive. Graham notes that a 9 to 5 job is hard too, in a worse way, because it brings the feeling that your life is flying by.\n\nHe also says having a job at a company is a recent habit. Two or three lifetimes ago most people farmed, so a large shift in how people earn a living would not be strange.",
+      "q": "Now the only threshold is courage.",
+      "p": "1. Lots of Startups"
+     },
+     {
+      "t": "Show a working company, not a pitch",
+      "l": "Cheap startups let founders launch first and show investors real traffic, instead of having to seem smooth and confident to win funding.",
+      "b": "Convincing investors used to take very different skills from actually running a startup, because most investors judge badly and so founders have to sell hard. Now a founder can launch on a few tens of thousands of dollars and point investors to usage numbers.\n\nThis suits hackers, meaning skilled programmers, many of whom went into technology partly because they disliked the fakeness that other fields required.",
+      "q": "the amount of selling required in an industry is always inversely proportional to the judgement of the buyers.",
+      "p": "5. Younger, Nerdier Founders"
+     },
+     {
+      "t": "Founders can take investor-sized risks",
+      "l": "If you can start several startups in a career, you can afford bold bets, just as investors spread their bets across many companies.",
+      "b": "Big rewards come from moves that look crazy, like starting a search engine in 1998. Investors like such risks because they hold many companies and only care about the average result. A founder with one company cannot think about averages.\n\nCheap startups fix this. Founders start younger, when risk is rational, and can start more companies in total. Riskier strategies mean more wealth created overall.",
+      "q": "founders, who don't have a big enough sample size to care what's true on average, tend to be more conservative.",
+      "p": "4. Riskier Strategies are Possible"
+     },
+     {
+      "t": "Room for everyone, but no sitting on ideas",
+      "l": "More startups means more competitors, but it isn't a fixed pie, so the real cost is that you can't delay acting on a good idea.",
+      "b": "Startups succeed by satisfying what people want, and those wants seem endless, at least in the short run. So there is no fixed number of startups that can win.\n\nWhat does change is timing. Other people have your idea too, and more and more of them will actually build it.",
+      "q": "Startups succeed by creating wealth, which is the satisfaction of people's desires.",
+      "p": "9. Lots of Competitors"
+     },
+     {
+      "t": "Ability, not salesmanship, decides who starts",
+      "l": "Put together, cheapness takes the gatekeepers' taste out of founding, so the people who build well, take smart risks and move fast are the ones who start companies.",
+      "b": "- Courage replaces permission, so far more people try.\n- A launched product replaces the sales pitch, which favors builders over talkers.\n- Many attempts per career let founders bet boldly.\n- Endless room for success, combined with fierce competition for each idea, rewards acting quickly.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "High volume forces deals to industrialize",
+    "l": "When startups come in huge numbers, funding and buying them have to become standard and routine instead of hand-crafted one by one.",
+    "c": [
+     {
+      "t": "Standard terms replace custom deals",
+      "l": "Funding paperwork that used to be negotiated deal by deal will become a standard form, at least for early angel rounds.",
+      "b": "Custom terms make raising money slow and expensive in legal fees. Y Combinator uses the same paperwork for every deal and commissioned generic angel paperwork (angels are individuals who invest early) for its startups' later rounds. Big Series A rounds of a million dollars or more will stay custom for now.\n\nY Combinator treats its own methods like software, launching a minimal version and letting users' needs shape the next one.",
+      "q": "When you make things in large volumes you tend to standardize everything that doesn't need to change.",
+      "p": "2. Standardization"
+     },
+     {
+      "t": "Buying startups should feel like hiring",
+      "l": "Big companies will make acquisitions as routine as hiring, once they drop the feeling that buying a startup admits failure.",
+      "b": "Many companies see acquisitions as a sign their own programmers fell short. Google, which has the best programmers of any public tech company, buys many startups, more than it announces. If Google feels no shame doing it, others should feel even less.\n\nGoogle's founders understand this from experience. They once tried and failed to sell their idea to existing search engines, so they know who might be sitting on the other side of the table.",
+      "q": "However many Google does, Microsoft should do ten times as many.",
+      "p": "3. New Attitude to Acquisition"
+     },
+     {
+      "t": "Judges of startups must get better",
+      "l": "Investors and acquirers will have to pick winners far more skillfully when the number of startups explodes.",
+      "b": "Y Combinator got around 1000 applications a year and would need software to handle 10,000. Acquirers pick later, with more evidence, but their choices are still ad hoc and their deals full of friction.\n\nGraham proposes a chief acquisition officer, a technical person with a vision, who both spots startups and closes the deals. Today developers find startups and separate deal people negotiate, and nobody pays a price for buying something at ten times what it once cost.",
+      "q": "There should start to be someone who gets in trouble for that.",
+      "p": "7. Better Judgement Needed"
+     },
+     {
+      "t": "Funding and buying become a smooth pipeline",
+      "l": "Standard terms, routine acquisitions and better judges together turn the messy path from founding to funding to sale into a fast, predictable process.",
+      "b": "- Standard paperwork removes friction at the start.\n- Acquisitions treated like hiring remove friction at the end.\n- Better selection makes sure the right companies move through, at the right price.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Startup hubs grow more important, not less",
+    "l": "You can start a startup anywhere now, but it is more likely to succeed in a hub like Silicon Valley, and cheap startups find it easy to move there.",
+    "c": [
+     {
+      "t": "Success runs on face to face meetings",
+      "l": "Hubs matter because chance meetings with the right people, which no technology replaces, help a startup succeed.",
+      "b": "Graham pictures running into a friend on the street who fixes a bug that has bothered you all weekend, or meeting someone's investor while visiting their office.\n\nHe treats the choice like taking investment. The question isn't whether you need it, but whether it gives any advantage, because a competitor who takes that advantage will beat you.",
+      "q": "The question is not whether you need it, but whether it brings any advantage at all.",
+      "p": "6. Startup Hubs Will Persist"
+     },
+     {
+      "t": "Light startups move easily",
+      "l": "A startup that is just two 22-year-olds can relocate far more easily than a company of ten people with families.",
+      "b": "Hubs pull as hard as ever, but what they pull on is getting lighter. Y Combinator makes founders move for three months, and the benefit of working face to face outweighs the hassle.",
+      "e": "Two recent graduates can sublet an apartment near the hub for a summer. A team with mortgages and school-age children cannot."
+     },
+     {
+      "t": "New Silicon Valleys get harder to build",
+      "l": "Because good founders can travel to the real hub, local copies end up with only the people who didn't bother to move.",
+      "b": "So seed funding is national, maybe international, not regional, much like big research universities. Founders from abroad do especially well, because moving countries selects for determination. Graham stresses that this is about cities, not nations.",
+      "q": "It's cities that compete, not countries. Atlanta is just as hosed as Munich.",
+      "p": "6. Startup Hubs Will Persist"
+     },
+     {
+      "t": "Cheapness concentrates talent in a few hubs",
+      "l": "Because meetings in person still decide success and small startups move freely, cheap startups pull the best people into a handful of real hubs.",
+      "b": "- Face to face contact gives hubs their value.\n- Mobility lets founders reach that value.\n- The same mobility drains would-be rival hubs of their best people.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "College will be reshaped",
+    "l": "If the best graduates start companies instead of seeking jobs, college stops being a performance for future employers.",
+    "c": [
+     {
+      "t": "Degrees matter less",
+      "l": "A degree only matters because big organizations need it for paperwork, so founders may leave college without one.",
+      "b": "\"After college\" will come to mean when you leave, not when you graduate. Some of Y Combinator's most successful companies were started by undergraduates. Degrees still matter for things like grad school or US work visas, but tests like these will count for less and less.",
+      "q": "there's nothing magical about a degree.",
+      "p": "8. College Will Change"
+     },
+     {
+      "t": "Users bypass elite gatekeepers",
+      "l": "In a startup you're judged by users, who don't care where you studied, so elite schools lose their power to decide who gets ahead.",
+      "b": "Graham calls the way rich parents game US college admissions a national scandal. The fix may come not from reforming universities but from going around them, a familiar move in technology.",
+      "q": "you don't beat the incumbents; you redefine the problem to make them irrelevant.",
+      "p": "8. College Will Change"
+     },
+     {
+      "t": "College becomes about people and learning",
+      "l": "Students will look for future cofounders and study to actually learn, instead of chasing internships and grades.",
+      "b": "Graham thinks the best thing college offers is the people you meet, more than its brand or perhaps even its classes. Students who plan to start companies will try to work with classmates they'd want as partners, and will learn instead of collecting grades to impress employers."
+     },
+     {
+      "t": "Users, not employers, become the judge",
+      "l": "Once real users replace employers as the final judge, the warped habits of college fall away.",
+      "b": "- Degrees lose their paperwork value.\n- School names lose their gatekeeping value.\n- What remains is what really helps: peers and real learning.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Technology will advance faster",
+    "l": "More startups means ideas get built sooner and in places that build them faster, so technology speeds up twice over.",
+    "c": [
+     {
+      "t": "Some ideas only new companies can see",
+      "l": "Some innovations threaten big companies so much they can't even think of them, so these arrive one new company at a time.",
+      "b": "Graham compares this to the theory that evolution happens in sudden jumps. His example is Microsoft struggling to notice web apps, like a movie character who can't see the danger the audience sees. More new companies means more of these jumps."
+     },
+     {
+      "t": "Big companies drain productivity",
+      "l": "The same programmers became one thirteenth as productive after a big company bought their startup.",
+      "b": "A founder measured lines of code before and after the acquisition. Line counts are usually a poor measure, but here it was the same team. Graham says the buyer wasn't stupid. The loss was simply the cost of bigness, and it matched his own experience.",
+      "q": "There's something about big companies that just sucks the energy out of you.",
+      "p": "10. Faster Advances"
+     },
+     {
+      "t": "Releasing hackers' hidden energy",
+      "l": "The world's programmers hold huge unused capacity, and cheap startups let it out, which is why Y Combinator exists.",
+      "b": "- New companies act on ideas sooner, including the ones big firms can't see.\n- They also build those ideas faster than big companies would.\n- Together this is the double speed-up, powered by energy that big companies currently waste.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A straight pipe carries performance back to school",
+    "l": "All these changes turn the leaky path from school to company into one big straight pipe, where the pressure of real results reaches everyone.",
+    "b": "Graham pictures today's startup process as old plumbing, narrow and twisty and leaking at every joint. It will be replaced by one huge pipe.\n\nEach part of the essay feeds this. More and better founders flow in. Standard deals and routine acquisitions straighten the pipe. Hubs concentrate the flow. College adapts to it. Faster progress is what comes out the other end.",
+    "q": "the force of being measured by one's performance will propagate back through the whole system.",
+    "p": "A Series of Tubes",
+    "c": [
+     {
+      "t": "Kinks shield people from real results",
+      "l": "Today each stage is judged by stand-in measures, so most people are rarely tested on actual performance.",
+      "b": "High school students chase grades to get into elite colleges. College students chase grades to impress employers. Employees waste time on office politics. Consumers buy anyway because they have few choices. Each step is a kink that hides real performance."
+     },
+     {
+      "t": "Performance flushes out arbitrary measures",
+      "l": "In a straight pipe, being judged by results reaches all the way back to high school and clears away the made-up ways people are judged now.",
+      "b": "If users judge startups, and startups are where talented people go, then what students do at every earlier stage starts to answer to real results too."
+     },
+     {
+      "t": "The future is being judged by what you make",
+      "l": "Graham's final claim is that this, a world measured by real performance from end to end, is the future of web startups.",
+      "b": "- The kinks explain why today's system rewards grades, brand names and politics.\n- Cheap startups straighten the pipe so results travel all the way through.\n- What's left is one honest test, applied early and everywhere.",
+      "k": "join"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

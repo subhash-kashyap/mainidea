@@ -1,0 +1,396 @@
+{
+ "slug": "political-analysis-public-health",
+ "title": "Political Analysis in Public Health: Middle-Range Concepts to Make Sense of the Politics of Health",
+ "author": "Scott L. Greer, Marleen P.M. Bekker, Natasha Azzopardi-Muscat, Martin McKee",
+ "year": "2018",
+ "kind": "paper",
+ "themes": [
+  "Politics and power",
+  "Body and health"
+ ],
+ "source": {
+  "label": "European Journal of Public Health, Vol. 28, Supplement 3, 2018 (printed journal page numbers, 3 to 6)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6209806/",
+  "license": "CC BY"
+ },
+ "tree": {
+  "t": "Public health needs middle-range political science",
+  "l": "Health is shaped by politics, so public health should study politics with tested, mid-sized theories that avoid both partisanship and vague grand ideas.",
+  "b": "The paper introduces a special issue of a public health journal. Its argument is that public health cannot stay out of politics, because both the causes of ill health and the fixes run through political decisions.\n\nThe risk is doing political analysis badly: sounding partisan, getting lost in huge concepts like *capitalism*, or crediting everything to one heroic politician. The authors' answer is **middle-range theory**, a set of well-tested political science concepts specific enough to check against evidence and general enough to travel between countries.",
+  "q": "Public health is necessarily, fundamentally, political because the causes of ill health are affected by politics and because the remedies almost always involve politics.",
+  "p": 6,
+  "c": [
+   {
+    "t": "A debate since the Lancet's 1997 editorial",
+    "l": "The paper answers a long fight over whether epidemiology should study social and political causes of disease or stick to individual risk factors.",
+    "k": "context",
+    "b": "In 1997 a Lancet editorial warned that epidemiologists were narrowing in on molecular and genetic causes and ignoring the \"upstream\" forces that set disease levels across whole populations. Beaglehole and Bonita urged the field to embrace policy. Rothman and colleagues pushed back: the mission of epidemiology should not include ending poverty.\n\nThe roots go further back. In 1848 the pathologist Rudolf Virchow, reporting on a typhus epidemic in Silesia, blamed aristocratic oppression and prescribed democracy, fairer taxes and workers' rights. The special issue, funded by the EU Health Programme, gathers political scientists to give public health the tools Virchow lacked.",
+    "q": "full and unlimited democracy",
+    "p": 3
+   },
+   {
+    "t": "Public health cannot escape politics",
+    "l": "Whatever public health researchers intend, their work lands in political territory.",
+    "c": [
+     {
+      "t": "Refusing to look at politics is political",
+      "l": "Choosing to study only individual risks is itself a choice with political consequences.",
+      "b": "Neil Pearce's reply in the 1990s debate: if you decide not to look at population-level causes like poverty, you have still taken a side. You have quietly accepted the existing order as a given.",
+      "q": "the decision not … to consider population factors is itself a political one",
+      "p": 3
+     },
+     {
+      "t": "Information alone rarely changes behaviour",
+      "l": "Telling people smoking is risky does far less than the 1990s optimists assumed.",
+      "b": "Rothman and colleagues once argued that information about risks could persuade smokers to quit or people to have safer sex. That view has faded. Researchers now speak of **social determinants** of health (living and working conditions), plus **political** and **commercial determinants** (what governments and companies do).",
+      "q": "Now it is widely accepted that information is rarely adequate to bring about behavior change.",
+      "p": 3,
+      "e": "A warning label helps a little; a ban on smoking in bars changes what millions of people breathe every night."
+     },
+     {
+      "t": "Knowing the fix is not knowing how",
+      "l": "Virchow knew what Silesia needed but never said how to get it, and public health often repeats that gap.",
+      "b": "Even when the evidence is clear, the field often cannot act on it. The authors cite nuclear disarmament, which public health supports but cannot bring about. Diagnosis without a theory of change ends in frustration."
+     },
+     {
+      "t": "Wins and losses turn on politics",
+      "l": "Public health advocacy sometimes succeeds and sometimes fails, and the reason is usually political.",
+      "b": "Smoking bans in public places, higher alcohol taxes and road safety rules are real victories of public health campaigning. Other campaigns stall. The difference is rarely the quality of the evidence.",
+      "q": "Sometimes they succeed but sometimes they fail. And the reasons are often political.",
+      "p": 3
+     },
+     {
+      "t": "So politics must be understood, not avoided",
+      "l": "Since causes, remedies and the fate of campaigns all run through politics, public health needs a way to analyse it.",
+      "k": "join",
+      "b": "Ignoring politics is itself political, information is not enough, good ideas need a route to power, and success depends on political forces. Together these make political understanding part of the job, which raises the next question: how to study politics without damaging the science."
+     }
+    ]
+   },
+   {
+    "t": "Two traps in studying politics",
+    "l": "Bringing politics into health research risks looking partisan, and it risks working at the wrong scale.",
+    "c": [
+     {
+      "t": "The partisanship trap",
+      "l": "Research gets dismissed if it looks tied to a party, but pretending politics doesn't matter is just as bad.",
+      "c": [
+       {
+        "t": "Parties are not all the same",
+        "l": "Some political forces really are worse for health, and saying so will look partisan whatever tone you take.",
+        "b": "Work can be belittled if it seems linked to a party. Yet the opposite reflex, denying that politics matters or shrugging that all politicians are alike, is false. When a policy favoured by one party harms health, reporting it will be read as taking sides, even in dry academic language.",
+        "q": "The accusation of partisanship often depends on the politics of the accuser.",
+        "p": 4
+       },
+       {
+        "t": "Evidence can shift what counts as normal",
+        "l": "What looks partisan changes over time, and research can help move the line.",
+        "b": "Opposing slavery or backing votes for women once looked like partisan positions; now they are common ground. The range of ideas people treat as acceptable is called the **Overton Window**, and framing plus evidence can move it.\n\nOpponents know this. The authors read the US ban on using federal money to research firearm injuries as an attempt to keep the size of the problem and its remedies out of public debate."
+       },
+       {
+        "t": "Rigour, not neutrality-by-silence",
+        "l": "Researchers cannot avoid being seen as political, so they must protect their scholarly independence through method.",
+        "k": "join",
+        "b": "Because real differences between parties exist and because evidence shapes norms, keeping quiet is no safe harbour. The defence of scholarly autonomy has to come from how the analysis is done."
+       }
+      ]
+     },
+     {
+      "t": "The scale trap",
+      "l": "Analysis drifts either to giant concepts like neoliberalism or to tiny stories about one politician's willpower.",
+      "b": "Going **macro** means explaining health with words like *capitalism*, *populism* or *neoliberalism*, which are too big to test precisely. Going **micro** means crediting success to a politician's \"political will\", a few skilled activists, or expert bureaucrats. Each gives insight, but neither works alone.",
+      "q": "One leaves us with giant concepts such as capitalism or structural violence whose specific content cannot be seized, and one leaves us with findings that might not generalize to the other side of town, much less other countries.",
+      "p": 4
+     },
+     {
+      "t": "Needed: a level that is testable and portable",
+      "l": "Both traps point to the same need, theory specific enough to test and general enough to travel.",
+      "k": "join",
+      "b": "The partisanship trap calls for impartial, rigorous standards. The scale trap calls for concepts sized between the vague and the anecdotal. One tool answers both."
+     }
+    ]
+   },
+   {
+    "t": "Middle-range theory solves both traps",
+    "l": "Sociologist Robert Merton's middle-range theories sit between grand social theory and mere description.",
+    "c": [
+     {
+      "t": "Between grand theory and raw description",
+      "l": "Middle-range theories are more general than case notes but far more concrete than theories of whole societies.",
+      "b": "Merton defined them as theories that fall between big theories of social systems, which are too remote from what people actually do, and detailed descriptions of particular events, which are not generalised at all. Each deals with one bounded slice of social life, and the label tells you which slice."
+     },
+     {
+      "t": "Close enough to data to test",
+      "l": "They use abstractions, but ones you can turn into claims and check against evidence.",
+      "q": "Middle-range theory involves abstractions, of course, but they are close enough to observed data to be incorporated in propositions that permit empirical testing.",
+      "p": 4
+     },
+     {
+      "t": "Trees and forest, in slices",
+      "l": "They let researchers see both details and patterns, one bounded topic at a time.",
+      "b": "Because each theory has a clear scope, researchers know when and where their findings apply. These are the theories that do most of the work in political science.",
+      "q": "They allow us to look at trees and forest in delimited slices, with a focus on what we are looking at.",
+      "p": 4
+     },
+     {
+      "t": "Confident science about politics",
+      "l": "Bounded, testable theories let public health study politics scientifically and know how far its findings reach.",
+      "k": "join",
+      "b": "Sitting in the middle avoids the scale trap. Being testable keeps the work rigorous rather than partisan. Clear scope tells you where results apply. The special issue pairs one such theory with one health topic per article."
+     }
+    ]
+   },
+   {
+    "t": "A toolkit of eight political concepts",
+    "l": "The special issue pairs concepts like interest groups, parties and legalism with health cases like tobacco, vaccines and drugs.",
+    "c": [
+     {
+      "t": "Who pushes policy: organised players",
+      "l": "Policy is made by organised groups competing and allying, and public health is one of them.",
+      "c": [
+       {
+        "t": "Public health is an epistemic community",
+        "l": "Public health experts form a network with shared values, beliefs and standards of evidence, and that network has a political place.",
+        "c": [
+         {
+          "t": "Four things the network shares",
+          "l": "An epistemic community shares values, beliefs about cause and effect, ideas of good evidence, and a policy project.",
+          "b": "In Olga Löblová's usage, an **epistemic community** is a network of professionals united by:\n\n- shared normative beliefs (what ought to be)\n- shared causal beliefs (how the world works)\n- shared notions of validity and evidence\n- a common policy enterprise\n\nPublic health fits this description."
+         },
+         {
+          "t": "The expert-as-hero story fails",
+          "l": "Experts imagine they just need to cross the gap to policymakers, and when that fails they simply try harder.",
+          "b": "Standard models assume a straight line from research to impact. Löblová mocks the resulting self-image: the expert swims seven seas to \"bridge gaps between science and policy\" and translates wisdom for the king. Failure prompts more knowledge-transfer schemes and more science communicators, not a rethink.",
+          "q": "When they fail, their default response is to try harder: set up more knowledge transfer initiatives, employ more science communication professionals.",
+          "p": 4
+         },
+         {
+          "t": "Health technology assessment's uneven rise",
+          "l": "Experts who judge the value of medical technologies gained influence in some places but struggled at national and EU level.",
+          "b": "**Health Technology Assessment** (HTA) is the field that weighs whether drugs and devices are worth their cost. As an epistemic community it won influence at different times in different European countries, yet found it unexpectedly hard to sway power at member-state and EU level."
+         },
+         {
+          "t": "Locate expertise among other forces",
+          "l": "Tracing how expert networks interact with other political forces shows where persuasion can actually work.",
+          "k": "join",
+          "b": "Seeing public health as a community with shared beliefs, rather than as a lone hero, explains both why HTA's success was uneven and why trying harder often fails. Experts can then place their efforts inside a wider political field."
+         }
+        ]
+       },
+       {
+        "t": "Advocacy coalitions fight across venues",
+        "l": "Policy change takes alliances of many kinds of people pushing for or against a policy in many arenas at once.",
+        "b": "\"Lobby\" sounds like an insult, but anyone trying to influence politics is lobbying. Ellen Brooks uses the **Advocacy Coalition Framework**: people from interest groups, government, academia and media form coalitions around policies.\n\nHer case is direct-to-consumer drug advertising in the EU. The European Commission, allied with a coalition favouring looser rules, was blocked by a rival coalition of NGOs, professional bodies and others, fighting everywhere from specialist media to EU institutions.",
+        "q": "But when we try to influence politics, we are lobbying, and when we organize to do it, we are interest groups.",
+        "p": 4
+       },
+       {
+        "t": "Political parties are the teams",
+        "l": "Politicians play in teams called parties, and those teams shape careers, agendas and so policy.",
+        "b": "Health expertise and credibility are not the same as political power and strategy. Parties are often unloved, but ignoring them makes politics unreadable.",
+        "q": "Looking at politics without looking at parties and partisanship is like trying to watch football without understanding teams.",
+        "p": 4,
+        "c": [
+         {
+          "t": "Party families build different welfare states",
+          "l": "Social Democratic and Christian Democratic parties both grow the welfare state, but in different ways with different effects on equality.",
+          "b": "Most research on whether parties matter studies these two families. Both correlate with bigger welfare states, but they build them differently, and the results for equality differ."
+         },
+         {
+          "t": "Populist radical right: narrow, constrained impact",
+          "l": "In government, radical right populists mostly change immigration policy and rarely deliver the welfare they promise natives.",
+          "b": "Falkenbach and Greer study parties like the Austrian Freedom Party and Swiss People's Party. They talk **welfare chauvinism**: more benefits for natives, exclusion of immigrants and minorities. In office their effect concentrates on discouraging immigration, and coalition partners and the rule of law limit them further.",
+          "q": "in practice they rarely expand benefits and might, at most, slow cuts",
+          "p": 5
+         },
+         {
+          "t": "Ask how and when parties matter",
+          "l": "Parties' health effects are real but specific, so the question is which party does what under which constraints.",
+          "k": "join",
+          "b": "Mainstream party families shape welfare and equality; the populist right shapes immigration and is boxed in by partners and law. Both answer the hard question of when partisanship matters, without sliding into \"they're all the same\"."
+         }
+        ]
+       },
+       {
+        "t": "Public health is one team among many",
+        "l": "Experts, coalitions and parties all compete, so public health must see itself as a player, not a referee.",
+        "k": "join",
+        "b": "Epistemic communities explain public health's own beliefs and limits; advocacy coalitions show how alliances win or lose; parties show who holds the power to decide. Together they replace the hero story with a map of the field."
+       }
+      ]
+     },
+     {
+      "t": "The rules of the game shape outcomes",
+      "l": "Political institutions and legal habits decide which policies can take root in a given country.",
+      "c": [
+       {
+        "t": "Institutions decide if collaboration lasts",
+        "l": "The same kind of public-private health deal failed in England and thrived in the Netherlands because of how each system works.",
+        "b": "Bekker and colleagues compare two collaborations between government, business and civil society to tackle the causes of ill health. England's **Responsibility Deal** lacked credibility and was short-lived. The Dutch **All about Health** thrived and adapted. Culture is part of it, but institutions lie underneath.",
+        "c": [
+         {
+          "t": "Dutch rules make repeat players",
+          "l": "Voting rules that guarantee coalition governments make Dutch actors cooperate again and again.",
+          "b": "Dutch electoral rules ensure coalition governments, so politicians, companies and civil society keep meeting in an endless collaborative exercise. Sticking to collaborative norms is the rational choice."
+         },
+         {
+          "t": "British power cannot bind successors",
+          "l": "First-past-the-post voting and no written constitution give Britain strong governments whose deals don't outlast them.",
+          "b": "Majoritarian rules create powerful, relatively unconstrained governments. That power shapes the whole landscape for any policy, but everyone knows the next government can undo it.",
+          "q": "It is harder for British leaders to foster collaboration because everybody knows that governments will change and cannot bind their successors.",
+          "p": 5
+         },
+         {
+          "t": "Fit the policy to the system",
+          "l": "Some policies won't work in some systems; in Britain a policy lasts only if strong local forces defend it through elections.",
+          "k": "join",
+          "b": "Dutch coalition rules reward collaboration; British majoritarian rules reward strong but impermanent government. So a policy design that thrives in one may die in the other, and lasting British policy needs local roots."
+         }
+        ]
+       },
+       {
+        "t": "Tobacco control is fought in law",
+        "l": "In Europe, policy is increasingly made and contested through legal rules and courts, and tobacco is the clearest case.",
+        "c": [
+         {
+          "t": "Legalism, a court-centred way of governing",
+          "l": "Legalism means governing through formal rules, lawsuits and legal experts rather than informal policy.",
+          "b": "Hazel Jarman defines **legalism** as a mode of governance with a strong emphasis on writing and enforcing legal rules, frequent court cases, legal expertise and many formal policymaking structures. It has grown over fifty years, driven by forces from Europeanisation (EU integration) to the decline of parties as channels for interests. It shapes both what policy says and how it is made."
+         },
+         {
+          "t": "Both sides litigate",
+          "l": "Tobacco companies mount well-funded legal challenges, and advocates sue the industry in return.",
+          "b": "Tobacco control tools are regulations, designed with an eye on domestic, European and international legal challenges. Policymakers work with scrupulous care because the industry's creative lawsuits are a real threat. Advocates, inspired by US activists, use litigation against the industry too."
+         },
+         {
+          "t": "Understanding law equals understanding science",
+          "l": "To grasp tobacco politics today, you need legal knowledge as much as science, lobbying or parties.",
+          "k": "join",
+          "b": "Because governance is legalist and both sides fight in court, the law is the terrain itself, not a backdrop.",
+          "q": "The political terrain of tobacco control is very much the law",
+          "p": 5
+         }
+        ]
+       },
+       {
+        "t": "Policy design must match the rulebook",
+        "l": "Whether a health policy works depends on the institutions and legal setting it must survive in.",
+        "k": "join",
+        "b": "Electoral and constitutional rules decide whether collaboration lasts; legalism decides how policies must be built to survive challenge. Both say the same thing: the political system filters which good ideas can work."
+       }
+      ]
+     },
+     {
+      "t": "Beyond the state budget: talk and work",
+      "l": "Health also depends on public narratives about the state and on how labour markets are organised.",
+      "c": [
+       {
+        "t": "Vaccine resistance is about the state",
+        "l": "Even an enacted policy can fail when public narratives turn it into a fight over trust in government.",
+        "c": [
+         {
+          "t": "Discourse coalitions spread stories",
+          "l": "A discourse coalition is a set of narratives plus the people who promote them, often online.",
+          "b": "Katharina Kieslich uses the concept to study vaccine hesitancy. Resistance often comes from a deep split between elite and popular conversations. Narratives spread through the internet and social media encourage individual refusal and reframe the debate."
+         },
+         {
+          "t": "From vaccine safety to state legitimacy",
+          "l": "The vaccine-hesitant coalition shifted the debate from technical health questions to whether state power is legitimate.",
+          "b": "Public health has always worked with and through the state, so it inherits suspicion of state power. Hesitant narratives exploit this: the topic stops being disease prevention and becomes government overreach."
+         },
+         {
+          "t": "Why populists go anti-vaccine",
+          "l": "Seen as a fight about state power, populist politicians' anti-vaccine stances finally make sense.",
+          "k": "join",
+          "b": "Once narratives spread by a coalition reframe vaccines as a question of state legitimacy, vaccine politics becomes readable, including why anti-establishment politicians adopt the cause.",
+          "q": "Their stances are more views about state power than about communicable disease prevention.",
+          "p": 5
+         }
+        ]
+       },
+       {
+        "t": "Labour markets drive health equality",
+        "l": "Equal societies are healthier, and equality comes from wage-setting and job rules as much as from taxes and benefits.",
+        "c": [
+         {
+          "t": "Three levers on life chances",
+          "l": "States shape people's lives through the welfare state, wage-bargaining institutions and hiring and firing rules.",
+          "b": "The three are the **welfare state** (including health systems), **industrial relations** (how wages are set and bargained) and **labour market regulation** (rules on hiring and firing). Public health, for all its concern with inequality, often forgets the last two and so focuses too narrowly on taxing and spending."
+         },
+         {
+          "t": "Sweden is equal before taxes",
+          "l": "The UK and Swedish welfare states redistribute about equally; Sweden's edge comes from its labour institutions.",
+          "b": "The difference is in incomes before any tax or benefit, which flows from Sweden's labour regulation and industrial relations. Danish \"flexicurity\" (easy hiring and firing plus strong security) likewise rests on a highly organised labour market, not just welfare spending.",
+          "q": "It is the pre-tax, pre-benefit egalitarianism of Sweden that makes the difference",
+          "p": 5
+         },
+         {
+          "t": "Unions help health, but are fading",
+          "l": "Strong, coordinated unions bring fairer pay and less sick working, yet unions and coordination are in decline.",
+          "b": "Labour institutions affect health through more equal wage-setting and through less **presenteeism**, where a sick employee comes to work, gets little done and infects colleagues. The literature keeps finding benefits from strong unions, alongside evidence of their erosion.",
+          "e": "A worker with flu who can't afford to stay home spreads it through the office."
+         },
+         {
+          "t": "Labour policy as public health policy",
+          "l": "Treating labour rules as health topics opens up new allies and tools beyond the welfare state.",
+          "k": "join",
+          "b": "Three levers, the Swedish contrast and union effects together correct accounts that look only at welfare spending or at oversized ideas like \"neoliberalism\". The authors call this cheering.",
+          "q": "If we start to regard labour regulation and industrial relations as public health topics, then a whole new world of allies and public health policy tools become available.",
+          "p": 5
+         }
+        ]
+       },
+       {
+        "t": "Health is made outside health policy",
+        "l": "Narratives about government and the organisation of work shape health as much as anything health ministries do.",
+        "k": "join",
+        "b": "Discourse coalitions decide whether health policy is accepted on the ground; labour institutions decide how equal incomes are before health policy even starts. Both widen what public health must watch."
+       }
+      ]
+     },
+     {
+      "t": "Each concept places public health in its field",
+      "l": "Together the concepts show who acts, under what rules, and through which wider forces, so public health can see where its effort counts.",
+      "k": "join",
+      "b": "Organised players explain who pushes policy. Institutions and legalism explain which policies survive. Discourse and labour markets explain forces beyond the health ministry. Each is a middle-range concept, tied to a real case, that turns vague talk of politics into something researchers can test and act on."
+     }
+    ]
+   },
+   {
+    "t": "Make political science part of public health",
+    "l": "Public health should add political science to its mix of disciplines, which will strengthen it in thought and in practice.",
+    "k": "join",
+    "b": "Politics is unavoidable, the traps are real, middle-range theory avoids them, and the toolkit shows it working on tobacco, vaccines, drugs, obesity and inequality. The conclusion follows: bring the discipline in.",
+    "q": "Rather than reinvent the wheel, we should add political science to the interdisciplinary enterprise that is public health.",
+    "p": 6,
+    "c": [
+     {
+      "t": "Interdisciplinary, yet weak on politics",
+      "l": "Public health draws on fields from biostatistics to management, but it is notably weak at analysing political systems.",
+      "b": "Its studies of politics tend to be either so microscopic that no one knows if they apply elsewhere, or so macroscopic that they can't guide practical change. That is the scale trap again, now as a diagnosis of the field."
+     },
+     {
+      "t": "Import proven theories, don't invent",
+      "l": "Political science already has well-established theories that fit public health problems.",
+      "b": "Public health need not build its own theory of politics from scratch. The special issue's case studies are meant to show how existing concepts can be brought over directly."
+     },
+     {
+      "t": "Findings are political regardless",
+      "l": "Valuable public health results will be seen as political whatever the authors intend.",
+      "b": "Since staying out of politics is impossible, the real choice is between analysing politics well or badly.",
+      "q": "Valuable public health findings are therefore political and will be seen as such regardless of the authors’ intent.",
+      "p": 6
+     },
+     {
+      "t": "Stronger in thought and in action",
+      "l": "With political science inside, public health can both explain why health policies succeed or fail and act to change them.",
+      "k": "join",
+      "b": "The field's weak spot, the availability of ready-made theories, and the fact that its work is political anyway all point one way. Treating political science as one of public health's own disciplines raises its intellectual and practical strength, finishing what Virchow started by saying not just what must be done but how."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Health Promotion International",
+ "sub": "Everything is political"
+}

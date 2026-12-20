@@ -1,0 +1,166 @@
+{
+ "slug": "pg-word",
+ "title": "A Word to the Resourceful",
+ "author": "Paul Graham",
+ "year": "2012",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, January 2012. No page numbers, so citations give the paragraph number of the main text (para 1 to 8) or the endnote (Note 1).",
+  "url": "https://paulgraham.com/word.html"
+ },
+ "tree": {
+  "t": "Being hard to talk to signals no resourcefulness",
+  "l": "Founders who don't take in what you tell them usually also fail to chase money, users and ideas, and that shared weakness is what sinks their startups.",
+  "b": "Graham noticed that Y Combinator's worst startups were all oddly hard to talk to, and that its best ones were full of founders who could take care of themselves. These looked like two unrelated traits. He argues they are the same trait seen from opposite ends.\n\nThe trait is **resourcefulness**: grabbing whatever you're given and chasing it all the way down. Following every implication of what someone says to you is one form of it. So a founder who seems hard to talk to is showing, in conversation, the same weakness that will later show up in fundraising, finding users and finding ideas.",
+  "q": "So being hard to talk to was not what was killing the unsuccessful startups. It was a sign of an underlying lack of resourcefulness.",
+  "p": "para 8",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham was looking back over the startups Y Combinator had funded and noticed patterns at both ends of the results.",
+    "k": "context",
+    "b": "Y Combinator funds early startups and gives founders regular advice in \"office hours.\" Graham and his partners talked with hundreds of founders, so they saw which ones did best and which did worst. The essay is his attempt to explain one puzzle from that experience. A note quotes another YC partner who saw the same thing from the inside of those meetings."
+   },
+   {
+    "t": "Two patterns at opposite extremes",
+    "l": "The worst startups felt hard to talk to, and the best had founders who could take care of themselves, and these seemed unrelated.",
+    "c": [
+     {
+      "t": "The worst founders felt walled off",
+      "l": "In the least successful startups, Graham could never tell whether the founders had understood what he told them.",
+      "q": "It felt as if there was some kind of wall between us. I could never quite tell if they understood what I was saying.",
+      "p": "para 1",
+      "e": "You explain a serious problem with a team's plan, they nod politely, and next week nothing about the plan has changed."
+     },
+     {
+      "t": "The best founders are fire-and-forget",
+      "l": "The top founders only need a lead, and they will close it on their own without anyone checking on them.",
+      "b": "\"Fire-and-forget\" is a term for a missile that steers itself to the target once launched. Graham means that with these founders, you make an introduction and then can stop thinking about it. When they raise money, you don't have to babysit the deal. The only open question is how much they'll get and on what terms.",
+      "q": "That type of founder is going to come back with the money; the only question is how much on what terms.",
+      "p": "para 2"
+     },
+     {
+      "t": "Different tests should not pick out both ends",
+      "l": "You'd expect the best to have some quality and the worst to lack that same quality, so two separate tests looked odd.",
+      "b": "If success came from quality x, the failures should be the ones with no x. Instead, the best were marked by resourcefulness and the worst by being hard to talk to. Graham's question was whether those two were secretly opposites.",
+      "q": "Was there some kind of inverse relation between resourcefulness and being hard to talk to?",
+      "p": "para 3"
+     },
+     {
+      "t": "One quality, seen from two ends",
+      "l": "The puzzle suggests a single hidden trait that shows up as self-reliance when present and as a conversational wall when missing.",
+      "k": "join",
+      "b": "The walled-off founders and the fire-and-forget founders are the two extremes of one scale. The mismatch between the tests is the clue that sends Graham looking for what links them."
+     }
+    ]
+   },
+   {
+    "t": "A word to the wise is sufficient",
+    "l": "The old saying explains the link: a wise person needs only a hint and works out everything that follows from it.",
+    "c": [
+     {
+      "t": "What the adage actually means",
+      "l": "If someone is wise, you can say one word and they will grasp the whole point and its consequences.",
+      "b": "Graham notes that most people only hear this phrase tacked onto advice, so they never think about what it literally says. Its real meaning is that you don't have to spell things out for a wise person. They follow the implications themselves.",
+      "q": "You don't have to explain in detail; they'll chase down all the implications.",
+      "p": "para 4"
+     },
+     {
+      "t": "A one-line intro works the same way",
+      "l": "Give the right founder one sentence of introduction to an investor and they will chase down the money themselves.",
+      "b": "A VC is a venture capitalist, an investor who funds startups. The wise listener turns a single word into full understanding. In the same way, the resourceful founder turns a single introduction into a closed funding round."
+     },
+     {
+      "t": "Listening well is conversational resourcefulness",
+      "l": "Following through on everything someone tells you is resourcefulness applied to ideas instead of deals.",
+      "k": "join",
+      "b": "This is the hidden trait. Understanding what you're told and fully acting on it are not two skills. The first is a subset of the second. A founder who chases leads in the world also chases implications in a conversation, and a founder who doesn't do one tends not to do the other.",
+      "q": "Understanding all the implications, even the inconvenient implications, of what someone tells you is a subset of resourcefulness. It's conversational resourcefulness.",
+      "p": "para 5"
+     }
+    ]
+   },
+   {
+    "t": "It means facing inconvenient implications",
+    "l": "Taking in what you're told often means reaching conclusions you'd rather avoid, and weak founders shy away from them.",
+    "c": [
+     {
+      "t": "Implications can be uncomfortable",
+      "l": "Like real-world resourcefulness, following an idea all the way often means doing things you don't want to do.",
+      "b": "If an adviser's remark really means your product idea is wrong, accepting that means throwing away work. Graham says the obvious word for refusing to go there is \"denial,\" but he finds it too narrow for what he saw.",
+      "e": "A mentor says users don't seem to care about your main feature. Following that through means admitting months of building may be wasted."
+     },
+     {
+      "t": "Conservatism that comes from weakness",
+      "l": "The failing founders moved through ideas the way a frail person moves through a room, avoiding anything that might knock them over.",
+      "b": "\"Conservatism\" here means caution, not politics. It isn't caution chosen from strength. It is the caution of someone who can't afford a fall, so every new idea feels like a danger to step around.",
+      "q": "They traversed idea space as gingerly as a very old person traverses the physical world.",
+      "p": "para 6"
+     },
+     {
+      "t": "Not stupidity, but unwillingness",
+      "l": "The weak founders were just as able to follow the logic, they simply didn't want to.",
+      "q": "Intellectually they were as capable as the successful founders of following all the implications of what one said to them. They just weren't eager to.",
+      "p": "para 7"
+     },
+     {
+      "t": "Bad groups bend advice to fit a decision",
+      "l": "Struggling teams have already decided, so they twist or explain away whatever they hear, often without knowing they're doing it.",
+      "b": "A YC partner describes the \"glazed over look\" of bad groups in office hours. In this partner's view, it isn't confusion. Each piece of advice is either forced into the shape of the plan they've already made, or thrown out with a made-up reason. To \"munge\" something is to mangle it until it fits.",
+      "q": "they've already decided what they're going to do and everything I say is being put through an internal process in their heads",
+      "p": "Note 1"
+     },
+     {
+      "t": "Good groups look with fresh eyes",
+      "l": "Strong teams really weigh each suggestion, and when they reject one they have an actual reason.",
+      "b": "Good groups still say no to advice. The difference is that their no rests on evidence, like having already tried it or having heard otherwise from users. So the advice was really considered rather than deflected.",
+      "q": "even if it's dismissed, it's because of some logical reason e.g. \"we already tried that\"",
+      "p": "Note 1"
+     },
+     {
+      "t": "Openness depends on eagerness, not ability",
+      "l": "Whether someone takes in what you say depends on their willingness to face where it leads, not on how smart they are.",
+      "k": "join",
+      "b": "Uncomfortable implications, a frail caution about ideas, ability without eagerness, advice bent to fit a fixed plan, and the contrast with fresh-eyed teams all point the same way. Being hard to talk to is a defensive habit. It protects a founder from bad news, and it costs them the information they most need."
+     }
+    ]
+   },
+   {
+    "t": "The conversation wall is the earliest symptom",
+    "l": "Being hard to talk to doesn't kill startups itself, but it is the first visible sign of the weakness that does.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Symptom, not cause",
+      "l": "The wall in conversation was a sign of missing resourcefulness, and the missing resourcefulness was what killed the companies.",
+      "b": "This is the turn the whole essay builds to. Fixing how founders talk wouldn't save them, because talk isn't the disease. It is where the disease first shows."
+     },
+     {
+      "t": "The same failure shows up everywhere",
+      "l": "Founders who didn't chase implications also didn't chase funding, users or new ideas.",
+      "b": "Lack of resourcefulness is general. It shows in fundraising, in finding customers and in finding what to build next. Conversation is just one more place where it shows."
+     },
+     {
+      "t": "You hear it before you see it",
+      "l": "Graham noticed something was wrong in conversation before the business results showed it.",
+      "q": "But the most immediate evidence I had that something was amiss was that I couldn't talk to them.",
+      "p": "para 8"
+     },
+     {
+      "t": "How someone listens predicts how they'll do",
+      "l": "Watching whether a person really follows through on what you tell them is a quick test of whether they'll follow through on anything.",
+      "k": "join",
+      "b": "The cause, its spread across every task, and its early appearance in conversation add up to a practical tool. If you want to judge a founder, or yourself, give them a hint and watch what they do with it. Someone who chases the implication, even an unwelcome one, is likely to chase everything else too.",
+      "e": "After a meeting, a founder sends a note saying they checked your suggestion against their user data and changed their plan. That one reply tells you more than their pitch deck."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

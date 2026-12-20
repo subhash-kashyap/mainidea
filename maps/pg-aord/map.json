@@ -1,0 +1,223 @@
+{
+ "slug": "pg-aord",
+ "title": "Default Alive or Default Dead?",
+ "author": "Paul Graham",
+ "year": "2015",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay, October 2015. No page numbers: quotes are cited by paragraph of the main text (para 1 to 18) or by endnote (Note 1 to 4).",
+  "url": "https://paulgraham.com/aord.html"
+ },
+ "tree": {
+  "t": "Know early if your startup lives by default",
+  "l": "Founders should keep checking whether their company will reach profit on its current path, and avoid the overhiring that most often makes the answer no.",
+  "b": "Graham's essay turns on one question. If nothing changes, will this startup survive?\n\nHe argues that founders ask it too late, lean on the hope of more investor money, and push themselves toward death by hiring too fast. The fix is to ask early, keep a backup plan that needs no investors, and solve slow growth by improving the product with a small team.",
+  "q": "Or to put it more dramatically, by default do they live or die?",
+  "p": "para 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this from years of advising Y Combinator startups that had been running for most of a year.",
+    "k": "context",
+    "b": "Graham co-founded Y Combinator, a program that funds and coaches very young startups. When he meets a company that has been operating for more than 8 or 9 months, this is the first thing he wants to know.\n\nThe essay builds on his earlier piece on the **fatal pinch**. Drafts were read by Sam Altman, Paul Buchheit, Joe Gebbia of Airbnb, Jessica Livingston and Geoff Ralston, and two of them added comments that appear in the notes."
+   },
+   {
+    "t": "One question sorts every startup",
+    "l": "Whether a startup is default alive or default dead is a simple, checkable fact that decides everything else.",
+    "c": [
+     {
+      "t": "Default alive means profit before cash runs out",
+      "l": "If spending stays flat and revenue keeps growing at its recent rate, a default alive company reaches profit before the bank account hits zero.",
+      "b": "The test uses only things the founders already know: current costs, recent revenue growth, and money in the bank. Extend the trend line and see whether revenue overtakes costs before the cash is gone.\n\nIf it does, the company is **default alive**. If it doesn't, it is **default dead**, and it survives only if something changes. Trevor Blackwell built a simple calculator to do the arithmetic.",
+      "q": "Assuming their expenses remain constant and their revenue growth is what it has been over the last several months, do they make it to profitability on the money they have left?",
+      "p": "para 1",
+      "e": "A company spending $100k a month with $1M in the bank and revenue of $20k growing 10% a month runs out of money in about a year, before revenue catches up. It is default dead."
+     },
+     {
+      "t": "Half of founders don't know the answer",
+      "l": "Surprisingly often, the people running a startup can't say whether it is on track to live or die.",
+      "q": "Half the founders I talk to don't know whether they're default alive or default dead.",
+      "p": "para 2"
+     },
+     {
+      "t": "The answer sets the agenda",
+      "l": "A living company can plan bold new moves, while a dying one first has to work out how to get off its current path.",
+      "q": "If the company is default alive, we can talk about ambitious new things they could do. If it's default dead, we probably need to talk about how to save it.",
+      "p": "para 4"
+     },
+     {
+      "t": "A checkable fact that picks the conversation",
+      "l": "Because the answer is simple and decisive, not knowing it means planning blind.",
+      "k": "join",
+      "b": "The definition makes the question easy to answer with numbers the founders already have. The fact that half of founders still can't answer it shows how neglected it is. And because the answer decides whether you talk about ambition or rescue, skipping it means having the wrong conversation."
+     }
+    ]
+   },
+   {
+    "t": "Ask the question too early, not too late",
+    "l": "Since worrying early costs little and worrying late can be fatal, founders should start checking before it seems necessary.",
+    "c": [
+     {
+      "t": "The question flips from meaningless to critical",
+      "l": "For a brand new startup the question makes no sense, but as it ages it quietly becomes the most important one.",
+      "b": "Asking a few-week-old startup whether it can reach profit is like asking a 3 year old how he plans to support himself. Founders get used to not asking. Then, with no clear signal, the question starts to matter more than anything, and that change catches people off guard.",
+      "q": "But as the company grows older, the question switches from meaningless to critical.",
+      "p": "para 5"
+     },
+     {
+      "t": "Worrying early is cheap, worrying late is deadly",
+      "l": "Nobody can say exactly when the question starts to matter, so it is safer to start too soon.",
+      "q": "it's probably not that dangerous to start worrying too early that you're default dead, whereas it's very dangerous to start worrying too late.",
+      "p": "para 6"
+     },
+     {
+      "t": "The fatal pinch is running out of time",
+      "l": "A startup that is default dead, growing slowly and short of time to fix things is caught in a trap it usually didn't see coming.",
+      "b": "The **fatal pinch** comes from Graham's earlier essay. Its danger lies in how founders arrive there: not by choice, but by failing to notice where their trajectory was heading until there was too little runway left to change it.",
+      "q": "The fatal pinch is default dead + slow growth + not enough time to fix it.",
+      "p": "para 7"
+     },
+     {
+      "t": "An early alarm buys time to change course",
+      "l": "Asking before the question seems urgent turns a hidden trap into a problem you still have time to solve.",
+      "k": "join",
+      "b": "The question flips to critical without warning. Worrying early is cheap insurance against that. And the fatal pinch is defined by too little time. So asking early attacks exactly the ingredient that makes the pinch fatal."
+     }
+    ]
+   },
+   {
+    "t": "Investors are a hope, not a fact",
+    "l": "Founders often ignore being default dead because they assume new funding will arrive, and that assumption is shakier than it looks.",
+    "c": [
+     {
+      "t": "Counting on money makes money harder to get",
+      "l": "The more a startup depends on raising its next round, the less likely that round becomes.",
+      "b": "A company that needs money to survive tends to look desperate, with high costs and a short runway. Investors are less drawn to exactly those companies, so reliance feeds on itself.",
+      "q": "But that assumption is often false, and worse still, the more you depend on it, the falser it becomes.",
+      "p": "para 8"
+     },
+     {
+      "t": "Say the hope out loud",
+      "l": "Spelling out \"we're dying, but investors will save us\" can set off the alarm that vague optimism hides.",
+      "b": "Graham suggests splitting the future into its parts: what the numbers say will happen, and what you are hoping others will do. Saying the plain sentence often makes its risk obvious.",
+      "q": "Instead of thinking of the future with vague optimism, explicitly separate the components.",
+      "p": "para 9"
+     },
+     {
+      "t": "Investor interest follows growth",
+      "l": "Fast growth, around 5 times a year in revenue, is what starts to make investors reliable even for an unprofitable company.",
+      "b": "Rapid usage growth also attracts investors, since revenue should eventually track usage. But investors discount revenue that is only predicted, so a startup measuring users rather than sales needs to grow even faster to impress them.",
+      "q": "As a rule their interest is a function of growth.",
+      "p": "para 10"
+     },
+     {
+      "t": "Always keep a written plan B",
+      "l": "Even with great growth, investors can get spooked, so founders must write down how they'd survive without new money and when they'd switch.",
+      "b": "The plan B has two parts: exactly what you'd do to survive with no more funding, and exactly when you'd switch to it if fundraising isn't working. Writing it down makes it real rather than a vague comfort.",
+      "q": "So no matter how good your growth is, you can never safely treat fundraising as more than a plan A.",
+      "p": "para 10"
+     },
+     {
+      "t": "Survival must stand on its own",
+      "l": "Funding can be a plan, but never the only plan, so a startup should know how it lives without it.",
+      "k": "join",
+      "b": "Dependence weakens fundraising. Naming the hope exposes it. Growth helps but never guarantees money. A written plan B is what is left. Together they mean being default dead is only safe if you already know how you'd stop being so."
+     }
+    ]
+   },
+   {
+    "t": "Hiring too fast is the main killer",
+    "l": "The usual way a funded startup becomes default dead is by adding staff faster than its growth justifies.",
+    "c": [
+     {
+      "t": "Spending and growth are barely linked",
+      "l": "Startups grow fast because their product meets a big need, not because they spend a lot.",
+      "b": "Founders often picture a choice between growing fast and running cheap. Graham says this is a false choice. High spending usually comes from a product that is costly to build or sell, or from waste. Fast growth comes from a product that \"hits a nerve\".",
+      "q": "In practice there is surprisingly little connection between how much a startup spends and how fast it grows.",
+      "p": "para 11"
+     },
+     {
+      "t": "Overhiring is how companies become default dead",
+      "l": "Avoiding being default dead is easy in principle: don't hire too fast.",
+      "b": "Startups that raise no money are protected because they can't afford to overhire. But Graham says that is no reason to refuse funding, any more than total abstinence is the only way to avoid becoming an alcoholic.",
+      "q": "Hiring too fast is by far the biggest killer of startups that raise money.",
+      "p": "para 12"
+     },
+     {
+      "t": "Why founders overhire",
+      "l": "Founders hire too much because there's so much work, because big successful startups have big staffs, and because hiring lets them dodge a harder truth.",
+      "b": "- **Endless work:** naive founders think enough people will get it all done.\n- **Copying the winners:** successful startups have many employees, but those staffs are mostly a result of growth, not its cause.\n- **Avoiding the real problem:** slow growth usually means the product isn't appealing enough, and hiring feels better than facing that.",
+      "q": "In fact the large staffs of successful startups are probably more the effect of growth than the cause.",
+      "p": "para 13"
+     },
+     {
+      "t": "VCs gain from kill-or-cure bets",
+      "l": "Investors often push founders to hire because a fund can survive many failures, while a founder has only one company.",
+      "b": "A VC holds many companies, so a strategy that makes each one either huge or dead can still pay off across the **portfolio**. A founder's incentive is different: above all, to survive. Graham even suspects this push hurts VCs, since they never see how many overspenders would have succeeded had they lived.",
+      "q": "VCs want to blow you up, in one sense of the phrase or the other.",
+      "p": "para 14"
+     },
+     {
+      "t": "The common death spiral",
+      "l": "A moderately good product raises money, hires to boost growth, the growth never comes, and high costs make it impossible to raise again.",
+      "b": "The steps: decent early growth, an easy first round, growth that is ok but not great, a hiring spree that investors approve, no real lift, runway shrinking fast, and finally a company too expensive and too slow-growing to attract new money.\n\nPaul Buchheit adds a cousin of this, **premature scaling**: blowing up a small business that isn't really working, often with bad unit economics (losing money on each customer), just for impressive numbers. It is harder to fix once big and bleeds cash fast.",
+      "q": "But because they have high expenses and slow growth, they're now unappealing to investors.",
+      "p": "para 15"
+     },
+     {
+      "t": "Hiring hides a weak product while burning runway",
+      "l": "Overhiring treats a product problem as a staffing problem and spends the time that could have fixed it.",
+      "k": "join",
+      "b": "Spending doesn't create growth. Overhiring is the main path to being default dead. Founders and VCs each have reasons to hire anyway. The death spiral shows the result: the real weakness, a product that isn't appealing enough, stays untouched while costs climb and the next round slips away."
+     }
+    ]
+   },
+   {
+    "t": "Grow by fixing the product with few people",
+    "l": "The alarm of being default dead should push founders to improve the product themselves instead of hiring their way out.",
+    "k": "join",
+    "b": "Each part feeds this. Knowing your default status gives you the alarm. Asking early gives you time to act on it. Distrusting rescue by investors means you must act. Seeing overhiring as the trap points to the alternative: a small team reshaping the product until people really want it.",
+    "c": [
+     {
+      "t": "The real problem is a merely okay product",
+      "l": "Slow growth usually means the product is only moderately appealing, and more people rarely fix that.",
+      "b": "Early on, a product has to **evolve**, changing shape as founders learn what users need, more than it needs to be **built out** with more features and capacity. A small team changes direction more easily than a large one, so hiring often makes evolving harder.",
+      "q": "At this early stage, the product needs to evolve more than to be \"built out,\" and that's usually easier with fewer people.",
+      "p": "para 16"
+     },
+     {
+      "t": "Seek growth in other ways",
+      "l": "Instead of hiring, founders can do unscalable things by hand or redesign the product in ways only they can.",
+      "b": "\"Doing things that don't scale\" refers to another Graham essay: recruiting users one by one, serving them personally, learning directly what they want. Redesigning the product is something founders, with their full picture of it, are best placed to do.",
+      "q": "And for many if not most startups, these paths to growth will be the ones that actually work.",
+      "p": "para 17"
+     },
+     {
+      "t": "Great founders resist the urge to hire",
+      "l": "Sam Altman notes that YC's most successful companies were never the fastest to hire.",
+      "q": "one of the marks of a great founder is being able to resist this urge.",
+      "p": "Note 4"
+     },
+     {
+      "t": "Airbnb waited four months to hire",
+      "l": "After raising money, Airbnb's founders worked themselves ragged rather than hire, and spent that effort shaping the product.",
+      "q": "But they were overworked evolving Airbnb into the astonishingly successful organism it is now.",
+      "p": "para 18",
+      "e": "Airbnb's founders finished Y Combinator with fresh funding yet made their first hire only four months later."
+     },
+     {
+      "t": "The alarm turns effort toward the product",
+      "l": "Feeling default dead redirects founders' energy from building a bigger company to building something people really want.",
+      "k": "join",
+      "b": "The real problem is the product. Unscalable work and founder redesign are the tools that fix it. Altman's observation and Airbnb's four months show that winners chose this path. The default dead alarm is what counteracts the pressures to hire and pushes founders onto it."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,234 @@
+{
+ "slug": "pg-vcsqueeze",
+ "title": "The Venture Capital Squeeze",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, November 2005. It has no page numbers, so citations name the part of the essay: \"Problems\" for the opening four squeezes, \"The Solution(s)\" for the closing section.",
+  "url": "https://paulgraham.com/vcsqueeze.html"
+ },
+ "tree": {
+  "t": "VCs must change or lose startups",
+  "l": "Venture capital firms are being squeezed from four sides at once, and they will only survive if they change how they deal with founders and with the law.",
+  "b": "A **venture capitalist (VC)** invests other people's money in young companies, hoping a few become huge. Paul Graham argues that in 2005 this business was under pressure from four directions: too much money, startups that need less of it, a law that killed stock market listings, and big companies buying startups before VCs get to them.\n\nHis answer is two changes. One is ordinary (lobby against the law). The other breaks a VC taboo (let founders take some money off the table early).",
+  "q": "In the next few years, venture capital funds will find themselves squeezed from four directions.",
+  "p": "Problems",
+  "c": [
+   {
+    "t": "Too much money chases cheaper deals",
+    "l": "VCs have more money than ever while the startups they fund need less than ever.",
+    "c": [
+     {
+      "t": "Leftover Bubble money makes a seller's market",
+      "l": "VCs raised huge funds at the end of the dot-com Bubble and still have not spent them, so good startups can pick and choose.",
+      "b": "Graham notes this is not new in kind, only in degree. The VC business normally has too much money chasing too few good deals. After the Bubble the imbalance simply got extreme, so the startups hold the stronger hand.",
+      "p": "Problems"
+     },
+     {
+      "t": "Starting a startup got very cheap",
+      "l": "Four forces drove the cost of launching a software company close to zero.",
+      "c": [
+       {
+        "t": "Where it came from",
+        "l": "Graham compares the costs of his own 1995 startup with what the same things cost ten years later.",
+        "k": "context",
+        "b": "In 1995 his startup paid $5000 for the Netscape Commerce Server, then the only software that handled secure web connections. It paid $3000 for a server with a 90 MHz processor and 32 megabytes of memory, and about $30,000 to a PR firm to promote its launch. By 2005 all three could be had for nothing."
+       },
+       {
+        "t": "Open source makes software free",
+        "l": "The programs a startup needs to run can now be downloaded at no cost.",
+        "e": "The $5000 secure web server of 1995 has free equivalents anyone can install."
+       },
+       {
+        "t": "Moore's law makes hardware nearly free",
+        "l": "Computer power keeps getting cheaper so fast that old machines more powerful than a 1995 server get thrown away.",
+        "b": "**Moore's law** is the long-running trend of chips doubling in power for the same price every couple of years. The effect is that hardware gets geometrically closer to free."
+       },
+       {
+        "t": "The Web makes promotion free",
+        "l": "If your product is good, word of mouth online brings more visitors than a paid PR campaign ever did.",
+        "b": "The catch is the condition: free promotion only works if the thing is good enough that people pass it on. Graham says word of mouth online can bring ten times the traffic his PR firm got through print media."
+       },
+       {
+        "t": "Better languages shrink the team",
+        "l": "Work that took ten programmers in C++ can now be done by one or two using Python or Ruby.",
+        "b": "Instead of sending work to cheap programmers overseas, the smarter move is to hand it to a more powerful programming language. David Heinemeier Hansson built Basecamp this way, more or less alone.\n\nOne programmer is more than ten times cheaper than ten, because he wastes no time in meetings and, as a founder, can pay himself nothing.",
+        "q": "I think a better model for the future is David Heinemeier Hansson, who outsourced his development to a more powerful language instead.",
+        "p": "Problems"
+       },
+       {
+        "t": "A tiny team can launch on almost nothing",
+        "l": "Together these four changes mean a couple of founders can build and launch a real product with almost no outside money.",
+        "k": "join",
+        "b": "Free software removes the license bill, cheap hardware removes the server bill, the Web removes the marketing bill, and better languages remove most of the salary bill. What is left is a few people and their time."
+       }
+      ]
+     },
+     {
+      "t": "VCs can't place all their money",
+      "l": "Startups now refuse the large sums VCs want to invest, so funds may have to hand money back to their own investors.",
+      "k": "join",
+      "b": "VCs like to put in several million at a time, because of how their funds are built. With money piling up on one side and startups needing only half a million on the other, the money has nowhere to go. One VC told Graham his fund might have to return some of its capital to the institutions that supplied it.",
+      "q": "Maybe we'll just have to give some of it back.",
+      "p": "Problems"
+     }
+    ]
+   },
+   {
+    "t": "Sarbanes-Oxley closed the stock market route",
+    "l": "A post-Bubble law made being a public company so costly and risky that startups stopped going public.",
+    "c": [
+     {
+      "t": "Compliance is costly and frightening",
+      "l": "The law costs a public company at least two million dollars a year and exposes its officers to scary legal risk.",
+      "b": "**Sarbanes-Oxley** was passed after accounting scandals like Enron to tighten rules on public companies. Beyond the yearly cost of following it, it makes executives personally liable in ways that put good people off the job. An experienced finance chief Graham knows said he would refuse to be one.",
+      "q": "I would not want to be CFO of a public company now.",
+      "p": "Problems"
+     },
+     {
+      "t": "Even good-government laws can overshoot",
+      "l": "If a law scares off the most honest, capable people from a role, that alone proves it has gone too far.",
+      "b": "You might think there is no such thing as too much responsible governance. Graham's test is simple: the CFO who said no is the smartest and most upright money person he knows. A rule meant to stop crooks that instead drives away the trustworthy is broken."
+     },
+     {
+      "t": "Success now means getting bought",
+      "l": "With public listings off the table, VCs have drifted into pumping tiny startups up into companies worth $100 million to buy.",
+      "k": "join",
+      "b": "The high cost of going public plus the fear it creates means few startups do it. So the only real win left is being acquired. VCs never chose this, but their job has quietly turned into taking two or three person teams and inflating them into expensive acquisition targets.",
+      "q": "For all practical purposes, succeeding now equals getting bought.",
+      "p": "Problems"
+     }
+    ]
+   },
+   {
+    "t": "Acquirers have learned to buy wholesale",
+    "l": "Big companies realize they can buy startups early and cheap, before VCs make them expensive.",
+    "c": [
+     {
+      "t": "Buyers only want code and people",
+      "l": "What an acquirer wants from a startup is its software and developers, which is exactly what a young startup is.",
+      "b": "The extras VCs add as a company grows, like brand and an HR department, are things the big buyer already has. So paying for them is waste. An early startup is the good part with nothing else attached.",
+      "q": "What they really want is the software and the developers, and that's what the startup is in the early phase: concentrated software and developers.",
+      "p": "Problems"
+     },
+     {
+      "t": "Google buys at the Series A moment",
+      "l": "Google openly tries to buy startups right when they would otherwise take their first real VC round.",
+      "b": "The **Series A** is the first round of serious VC funding, usually in a startup's first year. Google's speaker at Startup School told founders to come early. Graham calls it a brilliant strategy that other tech giants will copy if they don't want Google eating more of their lunch.",
+      "q": "Bring us your startups early,",
+      "p": "Problems"
+     },
+     {
+      "t": "Rich employees make buying easier",
+      "l": "Google's staff are already rich or expect to be, so they don't resent seeing young founders paid out.",
+      "b": "At an ordinary company, salaried employees find it hard to recommend buying a startup, because they would watch twenty-year-olds get rich while they keep working for a paycheck. That envy blocks good deals. Google's stock options remove it."
+     },
+     {
+      "t": "The VC middle step is being skipped",
+      "l": "If buyers take startups at the very point VCs would invest, VCs lose their supply of deals.",
+      "k": "join",
+      "b": "The buyers want only the raw core, they are willing to pay for it early, and at least one of them has the internal culture to do it smoothly. That cuts VCs out of the chain between founder and acquirer."
+     }
+    ]
+   },
+   {
+    "t": "Loosen the law, pay founders early",
+    "l": "VCs can save themselves by lobbying to relax Sarbanes-Oxley and by letting founders sell some stock in the first round.",
+    "k": "join",
+    "b": "The squeezes add up to one picture: startups need little money, can't go public, and can be bought before VCs arrive. The two fixes attack the parts VCs can actually move. Reopening the stock market gives startups a reason to grow big. Paying founders a little early removes their main reason to sell out.",
+    "c": [
+     {
+      "t": "Lobby to loosen Sarbanes-Oxley",
+      "l": "VCs should push lawmakers to ease a law that has become a bottleneck on new companies.",
+      "c": [
+       {
+        "t": "Aimed at Enron, hit the IPO",
+        "l": "The law was meant to prevent future frauds, not to destroy the market for listing new companies.",
+        "b": "When it passed, the market for **IPOs** (initial public offerings, a company's first sale of stock to the public) was nearly dead anyway, so few noticed the damage. Once tech recovered from the bust, the harm became plain."
+       },
+       {
+        "t": "Startups are fragile seedlings",
+        "l": "Young companies grow into the trees of the economy, but they die easily from laws aimed at other problems.",
+        "b": "Much of economic growth is simply startups growing up. Politicians mostly know startups matter. What they don't grasp is how easily startups become collateral damage.",
+        "q": "Startups are fragile plants, seedlings, in fact.",
+        "p": "The Solution(s)"
+       },
+       {
+        "t": "Dead startups make no noise",
+        "l": "When a law crushes startups, nobody complains, because the companies simply never get founded.",
+        "b": "Hurt an established industry like coal and it lobbies loudly. Hurt startups and the only result is an absence that no one sees.",
+        "q": "all that happens is that the founders of the next Google stay in grad school instead of starting a company.",
+        "p": "The Solution(s)"
+       },
+       {
+        "t": "VCs must speak for silent seedlings",
+        "l": "Because damaged startups can't complain for themselves, the investors who depend on them have to do it.",
+        "k": "join",
+        "b": "A law built for a different problem, harming something fragile, in a way that makes no sound: that combination means the harm will continue unless someone with a stake raises it. VCs are that someone."
+       }
+      ]
+     },
+     {
+      "t": "Let founders partly cash out",
+      "l": "In the Series A, VCs should buy some shares directly from founders, so founders get some money up front.",
+      "b": "Normally all the stock a VC gets in a round is newly issued and all the money goes into the company. Graham suggests VCs also buy a slice from the founders themselves. The VC gets the same number of shares for the money either way.",
+      "c": [
+       {
+        "t": "VCs hoard control",
+        "l": "VCs refuse to let founders see a penny before a sale, fearing rich founders are harder to steer.",
+        "b": "This is close to a religious rule in the industry. Graham calls it a dumb plan, because the leverage it buys comes at the cost of the founders' judgment."
+       },
+       {
+        "t": "Broke founders and VCs see risk differently",
+        "l": "A founder with nothing wants the sure million, while a VC spread across many bets wants the long shot at ten.",
+        "b": "A VC holds many companies, so it can afford to be \"rational\" and back the higher expected payoff. A founder has one company and no savings, so a certain smaller win looks far better. Their goals pull in opposite directions.",
+        "q": "the founders, who have nothing, would prefer a 100% chance of $1 million to a 20% chance of $10 million",
+        "p": "The Solution(s)"
+       },
+       {
+        "t": "The first million is why founders sell",
+        "l": "Founders sell early to acquirers mainly because it pays them now, and the first million matters far more than later ones.",
+        "b": "Whatever reasons founders give, getting paid up front is the real pull of an early acquisition. Each extra million after the first changes a person's life much less."
+       },
+       {
+        "t": "Big rounds suit funds, not startups",
+        "l": "VC investments are large because of how VC funds are built, and the extra money often harms the company.",
+        "b": "So the objection that every dollar must go to growing the company doesn't hold. Much of that money is more than the startup needs, and too much money can push a small company into waste and bad decisions.",
+        "q": "the huge size of current VC investments is dictated by the structure of VC funds, not the needs of startups.",
+        "p": "The Solution(s)"
+       },
+       {
+        "t": "Graham's angels did it and won",
+        "l": "The angel investors in Graham's own startup bought some founder stock, and everyone came out ahead.",
+        "b": "**Angel investors** are individuals who fund very early startups. His angels made a huge return, and the founders were freed from a pressure that was hurting more than helping.",
+        "q": "it blunted the terrifying all-or-nothingness of a startup, which in its raw form is more a distraction than a motivator.",
+        "p": "The Solution(s)"
+       },
+       {
+        "t": "Paid founders will bet bigger",
+        "l": "With a first million in hand, founders share the VCs' appetite for risk and gladly go for the large outcome.",
+        "k": "join",
+        "b": "The control rule creates the risk mismatch. The mismatch plus the huge value of a first million pushes founders to sell early. Since big rounds are oversized anyway, diverting part of one to founders costs the company little, and the angel example shows it works. Pay founders a little and their interests line up with the investors'.",
+        "e": "A founder who has already banked half a million can turn down a quick $5 million buyout and keep building toward something worth fifty."
+       }
+      ]
+     },
+     {
+      "t": "Change, or compete with Google",
+      "l": "The scarier alternative for VCs is that they are already competing head to head with Google for the same startups.",
+      "k": "join",
+      "b": "Loosening the law gives startups a reason to grow past the acquisition stage. Paying founders early removes their strongest reason to sell to a buyer at the Series A. Together they let VCs offer something Google's early offer can't. Refusing both leaves VCs losing deals to a richer, faster rival.",
+      "q": "you are now competing directly with Google.",
+      "p": "The Solution(s)"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

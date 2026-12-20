@@ -1,0 +1,294 @@
+{
+ "slug": "pg-startuplessons",
+ "title": "The Hardest Lessons for Startups to Learn",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, April 2006, based on a 2006 Startup School talk. No page numbers; citations give the essay's numbered lesson, section heading or endnote.",
+  "url": "https://paulgraham.com/startuplessons.html"
+ },
+ "tree": {
+  "t": "Startups win by learning fast from users",
+  "l": "The lessons founders resist all come down to shipping early, letting users steer, and pushing on no matter what, because what makes a startup worth it is speed.",
+  "b": "Graham lists seven lessons that founders keep getting wrong because they run against intuition: release early, keep improving, make users happy, fear the right things, commit fully, remember there is always room, and don't count on deals.\n\nRead together, they describe one way of working. Build something small, put it in front of real people, change it fast in response, and don't let fear, doubt or the promise of money distract you. He closes by saying why the stress is worth it. A startup is a way to get the job of earning a living done faster.",
+  "c": [
+   {
+    "t": "Lessons he had to keep repeating",
+    "l": "Graham found the counterintuitive lessons by noticing which advice he had to give the startups he funded over and over.",
+    "k": "context",
+    "b": "The essay comes from a talk at Y Combinator's 2006 Startup School. By then Graham had funded enough startups to see a pattern. The smart founders picked up some points quickly and others not at all.\n\nHe numbered the points as a joke about *Huffman coding*, a way of compressing data by giving common items short codes. The idea is that one day he could just shout \"number four!\" instead of giving the whole lecture again.",
+    "q": "they're the ones I have to keep repeating.",
+    "p": "Introduction"
+   },
+   {
+    "t": "Let users shape the product",
+    "l": "You can't work out from your desk what people want, so you put something out early and let their reactions guide what you build next.",
+    "b": "The first three lessons are one loop. Release a small version, improve it constantly, and design everything to win over the ordinary person who drops by. Each step trades guessing for evidence.",
+    "c": [
+     {
+      "t": "Ship a minimal version 1 fast",
+      "l": "Release something small but working as soon as you can, then improve it based on how people react.",
+      "b": "\"Release early\" doesn't mean shipping something full of bugs. Users hate bugs. It means shipping something *minimal*. People will forgive a version that does little, as long as more is clearly on the way.",
+      "q": "I've seen a lot of startups die because they were too slow to release stuff, and none because they were too quick.",
+      "p": "1. Release Early",
+      "c": [
+       {
+        "t": "You can't guess what strangers want",
+        "l": "Once a product gets popular, its users are strangers, so guessing their tastes is risky and letting them tell you is safer.",
+        "b": "Reddit had almost half a million visitors a month, and its founders had no idea who they were. No web startup does.\n\nWufoo released its form builder before the database behind it existed. Thousands of people tried it anyway, and Linux users complained it relied too much on Flash. Because the product was still young, Wufoo could rewrite it before that choice got wired in deep.",
+        "e": "It's like a car you can't drive yet, where 83,000 people still came to sit in the driver's seat and tell the makers what felt wrong."
+       },
+       {
+        "t": "Launching exposes hidden flaws early",
+        "l": "The push to get a first version out works like a test voyage, bringing out fatal problems while they are still cheap to face.",
+        "b": "Even with no users at all, shipping would be worth it. The stress of a first release shows whether the idea is any good and whether the founders can stand each other. If something major is broken, you want to find out now and not a year from now."
+       },
+       {
+        "t": "Released problems feel urgent",
+        "l": "Once real people are using your product, its problems stop being puzzles and become emergencies, so you work much harder.",
+        "b": "Graham thinks this is the real reason people delay launching. They sense that release will force them to work harder. In an endnote he admits the same fear is why he hadn't released his own programming language, Arc.",
+        "q": "When you're working on something that isn't released, problems are intriguing. In something that's out there, problems are alarming.",
+        "p": "1. Release Early"
+       },
+       {
+        "t": "Release turns guessing into feedback",
+        "l": "Shipping early swaps imagined users for real ones, exposes fatal flaws while they're cheap, and adds pressure that speeds everything up.",
+        "k": "join",
+        "b": "Each reason feeds the same result:\n\n- Not knowing your users means only their reactions can tell you what to build.\n- The test voyage means the worst problems show up early.\n- The urgency means you actually act on what you learn.\n\nTogether they turn a startup from a bet on a plan into a fast learning loop."
+       }
+      ]
+     },
+     {
+      "t": "Keep pumping out features",
+      "l": "Improve the product in some small way every day or two, for as long as you want to count as a startup.",
+      "b": "A *feature* here isn't extra complexity. It's one unit of making users' lives better. Improvements breed more improvements, just as running every day makes it easier to run tomorrow.\n\nConstant improvement is also marketing. A website is judged like an animation, not a snapshot, so how fast it gets better matters more than where it stands today. And when you improve in response to users' comments, they become fiercely loyal and do your advertising for you, because most companies ignore them.\n\nThe trap is getting used to your product until its current features feel like its identity. The fix is to assume whatever you've made falls far short of what it could be.",
+      "q": "If your product seems finished, there are two possible explanations: (a) it is finished, or (b) you lack imagination.",
+      "p": "2. Keep Pumping Out Features",
+      "e": "Hardly anyone at Yahoo or Google saw how much better web mail could be until Paul Buchheit built Gmail and showed them."
+     },
+     {
+      "t": "Win over the casual visitor",
+      "l": "A startup can't force anyone to use it, so it has to quickly convince the person who just wandered in to stay.",
+      "b": "\"Make users happy\" is the general rule behind constant improvement. Most traffic is casual and impersonal, and that's who you have to design for. The people who really care will find what they want on their own.",
+      "c": [
+       {
+        "t": "Users are the most powerful wind",
+        "l": "A startup is like debris in a storm, and users are the strongest wind, able to lift it up or drop it flat.",
+        "b": "Startups can't force anyone to use their software or do deals with them. That's why the successful ones make great things. They have to, or they die. The smart move for a piece of debris isn't to lie flat but to curl into a shape the wind will catch. If users lift you, no competitor can hold you down.",
+        "q": "A startup has to sing for its supper.",
+        "p": "3. Make Users Happy"
+       },
+       {
+        "t": "Say what you do in two sentences",
+        "l": "Visitors arrive ready to hit Back, so you must tell them at once and plainly what your site is for.",
+        "b": "Years of lame links have trained web users to leave fast. A big company can get away with fog like \"enterprise content management solutions\". A startup can't.\n\nThe short explanation is for everyone: investors, buyers, partners, reporters and employees. If an idea can't be described compellingly in one or two sentences, it may not be worth starting a company around. (Graham notes that you don't always have to tell users the whole truth. MySpace was really a mall for teens but first presented itself as being about bands.)",
+        "q": "A startup should be able to explain in one or two sentences exactly what it does.",
+        "p": "3. Make Users Happy"
+       },
+       {
+        "t": "Show your best stuff right away",
+        "l": "Put the most impressive things on the front page, because most visitors will never see any other page.",
+        "b": "Oddly, the more good stuff you push to the front, the more likely people are to explore further. For the same reason, don't make people register before trying your site. They've learned that sites which demand sign-up usually disappoint.\n\nIdeally you combine both rules. As fiction writers say, \"show, don't tell\": nothing explains a site as well as letting people use it."
+       },
+       {
+        "t": "Conversion, measured by growth",
+        "l": "The site's job is to turn passersby into users, and your growth rate tells you plainly whether that's working.",
+        "k": "join",
+        "b": "Catching the wind, explaining yourself fast and showing your best work all serve one measurable goal: *conversion*, turning casual visitors into users. Either your site is catching on or it isn't, and you must know which. With decent growth you'll win eventually, however obscure you are now. Without it, something needs fixing."
+       }
+      ]
+     },
+     {
+      "t": "Smash prototypes into users",
+      "l": "The best product ideas aren't invented in your head but found by putting one rough version after another in front of real people.",
+      "k": "join",
+      "b": "Early release supplies the prototypes, constant features keep them coming, and attention to casual visitors makes sure real people actually meet them. Graham borrows Richard Feynman's line that nature's imagination beats man's. You find more by looking at the world than you could ever produce just by thinking.",
+      "q": "No idea for a product could ever be so clever as the ones you can discover by smashing a beam of prototypes into a beam of users.",
+      "p": "4. Fear the Right Things"
+     }
+    ]
+   },
+   {
+    "t": "Fear the right things",
+    "l": "Startups are right to be paranoid, but they often fear dramatic dangers while ignoring the quiet ones that actually kill them.",
+    "b": "Graham's advice is less often \"don't worry\" than \"worry about that instead\".",
+    "c": [
+     {
+      "t": "Visible disasters are routine",
+      "l": "A founder quitting, crashing servers or a collapsed deal feel fatal, but they are normal startup life.",
+      "b": "A patent that covers your idea, a forced name change, a technical problem with no solution: all of these are par for the course. They hurt, but they aren't what usually ends a company.",
+      "q": "They won't kill you unless you let them.",
+      "p": "4. Fear the Right Things"
+     },
+     {
+      "t": "The real rival is the unseen startup",
+      "l": "Big companies like Google aren't the danger. The danger is other small startups you don't know exist yet.",
+      "b": "Google's people are smart, but no smarter than you. They're less motivated, since Google won't die if one product fails, and they're slowed by bureaucracy. Other startups are *cornered animals*, just like you.\n\nSo having no visible competitors is no reason to relax. Whatever your idea, someone else is working on it. More people starting startups makes this worse, but Graham disagrees that it makes this a bad time to start, since most graduates still assume they must get a job.",
+      "q": "You should compete against what someone else could be doing, not just what you can see people doing.",
+      "p": "4. Fear the Right Things"
+     },
+     {
+      "t": "Most startups kill themselves",
+      "l": "Far more startups die from their own mistakes, above all ignoring users, than from being crushed by competitors.",
+      "b": "The three main ways startups destroy themselves are fights between founders, inertia and ignoring users. Any one is enough. The worst is ignoring users.\n\nAlmost everyone's first plan is wrong. If companies had stuck to their plans, Microsoft would sell programming languages and Apple would sell circuit boards. Their customers told them what their business should be, and they listened.",
+      "q": "a couple of founders who have some great idea they know everyone is going to love, and that's what they're going to build, no matter what.",
+      "p": "4. Fear the Right Things"
+     },
+     {
+      "t": "The deadliest enemy is your own deafness",
+      "l": "Put your fear where it belongs, on hidden rivals and on your own refusal to listen, not on loud setbacks or famous giants.",
+      "k": "join",
+      "b": "Routine disasters are survivable. Giants are slower than they look. Hidden rivals are real but not the biggest threat. The pattern that kills is a team sure of its plan and closed to its users. Healthy paranoia points inward as much as outward."
+     }
+    ]
+   },
+   {
+    "t": "There is always room",
+    "l": "No field is ever really used up, and there's no practical limit on how many startups the world can hold.",
+    "b": "Founders often talk themselves out of ideas by assuming a space is \"tapped out\". Graham argues that this is almost never true.",
+    "c": [
+     {
+      "t": "We mistake the present for the limit",
+      "l": "People get used to how things are and assume that's how they must be, so they miss the openings all around them.",
+      "b": "A founder told Graham social software was tapped out. Will the only social sites in a hundred years be the ones we have now? Not likely. Improving on Google search sounds crazy, yet surely people won't search the same way in twenty years. Throughout history, even in the Dark Ages, people kept finding things that made others ask why no one had thought of them before.",
+      "q": "The reason we don't see the opportunities all around us is that we adjust to however things are, and assume that's how things have to be.",
+      "p": "6. There Is Always Room"
+     },
+     {
+      "t": "No cap on startups, only on wealth",
+      "l": "The number of startups isn't limited by how many big companies can buy, only by how much wealth can be created.",
+      "b": "Nobody thinks there's a ceiling on how many people big, slow companies of thousands can employ. So why would there be one for small, fast companies of ten? The only real limit is how many people want to work that hard, and how much value they can make.",
+      "e": "Graham still doesn't have a flying car, which suggests people's unmet wants are far from used up."
+     },
+     {
+      "t": "Wants are endless, so is opportunity",
+      "l": "Because startups exist to make things people want, and people's wants have no visible end, there's always space for another one.",
+      "k": "join",
+      "b": "The habit of mistaking the present for the limit hides openings. The wealth argument shows the openings are, for practical purposes, unlimited. Together they mean the question is never whether there's room, only whether you'll see it.",
+      "q": "Startups make wealth, which means they make things people want, and if there's a limit on the number of things people want, we are nowhere near it.",
+      "p": "6. There Is Always Room"
+     }
+    ]
+   },
+   {
+    "t": "Determination beats intelligence",
+    "l": "The most important quality in a founder isn't brains but determination, the refusal to quit.",
+    "b": "Graham finds this a little depressing, since he'd like to think his own company succeeded through cleverness. Investors want to believe it too, which is why venture capitalists keep funding eminent professors. In software, he argues, students are the better bet. Microsoft, Yahoo and Google were all started by dropouts, and what students lack in experience they make up in dedication. You can lose a lot of brains and survive, but lose a little commitment and you die fast.",
+    "q": "The most important quality in a startup founder is determination. Not intelligence, determination.",
+    "p": "5. Commitment Is a Self-Fulfilling Prophecy",
+    "c": [
+     {
+      "t": "Founding is like walking on your hands",
+      "l": "Running a startup is possible but takes extraordinary effort, with every job falling on you amid constant disasters.",
+      "b": "Picture a big company asking you to code ten times faster than ever, while also answering support calls, running the servers, designing the site, cold-calling customers, finding office space and fetching lunch. An employee would be outraged.\n\nAnd you do it all against a backdrop of constant crises, not in a calm office. Since some disaster is always happening, anyone looking for an excuse to quit will always find one."
+     },
+     {
+      "t": "Others can smell your commitment",
+      "l": "People who deal with startups sense whether you're staying, and they give attention only to those who will be around.",
+      "b": "Half-hearted founders don't just quit eventually. Their doubt hurts them long before that. Good things seem to happen only to competitors, and the founder feels unlucky.\n\nTeams that plan to \"give it three months\" and stay only if someone buys or funds them rarely get either, because buyers and investors judge them by that very commitment.",
+      "q": "You're a local, not just a tourist, so everyone has to come to terms with you.",
+      "p": "5. Commitment Is a Self-Fulfilling Prophecy"
+     },
+     {
+      "t": "Investors are driven by fear of missing out",
+      "l": "Buyers and investors move fastest when they believe you'll succeed without them and they'll regret passing.",
+      "b": "If an acquirer thinks you'll keep going no matter what, passing on you means watching your price rise. Venture funds make their money from one or two huge hits while most of their companies fail, so missing a winner can ruin a whole fund. Make it clear you'll succeed anyway and only need them to go faster, and money gets easier to raise. But you can't fake this.",
+      "q": "The only way to convince everyone that you're ready to fight to the death is actually to be ready to.",
+      "p": "5. Commitment Is a Self-Fulfilling Prophecy"
+     },
+     {
+      "t": "Determined, not stubborn",
+      "l": "The right kind of determination is flexible, changing direction freely while never stopping.",
+      "b": "Stubbornness is a disaster in a startup. A good running back in American football doesn't just charge into people. He goes around them, spins out of tackles and even runs backward for a moment if it helps.",
+      "q": "The one thing he'll never do is stand still.",
+      "p": "5. Commitment Is a Self-Fulfilling Prophecy"
+     },
+     {
+      "t": "Commitment is a self-fulfilling prophecy",
+      "l": "Being truly determined to succeed makes success more likely, because it changes how hard you work and how others treat you.",
+      "k": "join",
+      "b": "The punishing workload needs determination just to survive. Others read your commitment and reward it with attention. Investors' fear of missing out turns that commitment into money. Flexibility keeps it from becoming stubbornness. The belief that you'll stay ends up producing the very results that let you stay."
+     }
+    ]
+   },
+   {
+    "t": "Don't get your hopes up",
+    "l": "Be optimistic about yourself but assume deals and other people will let you down, so you never lean on something that might fall.",
+    "b": "This was practically Viaweb's company motto. Founders have to be optimistic or they wouldn't start, but optimism needs careful handling.",
+    "c": [
+     {
+      "t": "Shield optimism like a reactor core",
+      "l": "Optimism is a powerful but dangerous energy source, so wall it off everywhere except where it concerns your own work.",
+      "b": "A reactor's shielding has holes to let pipes in, or it would be useless. Your optimism shield should open in one place: what you expect of yourself. Everywhere else, assume the worst. Startups push limits, so things rarely go smoothly and usually change for the worse.",
+      "q": "It's ok to be optimistic about what you can do, but assume the worst about machines and other people.",
+      "p": "7. Don't Get Your Hopes Up"
+     },
+     {
+      "t": "Assume every deal will fall through",
+      "l": "Treat promised investments, acquisitions and big customers as unlikely, so your company never depends on them.",
+      "b": "The point isn't sparing yourself disappointment. It's practical. When someone says they'll invest, the natural urge is to stop looking for others, and deal-makers sound eager precisely because they want you to stop. You want to stop too, since raising money eats huge amounts of time. You have to force yourself to keep looking.",
+      "e": "A VC says \"we want to invest in you\". The phrase \"don't get your hopes up\" should pop into your head automatically, and you carry on as if the offer didn't exist."
+     },
+     {
+      "t": "Leverage comes from not needing the deal",
+      "l": "Deals stay open after the handshake, and professional negotiators exploit any sign that you need them.",
+      "b": "Many details get settled after you shake hands. If the other side senses you need this deal, they're tempted to squeeze you on those details. VCs and corporate deal-makers are trained professionals, often nice people who just can't help exploiting weakness. You can't bluff them. Keeping other options alive gets you better terms even if you take the first deal.",
+      "q": "The only way a startup can have any leverage in a deal is genuinely not to need it.",
+      "p": "7. Don't Get Your Hopes Up"
+     },
+     {
+      "t": "Walk toward users while money chases you",
+      "l": "Keep your eyes on getting lots of users, and deals become something that happens alongside you, not something you wait for.",
+      "k": "join",
+      "b": "Shielded optimism keeps you from betting the company on others. Assuming deals will fail keeps you looking. Not needing them gives you leverage. All three return the focus to users, which is the thing that makes a deal close in the first place.",
+      "q": "The way to succeed in a startup is to focus on the goal of getting lots of users, and keep walking swiftly toward it while investors and acquirers scurry alongside trying to wave money in your face.",
+      "p": "7. Don't Get Your Hopes Up"
+     }
+    ]
+   },
+   {
+    "t": "Speed, not money, is the point",
+    "l": "The stress is worth it not because money is grand but because a startup gets the chore of earning a living done fast.",
+    "k": "join",
+    "b": "Every lesson pushes toward speed: shipping before you're ready, improving daily, fearing your own slowness more than giants, committing so others move with you, not waiting on deals. Founders all say it was harder than they expected. Graham's answer to \"why do it?\" is that this speed is the whole value.",
+    "q": "Economically, a startup is best seen not as a way to get rich, but as a way to work faster.",
+    "p": "Speed, not Money",
+    "c": [
+     {
+      "t": "Making money is a boring errand",
+      "l": "There's nothing grand or heroic about starting a business just to get rich.",
+      "b": "Graham finds it ridiculous when people take business too seriously. Money is a necessary errand, not a noble goal.",
+      "q": "I regard making money as a boring errand to be got out of the way as soon as possible.",
+      "p": "Speed, not Money"
+     },
+     {
+      "t": "Life is short and precious",
+      "l": "Human life is miraculous and quickly gone, and blurry wasted days feel like losing something valuable.",
+      "b": "You're handed this marvellous thing and then it's taken away. Even people who don't believe in gods feel it deserves respect, and almost everyone senses waste when the days blur by.",
+      "q": "As Ben Franklin said, if you love life, don't waste time, because time is what life is made of.",
+      "p": "Speed, not Money"
+     },
+     {
+      "t": "A startup compresses a working life",
+      "l": "Instead of letting the job of earning a living drag across decades, a startup crams it into a few intense years.",
+      "b": "In an endnote Graham lists two routes to work you love. You can make money first and then do what you love, or find a job that pays you to do it. Both start with years of unrewarding grind, and the second is less secure. A startup speeds up the first route."
+     },
+     {
+      "t": "Compressing the dull task respects life",
+      "l": "What's grand about a startup isn't the money but saving your time, and so honoring how precious life is.",
+      "k": "join",
+      "b": "Money is a dull errand. Life is short and made of time. A startup shrinks the errand. Put together, the speed every earlier lesson demands turns out to be the essay's deepest point. Working fast is a way of refusing to waste your life.",
+      "q": "By compressing the dull but necessary task of making a living into the smallest possible time, you show respect for life, and there is something grand about that.",
+      "p": "Speed, not Money"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

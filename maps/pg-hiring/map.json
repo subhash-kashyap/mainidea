@@ -1,0 +1,294 @@
+{
+ "slug": "pg-hiring",
+ "title": "Hiring Is Obsolete",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com (May 2005), adapted from a talk at the Berkeley CSUA. No page numbers; citations name the essay's section headings, and 'Introduction' means the untitled opening.",
+  "url": "https://paulgraham.com/hiring.html"
+ },
+ "tree": {
+  "t": "Build for users, not for employers",
+  "l": "Starting a company now costs almost nothing, so a productive young person can skip being hired and be valued directly by the customers who pay.",
+  "b": "Graham's claim is that the old route, get a good job and climb, is no longer the only sensible one for capable young programmers. A company that hires you is really just guessing what you are worth to its customers.\n\nNow that a web startup costs little more than food and rent, you can go to those customers yourself. If you are good, a big company will end up buying your startup, which is just hiring you at your real price.",
+  "q": "The route to success is to build something valuable, and you don't have to be working for an existing company to do that.",
+  "p": "The Open Cage",
+  "c": [
+   {
+    "t": "Where it came from",
+    "k": "context",
+    "l": "Graham gave this as a talk to Berkeley computer science students in 2005, the year he started Y Combinator to fund very young founders.",
+    "b": "He opens by noting that the founders of Yahoo, Google and Microsoft, the three big Internet powers of the time, averaged 24 years old when they started. If grad students can build such companies, he asks, why not undergraduates?\n\nThe essay is partly a pitch to its audience: he is telling students that the door they assume is closed is in fact open."
+   },
+   {
+    "t": "Starting a company now costs almost nothing",
+    "l": "For a web startup the main costs are food and rent, so founders hardly need investors' permission to begin.",
+    "b": "Like everything else in technology, the cost of starting a company has fallen until it barely registers. Starting one costs not much more than being a total slacker.\n\nThat changes who can start. Graham is most excited about one group: people who have everything investors look for except **experience**. Cheap startups free them from having to persuade anyone first.",
+    "q": "The less it costs to start a company, the less you need the permission of investors to do it.",
+    "p": "Introduction",
+    "e": "Two graduates could launch a web product on about ten thousand dollars of seed money, if they are willing to live on ramen."
+   },
+   {
+    "t": "Employers undervalue the best young people",
+    "l": "Big organizations cannot tell which 22-year-olds are exceptional, so the best ones get paid like average ones.",
+    "b": "The ability of 20-year-olds varies enormously. Some are more capable than all but a handful of 30-year-olds. Graham's footnote: the average B-17 pilot in World War II was in his early twenties.\n\nThe trouble is spotting them, and large employers have structural reasons to fail at that.",
+    "c": [
+     {
+      "t": "The young are hard to judge",
+      "l": "Young people change fast, differ a lot from each other, and even smart ones sometimes say stupid things, so the usual filters throw good people out.",
+      "b": "Graham names three problems: the young change rapidly, they vary widely, and each one is **inconsistent**. The last is the worst. Investors and employers often reject anyone who says something foolish, and that rule mistakes a lot of brilliant but uneven young people for weak ones.",
+      "e": "Every investor would now love to have backed Microsoft, but few would have recognized that one particular 19-year-old was Bill Gates."
+     },
+     {
+      "t": "Firms see only the average graduate",
+      "l": "With no track record to measure, any guess about a young person's ability drifts toward the average, so the standout ones start at the bottom.",
+      "b": "For most of the twentieth century, organizations knew only the average value of new graduates, which is not high. So everyone began in an entry-level trainee job.\n\nThey knew some newcomers were far better, but they set that aside, believing it was good for promising kids to start low and not get swelled heads.",
+      "q": "The most productive young people will always be undervalued by large organizations, because the young have no performance to measure yet, and any error in guessing their ability will tend toward the mean.",
+      "p": "Market Rate"
+     },
+     {
+      "t": "An employer is a stand-in for the customer",
+      "l": "Your salary is a company's guess at your value to its users, and you can appeal that guess by selling to users directly.",
+      "b": "Economically, a company that hires you is acting as a **proxy** (a go-between) for its customers. Starting your own company lets you be judged by those customers instead.\n\nThe market is far more discerning than any employer, and it does not care about age. Users only care whether the software gives them what they want.",
+      "q": "On the Internet, nobody knows you're a dog. And more to the point, nobody knows you're 22.",
+      "p": "Market Rate"
+     },
+     {
+      "t": "Get bought instead of hired",
+      "k": "join",
+      "l": "Most successful startups are bought rather than going public, and buying a young startup is really hiring its team at market rate.",
+      "b": "Because the young are misjudged (first part) and averaged down (second), the fix is to go around the employer to users (third). If you build something good, a big company pays to get you.\n\nGraham thinks this suits buyers too. Their central problem is judging what each person's work is worth. Buying a startup means paying only after the developers have proved themselves: little downside, most of the upside.",
+      "q": "When a startup gets bought for 2 or 3 million six months in, it's really more of a hiring bonus than an acquisition.",
+      "p": "Market Rate"
+     }
+    ]
+   },
+   {
+    "t": "Big companies can't build new products",
+    "l": "Large companies are good at squeezing value from products they already have but bad at inventing new ones, which is why startups exist.",
+    "q": "Big companies are good at extracting the value from existing products, but bad at creating new ones.",
+    "p": "Product Development",
+    "c": [
+     {
+      "t": "Turf warps their choices",
+      "l": "A big company avoids new ideas that threaten what it already sells.",
+      "b": "When a new kind of product endangers an existing business, people inside feel torn about it, and development decisions bend to protect the old line.",
+      "e": "Web-based software threatened Microsoft's desktop business, so its web products, like Hotmail, tended to come from outside the company."
+     },
+     {
+      "t": "Disruptive people lack power inside",
+      "l": "The people who invent new things rarely run big companies, and they tend to lose out to yes-men.",
+      "b": "Unless the inventor happens to be the CEO, the kind of person who creates new products usually has little influence in a large organization. Often they do not work there at all.",
+      "q": "Disruptive technologies are developed by disruptive people.",
+      "p": "Product Development"
+     },
+     {
+      "t": "One project can't explore many ideas",
+      "l": "A big company builds one of each thing, so it cannot take big risks, while many startups try many versions and the best one wins.",
+      "b": "If you have only one web browser, you cannot do anything really risky with it. If ten startups build ten browsers, the best is probably better than anything one team would make.\n\nThere are simply too many new ideas for any company to explore. There might be 500 startups each hoping Microsoft will buy them, and not even Microsoft could run 500 projects in-house."
+     },
+     {
+      "t": "Pay doesn't follow success",
+      "l": "Big-company developers earn about the same whether a product works or flops, while startup founders get rich or get nothing, so they work much harder.",
+      "b": "Graham points out an irony in a footnote. A company that paid its own staff that way would be called unfair, yet nobody calls it unfair when a company buys some startups and not others."
+     },
+     {
+      "t": "Size keeps builders slow and away from users",
+      "l": "In a startup developers must talk to users and move fast, while big companies are slow and keep builders away from customers.",
+      "b": "In a startup, nobody else is there to do sales and support, so developers have to deal with users directly. That is painful, but trying to sell something teaches you far more than reading focus-group reports.\n\nEverything also happens slower in big companies. Good products need many rounds of trying and fixing, so slowness is fatal."
+     },
+     {
+      "t": "Buying startups fuses hiring and building",
+      "k": "join",
+      "l": "When a big company buys a startup, it gets a finished product and a committed team at once, doing recruiting and product development in one step.",
+      "b": "Every weakness above (protected turf, sidelined inventors, one bet at a time, flat pay, slowness) is something a startup avoids. So instead of fighting its own nature, a big company can let startups do the risky building and then buy the winners.\n\nGraham argues this is more efficient than recruiting and developing separately, because the people you get really care about what they are working on.",
+      "c": [
+       {
+        "t": "Pride makes buying late and costly",
+        "l": "Companies feel they should build everything themselves, so they put off buying until the startup has become hugely expensive.",
+        "b": "Buying a startup feels like admitting failure, and people put off admitting failure. By then, venture capitalists have inflated the startup's price into the hundreds of millions, and much of what the VCs added is something the buyer did not need anyway."
+       },
+       {
+        "t": "Startup teams arrive already working as one",
+        "l": "A team that survived running a startup has worked out its conflicts, and smooth teamwork matters because many bugs appear where one person's code meets another's.",
+        "q": "By the time the acquirer gets them, they're finishing one another's sentences.",
+        "p": "Trend"
+       },
+       {
+        "t": "Acquirers will learn to shop early",
+        "k": "join",
+        "l": "Big companies will gradually start backing startups young and cheap, perhaps buying a share now with an option to buy the rest later.",
+        "b": "If pride makes late purchases expensive (first part), and early teams are already proven together (second), then the smart move is to find startups before they get pricey.\n\nThe usual objection is that you cannot predict winners. Graham's reply: if you pay a twentieth of the price, you only need to predict a twentieth as well."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Cheap startups weaken investors too",
+    "l": "Since founders need less money, venture capitalists lose much of their power to take control of young companies.",
+    "b": "The usual view among venture capitalists (VCs) is that programmers should not run their own companies. Founders are expected to accept a business-school manager as CEO and take a title like Chief Technical Officer. Graham thinks founders will increasingly push back.",
+    "c": [
+     {
+      "t": "Money now buys little but sales",
+      "l": "Early startups needed factories, but for software, extra money cannot speed up the writing and mostly pays for sales and marketing.",
+      "b": "Fairchild Semiconductor, founded in 1959, is considered the first VC-backed startup, and it had to build real factories. A web startup does not.\n\nA sales force has some value, but marketing matters less and less, because anything really good spreads online by word of mouth. Graham also notes that startups are less than fifty years old, still \"pre-beta\" as a social form, so today's way of doing them is not fixed."
+     },
+     {
+      "t": "Google stalled its investors' CEO",
+      "l": "Google's founders delayed a year before accepting the experienced CEO their investors demanded, then picked a computer scientist.",
+      "b": "Their investors made hiring an older, experienced CEO a condition of funding. The founders did not simply give in. When they finally hired someone, he had a PhD in computer science.\n\nFrom what Graham had heard, the founders remained the most powerful people in the company, and their youth did not seem to hurt. He suspects Google did better than if an MBA had taken over at the first round of funding."
+     },
+     {
+      "t": "Founders keep control, hired executives become COOs",
+      "k": "join",
+      "l": "Business managers brought in by investors will increasingly work under the founders as operating chiefs, not over them as CEOs.",
+      "b": "If money is less needed (first part), and founders like Google's can hold out (second), then investors cannot dictate who runs the company.\n\nGraham does not dismiss business people. They add value, but they do not need to be the founders' bosses, which is what the title CEO means. The founders will run engineering directly and the rest through a COO (chief operating officer).",
+      "q": "Investors' power comes from money. When startups need less money, investors have less power over them.",
+      "p": "Investors"
+     }
+    ]
+   },
+   {
+    "t": "Your early twenties are for big risks",
+    "l": "The younger you are, the more risk you can afford, and a risky career move pays more on average than a safe one.",
+    "b": "What surprises Graham most about undergraduates is how cautious they are about their careers. He thinks that is backwards.",
+    "c": [
+     {
+      "t": "Risk and reward travel together",
+      "l": "People pay extra for stability, so safe choices cost you and risky ones pay more on average.",
+      "b": "Stocks are riskier than bonds and over long periods earn more. Bonds still make sense if you need the money soon. If you are young, you have the long horizon, so you should take the riskiest investments.\n\nThe same goes for careers. A secure job at a big company is like buying bonds: you pay for the safety. Frightening choices like starting a startup scare most people off, so there is less competition than the size of the prizes would suggest.",
+      "q": "Riskier career moves pay better on average, because there is less demand for them.",
+      "p": "Risk"
+     },
+     {
+      "t": "Most fail, but the winner pays tenfold",
+      "l": "Perhaps nine in ten startups fail, but the one that succeeds pays its founders more than ten times an ordinary job would.",
+      "b": "That is the sense in which startups pay better \"on average.\" Graham admits the one-in-ten figure is suspiciously neat and the odds are probably a bit worse.\n\nA 90 percent chance of failure is not a mistake if you can afford it. Failing at 40 with a family is serious. Failing at 22 leaves you broke and a lot smarter, which is roughly what you hope to get from a graduate program."
+     },
+     {
+      "t": "Employers prefer the founder who failed",
+      "l": "Managers at Yahoo, Google, Amazon, Cisco and Microsoft all said they would rather hire someone whose startup failed than someone with two years at a big company.",
+      "b": "Graham asked them to compare two equally able 24-year-olds. Every one chose the failed founder. So even the worst outcome does not hurt your job prospects.",
+      "q": "I actually put more value on the guy with the failed startup. And you can quote me!",
+      "p": "Risk"
+     },
+     {
+      "t": "Failing young costs little, caution costs a lot",
+      "k": "join",
+      "l": "Since safety is overpriced, the upside is large, and even failure improves your hiring chances, a young person's best investment of time is a bold bet.",
+      "b": "Undergraduates may feel they have nothing to invest, since they have more debts than savings. But they have their **time**, and the rule about risk applies to time too.\n\nPut together: stability costs you (first part), the rare win is huge (second), and the downside still makes you more employable (third).",
+      "q": "Your early twenties are exactly the time to take insane career risks.",
+      "p": "Risk"
+     }
+    ]
+   },
+   {
+    "t": "The cage door is open, but few notice",
+    "l": "The balance of power is shifting to the young, yet most graduates still just want a job, like animals that don't notice their cage is open.",
+    "b": "Graham thinks the intimidating idea of starting a company filters out more capable people than it should. Many who could succeed are instead swept into the intake ducts of big companies. Their parents' advice, get a good job, was true a generation ago but is less true now.",
+    "e": "People could have published online in 1995, but blogging only took off around 2003. Nothing technical changed; it took eight years for people to realize they were allowed to.",
+    "c": [
+     {
+      "t": "Twenty years of institutions breed caution",
+      "l": "School pipes you from one institution to the next, so a job feels like the next stop, but leaving school is when you start steering.",
+      "b": "You had little choice of school, college was expected, and the colleges you could choose between were similar. After twenty years on the same subway line, a job looks like the next station.\n\nIn fact the line ends at college. From here you can go anywhere, so it is worth stepping back instead of doing the default thing.",
+      "q": "The end of school is the fulcrum of your life, the point where you go from net consumer to net producer.",
+      "p": "The Man is the Customer"
+     },
+     {
+      "t": "Grad school can be a launch pad",
+      "l": "Graduate school puts you among smart people with long stretches of free time, so it is a good place to grow a startup idea.",
+      "b": "With a tolerant advisor you can develop an idea slowly before turning it into a company, or leave partway through, as the founders of Yahoo and Google did.\n\nYou can also try the startup first. Failing startups usually fail fast, so within a year you will know, and can then go to grad school.",
+      "e": "David Filo and Jerry Yang started the Yahoo directory in February 1994, had a million hits a day by fall, and only left grad school to found the company in March 1995."
+     },
+     {
+      "t": "The real boss is the customer",
+      "k": "join",
+      "l": "Stop asking what employers want and ask what users want, since users supply the money, and big companies' quirks are not what users need.",
+      "b": "Institutions trained students to please the next gatekeeper (first part), and even grad school can be used as a base for building rather than a waiting room (second). The step out is to look past the employer to the customer.\n\nWhere employers and customers want different things, a founder can use the gap. Big companies like docile conformists, but that is a side effect of their size, not something customers need.",
+      "q": "But what really matters is what customers want, because they're the ones who give employers the money to pay you.",
+      "p": "The Man is the Customer"
+     }
+    ]
+   },
+   {
+    "t": "Experience means learning to make what users want",
+    "l": "What young founders usually lack is not skill or thrift but the habit of building something people actually want.",
+    "b": "People say the young lack \"experience.\" Graham asks what experience actually changes in your brain, and whether that change can happen faster.",
+    "c": [
+     {
+      "t": "Inexperience shows in one place",
+      "l": "Of the three things a startup needs, good people, something users want, and low spending, the young usually get only the middle one wrong.",
+      "b": "Plenty of undergraduates program well enough, and they are not especially wasteful. Their typical mistake is not realizing they must make something people want. Founders of every age build things nobody wants, so this is not only a young person's flaw."
+     },
+     {
+      "t": "This lesson is quick to learn",
+      "l": "Programming takes years to learn, but noticing that you should go and watch real users takes only a wake-up call.",
+      "b": "Most successful startups do something very specific and solve a problem people already know they have. Once you grasp that you must solve people's problems, the next step is finding out what those problems are.",
+      "q": "Don't sit here making up a priori theories about what users need. Go find some users and see what they need.",
+      "p": "Experience"
+     },
+     {
+      "t": "Real use differs from stated purpose",
+      "l": "Software is often used, especially by those who pay most, for reasons quite different from what it claims to be for.",
+      "b": "This is visible to anyone who knows to look. A startup idea is not like a class project: the goal is not cool software but something people want, and almost no software written in school has users at all.",
+      "e": "PowerPoint claims to help people present ideas. Its real job, Graham says, is to calm the fear of public speaking, letting someone give an impressive-looking talk about nothing while the audience stares at slides in a dark room."
+     },
+     {
+      "t": "Many undergrads are a few moves from ready",
+      "k": "join",
+      "l": "Since the missing piece is one quick insight, many students with enough technical skill are much closer to founding a company than they think.",
+      "b": "The gap is narrow (first part), it closes quickly (second), and what closes it is simply looking at how people really use things (third).",
+      "e": "A Rubik's Cube a few moves from solved still looks like a mess."
+     }
+    ]
+   },
+   {
+    "t": "The young and smart need no proxy",
+    "k": "join",
+    "l": "An employer bundles two services, knowing what users want and pooling risk, and a smart young person needs neither.",
+    "b": "This is where the whole argument meets. Starting is cheap, employers misjudge the young, big companies would rather buy than build, investors have less leverage, youth can afford risk, the door is open, and the missing experience is quick to gain.\n\nSo the job offers nothing essential that a capable young founder cannot get directly.",
+    "q": "employers are just proxies for users in which risk is pooled.",
+    "p": "Experience",
+    "c": [
+     {
+      "t": "You can find out what users want yourself",
+      "l": "You don't need a company to tell you what customers want if you go and look at customers.",
+      "b": "Inside a company, someone else decides what users need and passes it down. A young founder who has learned to watch users can skip that layer."
+     },
+     {
+      "t": "The young should not pool risk",
+      "l": "Working for a company spreads risk across many people, but the young should take risk, not share it away.",
+      "b": "Pooling risk is what makes a salary steady. That steadiness is exactly what a young person, with a long horizon and little to lose, should be willing to give up."
+     },
+     {
+      "t": "The responsible advice is to wait",
+      "l": "Graham and \"your parents\" officially advise finishing college and working a couple of years before starting a company.",
+      "b": "There is no rush, the official line goes, and a couple of years at an existing company teaches you how companies work. Graham says he stands by this.\n\nBut he admits you would also learn plenty by running your own company in those same years."
+     },
+     {
+      "t": "Bill Gates wouldn't have waited",
+      "l": "Telling the 19-year-old Gates to finish college and work elsewhere first would have made him miss his moment.",
+      "b": "Waiting until 23 would have been four years, over a fifth of his life so far, and by then it would have been too late to sell a Basic interpreter for the Altair. The Apple II came out only two years later.\n\nHad Gates followed the advice, he might have gone to work for Apple. Better for everyone else, Graham jokes, but not for him."
+     },
+     {
+      "t": "Warned, but free to go",
+      "k": "join",
+      "l": "The safe path still exists, but for a capable young person the open door matters more than the warning, and the warning is mostly so elders can say they gave it.",
+      "b": "Once you can read users yourself (first part) and have reason to take risk (second), the cautious advice (third) looks like a formality, and the Gates case (fourth) shows what waiting can cost.\n\nThat is the title's point. For the most productive young people, being hired is no longer the necessary first step.",
+      "q": "it's one of those things the old tell the young, but don't expect them to listen to.",
+      "p": "A Public Service Message"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

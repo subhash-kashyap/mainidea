@@ -1,0 +1,194 @@
+{
+ "slug": "pg-alien",
+ "title": "Alien Truth",
+ "author": "Paul Graham",
+ "year": "2022",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2022. No page numbers, so quotes are cited by paragraph (para. 1 is the opening paragraph).",
+  "url": "https://paulgraham.com/alien.html"
+ },
+ "tree": {
+  "t": "Aim for truths any intelligence would share",
+  "l": "Beyond math and physics, some truths would hold for any intelligent being anywhere, and hunting for them is a worthwhile project that may be what philosophy should be.",
+  "b": "Graham imagines intelligent aliens and asks what they would have to agree with us about. Math and physics are the obvious answers, but he thinks there are more: ideas about evidence, learning and simplicity that have nothing specifically human about them.\n\nHe calls these **alien truths**. The point isn't to guess what aliens look like. It's to use them as a yardstick: the most general truths we can find, short of math and physics, are probably the ones every kind of mind would share.",
+  "q": "If you're trying to find the most general truths short of those of math or physics, then presumably they'll be those we'd share in common with other forms of intelligent life.",
+  "p": "para. 3",
+  "c": [
+   {
+    "t": "Erdos's God's book, extended",
+    "l": "The idea grows out of the mathematician Paul Erdos's habit of saying that a really good proof was in God's book.",
+    "k": "context",
+    "b": "Erdos used the phrase for proofs so elegant they seemed found rather than made. The phrase carried two claims: a great proof is more **discovered than invented**, and its quality would be **recognized by anyone**.\n\nGraham's move is to say the same could be true outside math. If there are alien truths, then God's book holds more than proofs.",
+    "q": "If there's such a thing as alien truth, then there's more in God's book than math.",
+    "p": "para. 5"
+   },
+   {
+    "t": "Some truths reach past math and physics",
+    "l": "Besides numbers and natural laws, aliens would likely share some of our ideas about how to know and how to improve.",
+    "c": [
+     {
+      "t": "Math and physics are the easy shared case",
+      "l": "Any alien would agree with our math and physics, because those don't depend on who is looking.",
+      "b": "Math is true by definition, so it can't differ from planet to planet. Physics describes the same universe everywhere: a carbon atom weighs the same on an alien world as it does here. These are the starting point, the truths nobody would argue about.",
+      "q": "The truths of mathematics would be the same, because they're true by definition.",
+      "p": "para. 1"
+     },
+     {
+      "t": "Experiments earn proportional belief",
+      "l": "A controlled experiment that supports an idea gives you good reason to believe it more, roughly in proportion to the evidence.",
+      "b": "A **controlled experiment** changes one thing and keeps everything else the same, so you can see what that one thing does. Graham guesses that any thinking species would see that this is how you should update what you believe.",
+      "q": "a controlled experiment testing some hypothesis entitles us to have proportionally increased belief in it",
+      "p": "para. 2",
+      "e": "If a fertilizer makes half your test plants grow taller while the untreated half don't, you should believe in the fertilizer more than you did before."
+     },
+     {
+      "t": "Practice makes you better, anywhere",
+      "l": "It seems likely that for aliens too, doing something over and over makes you better at it.",
+      "b": "This is a claim about learning, not about human brains in particular. Any being that can improve at a skill would probably improve by repeating it."
+     },
+     {
+      "t": "Simpler explanations win",
+      "l": "Aliens would probably also use Occam's razor: when two explanations fit the facts, prefer the simpler one.",
+      "b": "**Occam's razor** is a rule of thumb for choosing between explanations. It doesn't prove the simpler one is right. It says to start there, because extra assumptions are extra chances to be wrong."
+     },
+     {
+      "t": "Nothing about these is specifically human",
+      "l": "Evidence, practice and simplicity aren't quirks of our species, which is what makes them candidates for alien truth.",
+      "k": "join",
+      "b": "Math and physics show that shared truths exist. Experiments, practice and Occam's razor show the shared set probably goes further: rules for how any mind should learn and believe. What ties the examples together is that none of them relies on anything special to humans.",
+      "q": "There doesn't seem anything specifically human about any of these ideas.",
+      "p": "para. 2"
+     }
+    ]
+   },
+   {
+    "t": "Alien truth is a target, not a guess about aliens",
+    "l": "The point of imagining aliens isn't to predict what they're like but to give us a goal for how general a truth can be.",
+    "c": [
+     {
+      "t": "We can't know what aliens are like",
+      "l": "Nobody knows what forms intelligent life might take, and Graham deliberately sets that question aside.",
+      "b": "Speculating about alien biology or culture is interesting, but it's a different project. The aliens are a thought experiment, a way of stripping away everything that is only true because of who we happen to be."
+     },
+     {
+      "t": "Aliens mark the edge of generality",
+      "l": "The most general truths short of math and physics are probably the ones every intelligent being would share.",
+      "b": "Graham calls this a **threshold**, then corrects himself to **target**. A threshold is a line you check whether you've crossed. A target is something you aim at. Thinking about aliens tells you which way to aim: toward ideas that would still hold with every human detail removed.",
+      "q": "it gives us a threshold, or more precisely a target, for truth.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Err on the side of generosity",
+      "l": "If an idea might plausibly matter to aliens, count it, because being too strict would throw out good candidates.",
+      "b": "Graham's example is **justice**. He wouldn't bet that every intelligent being understands it, but he wouldn't bet against it either. Under a generous rule, justice stays on the list.",
+      "q": "If an idea might plausibly be relevant to aliens, that's enough.",
+      "p": "para. 4",
+      "e": "Fairness in sharing food might seem human, but any species that cooperates in groups could plausibly have something like it, so it counts."
+     },
+     {
+      "t": "A heuristic for aiming at the most general truths",
+      "l": "Taken together, the alien test is a loose rule of thumb that points you toward the deepest truths available after math and physics.",
+      "k": "join",
+      "b": "Because we can't know about real aliens, the test can't be exact. Because its job is to point the way and not to draw a precise line, it doesn't need to be. Generosity keeps it from being too narrow to use. The result is a practical heuristic, a rough guide that helps you think, not a theory you have to prove first."
+     }
+    ]
+   },
+   {
+    "t": "Philosophy should be the search for alien truth",
+    "l": "The natural name for hunting alien truths is philosophy, and that hunt might even be the best definition of what philosophy is for.",
+    "c": [
+     {
+      "t": "Aristotle would have agreed",
+      "l": "Whatever else philosophy covers, it should include this, and Graham is fairly sure Aristotle would have thought so.",
+      "b": "Aristotle tried to find general truths about logic, ethics, knowledge and nature, which is roughly the kind of truth aliens might share. The idea fits philosophy's original ambitions."
+     },
+     {
+      "t": "A definition, not a description",
+      "l": "Searching for alien truth may not describe what philosophers do today, but it could define what they ought to do.",
+      "b": "A **description** reports what a field currently does. A **definition** in Graham's sense says what the field is for. He suggests the second: people who call themselves philosophers should be doing this, whether or not they are now.",
+      "q": "One could even make the case that the search for alien truth is, if not an accurate description of philosophy, a good definition for it.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Philosophers get a clear job",
+      "l": "Framed this way, philosophy gets a concrete goal: find the ideas any mind would recognize as true.",
+      "k": "join",
+      "b": "The link to Aristotle shows the idea is old. The definition makes it a standard. Together they give philosophy a target it can be measured against, which a field famous for vagueness badly needs."
+     }
+    ]
+   },
+   {
+    "t": "AI could sharpen the line, but don't wait",
+    "l": "Artificial intelligence might one day show exactly which truths any mind must share, but philosophy shouldn't hold off until then.",
+    "c": [
+     {
+      "t": "AIs may become aliens among us",
+      "l": "We may soon have something like alien minds here on Earth, in the form of AIs.",
+      "b": "An AI is an intelligence that didn't come from human biology. That makes it a real example of a non-human mind, something we could study instead of only imagining."
+     },
+     {
+      "t": "Proving what any mind must use",
+      "l": "Studying AIs might let us prove that certain ideas, like Occam's razor, are required for anything we'd call intelligent.",
+      "b": "If every attempt to build an intelligence without some principle failed, or if someone could prove it must fail, that principle would be a confirmed alien truth. This would turn guesses into precise results.",
+      "q": "We might find, for example, that it's impossible to create something we'd consider intelligent that doesn't use Occam's razor.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Two fields, converging from opposite sides",
+      "l": "Finding exactly where the line is and finding ideas by aiming at it are different projects that may meet only much later.",
+      "b": "The AI research asks a precise question: where exactly is the threshold? Philosophy, as Graham frames it, asks what ideas turn up when you aim at it. Both could end up at the same place, but they start from different ends, so one shouldn't wait on the other.",
+      "q": "Those two questions might one day converge, but they'll converge from quite different directions",
+      "p": "para. 7"
+     },
+     {
+      "t": "Good guesses are nearly optimal",
+      "l": "Graham suspects the best guesses about alien truth will turn out to be surprisingly close to correct.",
+      "b": "Some problems reward careful intuition almost as well as rigorous proof. Graham bets this is one of them, and jokes that the bet itself is a guess we'll get to check.",
+      "q": "this will probably be one of those areas where the best guesses turn out to be surprisingly close to optimal.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Think freely about likely alien truths now",
+      "l": "Since certainty may be far off and good guesses work well, it would be too limiting to consider only ideas we're sure about.",
+      "k": "join",
+      "b": "AI may eventually supply proof, and it may confirm examples like Occam's razor. But it belongs to a different field moving at its own pace, and intuition is probably a reliable guide in the meantime. So the reasonable move is to search with educated guesses today instead of waiting for certainty."
+     }
+    ]
+   },
+   {
+    "t": "The search is itself an alien truth",
+    "l": "Trying to discover alien truths is worth doing, and that judgment is probably something any intelligent being would share.",
+    "k": "join",
+    "b": "The essay's parts come together here. Examples show alien truths exist beyond math and physics. Treating aliens as a target turns that into a method. Calling the method philosophy gives it a home. Separating it from AI research means it can start now. Last, the case for the project passes its own test.",
+    "q": "And curiously enough, that is itself probably an alien truth.",
+    "p": "para. 8",
+    "c": [
+     {
+      "t": "Doing it matters more than naming it",
+      "l": "Graham isn't attached to calling this philosophy, because the work matters and the label doesn't.",
+      "b": "Arguments over what counts as philosophy could easily distract from the actual search. Graham sidesteps them: whatever the field ends up being called, the point is to do it.",
+      "q": "doing it is what matters, not what we call it.",
+      "p": "para. 6"
+     },
+     {
+      "t": "The claim passes its own test",
+      "l": "Any intelligent being would probably agree that finding truths every mind shares is worthwhile, so the claim counts as an alien truth too.",
+      "b": "The essay ends by turning its test on itself. Valuing general truths doesn't look like a human quirk. Any mind that cares about knowing things would want the most general ones."
+     },
+     {
+      "t": "A project that justifies itself",
+      "l": "Because its own value is an alien truth, the search doesn't need any human-specific reason to be worth pursuing.",
+      "k": "join",
+      "b": "Setting the naming question aside leaves only the work. The self-test shows that the work's value isn't local to us. Together they make the search for alien truth something any mind could recognize as worth doing, under any name."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

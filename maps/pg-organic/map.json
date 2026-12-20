@@ -1,0 +1,193 @@
+{
+ "slug": "pg-organic",
+ "title": "Organic Startup Ideas",
+ "author": "Paul Graham",
+ "year": "2010",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Design and products"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, April 2010. No page numbers: citations give the paragraph number in order (para 1 is the opening line), or the endnote number.",
+  "url": "https://paulgraham.com/organic.html"
+ },
+ "tree": {
+  "t": "Build what you wish someone made for you",
+  "l": "The best startup ideas come from fixing something broken in your own life, not from guessing what strangers might want.",
+  "b": "Graham argues that startup ideas come in two kinds. **Organic** ideas grow out of the founder's own life. **Made-up** ideas are chosen from a distance, as a guess about what some other group of people needs.\n\nThe organic kind tends to win, especially for young founders. It doesn't look like a business at first, so the trick is to stop hunting for companies and start fixing what annoys you.",
+  "q": "The best way to come up with startup ideas is to ask yourself the question: what do you wish someone would make for you?",
+  "p": "para 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this as the cofounder of Y Combinator, a startup funder, after years of judging founders' ideas and after building his own company.",
+    "b": "In 1995 Graham and Robert Morris started Viaweb, software for building online stores, which Yahoo later bought. By 2010 Y Combinator had seen many batches of young founders, and Graham could compare which kinds of ideas tended to work. The essay mixes his own company's history with what he saw from the investor's side.",
+    "k": "context"
+   },
+   {
+    "t": "Startup ideas come in two kinds",
+    "l": "An idea either grows out of your own needs or is reasoned out from afar for someone else, and the first kind usually does better.",
+    "c": [
+     {
+      "t": "Organic ideas grow from your own life",
+      "l": "You want something, you can build it, and it turns out lots of other people want it too.",
+      "b": "Apple happened because Steve Wozniak wanted a computer. Unlike most people who wanted one, he could design it. Since many others wanted the same thing, the company could sell enough to get going.\n\nGraham says Apple still works this way: the iPhone is the phone Steve Jobs wants. In a note he adds that this also predicts Apple's blind spots, meaning the things Jobs doesn't use himself, such as games.",
+      "e": "Wozniak building a computer because he wanted one, then finding a market of people who wanted the same."
+     },
+     {
+      "t": "Made-up ideas are guessed from afar",
+      "l": "You decide some other group of people will need a thing, even though you don't need it yourself.",
+      "b": "Graham's own Viaweb was this kind. It made software for online stores, but the founders weren't store owners. They didn't even know their users were called \"direct marketers\" when they started. It worked anyway, because they were old enough to see that this software would be needed.",
+      "e": "Two programmers building tools for shopkeepers without ever having run a shop."
+     },
+     {
+      "t": "The biggest winners lean organic",
+      "l": "The line between the two kinds is blurry, but the most successful companies sit near the Apple end.",
+      "b": "Bill Gates wrote the first Basic interpreter for the Altair, an early hobby computer, because he wanted to use it. Larry Page and Sergey Brin built the first versions of Google as something they would use themselves.",
+      "q": "There is no sharp line between the two types of ideas, but the most successful startups seem to be closer to the Apple type than the Viaweb type.",
+      "p": "para 4"
+     },
+     {
+      "t": "Being your own user is the edge",
+      "l": "Organic ideas win because the founder understands the user from the inside, and that is worth copying even when it feels unnatural.",
+      "b": "The organic examples show founders who were their own first users. The made-up example shows founders who could only guess. The Viaweb story shows the cost of guessing. In hindsight, Graham says they should have opened their own online store and become direct marketers, because they would have understood their users far better.\n\nSo even when the idea isn't organic, founders can close the gap by using their own product as a customer would.",
+      "q": "I'd encourage anyone starting a startup to become one of its users, however unnatural it seems.",
+      "p": "Note 2",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Youth points founders toward organic ideas",
+    "l": "Young founders are bad at guessing what others want but good at spotting what's newly broken, so the organic route suits them best.",
+    "c": [
+     {
+      "t": "Predicting others' wants takes experience",
+      "l": "Knowing what strangers will need comes from years of seeing how the world works.",
+      "b": "Viaweb's made-up idea worked partly because its founders were relatively old for a startup, 30 and 29. They had seen enough to know that businesses would need online store software. A 20-year-old usually hasn't.",
+      "e": "A seasoned office worker can guess what software accountants lack. A student mostly can't."
+     },
+     {
+      "t": "Young founders' guesses are the worst ideas",
+      "l": "The weakest pitches Y Combinator sees come from young people building things they only imagine others want.",
+      "q": "The worst ideas we see at Y Combinator are from young founders making things they think other people will want.",
+      "p": "para 5"
+     },
+     {
+      "t": "Young founders live at the frontier",
+      "l": "Young people use the newest tools, so they run into new kinds of fixable problems before anyone else.",
+      "b": "They only just chose their tools, so naturally they chose the latest ones. Living with the newest technology means they are the first to bump into its gaps and failures.",
+      "e": "Students who grew up on a new kind of app notice its missing features long before older users or big companies do."
+     },
+     {
+      "t": "The weakness and the strength agree",
+      "l": "Because youth makes guessing hard and noticing easy, young founders should start from their own frustrations.",
+      "b": "The first two parts show what young founders can't do well: predict the needs of people unlike themselves. The third shows what they can do better than anyone: see fresh problems in the technology they use daily. Both facts lead to the same advice. Focus first on organic ideas.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Find ideas by noticing what's broken",
+    "l": "Organic ideas come from asking what is missing or broken in your everyday life, even when you've learned to ignore it.",
+    "c": [
+     {
+      "t": "Ask what's missing or broken",
+      "l": "Simply asking what annoys you in daily life can bring up ideas right away.",
+      "b": "Graham imagines that to Bill Gates it must have seemed obviously broken that the Altair could only be programmed in machine language, the raw numeric code a chip runs. Writing a friendlier language for it was the fix.",
+      "e": "Noticing you keep emailing yourself files to move them between devices."
+     },
+     {
+      "t": "You get used to brokenness",
+      "l": "Problems you live with every day start to feel normal, so you have to step outside yourself to see them.",
+      "b": "In 2004 Harvard students still used a printed paper \"facebook\" of classmates. In hindsight it obviously belonged online, but at the time people just accepted it.",
+      "q": "There are always great ideas sitting right under our noses.",
+      "p": "para 7"
+     },
+     {
+      "t": "Equally obvious ideas exist right now",
+      "l": "Ideas as plain as putting Facebook online are lying around today, unnoticed for the same reasons.",
+      "q": "There are ideas that obvious lying around now.",
+      "p": "para 8"
+     },
+     {
+      "t": "Daily irritations are the raw material",
+      "l": "Your own small frustrations, looked at freshly, are where tomorrow's big companies are hiding.",
+      "b": "Asking the question brings up some ideas. Stepping back from habit brings up the ones you'd stopped noticing. Knowing that such ideas exist right now keeps you looking. Together they turn ordinary annoyance into a search method.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Organic ideas don't look like startups",
+    "l": "The best ideas often seem too small or silly to be businesses, and that disguise is part of why they work.",
+    "c": [
+     {
+      "t": "They begin as projects, not companies",
+      "l": "Facebook and the Apple I started as things their makers just wanted to build, not as business plans.",
+      "b": "Mark Zuckerberg told a Y Combinator dinner that he wasn't trying to start a company when he wrote the first Facebook. Wozniak didn't think he was starting one with the Apple I either.",
+      "q": "Putting undergraduates' profiles online wouldn't have seemed like much of a startup idea.",
+      "p": "para 8"
+     },
+     {
+      "t": "Trying to look serious would have hurt",
+      "l": "Had those founders thought of themselves as starting companies, they might have chosen something more respectable and missed the real idea.",
+      "b": "Thinking \"I'm starting a business\" pushes people toward ideas that sound important. Those are often the made-up kind. The organic idea, because it looks minor, gets filtered out."
+     },
+     {
+      "t": "Being called a toy is a good sign",
+      "l": "If people dismiss your thing as a toy, that's probably why nobody else has built it yet.",
+      "b": "The first microcomputers, planes and cars were all dismissed as toys. Y Combinator is especially likely to invest in something users love that online critics would sneer at as a toy.",
+      "q": "Don't be discouraged if what you produce initially is something other people dismiss as a toy. In fact, that's a good sign.",
+      "p": "para 10"
+     },
+     {
+      "t": "Fix things and the company follows",
+      "l": "Focus on the idea, not the startup: keep fixing what seems broken, and a company tends to appear by itself.",
+      "b": "Since organic ideas look like projects, look trivial, and look like toys, judging them as businesses kills them early. The answer is to skip that judgment. Fix whatever seems broken, whether or not it seems big enough. Follow enough of those threads and you'll almost certainly make something many people value.\n\nGraham notes one exception: it's hard to compete directly with free open source software, so if you build for programmers, some part has to be worth paying for.",
+      "q": "Just fix things that seem broken, regardless of whether it seems like the problem is important enough to build a company on.",
+      "p": "para 9",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A need just becoming fixable is a gold mine",
+    "l": "The most valuable find is a widespread problem that new tools have only just made solvable, and you find it by living close to it.",
+    "b": "This is where the parts meet. Being your own user lets you feel the problem. Being young and at the frontier lets you meet it first. Noticing brokenness helps you see it. Not demanding that it look like a company keeps you from dismissing it.",
+    "q": "There's nothing more valuable than an unmet need that is just becoming fixable.",
+    "p": "para 12",
+    "k": "join",
+    "c": [
+     {
+      "t": "The need must be shared by many",
+      "l": "Your problem becomes a company only when lots of other people have the same one.",
+      "b": "Wozniak's wish for a computer mattered because many others wished for one too. A fix that only helps you is a hobby. A fix that helps many people is a business.",
+      "e": "Paper facebooks annoyed students at every college, not just one."
+     },
+     {
+      "t": "Timing: it has only just become possible",
+      "l": "The best needs are ones that couldn't be solved before but can be now, so no one has claimed them yet.",
+      "b": "Old unmet needs are usually unmet for a reason. A need that new technology has just made fixable is fresh ground, and people living with the newest tools see it first.",
+      "e": "Cheap microprocessors made a personal computer suddenly buildable by one skilled person."
+     },
+     {
+      "t": "Finding the seam is the hard part",
+      "l": "You still have to work hard to build the thing, but knowing where to dig is the scarcer skill.",
+      "q": "As with an actual gold mine, you still have to work hard to get the gold out of it. But at least you know where the seam is, and that's the hard part.",
+      "p": "para 12"
+     },
+     {
+      "t": "Live at the edge, fix, then dig",
+      "l": "Put yourself where new problems appear, fix the ones many people share, and then do the hard work of building it out.",
+      "b": "Shared need gives the market. Fresh timing gives the opening. Knowing where the seam lies turns the hard work into work that will pay off. Together they are the whole method in one line: notice a common, newly fixable problem from the inside, then dig.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

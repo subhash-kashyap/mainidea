@@ -1,0 +1,185 @@
+{
+ "slug": "pg-nft",
+ "title": "An NFT That Saves Lives",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Body and health"
+ ],
+ "source": {
+  "label": "Online essay, May 2021. No page numbers; quotes are cited by paragraph (para. 1 is the opening paragraph).",
+  "url": "https://paulgraham.com/nft.html"
+ },
+ "tree": {
+  "t": "This NFT gets better the higher it sells",
+  "l": "Because every dollar from this auction goes to a charity with a measured, very low cost per life saved, a higher price simply means more babies saved.",
+  "b": "An **NFT** (non-fungible token) is a unique digital item that people buy and sell, often for large sums. Most NFTs are collectibles: their price reflects hype or taste.\n\nPaul Graham argues that this one is different. The money goes to Noora Health, which has proven how many lives it saves and how cheaply. So the auction price is not just a number. It turns directly into an outcome you can count.",
+  "q": "unlike an NFT representing something that has already happened, this NFT gets better as the price gets higher.",
+  "p": "para. 6",
+  "c": [
+   {
+    "t": "A backer meets a new technology",
+    "l": "Graham had supported Noora for years, and in 2021 NFTs were a hot new way to raise money.",
+    "k": "context",
+    "b": "The essay was written in May 2021, at the peak of public excitement about NFTs. Graham, cofounder of the startup accelerator Y Combinator, had backed Noora Health for years. He wrote the essay to explain why this particular NFT, named *Save Thousands of Lives*, was worth bidding on."
+   },
+   {
+    "t": "Noora saves babies by teaching mothers",
+    "l": "Noora runs programs in South Asian hospitals that teach new mothers how to care for their babies once they leave.",
+    "q": "teach new mothers how to take care of their babies once they get home.",
+    "p": "para. 2",
+    "c": [
+     {
+      "t": "The danger begins after discharge",
+      "l": "Noora focuses on the moment a mother takes her newborn home, when she suddenly has to handle care on her own.",
+      "b": "Hospitals look after the baby while the family is there. Once they get home, it is the parents who must spot problems and do the daily care. Noora's idea is to train them before they leave, while they are still in the hospital.",
+      "e": "A mother who learns in the ward how to keep a newborn warm and when to seek help is ready for the first nights at home."
+     },
+     {
+      "t": "Seven years and 165 hospitals",
+      "l": "The program isn't an experiment: it has run for seven years and operates in 165 hospitals.",
+      "b": "Scale matters for the argument. A charity this size has already shown it can grow, so new money goes into a machine that already works."
+     },
+     {
+      "t": "A proven program ready for more money",
+      "l": "Simple training that is already running at scale means new funds can be put to work right away.",
+      "k": "join",
+      "b": "The focus on care at home explains *why* the program helps. The seven years and 165 hospitals show it can grow. Together they make Noora a place where extra money turns into more of the same proven work."
+     }
+    ]
+   },
+   {
+    "t": "The impact is measured, not guessed",
+    "l": "Noora knows how much good it does because it compares hospital outcomes before and after its program starts.",
+    "c": [
+     {
+      "t": "Before and after at each hospital",
+      "l": "Each new hospital gives a natural test: the numbers before Noora arrives versus the numbers after.",
+      "b": "Many charities can only say they are helping. Noora can compare the same hospital with and without its program. That turns good intentions into a measurement."
+     },
+     {
+      "t": "A large study with outside experts",
+      "l": "The figure comes from a study of 133,733 families at 28 hospitals, run with Harvard-linked researchers.",
+      "b": "Noora did the study with the Better Birth team at Ariadne Labs, a joint center of Brigham and Women's Hospital and the Harvard T.H. Chan School of Public Health. A sample that big makes a fluke result very unlikely."
+     },
+     {
+      "t": "Nine babies per thousand births",
+      "l": "For every 1,000 babies born in hospitals with Noora's program, 9 more survive who otherwise would have died.",
+      "q": "For every 1000 live births, they save 9 babies.",
+      "p": "para. 2",
+      "e": "A hospital with 10,000 births a year would see about 90 more babies live."
+     },
+     {
+      "t": "A number you can trust",
+      "l": "A natural before and after comparison, a large careful study and a clear result together make the impact solid.",
+      "k": "join",
+      "b": "The before and after comparison gives the method. The study with outside researchers gives the scale and credibility. The nine-per-thousand figure is what comes out. Without all three, the claim about lives saved would just be hope."
+     }
+    ]
+   },
+   {
+    "t": "The cheapest life saved Graham has seen",
+    "l": "Even counted the strictest way, Noora saves a life for about $1,235.",
+    "q": "the cost of saving a life is the lowest I've seen.",
+    "p": "para. 4",
+    "c": [
+     {
+      "t": "Count the whole budget",
+      "l": "The cost figure divides everything Noora spends by the lives it saves, so nothing is hidden.",
+      "b": "Charities sometimes quote only the direct cost of a program and leave out offices, salaries and overhead. Graham uses the most **conservative** method: the entire budget divided by lives saved. That makes the real cost, if anything, lower than the figure."
+     },
+     {
+      "t": "$1,235 per life",
+      "l": "That strict calculation comes out at $1,235 for each baby's life saved.",
+      "e": "That is less than many people spend on a new phone."
+     },
+     {
+      "t": "A known exchange rate into lives",
+      "l": "Because the cost per life is known and honest, any amount of money can be turned into a count of lives.",
+      "k": "join",
+      "b": "Counting the whole budget makes the figure trustworthy. The figure itself is strikingly low. Together they let you convert dollars into lives the way you convert dollars into euros."
+     }
+    ]
+   },
+   {
+    "t": "Accountability built into the sale",
+    "l": "The NFT's name is meant literally, and Noora will publicly report what this exact money did.",
+    "c": [
+     {
+      "t": "The dramatic name is literal",
+      "l": "The NFT is called Save Thousands of Lives because that is exactly what its proceeds are meant to do.",
+      "q": "because that's what the proceeds will do.",
+      "p": "para. 1",
+      "b": "Most NFT names are branding. This one is a claim that can be checked."
+     },
+     {
+      "t": "A public report on this money",
+      "l": "Noora will publish how this particular chunk of money is spent and estimate the lives it saved.",
+      "b": "A **tranche** is one batch of money. Instead of mixing it into general funds and leaving it at that, Noora will follow this tranche and report on it openly."
+     },
+     {
+      "t": "Buyers can check what they bought",
+      "l": "A literal name plus a public report means the buyer gets a promise that can be verified.",
+      "k": "join",
+      "b": "The name states the goal. The report shows whether the goal was met. Together they turn a donation into something closer to a contract."
+     }
+    ]
+   },
+   {
+    "t": "Unlike other NFTs, this one points forward",
+    "l": "Most NFTs record something already done, but this one is valued for what its money will do next.",
+    "c": [
+     {
+      "t": "Most NFTs represent the past",
+      "l": "A typical NFT stands for an artwork or moment that already exists, so its price changes nothing in the world.",
+      "e": "Paying more for a digital image of a famous tweet does not change the tweet."
+     },
+     {
+      "t": "A new use for a new technology",
+      "l": "Graham admits NFTs are uncharted, and using them this way is newer still, but he sees real promise.",
+      "q": "NFTs are a new territory, and this way of using them is especially new",
+      "p": "para. 6"
+     },
+     {
+      "t": "Price becomes impact",
+      "l": "When an NFT is tied to future good work, a higher price stops being mere speculation and becomes more of that work.",
+      "k": "join",
+      "b": "Ordinary NFTs look backward, so their price is only a price. This experiment ties the token to what comes next, so the price itself does something."
+     }
+    ]
+   },
+   {
+    "t": "The higher the bid, the more lives saved",
+    "l": "Since each $1,235 saves a life and the spending is tracked, every extra dollar bid becomes more babies who live.",
+    "k": "join",
+    "b": "This is where the parts meet. Noora's proven program (the work), its measured results (the proof), its low cost per life (the exchange rate), the public report (the accountability) and the forward-looking design (the new use of NFTs) all combine. Together they make the auction price a direct count of lives.",
+    "c": [
+     {
+      "t": "The reserve buys 2,000 lives",
+      "l": "The minimum price was set at about $2.5 million because that is what it costs to save 2,000 lives and make the name true.",
+      "q": "that's what it costs to save 2000 lives.",
+      "p": "para. 7",
+      "b": "A **reserve price** is the lowest bid an auction will accept. It wasn't picked for marketing. It is roughly 2,000 times the $1,235 cost per life, the floor needed for the name *Save Thousands of Lives* to be honest."
+     },
+     {
+      "t": "Every dollar above it saves more",
+      "l": "Bids beyond the reserve don't just raise a number; each additional $1,235 or so saves one more baby.",
+      "e": "If the auction closed $1 million above the reserve, that would mean roughly 800 more lives."
+     },
+     {
+      "t": "A sentence worth writing",
+      "l": "Graham marvels that he can honestly say a higher auction price means more lives saved.",
+      "k": "join",
+      "q": "But the higher the price of this NFT goes, the more lives will be saved. What a sentence to be able to write.",
+      "p": "para. 7",
+      "b": "The reserve sets the floor and each extra dollar adds more lives. Together they make that sentence plainly true. Graham's delight is the essay's point: usually an auction price measures only desire, but here it measures good done."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

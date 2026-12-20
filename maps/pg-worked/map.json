@@ -1,0 +1,324 @@
+{
+ "slug": "pg-worked",
+ "title": "What I Worked On",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Online essay, February 2021. The text has no page numbers, so quotes are located by the part of the essay they come from, or by note number.",
+  "url": "https://paulgraham.com/worked.html"
+ },
+ "tree": {
+  "t": "Follow real curiosity, not prestige, to find your work",
+  "l": "Looking back on a winding career, Graham finds that his best work came from chasing what genuinely interested him, especially when it looked unimpressive to everyone else.",
+  "b": "The essay is a memoir. It runs from punch cards and short stories, through AI, painting, an online store builder, the startup investor Y Combinator (YC) and a new programming language. On the surface it is a list of jobs.\n\nUnderneath, Graham keeps spotting the same patterns. Famous institutions let him down. Cheap, unfashionable options won. Old customs lingered after their reasons had gone. Ignorance sometimes helped. And attention spent on the wrong project is attention stolen from the right one.\n\nPut together, these patterns become a way of choosing what to work on.",
+  "q": "One of the most conspicuous patterns I've noticed in my life is how well it has worked, for me at least, to work on things that weren't prestigious.",
+  "p": "Essays",
+  "c": [
+   {
+    "t": "Written to answer his own question",
+    "l": "In 2020, after finishing a four-year project, Graham asked himself how he had chosen his work before, and wrote this long answer.",
+    "k": "context",
+    "b": "He first wrote the essay just for himself, to work out how to choose his next project. He was surprised how long and messy the answer turned out to be.\n\nHe decided that if the story surprised him, the person who lived it, others might find it useful. That was especially true for people whose own paths look chaotic.",
+    "q": "If this surprised me, who'd lived it, then I thought perhaps it would be interesting to other people, and encouraging to those with similarly messy lives.",
+    "p": "Ending"
+   },
+   {
+    "t": "Prestigious institutions kept disappointing him",
+    "l": "Again and again Graham went somewhere famous to learn an impressive subject, and found the real learning had to happen on his own.",
+    "c": [
+     {
+      "t": "Philosophy was left with only edge cases",
+      "l": "He chose philosophy to study ultimate truths, but found other fields had taken nearly all the interesting ground.",
+      "b": "As a high school student he thought philosophy sat above every other subject, and that everything else was mere detail. At Cornell the courses kept being boring.\n\nHe only later understood why. Physics, psychology and the rest covered so much of the space of ideas that philosophy was left with leftovers.",
+      "q": "All that seemed left for philosophy were edge cases that people in other fields felt could safely be ignored.",
+      "p": "College and AI"
+     },
+     {
+      "t": "Symbolic AI of the 1980s was a dead end",
+      "l": "Programs that turned sentences into formal facts could never grow into real understanding, however many words you taught them.",
+      "b": "He was drawn to AI by a novel with a talking computer and by a demo of SHRDLU, a program that could follow typed commands about blocks. He even rebuilt SHRDLU for his undergraduate thesis.\n\nIn his first year of grad school he realized these programs only handled a narrow, rule-bound slice of language. Building AI from explicit data structures for concepts would never close that gap. It produced plenty of papers about patches, but it was never going to lead to a thinking machine.",
+      "q": "It was not, in fact, simply a matter of teaching SHRDLU more words.",
+      "p": "Grad school"
+     },
+     {
+      "t": "Painting schools had stopped teaching",
+      "l": "At both the Florence Accademia and RISD, the painting departments kept the outward rituals of training without the rigor.",
+      "b": "In Florence, students and teachers had a polite deal: nobody required anything of anybody, while everyone kept up the look of a 19th century studio.\n\nRISD was better organized and far more expensive, but painting there was \"post-rigorous\". Students were told to express themselves, which often meant inventing a **signature style**: a visual gimmick that makes a work instantly recognizable, and therefore saleable.",
+      "e": "A cartoon-style painting you know at a glance is a Lichtenstein, which is why a collector pays millions for it.",
+      "q": "it was now becoming clear that art school did not bear the same relationship to art that medical school bore to medicine.",
+      "p": "Art school"
+     },
+     {
+      "t": "The real learning was self-taught",
+      "l": "Lisp, painting and writing all opened up when he taught himself, often by attempting something just beyond his reach.",
+      "b": "Cornell had no AI classes, so he taught himself Lisp, and it widened his idea of what a program could be. He learned Lisp properly by writing a book about it, *On Lisp*.\n\nHe learned to paint by doing small still lifes in his bedroom at night. Painting forced him to look closely. The brain normally files things away as \"a bush\" or \"a water droplet\", and painting made him see every leaf. He compares this to how writing an essay forces you to notice things about a familiar subject.",
+      "q": "But there's nothing like writing a book about something to help you learn it.",
+      "p": "Grad school"
+     },
+     {
+      "t": "Direct your own learning, whatever the label says",
+      "l": "Since famous schools rarely delivered, Graham learned to trust what he could teach himself over what a prestigious name promised.",
+      "k": "join",
+      "b": "Philosophy, symbolic AI and art school each looked like the way into a deep subject and turned out hollow. Meanwhile his self-taught work in Lisp, painting and writing kept paying off.\n\nThe lesson he draws is not that schools are useless. It is that a famous name tells you little about whether real learning happens there, so you have to check for yourself.",
+      "q": "Here I was, yet again about to attend some august institution in the hopes of learning about some prestigious subject, and yet again about to be disappointed.",
+      "p": "Art school"
+     }
+    ]
+   },
+   {
+    "t": "He wanted to make things that last",
+    "l": "Graham loved building software but hated that it goes obsolete, so he kept looking for work that would endure.",
+    "c": [
+     {
+      "t": "Software goes obsolete within decades",
+      "l": "Even excellent systems work is soon replaced, remembered only in footnotes by people who know the history.",
+      "b": "Computer science splits into theory, where people prove things, and systems, where people build things. Graham wanted to build.\n\nThe catch was that built things fade. When some once-impressive Xerox Dandelion computers were given away free at his lab, nobody wanted them, because they now seemed so slow.",
+      "q": "Any program you wrote today, no matter how good, would be obsolete in a couple decades at best.",
+      "p": "Grad school"
+     },
+     {
+      "t": "Paintings don't go out of date",
+      "l": "Standing in a museum in 1988, he realized a painting was something you could make that would still matter centuries later.",
+      "b": "On a visit to the Carnegie Institute in Pittsburgh, he saw that the best paintings were hundreds of years old and still worth looking at.\n\nPainting also offered independence. An artist has no boss and needs no research grant, and he reckoned that living cheaply could make it pay enough to survive.",
+      "q": "Paintings didn't become obsolete. Some of the best ones were hundreds of years old.",
+      "p": "Grad school"
+     },
+     {
+      "t": "Lisp was discovered, not invented",
+      "l": "Lisp started as a minimal mathematical model of computation, which gave it an elegance other languages lack.",
+      "b": "John McCarthy designed Lisp to answer a question: what is the smallest set of operations you need to write an interpreter for a language in that same language? An **interpreter** is a program that runs other programs. His student Steve Russell later turned it into a working programming language.\n\nGraham argues that this core is closer to a mathematical discovery than an invention. Any advanced alien civilization would know the Pythagorean theorem, and he suspects they would know McCarthy's Lisp too. That is why it attracted him in college before he could say why.",
+      "q": "The Lisp that John McCarthy invented, or more accurately discovered, is an answer to that question.",
+      "p": "Bel"
+     },
+     {
+      "t": "Build on what is timeless",
+      "l": "The way to make lasting work is to find something close to a permanent truth, as paintings and the core of Lisp are.",
+      "k": "join",
+      "b": "Software taught him that most building fades. Paintings showed him that some made things do not. Lisp showed that even in software there can be a core that is discovered rather than fashionable.\n\nThat combination explains why he kept circling back to painting and to Lisp across thirty years.",
+      "q": "I wanted not just to build things, but to build things that would last.",
+      "p": "Grad school"
+     }
+    ]
+   },
+   {
+    "t": "The low end eats the high end",
+    "l": "Cheap, humble options tend to beat expensive, impressive ones, so lacking prestige can be a good sign.",
+    "c": [
+     {
+      "t": "Interleaf was crushed by cheaper software",
+      "l": "Graham worked at a company making high-end document software and watched simpler products like Microsoft Word swallow it.",
+      "b": "Interleaf had smart people and impressive technology. But cheap, ordinary PCs kept getting more powerful, and simpler software running on them took over. In the 1990s this rolled over many specialized high-end companies.\n\nGraham calls it the most important thing he learned there, and he used it at Viaweb and at Y Combinator.",
+      "q": "That was how I learned that low end software tends to eat high end software.",
+      "p": "Interleaf"
+     },
+     {
+      "t": "Viaweb chose to be the cheap, easy option",
+      "l": "Graham's online store builder aimed to be simple and inexpensive, the Microsoft Word of ecommerce.",
+      "b": "Many 1990s startups sold ecommerce software. Viaweb charged $100 a month for a small store and $300 for a big one. The low price drew customers and annoyed competitors.\n\nHe explains the reasoning: if you are not the entry-level option, someone else will be, and will squash you against the ceiling.",
+      "q": "We were determined to be the Microsoft Word, not the Interleaf.",
+      "p": "Viaweb"
+     },
+     {
+      "t": "Unfashionable work hints at something real",
+      "l": "Still life, Lisp, online essays, Viaweb and YC all looked lame at first, yet each turned out to be worth doing.",
+      "b": "Still life has always been the least respected kind of painting. Online essays first looked like rants on hobby websites. Lisp is about as hip as Latin.\n\nGraham does not say unprestigious work is good in itself. His claim is that being drawn to it anyway tells you two things: there is probably something real there, and your reasons for wanting it are honest.",
+      "q": "when you find yourself drawn to some kind of work despite its current lack of prestige, it's a sign both that there's something real to be discovered there, and that you have the right kind of motives.",
+      "p": "Essays"
+     },
+     {
+      "t": "The urge to impress leads you astray",
+      "l": "The most common way ambitious people go wrong is choosing work because it looks good to others.",
+      "b": "If you avoid prestigious work, you have not proven you are on the right track. But you have ruled out the most common wrong one.\n\nThe signature style chasers at RISD show the trap. In the art world, money and coolness feed each other, so it is easy to aim at whatever impresses.",
+      "q": "Impure motives are a big danger for the ambitious. If anything is going to lead you astray, it will be the desire to impress people.",
+      "p": "Essays"
+     },
+     {
+      "t": "Prestige is a danger sign",
+      "l": "Because humble options tend to win and the wish to impress distorts judgment, a glamorous choice should make you suspicious.",
+      "k": "join",
+      "b": "Interleaf shows the high end losing in the market, and Viaweb shows the low end winning. The pattern of unfashionable successes shows the same thing in a life. The danger of impure motives explains why it works: prestige pulls you toward what impresses, not toward what is real.",
+      "q": "Which in turn means that prestige is a danger sign.",
+      "p": "Interleaf"
+     }
+    ]
+   },
+   {
+    "t": "Customs outlast the reasons behind them",
+    "l": "People keep following old habits long after the limits that created them have vanished, which leaves openings for anyone who notices.",
+    "b": "Graham calls this a general lesson. It shows up in three places in his life: publishing, software and venture capital.",
+    "q": "Customs continue to constrain you long after the restrictions that caused them have disappeared.",
+    "p": "Note 12",
+    "c": [
+     {
+      "t": "The web opened publishing to anyone",
+      "l": "Online, anyone could publish essays, but it took years for even insiders like Graham to see what that meant.",
+      "b": "In 2001 he posted a talk on his own website. Someone linked it on Slashdot, a popular tech news site, and it got 30,000 views in a day.\n\nIn the print era, essays were mostly limited to specialists and a few anointed thinkers. Now a whole generation of essays that could never have been published could be written. Publishing online had been possible since 1993, and he had helped build the web, yet it took him eight years to notice.",
+      "q": "In the print era there was a narrow channel to readers, guarded by fierce monsters known as editors.",
+      "p": "Essays"
+     },
+     {
+      "t": "Web apps made installed software unnecessary",
+      "l": "Running software on a server and controlling it through a browser removed the whole business of versions and installs.",
+      "b": "Lying on a mattress one morning in 1995, Graham wondered: what if the store builder ran on the server and users just clicked links? Days later they had a working version.\n\nAt Interleaf, the team handling software releases seemed as big as the team writing the software. With a web app, you just update the code on the server. This is the model most software now uses.",
+      "q": "You wouldn't need versions, or ports, or any of that crap.",
+      "p": "Viaweb"
+     },
+     {
+      "t": "Venture capital still acted as if startups were rare",
+      "l": "Investors made a few giant bets on business types, though startups had become cheap enough to fund many small ones.",
+      "b": "VC habits made sense when startups were expensive and rare. By 2005 they were cheap and could be common.\n\nGraham argued that investors should make many smaller investments, back younger and more technical founders instead of MBAs, and let founders stay in charge. YC put those ideas into practice. He also dislikes the investor term \"deal flow\", because it assumes the number of startups is fixed, when YC's purpose is to cause startups that would not otherwise exist.",
+      "p": "Y Combinator"
+     },
+     {
+      "t": "Independent minds win where change is fast",
+      "l": "People less ruled by custom have an edge in fields that change quickly, because there the customs are most likely out of date.",
+      "k": "join",
+      "b": "Essays, web apps and venture capital were all fields where the old rules had stopped matching reality. Each became a big opportunity for Graham because he did not feel bound by how things were done.\n\nThe twist is that you cannot always predict which fields will change. Software and venture capital were obvious. Essay writing was not.",
+      "q": "people who are independent-minded (i.e. less influenced by custom) will have an advantage in fields affected by rapid change",
+      "p": "Note 12"
+     }
+    ]
+   },
+   {
+    "t": "Ignorance and desperation led to good choices",
+    "l": "Not knowing the usual way of doing things pushed Graham's teams into simple, obvious moves that turned out to be new and right.",
+    "q": "Once again, ignorance worked in our favor.",
+    "p": "Y Combinator",
+    "c": [
+     {
+      "t": "Low prices came from not knowing better",
+      "l": "Viaweb priced cheaply because its founders were poor and had no idea what businesses normally paid.",
+      "b": "To grad students, $300 a month sounded like a lot of money. The price became one of Viaweb's biggest advantages, though it came from naivety, not strategy.",
+      "q": "We had no idea what businesses paid for things.",
+      "p": "Viaweb"
+     },
+     {
+      "t": "Doing things that don't scale",
+      "l": "To win early users, the founders built stores for customers by hand, which taught them what customers actually needed.",
+      "b": "It felt humiliating, since the point of the software was that people could build stores themselves. But it taught them about retail and about how their own product felt to use.\n\nGraham had thought he needed a \"business person\". Once real users arrived, he was converted: whatever users wanted, he was all theirs.",
+      "e": "He learned that a small close-up of a shirt collar sells better than a tiny picture of the whole shirt, and rescanned about 30 shirt photos.",
+      "q": "being so lame that we're driven to the most desperate measures to get users.",
+      "p": "Viaweb"
+     },
+     {
+      "t": "YC skipped the usual fund structure",
+      "l": "Graham paid for YC with his own money because he didn't know investors normally raise an outside fund.",
+      "b": "Professional investors see the advantage at once: with no outside fund, the partners kept all the returns. Graham says this was not insight. Raising a fund never occurred to them, and they would not have known where to start.",
+      "q": "We didn't know how VC firms were organized.",
+      "p": "Y Combinator"
+     },
+     {
+      "t": "The batch model began as practice",
+      "l": "To learn investing quickly, YC funded a whole group of startups at once over a summer, and this turned out to be its best idea.",
+      "b": "The Summer Founders Program was meant as practice for \"fake investors\" funding \"fake founders\". It drew 225 applications, and the first batch of 8 included the founders of reddit and Twitch, and Sam Altman.\n\nBatches let YC help many startups at once. They also gave founders peers who faced the same problems, and an alumni network that helps each new batch. Startups even became one another's first customers.",
+      "q": "It solved one of the biggest problems faced by founders: the isolation.",
+      "p": "Y Combinator"
+     },
+     {
+      "t": "They gave founders what they had needed",
+      "l": "YC's deal and its hands-on help copied what an early backer had done for Graham, because he remembered how helpless he'd felt.",
+      "b": "Julian Weber gave Viaweb $10,000 for 10% of the company, handled the legal setup and gave business advice. Graham and Robert could write hard software but had no idea how to incorporate a company.\n\nYC's first deal was $6,000 per founder for about 6%, twice as good as the deal they had taken, plus help with all the setup Julian had done for them.",
+      "q": "We knew founders needed something like this, because we'd needed it ourselves.",
+      "p": "Viaweb"
+     },
+     {
+      "t": "Remembered need beats inherited rules",
+      "l": "Without the industry's habits to copy, they designed from their own experience, and that produced moves experts had missed.",
+      "k": "join",
+      "b": "Cheap pricing, building stores by hand, self-funding, batches and founder-friendly deals all came from not knowing the standard playbook.\n\nIgnorance was not the virtue in itself. It removed the pull of custom, leaving them to do what seemed obvious given what they had needed. Graham notes his mistakes too. He hired too many people because that is what startups did in the Internet Bubble, and he missed that a 7x yearly growth rate, not the raw number of users, showed they were doing fine.",
+      "p": "Viaweb"
+     }
+    ]
+   },
+   {
+    "t": "Attention is limited, so drop the wrong projects",
+    "l": "Every project you choose crowds out another, so Graham kept quitting good things that weren't the best use of his attention.",
+    "q": "But attention is a zero sum game.",
+    "p": "Bel",
+    "c": [
+     {
+      "t": "Money was only ever a means",
+      "l": "Graham got rich to be free to paint, so after Yahoo bought Viaweb he walked away from options worth millions a month.",
+      "b": "The idea came to him while stretching a canvas in late 1994: get rich, then work on whatever you want. After the Yahoo sale he left once his first options vested, though they were worth about $2 million a month. His boss assumed he was secretly starting a rival.\n\nHe was too burned out to paint well at first. He now tells founders who sell their companies to take a vacation first.",
+      "q": "But I had done this to get rich so I could paint, I reminded myself, and now I was rich, so I should go paint.",
+      "p": "Yahoo"
+     },
+     {
+      "t": "He refused to run another big company",
+      "l": "When his web-app idea needed a large company, he cut it down to the part he wanted: a new version of Lisp.",
+      "b": "In 2000 he imagined a web app for building web apps, with built-in services such as phone calls and payments. It was really about twenty companies' worth of software. He named the company Aspra.\n\nHalfway through the summer he realized he had only run Viaweb for the money, and no longer needed money. He kept the part that could be an open source project, a new Lisp called Arc. The thinking still paid off later, when YC startups built pieces of that vision.",
+      "q": "If this vision had to be realized as a company, then screw the vision.",
+      "p": "Aspra and Arc"
+     },
+     {
+      "t": "Hacker News was stress far from the core",
+      "l": "The forum Graham built to test Arc became his biggest headache, though it had little to do with YC's real work.",
+      "b": "He compares it to a marathon runner hurting not from running but from a blister. About 60% of urgent problems came from HN.\n\nPart of the trouble was a strange combination. People posted wild misreadings of his essays on the forum he ran, and since he was assumed to be watching, staying silent looked like agreeing.",
+      "q": "Surely the biggest source of stress in one's work should at least be something close to the core of the work.",
+      "p": "Y Combinator"
+     },
+     {
+      "t": "He left YC so it wouldn't be his last thing",
+      "l": "A rare piece of advice from Robert Morris made Graham see that YC would swallow everything else unless he left.",
+      "b": "YC had already crowded out Arc and was crowding out his essays. Either YC was his life's work, or he would have to leave someday. It was not, so he would.\n\nDuring his mother's illness he decided to hand YC to Sam Altman and arranged for the founders to give up control, so YC could last without them.",
+      "q": "you should make sure Y Combinator isn't the last cool thing you do",
+      "p": "Leaving YC"
+     },
+     {
+      "t": "When curiosity ran out, he stopped painting",
+      "l": "After most of a year painting full time, he lost interest mid-painting and simply stopped.",
+      "b": "He admits this sounds wimpy. But by 50, time spent on a project that is not the best one for you has a real cost. Curiosity about how the work would turn out had been his signal that it was worth doing, and when it went, so did the reason.",
+      "q": "Up till that point I'd always been curious to see how the painting I was working on would turn out, but suddenly finishing this one seemed like a chore.",
+      "p": "Leaving YC"
+     },
+     {
+      "t": "Keep space for the project that's best for you",
+      "l": "Quitting good projects is how you protect your limited attention for the one that truly fits.",
+      "k": "join",
+      "b": "Leaving Yahoo's money, shrinking Aspra, regretting Hacker News, stepping away from YC and stopping painting are all the same move. Each time he judged that a decent project was blocking a better one.\n\nThe test he applies is whether curiosity and real motive are still there. Money, momentum and success alone are not enough reason to continue.",
+      "p": "Leaving YC"
+     }
+    ]
+   },
+   {
+    "t": "Essays and a lasting Lisp, given full attention",
+    "l": "Put together, the lessons lead Graham to two unglamorous, lasting pursuits he can throw himself into completely: online essays and a discovered Lisp.",
+    "k": "join",
+    "b": "Each earlier part points here:\n\n- Self-teaching: essays and Lisp are both things he learned by doing.\n- Lasting work: Bel aims at a Lisp that is discovered, so it should not go obsolete.\n- Prestige: online essays and Lisp both look unimpressive to strangers.\n- Custom: online essays exist only because the print-era gatekeepers lost their grip.\n- Attention: finishing Bel meant giving up everything else for years.",
+    "q": "I've worked on several different things, but to the extent there was a turning point where I figured out what to work on, it was when I started publishing essays online.",
+    "p": "Essays",
+    "c": [
+     {
+      "t": "Essays became the one constant",
+      "l": "From 2001 on, whatever else he did, Graham kept writing essays, accepting that they would provoke anger and look like fringe writing.",
+      "b": "He knew online essays would look like a marginal medium at first. By then he found that encouraging.\n\nGiving talks was one of his tricks for writing them, since having to tell a room something worth their time sparks ideas. The essays also turned out to be YC's best source of applicants. From the very first one, readers responded angrily, and he accepts that this comes with the job.",
+      "q": "An essay must tell readers things they don't already know, and some people dislike being told such things.",
+      "p": "Note 10"
+     },
+     {
+      "t": "Bel extended discovered Lisp, step by step",
+      "l": "For four years Graham built Bel, a full language grown out of McCarthy's Lisp using only changes that keep its discovered quality.",
+      "b": "In McCarthy's day, computers were too weak to test a full language defined his way, so later additions were bolted on. Graham reasoned that modern machines could keep that axiomatic approach all the way to a complete language. **Axiomatic** here means building everything from a tiny set of starting rules.\n\nThe work ran from 2015 to 2019. It was so tangled that he banned himself from essays, and people online wondered if he still coded. Like McCarthy's Lisp, the result is a specification written as code.",
+      "q": "It was fortunate that I had a precisely defined goal, or it would have been hard to keep at it for so long.",
+      "p": "Bel"
+     },
+     {
+      "t": "Absorbing work feels like doing life right",
+      "l": "When a project fills your head so fully that you work on it while watching your kids play, you've found the right thing.",
+      "k": "join",
+      "b": "Essays give him a lasting outlet, and Bel gave him a precise goal toward something timeless. Together they produced a state he had rarely felt: whole chunks of the work living in his head.\n\nWhile watching his sons in tide pools in 2015, he solved a technical problem in his head. He was a little dismayed at how new that feeling was, and glad it came back often over the next years. That feeling, curiosity fully engaged on work that matters, is the essay's final test for choosing what to do.",
+      "q": "It felt like I was doing life right.",
+      "p": "Bel"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,228 @@
+{
+ "slug": "pg-users",
+ "title": "What I've Learned from Users",
+ "author": "Paul Graham",
+ "year": "2022",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, September 2022. It has no page numbers, so quotes are cited by passage (main text or numbered note).",
+  "url": "https://paulgraham.com/users.html"
+ },
+ "tree": {
+  "t": "YC speeds startups by sharpening focus among peers",
+  "l": "Funding hundreds of startups taught Graham that they share predictable but counterintuitive problems, so personal advice and a crowd of fellow founders help each one focus and move faster.",
+  "b": "Graham turns his own interview question on Y Combinator: what has YC learned from its users, the startups it funds?\n\nHis answer has four threads. Startups keep hitting the same problems. Founders are bad at seeing which problem matters. They often ignore good advice because it sounds wrong. And founders need colleagues. All four lead to one point: YC's job is to help founders focus, because focus is what lets a startup move fast.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham told YC applicants their best move was to explain what they had learned from users, then asked himself the same question about YC.",
+    "k": "context",
+    "b": "The applicant question tests several things at once: whether founders pay attention to users, how well they understand them, and how much those users need the product.\n\nGraham's own background matters too. He started a startup in Boston in the 1990s with a few older advisers and no peers. YC was built to be what he and his cofounders had wanted then.",
+    "q": "Explain what you've learned from users.",
+    "p": "main text"
+   },
+   {
+    "t": "Startup problems repeat, but advice must be personal",
+    "l": "Almost every problem a startup hits has been seen before, yet each startup still needs advisers who know it well.",
+    "c": [
+     {
+      "t": "The same problems recur in new forms",
+      "l": "Whatever a startup makes, its problems look surprisingly like those of other startups.",
+      "b": "Graham did not expect this when YC began, because he had only seen his own startup and a few friends' startups. A YC partner sees this pattern within a year or two. A later-stage investor may never see it, because they might not advise 100 startups in a whole career.\n\nFunding many early companies gives a lot of data. That is partly because there are more companies, and partly because more goes wrong at the early stage.",
+      "q": "Once you've advised 100 startups all doing different things, you rarely encounter problems you haven't seen before.",
+      "p": "main text"
+     },
+     {
+      "t": "Advice can't be reduced to a formula",
+      "l": "Knowing the common problems doesn't mean you can hand out one standard answer, because each startup is different.",
+      "b": "Graham dislikes calling YC a \"bootcamp\". It is as intense as a bootcamp, but built the opposite way. Founders don't all do the same drills. Each team talks with partners about what its own startup needs.",
+      "q": "Each startup is unique, which means they have to be advised by specific partners who know them well.",
+      "p": "main text"
+     },
+     {
+      "t": "The batch that broke YC",
+      "l": "In summer 2012, having every partner know every startup stopped working once the batch grew from 60 to 80.",
+      "b": "Any partner used to take any startup's office hours, so every partner had to know every company. The work grows with the square of the number of startups, which is what a programmer calls an O(n squared) algorithm. That is why a one-third increase in batch size broke the system.\n\nThe fix was **sharding**: splitting the batch into smaller groups, each with its own dedicated partners. The founders hardly noticed the problem, and that batch actually did unusually well. But the partners were lost.",
+      "q": "This worked fine up to 60 startups, but when the batch grew to 80, everything broke.",
+      "p": "main text",
+      "e": "A teacher who has to know every student in the whole school copes with 60 students and drowns at 80, but is fine again once each teacher gets one class."
+     },
+     {
+      "t": "Partners' breadth complements founders' depth",
+      "l": "Partners know startup problems broadly and founders know their field deeply, so each side's knowledge fills the other's gap.",
+      "b": "A founder shouldn't bother learning everything a partner knows about startup problems. A partner shouldn't bother learning everything a founder knows about their market. That is why even an experienced founder can gain from YC.",
+      "q": "It's more like specialization than apprenticeship.",
+      "p": "main text",
+      "e": "A star athlete still has a coach, not because the coach plays better but because the coach sees things the athlete can't."
+     },
+     {
+      "t": "Known patterns, applied one startup at a time",
+      "l": "YC's value comes from pairing a near-complete map of startup problems with partners who know each company personally.",
+      "k": "join",
+      "b": "The recurring problems give partners their map. Treating each startup as unique keeps the advice accurate. The 2012 breakdown showed what happens when the personal side is lost. The difference between partners' knowledge and founders' knowledge explains why the pairing is worth it."
+     }
+    ]
+   },
+   {
+    "t": "Founders misread their own problems",
+    "l": "Founders often bring the wrong problem to office hours, or rank their problems in the wrong order.",
+    "c": [
+     {
+      "t": "The stated problem hides a bigger one",
+      "l": "The problem a founder complains about is often a symptom of a deeper one they haven't noticed.",
+      "b": "Founders who struggle to raise money often turn out to have a company that is doing badly, and investors can tell. Founders who can't get users often turn out to have a product that isn't good enough.\n\nGraham's test question is whether the founders would use the product themselves if they hadn't built it. Sometimes, after thinking, they say no.",
+      "q": "Well, there's the reason you're having trouble getting users.",
+      "p": "main text"
+     },
+     {
+      "t": "Right list, wrong ranking",
+      "l": "Founders often know all their problems but can't tell which one is about to kill the company.",
+      "b": "A founder brings three worries. One is moderate, one doesn't matter, and one is fatal if it isn't fixed now. Graham compares this to research showing that people answer questions better than they judge how accurate their answers are.",
+      "q": "You want to say: never mind about your boyfriend, think about that door!",
+      "p": "main text",
+      "e": "A horror heroine is crying over a cheating boyfriend while ignoring the door that is mysteriously ajar."
+     },
+     {
+      "t": "Partners point at the open door",
+      "l": "An outside eye that has seen many startups can spot which problem is the deadly one.",
+      "k": "join",
+      "b": "Founders mistake symptoms for causes, and they also misjudge how much each problem matters. Both are blind spots a partner can see past. Startups still die, but rarely by walking into a danger nobody warned them about.",
+      "q": "The YC partners can warn them where the murderers are.",
+      "p": "main text"
+     }
+    ]
+   },
+   {
+    "t": "Founders often don't listen",
+    "l": "A surprising number of founders ignore YC's advice and come back a year later wishing they hadn't.",
+    "b": "Graham first put this down to stubbornness. Stubbornness is part of it, but he came to think the bigger reason is that the advice sounds false to them.",
+    "q": "So the reason founders don't listen to us is that they don't believe us.",
+    "p": "main text",
+    "c": [
+     {
+      "t": "Counterintuitive advice sounds wrong",
+      "l": "When advice goes against your instincts, it doesn't feel surprising, it feels mistaken.",
+      "b": "Founders usually come round only after experience proves the advice right. The Airbnb founders were unusually good listeners. They were flexible and disciplined, and a rough previous year had left them ready to hear it.",
+      "q": "And when you tell someone something counterintuitive, what it sounds to them is wrong.",
+      "p": "main text"
+     },
+     {
+      "t": "Only founders know what founding is like",
+      "l": "Startups are so unlike other experiences that the people advising founders should usually have been founders themselves.",
+      "q": "No one knows what it's like except those who've done it.",
+      "p": "main text"
+     },
+     {
+      "t": "School trained founders to hack the test",
+      "l": "Ambitious young founders learned to win by gaming the measure, a habit that fails in a startup.",
+      "b": "School rewards scoring well on the test, not mastering what the test is meant to measure. A startup has no test to game, only real users and real results. Unlearning the habit is slow. A year in, founders still slip back into it.",
+      "q": "The educational system in most countries trains you to win by hacking the test instead of actually doing whatever it's supposed to measure.",
+      "p": "main text"
+     },
+     {
+      "t": "Strangeness is why advice is needed",
+      "l": "The same counterintuitiveness that makes founders ignore advice is what makes advice worth having.",
+      "k": "join",
+      "b": "Advice that goes against instinct gets doubted. Startups are unlike anything else founders have done, and their old habits from school point the wrong way. Put together, founders can't work out the right moves alone, which is why they need people who have done it before.",
+      "q": "If it weren't counterintuitive, founders wouldn't need our advice about how to do it.",
+      "p": "main text"
+     }
+    ]
+   },
+   {
+    "t": "Colleagues may matter more than advice",
+    "l": "The other big thing YC gives founders is fellow founders, possibly worth more than the partners' advice.",
+    "q": "The other big thing YC gives founders is colleagues, and this may be even more important than the advice of partners.",
+    "p": "main text",
+    "c": [
+     {
+      "t": "Great work clusters",
+      "l": "Historically, great work comes from particular places and institutions where talented people gather.",
+      "b": "Examples include Florence in the late 1400s, the University of Göttingen in the late 1800s, The New Yorker under its editor Harold Ross, Bell Labs and Xerox PARC. YC was deliberately designed to be such a cluster. Very ambitious people may need colleagues most, because everyday life rarely gives them any.",
+      "q": "However good you are, good colleagues make you better.",
+      "p": "main text"
+     },
+     {
+      "t": "Loneliness was thought the price of independence",
+      "l": "Before YC, people assumed that starting your own company meant going without peers.",
+      "b": "Graham's own 1990s startup had no one to complain to about investors or to speculate with about technology. Graham often tells founders to make something they want themselves. YC is that: what he and his cofounders wished they had had.",
+      "q": "most assumed they couldn't be combined, that loneliness was the price of independence.",
+      "p": "main text"
+     },
+     {
+      "t": "Colleagues can't become a commodity",
+      "l": "Seed money is now easy to find, but great peers never will be, because they are concentrated in a few places.",
+      "b": "A **commodity** is something so widely available that it doesn't matter where you get it. Seed funding has become one, at least in the US. Good colleagues can't, because wherever they cluster, they are missing from everywhere else.",
+      "q": "But great colleagues can never become a commodity, because the fact that they cluster in some places means they're proportionally absent from the rest.",
+      "p": "main text"
+     },
+     {
+      "t": "Founders are generous with each other",
+      "l": "Founders don't just inspire each other, they actively help each other, and YC was designed to amplify that.",
+      "b": "YC noticed this in its first batch and built the program to magnify it. The result is more intense than a university.",
+      "q": "That's the happiest thing I've learned about startup founders: how generous they can be in helping one another.",
+      "p": "main text"
+     },
+     {
+      "t": "A room full of people who want to help",
+      "l": "Bringing founders together creates an energy and a support network that no single adviser could provide.",
+      "k": "join",
+      "b": "Clusters raise everyone's game. YC removes the old loneliness. Peers like these can't be found just anywhere, and founders actively help each other. Graham would have been glad of one or two other startups to talk to. A whole roomful is something different in kind.",
+      "q": "Between the partners, the alumni, and their batchmates, founders are surrounded by people who want to help them, and can.",
+      "p": "main text"
+     }
+    ]
+   },
+   {
+    "t": "Focus enables speed",
+    "l": "Everything YC does comes down to helping founders work on the right things, because that is what lets a startup move fast.",
+    "k": "join",
+    "b": "Repeated problems give partners a map. Founders' blind spots and doubts are what the map corrects. Colleagues add energy and help. All of it feeds focus, and focus turns into speed, which is what makes a startup a startup.",
+    "q": "Speed defines startups. Focus enables speed. YC improves focus.",
+    "p": "main text",
+    "c": [
+     {
+      "t": "A hundred problems, a few pairs of hands",
+      "l": "Early startups face countless problems and only the founders to work on them, so wasted attention is costly.",
+      "q": "If the founders focus on things that don't matter, there's no one focusing on the things that do.",
+      "p": "main text"
+     },
+     {
+      "t": "The weekly loop",
+      "l": "Pick the problem that matters most, think of fixes, try them within about a week, and measure what happened.",
+      "b": "This is the core of what happens at YC: work out which problems matter most, come up with ideas for solving them, try those ideas, and measure how well they worked. Results get reported at the next week's office hours, so a wrong guess is noticed fast.",
+      "q": "The focus is on action, with measurable, near-term results.",
+      "p": "main text"
+     },
+     {
+      "t": "Decisive up close, tentative overall",
+      "l": "Correcting course often lets founders commit hard to each small step without locking in the big direction.",
+      "b": "The path winds, but it is covered quickly, and there is less backtracking than you might expect. How often to correct course depends on how long results take to arrive. Talks with investors might take a couple of days. Building hardware might take months.",
+      "q": "If you correct course at a high enough frequency, you can be simultaneously decisive at a micro scale and tentative at a macro scale.",
+      "p": "main text",
+      "e": "A running back weaves downfield, cutting left and right in quick bursts, yet still heads steadily toward the end zone."
+     },
+     {
+      "t": "Better steering pays twice",
+      "l": "A small gain in knowing where to go makes you much faster, because the route is shorter and you move along it with more confidence.",
+      "q": "the path is shorter, and you can travel faster along it when you're more certain it's the right one.",
+      "p": "main text"
+     },
+     {
+      "t": "YC makes startups more startup-like",
+      "l": "By adding a little extra focus, YC pushes startups further toward the speed that defines them.",
+      "k": "join",
+      "b": "Few hands make focus essential. The weekly loop turns focus into action. Frequent correction keeps fast action from becoming reckless. Better steering multiplies the speed gained. Since speed is the essence of a startup, a startup that moves faster is more fully a startup.",
+      "q": "YC in effect makes startups more startup-like.",
+      "p": "main text"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

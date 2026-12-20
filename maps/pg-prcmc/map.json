@@ -1,0 +1,178 @@
+{
+ "slug": "pg-prcmc",
+ "title": "The Pooled-Risk Company Management Company",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, July 2008. It has no page numbers, so quotes are cited by the essay's three sections, which are divided by rule lines.",
+  "url": "https://paulgraham.com/prcmc.html"
+ },
+ "tree": {
+  "t": "Selling your company is how you best live off it",
+  "l": "For most founders, the best way to live off a company's revenues is to sell it to a public company, so selling is not the opposite of that plan.",
+  "b": "David Heinemeier Hansson told founders to build companies that make money and live off the profits, instead of chasing a big sale. Graham agrees with the goal and then asks what the best version of it would look like.\n\nHe designs an imaginary service that runs your company for you and protects you if the company dies. Then he points out that this service already exists. It is called being acquired by a public company. The only catch is that buyers are moody, so you have to stay profitable until a good moment comes.",
+  "q": "In fact, for most people the latter is merely the optimal case of the former.",
+  "p": "Section 3",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay answers a 2008 Startup School talk by David Heinemeier Hansson, who urged founders to live off revenue instead of selling.",
+    "k": "context",
+    "b": "Hansson, a creator of Ruby on Rails and a partner at 37signals, argued for running a small profitable business the old-fashioned way. A **liquidity event** is the moment founders can finally turn their stock into cash, usually by selling the company or going public. Graham takes Hansson's advice seriously and pushes it to its logical end.",
+    "q": "founders should start companies that make money and live off the revenues.",
+    "p": "Section 1"
+   },
+   {
+    "t": "Running your own business gives neither freedom nor security",
+    "l": "Founders want time and peace of mind, and running a company forever gives them neither.",
+    "c": [
+     {
+      "t": "Founders want freedom and security",
+      "l": "Money matters to founders because it means not worrying about running out and being free to spend their time as they like.",
+      "b": "Graham names two motives. **Security** means you won't run out of money. **Freedom** means you choose what to do with your days. The rest of the essay tests each plan against these two.",
+      "q": "The main economic motives of startup founders seem to be freedom and security.",
+      "p": "Section 1"
+     },
+     {
+      "t": "A business demands all your attention",
+      "l": "A company you run needs you constantly, which makes it a harsher boss than any employer.",
+      "b": "You can't build a business, step back and coast. Once you look away, things go wrong fast. That rules out freedom.",
+      "q": "You can't just start a business and check out once things are going well, or they stop going well surprisingly fast.",
+      "p": "Section 1",
+      "e": "A cafe owner who takes a month off can come back to find staff gone, suppliers unpaid and regulars drifting elsewhere."
+     },
+     {
+      "t": "The income stops when the attention stops",
+      "l": "Because the revenue depends on you watching the company, it isn't real security.",
+      "b": "If your income lasts only as long as you keep working hard, you haven't escaped the risk of losing it. You have only tied it to your own stamina."
+     },
+     {
+      "t": "Few founders want to run their company forever",
+      "l": "Success means serving what customers need, and it's unlikely that this matches exactly what you most want to spend your life on.",
+      "b": "Some founders love running their company more than anything else. Graham thinks that group is small, because the work is set by an outside force, the customers, and not by your own tastes.\n\nHis own company, Viaweb, was the most interesting job he'd had, and the best paid by far. It still wasn't the most interesting work he could imagine.",
+      "q": "The way you succeed in most businesses is to be fanatically attentive to customers' needs.",
+      "p": "Section 1"
+     },
+     {
+      "t": "Hand it to a professional manager eventually",
+      "l": "Once the company is big enough, the ideal is to find a really good manager to run it, so you keep the income without doing the work.",
+      "k": "join",
+      "b": "The founder wants both freedom and security. A business that eats all your attention gives neither, and most founders don't want that job for life anyway. So the natural fix is to hire someone excellent to run it. You get freedom because you can stay away, and security because the revenue keeps coming in."
+     }
+    ]
+   },
+   {
+    "t": "Design the ideal: a pooled-risk management company",
+    "l": "Graham imagines, step by step, a service that would run your company for you and insure you against its failure.",
+    "c": [
+     {
+      "t": "Hire a firm, not a single person",
+      "l": "One manager could quit or get hit by a bus, so you'd really want a whole company whose business is running companies.",
+      "b": "There is already a model for this. Owners of rental property hire management firms that do everything from finding tenants to fixing leaks. Running a company is much harder, but suppose such firms existed. They would charge a lot, and Graham says it would still be worth it.",
+      "q": "I'd sacrifice a large percentage of the income for the extra peace of mind.",
+      "p": "Section 2",
+      "e": "A landlord who lives abroad pays an agency a cut of the rent so that someone else handles tenants and repairs."
+     },
+     {
+      "t": "Pool the risk across many companies",
+      "l": "A firm running many companies could combine all their revenues and pay each owner a share, so one company dying wouldn't ruin you.",
+      "b": "Even a perfect manager can't save a company whose whole market disappears, just as a property manager can't stop a fire. Pooling spreads that risk. This works the way insurance does: many owners share the losses so that no single one is wiped out.",
+      "q": "even a perfect manager can't save a company when, as sometimes happens, its whole market dies",
+      "p": "Section 2"
+     },
+     {
+      "t": "Trade your stock for shares of the pool",
+      "l": "The simplest setup is to swap your company's stock for shares in the whole pool, based on a value you and the firm agree on.",
+      "b": "Once you've swapped, you automatically get your slice of the returns from every company the firm manages, not just your own.",
+      "q": "When you signed up, you'd trade your company's stock for shares of this pool, in proportion to an estimate of your company's value that you'd both agreed upon.",
+      "p": "Section 2"
+     },
+     {
+      "t": "Let owners swap between pools",
+      "l": "If all these firms let clients exchange their pool shares, you could switch managers or spread yourself across all of them whenever you liked.",
+      "b": "The swap in the last step is hard to undo, so on its own it would lock you in to one firm. If the firms agreed to let their shares be traded with each other, you could hold any mix of managers and change that mix as often as you wanted.",
+      "q": "Then you could, in effect, simultaneously choose all the management companies to run yours for you, in whatever proportion you wanted",
+      "p": "Section 2"
+     },
+     {
+      "t": "This already exists: a public acquisition",
+      "l": "Being bought by a public company for its stock is exactly this ideal service.",
+      "k": "join",
+      "b": "Each step maps onto something real:\n\n- The firm that runs your company for you is the acquiring company and its managers.\n- The pool of revenues is the acquirer, which owns many businesses and product lines.\n- Trading your stock for pool shares at an agreed value is being paid in the acquirer's stock.\n- Swapping between pools is the stock market, where you can sell those shares and buy any other public company.\n\nSo the dream setup with maximum freedom and security is simply an acquisition.",
+      "q": "What I've just described is an acquisition by a public company.",
+      "p": "Section 2"
+     }
+    ]
+   },
+   {
+    "t": "Real buyers are moody",
+    "l": "Public acquirers work like the ideal service on average, but they don't see themselves that way and they buy on whims.",
+    "c": [
+     {
+      "t": "Acquirers behave like Mr. Market",
+      "l": "Sometimes buyers will overpay hugely, and other times they won't take your call.",
+      "b": "You can walk into a property manager any day and get service. Acquirers aren't like that. **Mr. Market** is investor Benjamin Graham's picture of the market as a moody partner who offers wild prices one day and refuses to deal the next.",
+      "q": "They're like property management companies run by madmen.",
+      "p": "Section 3"
+     },
+     {
+      "t": "You get the average only over years",
+      "l": "To get typical results from such a moody market, you need a window of several years, and you can't pick the moment.",
+      "b": "Moods swing both ways, so over a long stretch the good spells show up. Over a short stretch you might catch only bad ones.",
+      "q": "If you wait long enough (five years, say) you're likely to hit an up cycle where some acquirer is hot to buy you.",
+      "p": "Section 3"
+     },
+     {
+      "t": "Plan to wait for a hot buyer",
+      "l": "Since good offers come in cycles you can't control, the real plan is to last until one arrives.",
+      "k": "join",
+      "b": "Moody buyers plus averages that only show up over years means selling is a matter of patience, not timing. That raises the practical question of how you survive the wait."
+     }
+    ]
+   },
+   {
+    "t": "Any profitable path secures the average",
+    "l": "Choose whatever revenue strategy fits your company, but be profitable, because that lets you wait for at least an average deal.",
+    "k": "join",
+    "b": "The ideal design shows what you want, and the moody market shows the catch. Profit resolves it. A company that pays its own way can wait out the bad years. That turns the acquisition market back into the reliable pooled-risk service from the thought experiment.",
+    "q": "Being profitable ensures you'll get at least the average of the acquisition market",
+    "p": "Section 3",
+    "c": [
+     {
+      "t": "Investors won't carry you through the wait",
+      "l": "You can't count on outside money lasting the several years a good sale might take, so the company has to earn its keep.",
+      "q": "You can't assume investors will carry you for as long as you might have to wait.",
+      "p": "Section 3"
+     },
+     {
+      "t": "When to start charging depends on the company",
+      "l": "Some advise charging right away, but Google ignored revenue at first, so the right timing varies.",
+      "b": "Joe Kraus, a founder of Excite, says to try charging customers immediately. Yet some of the biggest successes built the product first and worried about money later. For some companies, trying to sell is a good guide to design. For others it's a distraction."
+     },
+     {
+      "t": "Charge early if it teaches you about users",
+      "l": "The test for whether to sell early is whether doing it helps you understand the people you're building for.",
+      "b": "Selling is worth doing early when customers' reactions show you what to build. If chasing sales only pulls attention from the product, wait.",
+      "q": "The test is probably whether it helps you to understand your users.",
+      "p": "Section 3",
+      "e": "A small software tool that asks for payment in its first month learns quickly which features people will actually pay for."
+     },
+     {
+      "t": "Live off profits until the right buyer comes",
+      "l": "A profitable company is the plan Hansson wanted and also the bridge to a good sale, so the two plans become one.",
+      "k": "join",
+      "b": "The parts fit together like this:\n\n- Investors won't fund a long wait, so the company has to pay for itself.\n- How and when you start charging is up to you, as long as you reach profit.\n- Charging early is worth it when it teaches you about users, which also makes the product better.\n\nThe result is a company you can genuinely live off, which is Hansson's goal. It can also afford to hold out for a buyer in a good year. Graham's only quarrel is with treating these as rival paths.",
+      "q": "David isn't mistaken in saying you should start a company to live off its revenues.",
+      "p": "Section 3"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

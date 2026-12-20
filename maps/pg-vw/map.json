@@ -1,0 +1,173 @@
+{
+ "slug": "pg-vw",
+ "title": "Snapshot: Viaweb, June 1998",
+ "author": "Paul Graham",
+ "year": "2012",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Paul Graham essay, January 2012. The text has no page or section markers, so quotes are cited to the essay as a whole.",
+  "url": "https://paulgraham.com/vw.html"
+ },
+ "tree": {
+  "t": "Viaweb built tomorrow's web inside yesterday's",
+  "l": "A saved copy of one startup's 1998 website shows a tiny team using clever tricks and jokes to build modern-style software on a primitive internet.",
+  "b": "Viaweb let shopkeepers build and run online stores through a web browser. Yahoo bought it in 1998 and renamed it Yahoo Store. Graham looks back at one saved day of the company's website.\n\nWhat the snapshot shows is a web with small screens, no Google and no cloud servers. Inside that web, Viaweb was already doing things that later became normal: free trials in the browser, constant updates and hosted software. The team got there by hacking around every limit, managing how the outside world saw them, and keeping a sense of humor.",
+  "c": [
+   {
+    "t": "A snapshot taken hours before the sale",
+    "l": "Graham saved Viaweb's site a few hours before Yahoo announced the purchase, and he looked back at it in 2012.",
+    "b": "The essay is a guided tour of that saved copy, written fourteen years later. By then Graham had cofounded Y Combinator, a program that funds and coaches new startups, so he reads the old site with a founder's eye for what was odd, clever or funny about it.",
+    "q": "I thought it might be interesting to look at one day.",
+    "p": "essay",
+    "k": "context"
+   },
+   {
+    "t": "The 1998 web was small and hand-built",
+    "l": "Screens, fonts, ways to be found and places to run servers were all far more limited than today.",
+    "c": [
+     {
+      "t": "Good-looking text had to be pictures",
+      "l": "With small screens and only a few rough fonts, a nice-looking heading had to be drawn as an image.",
+      "b": "Screens were small enough that Viaweb's front page just fit the browser window people usually used. Browsers had few fonts, and the fonts weren't smoothed (antialiased), so their edges looked jagged. Designers who wanted good display text turned it into image files.",
+      "q": "If you wanted to make pages that looked good, you had to render display text as images.",
+      "p": "essay"
+     },
+     {
+      "t": "Getting found meant getting in the press",
+      "l": "Users came from magazine and newspaper stories, so Viaweb paid a PR firm $16,000 a month to get mentioned.",
+      "b": "There weren't yet good ways to be discovered online. Viaweb's advice on search engines named seven that mattered: Yahoo, AltaVista, Excite, WebCrawler, InfoSeek, Lycos and HotBot. The term SEO probably didn't exist yet. Google was missing from the list because it didn't exist yet either.",
+      "q": "Notice anything missing? Google was incorporated that September.",
+      "p": "essay",
+      "e": "Today a small shop can be found through a search ad. In 1998 it needed a reporter to write about it."
+     },
+     {
+      "t": "The servers lived in Trevor's office",
+      "l": "With no cloud services and colocation seeming too risky, six hot servers ran in one employee's office.",
+      "b": "The hosted stores got just over 10 million page views a month, which seemed like a lot of traffic then. It came in over two T1 lines, about 3 megabits per second in total. Renting space in a data center (colocation) seemed too risky because servers broke so often. So Trevor got an office with no other people in it, just six shrieking tower servers. The office was nicknamed the Hot Tub, and a stack of window air conditioners mostly kept up.",
+      "q": "In those days there was no AWS.",
+      "p": "essay"
+     },
+     {
+      "t": "Every basic piece had to be improvised",
+      "l": "Because so little infrastructure existed, a startup had to rig its own answers for display, discovery and hosting.",
+      "b": "Each limit had a workaround. Text became images, press coverage stood in for search traffic, and an office stood in for a data center. Together they show how much of a 1998 startup's effort went into things a founder now gets almost for free.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Managing how outsiders saw the company",
+    "l": "Viaweb shaped what the press, reviewers and rivals believed, sometimes in ways that didn't match what was really going on.",
+    "c": [
+     {
+      "t": "Version numbers were made up",
+      "l": "Viaweb updated its software constantly, but it invented version numbers because the trade press expected them.",
+      "b": "Software then was usually sold in numbered versions. Viaweb had no real versions because it released changes all the time. When it wanted lots of attention it used a whole number, like 4.0, which sounded like a big release. Even the version 4.0 icon came from Viaweb's own button generator.",
+      "q": "But in those days the trade press expected versions, so we made them up.",
+      "p": "essay"
+     },
+     {
+      "t": "A feature built only for comparisons",
+      "l": "Viaweb supported live card payments through Cybercash so reviews wouldn't mark it down, then told merchants not to use it.",
+      "b": "Cybercash was a payment service for processing card orders in real time. It worked badly, and most stores had so few orders that handling them like phone orders was better. So Viaweb kept the feature for product comparison charts and also had a page trying to talk merchants out of real time authorization."
+     },
+     {
+      "t": "Decoys for competitors",
+      "l": "Viaweb planted fake clues and a fake listing to mislead or catch rivals.",
+      "b": "It put \"cgi-bin\" in its web addresses so competitors would guess wrong about how the software worked. CGI was a common, simple way to run programs behind web pages, and Viaweb wasn't really using it.\n\nIt also listed a fake web designer, Trevino Bagwell (really Trevor), in its directory of designers merchants could hire, in case a rival tried to spam the listed designers. The fake listing had a deliberately off-putting logo, but real customers contacted him anyway.",
+      "q": "We assumed his logo would deter any actual customers, but it did not.",
+      "p": "essay"
+     },
+     {
+      "t": "The public face differed from the inside",
+      "l": "Viaweb gave the press, reviewers and rivals what they expected to see, while the real way it worked stayed private.",
+      "b": "Fake versions satisfied the press, a checkbox feature satisfied comparison charts, and decoys confused competitors. In each case the company met outside expectations on the surface and protected how it really worked underneath.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Flat pricing met lopsided traffic",
+    "l": "Big stores paid a flat $300 a month, so a hugely popular store could cost Viaweb as much as it paid.",
+    "b": "Viaweb hosted every store and paid for the bandwidth itself. Frederick's of Hollywood, a lingerie retailer, drew the most traffic, and its bandwidth alone cost about the whole fee it paid.",
+    "q": "I once calculated how much Frederick's was costing us in bandwidth, and it was about $300/month.",
+    "p": "essay"
+   },
+   {
+    "t": "A tiny team ran on inside jokes",
+    "l": "The site is full of private jokes about the founders, showing a small group that took the work seriously and itself lightly.",
+    "c": [
+     {
+      "t": "The cofounder with no name",
+      "l": "Robert Morris didn't want his name on the site, so his bio appeared under the made-up name John McArtyem.",
+      "b": "Morris, known as Rtm, had become publicity shy after the Morris Worm, an early internet worm he released in 1988 that made him famous. The compromise was his bio without his name. Viaweb's template language, RTML, was secretly named after him too, though it supposedly stood for something else."
+     },
+     {
+      "t": "From grad student to millionaire in four days",
+      "l": "Trevor finished his PhD just as the sale closed, and Graham wrote a joke press release about it.",
+      "b": "Graham calls the release celebrating Trevor's graduation the high point of his career as a writer of press releases. He illustrated it with a drawing of Trevor he made during a meeting.",
+      "q": "so in the course of 4 days he went from impecunious grad student to millionaire PhD.",
+      "p": "essay"
+     },
+     {
+      "t": "The red circle carried over to Y Combinator",
+      "l": "Y Combinator's logo looks like Viaweb's on purpose, as an inside joke.",
+      "b": "Graham was surprised at first that so few companies used a plain red circle as a logo, and later worked out why. He doesn't say the reason in the essay, which is part of the joke."
+     },
+     {
+      "t": "Humor held the small team together",
+      "l": "Jokes about each other ran all through the company's public face, and they followed the founders into their next venture.",
+      "b": "A hidden name, a fake press release and a logo reused years later all show a team close enough to share private jokes in public. That culture didn't end with the sale. It reappeared at Y Combinator.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Viaweb was already building the future web",
+    "l": "Under the old web's limits, Viaweb was doing things that later became standard, like free trials, constant updates and smart tools.",
+    "b": "The workarounds, the image management and the jokes were all in service of a product that was ahead of its time. Its parts show which ideas were ahead and why.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Try the software in your browser",
+      "l": "The whole site funneled visitors to a test drive, which was new at a time when software came on disks.",
+      "q": "It was a novel thing to be able to try out software online.",
+      "p": "essay",
+      "e": "Like signing up for a free trial of a web app today without installing anything."
+     },
+     {
+      "t": "Updates without versions",
+      "l": "Viaweb released improvements continuously instead of shipping occasional big versions.",
+      "b": "Because the software ran on Viaweb's own servers, the team could change it any day, and every user got the change at once. This is the real practice that the made-up version numbers were covering up."
+     },
+     {
+      "t": "A powerful language in disguise",
+      "l": "Store pages were described in RTML, which was really the Lisp programming language hidden behind an easy editor.",
+      "b": "Common Lisp is a flexible programming language. Viaweb added its own shortcuts (macros) and code libraries, then wrapped it in a structure editor, a tool where you edit by picking and arranging pieces instead of typing free text. Users got a simple tool with a powerful language underneath.",
+      "q": "RTML was Common Lisp augmented by some macros and libraries, and concealed under a structure editor that made it look like it had syntax.",
+      "p": "essay"
+     },
+     {
+      "t": "A shopping search engine before Google",
+      "l": "At the end of 1997 Viaweb launched Shopfind, which crawled many online stores and picked out their products.",
+      "b": "Its crawler, the program that visits web pages automatically, was programmable, so it could handle the different layouts of most stores and pull out the products. Graham calls it pretty advanced for the time."
+     },
+     {
+      "t": "Being your own user shows the way",
+      "l": "Viaweb built its own website with its own software so the team would feel what customers felt.",
+      "b": "The company site wasn't a store, but they made it with their store builder anyway. The test drive, constant updates, the hidden Lisp and Shopfind all came from a team that used its own product every day and fixed what it ran into. That habit is what let a small group build ahead of its time.",
+      "q": "The whole Viaweb site was made with our software, even though it wasn't an online store, because we wanted to experience what our users did.",
+      "p": "essay",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,248 @@
+{
+ "slug": "pg-pinch",
+ "title": "The Fatal Pinch",
+ "author": "Paul Graham",
+ "year": "2014",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, December 2014. It has no page numbers, so citations give the paragraph number counted from the top (list items count as paragraphs) or the endnote number.",
+  "url": "https://paulgraham.com/pinch.html"
+ },
+ "tree": {
+  "t": "Assume no more money is coming",
+  "l": "A startup that is burning cash with weak growth and plans to survive by raising more money is probably about to die, and its only real way out is to act as if no more money will ever come.",
+  "b": "Graham describes a common trap. A young company still has cash, but it spends far more than it earns, and sales are barely growing. The founders calmly expect investors to top them up. That expectation is what kills them.\n\nThe essay explains why the second round of funding is so much harder than the first, why the trap feeds itself, and what to do once you are in it: set your hopes of new funding to zero, then cut costs or earn money in a different way until you reach profitability. Profitability means earning more than you spend.",
+  "q": "There may be nothing founders are so prone to delude themselves about as how interested investors will be in giving them additional funding.",
+  "p": "para. 3",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham co-founded Y Combinator, a program that funds many startups at once, so he had watched this same slow death play out many times.",
+    "b": "Y Combinator (YC) puts small amounts of money into large batches of very young companies and advises them. From that seat Graham could see a pattern that no single founder would notice: companies dying a few months after looking fine.\n\nYC's standing advice to founders who raise money grew out of what it had seen. The essay turns that advice into a named warning. Sam Altman, Paul Buchheit, Jessica Livingston and Geoff Ralston, all part of YC, read drafts.",
+    "k": "context"
+   },
+   {
+    "t": "The pinch is cash plus false hope",
+    "l": "The fatal pinch is having money in the bank, losing a lot each month, growing slowly, and counting on investors to rescue you.",
+    "q": "That last sentence is the fatal one.",
+    "p": "para. 2",
+    "c": [
+     {
+      "t": "Runway is a countdown",
+      "l": "Six months of runway really means six months until the company is out of business.",
+      "b": "**Runway** is how long your cash lasts at the current rate of spending. Founders say it as if it were a comfortable cushion. Graham restates it bluntly. If nothing changes, the number is the date the company ends.",
+      "e": "A startup with 600,000 dollars in the bank that burns 100,000 a month is not 'well funded'. It closes in six months."
+     },
+     {
+      "t": "Flat growth is the warning sign",
+      "l": "The danger shows when spending is high while revenue growth is nonexistent or mediocre.",
+      "b": "Having cash is not the problem, and losing money is normal early on. The trap is the combination: heavy monthly losses with revenue that isn't climbing fast enough to close the gap soon."
+     },
+     {
+      "t": "Slow-build companies trade revenue for progress",
+      "l": "A few companies can't earn money for a year or two, so for them 'progress' stands in for revenue, and that makes them even more dependent on investors.",
+      "b": "Some products simply take a long time to build. For those companies, read 'progress' wherever the essay says 'revenue growth'. Graham adds two warnings. You only count as one of these if your first investors agreed to it in advance. And even these companies wish they weren't, because progress can't be spent, so they are always at the mercy of whoever might fund them next.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Cash that buys time, not safety",
+      "l": "Put together, money in the bank plus losses plus flat growth means you are not safe. You only have a little time to change course.",
+      "b": "Each part feeds this. The runway sets the deadline. The flat growth means the deadline won't move on its own. The long-build exception shows that even companies with a good excuse end up depending on investors. So the only thing that makes the money feel safe is the hope of more, and that hope is the trap.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The second raise is much harder",
+    "l": "Three forces make investors far less willing to fund you the second time than the first.",
+    "b": "Founders expect the first raise to be hard. They don't expect the second to be harder, but it is, because three things have changed at once.",
+    "c": [
+     {
+      "t": "You now spend more",
+      "l": "The company burns more money than when it first raised, so it needs a bigger check.",
+      "b": "Early on, a few founders needed a little money. Now there are salaries and other costs, so the ask is larger and the risk to an investor is bigger."
+     },
+     {
+      "t": "Investors demand more of funded companies",
+      "l": "Investors hold companies that have already raised money to much higher standards.",
+      "b": "Once a company has had money, investors expect it to show what that money produced. The benefit of the doubt a brand-new team gets is gone."
+     },
+     {
+      "t": "You start to look like a failure",
+      "l": "At first it was too early to judge, but now it can be judged, and the default answer is failure.",
+      "b": "On the first raise nobody could say whether the company was working. Months later they can ask, and since most startups do fail, a company without clear growth gets read as one of those.",
+      "q": "the default answer is failure, because at this point that is the default outcome.",
+      "p": "para. 6"
+     },
+     {
+      "t": "The second ask meets a colder room",
+      "l": "Together these forces mean you are asking for more money, under a stricter test, while looking like a loser, so the odds collapse.",
+      "b": "The higher spending raises the size of the ask. The higher standards raise the bar. The look of failure lowers how you score against that bar. Any one would hurt. All three at once make the founders' calm expectation badly wrong.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The trap feeds itself",
+    "l": "Believing you can raise money makes you lazy about profit, which makes you less able to raise money.",
+    "c": [
+     {
+      "t": "Hope makes founders slack",
+      "l": "Founders who overrate their fundraising chances don't push hard for profitability, and that lowers their chances further.",
+      "b": "This is a loop. The more you count on investors, the less urgently you fix the business. The less you fix the business, the worse you look to investors."
+     },
+     {
+      "t": "Act as if it's your last money",
+      "l": "Y Combinator tells founders to treat every raise as the last money they will ever get.",
+      "b": "The loop also runs the other way. A company that plainly doesn't need investors looks strong, and strong companies attract money.",
+      "q": "the less you need further investment, the easier it is to get.",
+      "p": "para. 9",
+      "e": "A founder who plans to reach break-even on the current round, and does, finds investors calling her instead of the reverse."
+     },
+     {
+      "t": "Vague investor promises keep you in denial",
+      "l": "Existing investors may mention investing more, founders hear a promise, and the fix is to ask for that money right now.",
+      "b": "In a variant of the pinch, your current investors seem to promise more. They think they are only mentioning a possibility. If you have 8 months of runway or less, try to get the money immediately. Either you get it and the problem is solved, or you learn the truth and stop being lulled.",
+      "p": "Note 2"
+     },
+     {
+      "t": "Needing money repels it",
+      "l": "Dependence on investors drives money away and independence draws it in, so the safe move is to aim for not needing them.",
+      "b": "The slack loop shows how hope sinks you. The 'last money' rule shows the same loop turned in your favor. The vague-promise case shows how easily hope sneaks back in. Together they say that the only stable position is to plan as if no one will save you.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Already pinched? Set the odds to zero",
+    "l": "If you are already in the pinch, assume the chance of raising more is zero, and choose between shutting down, cutting costs and earning more.",
+    "q": "I will now, by an amazing feat of clairvoyance, do this for you: the probability is zero.",
+    "p": "para. 10",
+    "c": [
+     {
+      "t": "Shutting down means admitting defeat",
+      "l": "Shut down only if you're sure you'll fail whatever you do, which is really admitting you've already given up.",
+      "b": "If failure is certain, closing now lets you return the money that's left and saves you months of riding the company into the ground. But Graham adds that companies rarely have to fail. Offering this option is mostly a way to make founders face whether they still want to fight.",
+      "q": "What I'm really doing here is giving you the option of admitting you've already given up.",
+      "p": "para. 13"
+     },
+     {
+      "t": "Cutting costs means cutting people",
+      "l": "In most startups the main expense is salaries, so spending less means letting people go.",
+      "q": "In most startups, expenses = people, and decreasing expenses = firing people.",
+      "p": "para. 14",
+      "c": [
+       {
+        "t": "First fire who you already know",
+        "l": "If there are people you already know you should fire but have been avoiding it, do it now.",
+        "b": "Firing is usually hard. It shouldn't be when you have only been in denial about it. Also drop any big non-salary costs you can. If that alone gets you to profitability on the money you have, the immediate danger is over."
+       },
+       {
+        "t": "Pay cuts only fix small gaps",
+        "l": "Asking staff to take less salary only works when you are just short of profitability, otherwise it merely delays the problem.",
+        "b": "If a small cut gets you over the line, you can make the case to everyone. If not, the people being cut will see you're only postponing. One exception: if founders pay themselves high salaries, cut those to the minimum, and it's a bad sign if you needed telling.",
+        "q": "Getting people to take less salary is a weak solution that will only work when the problem isn't too bad.",
+        "p": "para. 17"
+       },
+       {
+        "t": "Overhired? Shrink, then find direction",
+        "l": "If you hired many people before knowing what to build, shrink to a handful and work out the direction first.",
+        "b": "A company that hired 15 people before it knew its product is broken. A small team finds the product more easily, and the 15 may not be the people the eventual product needs. Keeping them doesn't help them either.",
+        "q": "you're not doing those 15 people any favors if you fly the company into ground with them aboard.",
+        "p": "para. 19"
+       },
+       {
+        "t": "Cut in proportion to the cause",
+        "l": "How deep you cut depends on why you're bleeding: obvious dead weight goes first, pay cuts handle small gaps, and overhiring calls for real shrinking.",
+        "b": "The known bad hires are the painless first step. Pay cuts cover a near miss. Overhiring is the case where firing good people is the right answer, because the size of the team itself is the mistake.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Earn money in a different way",
+      "l": "Not by trying harder to sell the same thing, but by changing who sells and what you sell.",
+      "b": "Telling a startup to make more money sounds glib, since it is usually already trying. Graham means a change of method, and it suits small teams best, where firing would leave too few people.",
+      "c": [
+       {
+        "t": "Put everyone on selling",
+        "l": "If one person sells while the rest write code, have everyone sell, and only build what brings the most revenue soonest.",
+        "b": "Code written for a deal you can close now is fine, because it is part of selling. Code for some future version is not, if there won't be a future.",
+        "q": "What good will more code do you when you're out of business?",
+        "p": "para. 20"
+       },
+       {
+        "t": "Sell what customers badly need",
+        "l": "Shift from pushing your product to offering custom, consulting-like work that customers will pay a lot for.",
+        "b": "A startup's programmers are often far better than its customers' own, or it knows a new field the customers don't. A small change in the sales question can unlock money even when the product isn't appealing yet.",
+        "q": "what do you need that you'd pay a lot for?",
+        "p": "para. 21",
+        "e": "A company with an unfinished data tool offers a bank a one-off version tuned to the bank's reports, for a large fixed price."
+       },
+       {
+        "t": "Charge hard and keep your product",
+        "l": "Make customers pay a lot quickly, and keep the deal as close to a product sale as you can.",
+        "b": "You are saving the company, so be ruthlessly mercenary. Avoid consulting's worst traps. The ideal is a clearly defined variant of your product, sold outright, where you keep the **IP** (intellectual property, the ownership of what you built) and never bill by the hour.",
+        "p": "para. 22"
+       },
+       {
+        "t": "Custom work slides toward pure consulting",
+        "l": "Customers' endless demand for custom work keeps pushing you away from making a product, so limit the damage.",
+        "b": "There is so much demand for custom work that almost any competent startup can survive somewhere on this slope. The new problem is surviving with the least damage and distraction, because the pull is always downhill.",
+        "q": "customers' insatiable demand for custom work will always be pushing you toward the bottom.",
+        "p": "para. 24"
+       },
+       {
+        "t": "A rescue that might become the company",
+        "l": "Custom work done to survive can reveal the company's real direction, and at worst it keeps you alive.",
+        "b": "Selling buys time, custom offers find the money, hard pricing makes it count, and watching the slope stops it swallowing you. In the best case this hands-on work turns into the defining thing that doesn't scale. Don't expect that, but watch for it.",
+        "q": "keep your eyes open for narrow openings that have wide vistas beyond.",
+        "p": "para. 23",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Profit on the money you have",
+      "l": "Whatever mix you choose, the goal is to reach profitability with the cash already in the bank, while still aiming at one product many people use.",
+      "b": "Shutting down is the honest test of whether you still want to fight. Cutting costs lowers the bar. Earning differently raises income toward it. Graham's guide for balancing the last two is the eventual goal: to be a product company, with a single thing lots of people use. Cut and sell in ways that keep that possible.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Near death is survivable if seen in time",
+    "l": "Many great startups nearly died and then flourished, and what saved them was realizing in time how close they were.",
+    "q": "You just have to realize in time that you're near death. And if you're in the fatal pinch, you are.",
+    "p": "para. 25",
+    "b": "The whole essay comes down to this. The danger is real, but it is not usually fatal. What makes it fatal is not noticing.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Near-death is common, not final",
+      "l": "Plenty of successful startups passed through near-death experiences and went on to do well.",
+      "b": "Being close to dying is a normal stage for startups, not proof the idea was bad. That is the good news that makes the hard advice worth following."
+     },
+     {
+      "t": "A name helps you notice",
+      "l": "Graham names the situation 'the fatal pinch' so founders will recognize it when they are in it.",
+      "b": "He says he usually resists coining phrases. Here a label is the tool: it turns a vague unease into a clear alarm.",
+      "q": "making up a name for this situation may snap founders into realizing when they're in it.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Recognition is the first act of rescue",
+      "l": "Because near-death is survivable and a name makes it visible, simply admitting you're in the pinch is what starts the escape.",
+      "b": "The track record of survivors shows escape is possible. The name makes the danger visible early enough to act. Seeing clearly is what turns cash in the bank from a false comfort back into time you can use.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

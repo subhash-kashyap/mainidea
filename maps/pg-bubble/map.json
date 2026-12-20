@@ -1,0 +1,279 @@
+{
+ "slug": "pg-bubble",
+ "title": "What the Bubble Got Right",
+ "author": "Paul Graham",
+ "year": "2004",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay from paulgraham.com, September 2004, based on a talk at ICFP 2004. No page numbers; citations name the essay's numbered sections (Opening, §1 to §10, What's New).",
+  "url": "https://paulgraham.com/bubble.html"
+ },
+ "tree": {
+  "t": "The Bubble's core truth outlasts its mistakes",
+  "l": "The dot-com Bubble was crazy about prices, but the trends behind it were real, and in the long run they matter more than the crash.",
+  "b": "Graham argues that after 2000 people swung too far the other way, treating everything fashionable in 1999 as foolish. He walks through ten things the Bubble got right, from early public offerings to informal clothes to small companies.\n\nUnder all ten runs one theme: the world is shifting so that good ideas and good work win more, and win sooner, than polish, connections or control of a bottleneck.",
+  "q": "Over the long term, what the Bubble got right will be more important than what it got wrong.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "A Yahoo insider's view of the boom",
+    "l": "Graham worked at Yahoo in 1998 and 1999 and watched the Bubble from inside, which shaped this talk.",
+    "k": "context",
+    "b": "Yahoo had bought his startup Viaweb, so he was an employee with stock during the wildest years. One day, with Yahoo trading around $200, he worked out a fair price of $12 and told his colleague Trevor, who could not quite act shocked.\n\nThe essay began as an invited talk at ICFP 2004, a programming languages conference, so the audience was largely nerds.",
+    "e": "Two coworkers privately agreeing their own company's stock is worth about a sixteenth of its price."
+   },
+   {
+    "t": "Big bubbles need something real inside",
+    "l": "A bubble only gets huge when there is a solid truth at its center that fools even smart people.",
+    "c": [
+     {
+      "t": "Yahoo's profits fed on startup money",
+      "l": "Investors funded startups that spent the money on Yahoo ads, which made Yahoo look profitable and drew in more investment.",
+      "b": "Yahoo's earnings looked like proof that Internet companies could make money. So investors backed new startups promising to be the next Yahoo, and those startups spent their funding on advertising, mostly on Yahoo. One quarter's investment became the next quarter's Yahoo earnings.\n\nGraham calls this a **Ponzi scheme** in effect: a setup where the apparent returns are really just newer investors' money. It wasn't one in fact, because nobody planned it, though some insiders likely saw it and milked it.",
+      "q": "As in a Ponzi scheme, what seemed to be the returns of this system were simply the latest round of investments in it.",
+      "p": "Opening",
+      "e": "A lemonade stand that looks profitable only because its investors keep buying the lemonade."
+     },
+     {
+      "t": "Even after the crash, Yahoo was worth billions",
+      "l": "Yahoo lost 95% of its stock value, yet what remained was still an $8 billion company built in six years.",
+      "b": "The crash started in January 2000. But by the sober prices of early 2001, after the fat was gone, Yahoo's people had still built something very valuable from nothing in six years. The hype was fake. The value underneath was not.",
+      "p": "Opening"
+     },
+     {
+      "t": "Old bubbles also had a real core",
+      "l": "Isaac Newton and Jonathan Swift lost money in the South Sea Bubble of 1720, which was driven by something real: organized public finance.",
+      "b": "The Mississippi and South Sea Bubbles were powered by a genuine invention, organized public finance. The South Sea Company was really a rival to the Bank of England. That invention mattered enormously in the long run, even though the prices of the moment were absurd.\n\nThe Internet played the same role in 1999. Everyone could see it would have a huge effect. Nobody could be sure the effect was not big enough to triple the Nasdaq in two years.",
+      "q": "You need that to get a really big bubble: you need to have something solid at the center, so that even smart people are sucked in.",
+      "p": "Opening",
+      "e": "Smart people bet on the right revolution at the wrong price."
+     },
+     {
+      "t": "Rejecting everything from the boom is a bigger error",
+      "l": "Because the Bubble had a real core, dismissing all its ideas is a worse mistake than having believed the hype.",
+      "k": "join",
+      "b": "The Yahoo loop shows the prices were fake. Yahoo's leftover value and the history of past bubbles show something real sat underneath. Put together, the lesson is to sort the Bubble's ideas rather than throw them all out. The pendulum has swung, and now anything fashionable in 1999 counts as foolish by default.",
+      "q": "Now anything that became fashionable during the Bubble is ipso facto unfashionable.",
+      "p": "Opening"
+     }
+    ]
+   },
+   {
+    "t": "The Internet lets the best work get found",
+    "l": "The Internet removes the costly gatekeepers between makers and buyers, so being good matters more than controlling access.",
+    "c": [
+     {
+      "t": "New ways to communicate always shake things up",
+      "l": "Big new communication forms are rare, like speech, writing and printing, but each one causes huge change.",
+      "b": "This is the general argument for why the Internet matters. Until industrial times there were only three such forms. When a new one arrives, history suggests it reshapes a lot, and Graham thinks what we had seen by 2004 was nothing compared to what was coming.",
+      "p": "§3 Choices"
+     },
+     {
+      "t": "Money from a trend comes indirectly",
+      "l": "Investors take big trends too literally, but most of the profit goes to companies beside the trend, not inside it.",
+      "b": "In 1999 investors assumed the more Internet-ish a company was, the better, which produced jokes like Pets.com. In the railroad boom the biggest fortunes went to Carnegie's steelworks, which made the rails, and Standard Oil, which shipped oil on them.\n\nSpotting an important trend is easier than working out how to profit from it.",
+      "q": "for every Google there will be ten JetBlues.",
+      "p": "§2 The Internet",
+      "e": "JetBlue is an airline, but cheap online booking helped it compete."
+     },
+     {
+      "t": "The old economy ran on bottlenecks",
+      "l": "When showing people information was expensive, whoever controlled the narrow pipeline to them could dictate terms.",
+      "b": "The pipeline to consumers was called **the channel**, a telling name. Control it and you could feed people what you wanted. Big corporations relied on this, and so in their way did labor unions, traditional news media, and the art and literary establishments.",
+      "q": "Winning depended not on doing good work, but on gaining control of some bottleneck.",
+      "p": "§3 Choices",
+      "e": "A record label that decides which bands get on the radio."
+     },
+     {
+      "t": "Google grew without advertising",
+      "l": "Google had tens of millions of users and billions in revenue, yet almost nobody had seen a Google ad.",
+      "b": "Search is an extreme case. Trying a new search engine costs no money and little effort, and you can see at once whether the results are better. So in that business, quality alone spreads the word.",
+      "q": "In a business like theirs, being the best is enough.",
+      "p": "§3 Choices"
+     },
+     {
+      "t": "The hard part is surviving the start",
+      "l": "If you win by being best, the danger is dying before word gets around, and the Internet shortens that stretch.",
+      "b": "Eventually people learn by word of mouth who is best. The question is how to survive until then. The Internet helps in two ways:\n\n- anyone can find you at almost zero cost\n- reputation spreads by word of mouth much faster",
+      "p": "§3 Choices"
+     },
+     {
+      "t": "Build it, and they will come",
+      "l": "In many fields the new recipe for winning is simply to make something great and put it online.",
+      "k": "join",
+      "b": "New communication tools bring large change. The change is that bottlenecks weaken, as Google's ad-free growth shows. Because the Internet makes you findable and speeds up word of mouth, the dangerous early stretch gets shorter. Profits often land on ordinary businesses that use this, not on Internet companies as such. Together these shift the edge from control of channels to quality of work.",
+      "q": "Make something great and put it online.",
+      "p": "§3 Choices"
+     }
+    ]
+   },
+   {
+    "t": "Substance is beating appearance in who leads",
+    "l": "As technology grows more important, power shifts to young, informal, technical people who care about getting things right.",
+    "c": [
+     {
+      "t": "Some 26-year-olds can run companies",
+      "l": "Young founders vary hugely, and the best have the vision that matters most in a CEO.",
+      "b": "Managing people or dealing with the **SEC** (the US regulator of stock markets) takes experience, but those skills are commodities you can hand to a lieutenant. The key quality in a CEO is vision: what will we build next? There, some 26-year-olds can match anyone.",
+      "q": "There is a huge standard deviation among 26 year olds.",
+      "p": "§4 Youth",
+      "e": "A young founder with a sharp product idea who hires someone else to do the paperwork."
+     },
+     {
+      "t": "The boss now has to be the technical one",
+      "l": "Leaders once kept technologists like prized racehorses, but now the CEO increasingly must understand the technology personally.",
+      "b": "In 1970 a company president was someone in his fifties, and his technologists were prized but not powerful. As technology became central, nerds' power grew with it. Business still clings to old forms: VCs like to install a respectable-looking CEO, but the founders hold the real power, and the hired CEO is more like a band's manager than a general.",
+      "q": "Increasingly, he has to be that person himself.",
+      "p": "§4 Youth"
+     },
+     {
+      "t": "Dressing up stands in for good ideas",
+      "l": "Formal clothes are a warning sign because, wherever they rule, how you look counts more than what you think.",
+      "b": "During the Bubble, powerful New Yorkers swapped suits for open-necked shirts and khakis. Graham bets the change will stick. A company that forced programmers into suits would have something deeply wrong with it, because presentation would be outranking ideas.\n\nThe trouble with dressing up is not the clothes themselves but what it attaches to. It is no coincidence that technically clueless business people are called \"suits\". Nerds dress casually so consistently that it works as a defense against stupidity.",
+      "q": "dressing up is inevitably a substitute for good ideas.",
+      "p": "§5 Informality",
+      "e": "Imagining a job that requires a tie feels far worse than the tie's actual discomfort."
+     },
+     {
+      "t": "A nerd ignores self-marketing",
+      "l": "A nerd concentrates on substance, because technical work punishes wrong answers no matter how well they are presented.",
+      "b": "Nerds are unimpressed by titles and other trappings of authority. The link to technology is that you cannot fool nature. If your software gets a space probe's path wrong, you cannot talk your way out by calling your code patriotic or avant-garde, the kind of dodge that works in fields without hard answers.",
+      "q": "someone who doesn't expend any effort on marketing himself.",
+      "p": "§6 Nerds"
+     },
+     {
+      "t": "Nerds rise because they get rich",
+      "l": "Nerd culture is gaining respect not because people value substance more, but because nerds are making money, and that will continue.",
+      "b": "In the mid-1980s \"nerd\" was an insult and computer science majors hid it. By 2004 people were asking Graham where to meet nerds. He has no illusions about the cause: money, not a change of heart. But since technology keeps growing in the economy, the money will keep coming.",
+      "q": "It's because the nerds are getting rich. But that is not going to change.",
+      "p": "§6 Nerds"
+     },
+     {
+      "t": "What you know outranks how you look",
+      "l": "Youth, casual clothes and nerd culture are one shift: leadership moving toward people judged on the quality of their ideas.",
+      "k": "join",
+      "b": "Young founders win on vision, not experience. The CEO must be technical. Informal dress refuses to let looks stand in for ideas. Nerds put substance first because technology demands right answers. Their growing wealth makes the change lasting. Together, the people in charge increasingly are the ones whose work is actually good."
+     }
+    ]
+   },
+   {
+    "t": "Pay people for the value they create",
+    "l": "Bubble-era tools like early public offerings, stock options and startups tie rewards more closely to real value.",
+    "c": [
+     {
+      "t": "Going public early is retail venture capital",
+      "l": "Selling shares to the public before a company has profits just replaces the last round of VC funding with ordinary investors.",
+      "b": "After the Bubble, \"concept stocks\" with no earnings were mocked. But a company without earnings yet is still worth something, and betting on concepts is exactly what venture capitalists do. Markets learned to value common stocks in the early 1900s, and they can learn this too, maybe better than VCs.\n\nIt will not suit every company and can distract managers or suddenly enrich early staff, but startups can learn to limit that damage.",
+      "q": "investing in concepts isn't stupid; it's what VCs do, and the best of them are far from stupid.",
+      "p": "§1 Retail VC"
+     },
+     {
+      "t": "Options are fair and they work",
+      "l": "Giving employees a share of the company is fair because they add to its value, and it makes them work much harder.",
+      "b": "There were moves to make options harder to grant. Graham says fix genuine accounting abuse, but don't kill the golden goose. Some crooks granted themselves options during the Bubble, just as railroad executives once sold **watered stock** (more shares than they admitted existed). That didn't make common stock a bad idea. Crooks use whatever means are around.",
+      "q": "Equity is the fuel that drives technical innovation.",
+      "p": "§7 Options"
+     },
+     {
+      "t": "Options reward stock price, not real value",
+      "l": "People do what you pay them for, and options pay for a higher stock price, which tempts them to make things look good rather than be good.",
+      "b": "Pay by the hour and you get hours. Pay for the stock price and you get a higher stock price. What you actually want is a more valuable company. The two meet eventually, but not always before options **vest** (become the employee's to keep), which invites \"pump and dump\" behavior. Graham suggests tying rewards more directly to earnings.",
+      "q": "I couldn't help thinking, \"how will this sound to investors?\" when I should have been thinking \"is this a good idea?\"",
+      "p": "§7 Options"
+     },
+     {
+      "t": "Startups measure what a person creates",
+      "l": "A startup is the one setup that measures how much wealth its people generate, so big companies increasingly buy startups instead of building in-house.",
+      "b": "People are most productive when paid in proportion to the wealth they create, and a startup offers a way to measure that. For a big company, buying a startup costs more but carries less risk, which is what big companies hate. The builders are accountable because they only get paid if they build the winner, and the technology comes out better and faster than in a bureaucracy.\n\nGraham's own Viaweb was built to be sold, openly, and designed to fit easily into a larger company. He sees that as the pattern for the future.",
+      "q": "a vehicle for developing technology on spec.",
+      "p": "§8 Startups",
+      "e": "A big firm buys a small team's finished product rather than funding its own uncertain project."
+     },
+     {
+      "t": "Rewards are moving closer to real value",
+      "l": "Public markets, equity and startups all push toward paying people in proportion to the value they actually create.",
+      "k": "join",
+      "b": "Early public offerings open funding to ideas before profits. Options give workers a share of what they build. Their flaw, rewarding appearances, points to an even tighter link with real value. Startups supply the measurement that makes such pay possible. Together they move rewards toward actual contribution."
+     }
+    ]
+   },
+   {
+    "t": "Technology multiplies what small teams can do",
+    "l": "Technology acts as a lever, so a few people in the right place can produce far more than big organizations used to.",
+    "c": [
+     {
+      "t": "Technology multiplies rather than adds",
+      "l": "Because technology multiplies output, it widens the gap between the most and least productive people.",
+      "b": "Bubble analysts claimed technology would boost productivity. They were wrong about specific companies but right about the principle. More precisely, the spread of productivity grows: if today's range is 0 to 100, a tenfold multiplier makes it 0 to 1000.",
+      "q": "Technology is a lever. It doesn't add; it multiplies.",
+      "p": "§10 Productivity",
+      "e": "A great programmer with good tools can now do what once needed a department."
+     },
+     {
+      "t": "Small companies can grow very large",
+      "l": "Companies of the future may stay surprisingly small, since every extra person adds friction.",
+      "b": "Graham imagines a company that outsources everything but product development and never passes ten people, and thinks it could go surprisingly far. Fred Brooks observed that small groups are more productive. So the question as revenue grows is not whether you can afford more salaries, but whether you can afford the lost productivity of getting bigger.",
+      "q": "the internal friction in a group grows as the square of its size.",
+      "p": "§10 Productivity"
+     },
+     {
+      "t": "Innovation has not killed jobs",
+      "l": "After centuries of supposedly job-killing inventions, there are still about as many jobs as people who want them.",
+      "b": "Leverage raises fears of unemployment. Graham finds this surprising: the number of jobs stays within about ten percent of the number of people wanting work. That cannot be chance.",
+      "q": "There must be some kind of balancing mechanism.",
+      "p": "§10 Productivity"
+     },
+     {
+      "t": "Silicon Valley's attitude grows startups",
+      "l": "Startups are fragile and sensitive to a city's mood, and the Bay Area's forward-looking attitude makes it the place new wealth will come from.",
+      "b": "The press painted Silicon Valley as a ghost town after the crash, but Graham still felt a buzz of energy there. What sets it apart is that people are trying to build the future. Boston has MIT and Harvard, but also surly unionized workers and old-money pretension, two sides of an obsolete coin.\n\nThe Valley may not become the next Paris or London, but it is at least the next Chicago.",
+      "q": "For the next fifty years, that's where new wealth will come from.",
+      "p": "§9 California",
+      "e": "A cheerful welcome versus a grumpy taxi-line boss as you step off the plane."
+     },
+     {
+      "t": "Leveraged small teams build the new wealth",
+      "l": "With technology as a lever, a few people in a building-minded place can create huge value without becoming a big company.",
+      "k": "join",
+      "b": "Leverage widens the reach of the best people. Small size keeps friction low. Fears of mass job loss miss a balancing force. The right local culture lets fragile startups survive. Together they mean output depends more on how good a small group is than on how big it gets."
+     }
+    ]
+   },
+   {
+    "t": "Good ideas will win faster",
+    "l": "The ten trends share one theme: in the coming century good ideas will count for more and win sooner.",
+    "k": "join",
+    "b": "Each branch feeds this. A real core under the Bubble means its trends deserve attention. The Internet lets quality beat bottlenecks. Leadership shifts to people judged on substance. Pay moves toward value created. Technology lets small, good teams go far.\n\nAll of them make it a bit easier for the better idea to beat the better connection or the better costume.",
+    "c": [
+     {
+      "t": "Ten trends, one direction",
+      "l": "Young people with good ideas gain on older people with connections, and good work gains on dressing up and advertising.",
+      "b": "Graham notes that advertising is to companies what dressing up is to people. Seen this way, the scattered trends line up: people are rewarded a bit more in proportion to the value of what they create.",
+      "p": "What's New"
+     },
+     {
+      "t": "Good ideas win, but slowly",
+      "l": "Good ideas tend to win eventually, yet it can take decades or even a century.",
+      "b": "Relativity took decades to be accepted. Establishing that central planning didn't work took most of a century. The bottleneck is not whether truth wins but how long it takes.",
+      "q": "Good ideas always tend to win eventually. The problem is, it can take a very long time.",
+      "p": "What's New"
+     },
+     {
+      "t": "A small speedup earns the name new economy",
+      "l": "Even slightly shortening the time good ideas need to win would be a huge change, big enough to deserve the Bubble's slogan.",
+      "k": "join",
+      "b": "If the trends all push the same way, and good ideas normally win only after a long delay, then any cut in that delay compounds across every field. That is the real new economy: not inflated stock prices, but a faster path from good idea to victory.",
+      "q": "So even a small increase in the rate at which good ideas win would be a momentous change",
+      "p": "What's New"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

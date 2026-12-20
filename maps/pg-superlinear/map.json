@@ -1,0 +1,295 @@
+{
+ "slug": "pg-superlinear",
+ "title": "Superlinear Returns",
+ "author": "Paul Graham",
+ "year": "2023",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2023. It has no page numbers, so quotes cite either the main essay or its numbered notes.",
+  "url": "https://paulgraham.com/superlinear.html"
+ },
+ "tree": {
+  "t": "Returns for performance are superlinear",
+  "l": "Being a bit better often pays off far more than a bit, and sometimes it gets you everything while being a bit worse gets you nothing.",
+  "b": "A return is **linear** when twice the effort or quality brings twice the reward. A return is **superlinear** when the reward grows faster than that: double the quality and you might get ten times the reward, or all of it.\n\nGraham argues this is not a quirk of capitalism that new rules could fix. The same pattern shows up in fame, power, war, knowledge and even benefit to humanity. You can't understand the world without it, and if you're ambitious it is \"the wave you surf on\".",
+  "q": "But superlinear returns for performance are a feature of the world, not an artifact of rules we've invented.",
+  "p": "Essay",
+  "e": "A product half as good as a rival's doesn't get half the customers. It gets none, and the company dies.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham grew up being told you get out what you put in, and only later saw how wrong that was.",
+    "k": "context",
+    "b": "Teachers and coaches meant well, but their motto described a linear world. Graham spent decades running Y Combinator, a startup investor, watching some companies grow enormous while most stalled, and still finds the maths startling.\n\nIn his twenties he went to art school partly because artists seemed least at the mercy of organizations, an early hint of the essay's theme. A paragraph of this essay grew into his separate essay \"How to Do Great Work\".",
+    "q": "Teachers and coaches implicitly told us the returns were linear.",
+    "p": "Essay"
+   },
+   {
+    "t": "Two causes: compounding and thresholds",
+    "l": "Almost every case of superlinear returns comes down to exponential growth, thresholds, or both together.",
+    "c": [
+     {
+      "t": "Doing well makes you do better",
+      "l": "When how well you do next depends on how well you've already done, growth becomes exponential.",
+      "b": "Bacterial cultures, startups and conquering armies all work this way. Small differences in growth rate turn into huge differences in outcome.\n\nY Combinator tells founders to watch their **growth rate**, not their absolute numbers. If growth rate tracks how good you are, then your reward is roughly your performance raised to the power of time. Being a little better each period becomes vastly better over years.",
+      "q": "Whenever how well you do depends on how well you've done, you'll get exponential growth.",
+      "p": "Essay",
+      "e": "Two startups growing 5% and 10% a week look similar at first. After a year one is about 12 times bigger, the other about 140 times."
+     },
+     {
+      "t": "We have no instinct for exponentials",
+      "l": "Neither our biology nor our traditions prepare us for exponential growth, because it was rare for most of history.",
+      "b": "Every child is surprised by the story of the man who asks a king for one grain of rice, doubled each day. Herding could have taught the lesson, but grazing land limited herds. Conquest did grow exponentially, which is why history is full of empires, but emperors were too few and remote to shape everyday customs.\n\nScholarship compounded too, since the more you know the easier learning gets. Before industry, though, \"empires of ideas\" had little practical effect. Now the emperors of ideas can design bombs that defeat the emperors of territory, and we still haven't absorbed what that means.",
+      "q": "No one finds exponential growth natural",
+      "p": "Essay"
+     },
+     {
+      "t": "Thresholds make winner take all",
+      "l": "When an outcome has a cutoff, slightly better and much better can earn exactly the same prize, while slightly worse earns nothing.",
+      "b": "In a sports match the winner gets one win whether they won by a mile or by an inch. That is a **step function**: the reward jumps at a threshold.\n\nThe cause isn't competition itself. You can face a threshold alone, as when proving a theorem or hitting a target. Strictly a step isn't superlinear, but if it starts at zero it behaves like one for anyone deciding how hard to try.",
+      "q": "The source of the step function is not competition per se, however. It's that there are thresholds in the outcome.",
+      "p": "Essay"
+     },
+     {
+      "t": "The two causes feed each other",
+      "l": "Crossing thresholds speeds up growth, and fast growth helps you cross thresholds, so the two often show up together.",
+      "k": "join",
+      "b": "Compounding supplies the steady acceleration and thresholds supply the sudden jumps. Each makes the other stronger.\n\nThe side that wins a battle usually takes less damage, so it is likelier to win the next one. A company in a market with network effects that grows fast enough can shut out rivals for good.",
+      "q": "It's remarkable how often a situation with one source of superlinear returns also has the other.",
+      "p": "Essay",
+      "c": [
+       {
+        "t": "Fame: fans bring fans, room is scarce",
+        "l": "Fame compounds because existing fans recruit new ones, and it concentrates because people only have room for a few stars.",
+        "b": "The growth is exponential, but the deeper reason fame piles up on so few people is a threshold: the limited \"A-list\" in each person's head.",
+        "q": "there's only so much room on the A-list in the average person's head.",
+        "p": "Essay"
+       },
+       {
+        "t": "Learning: knowledge compounds and unlocks",
+        "l": "Knowing more makes learning easier, and some skills, like reading, are thresholds that speed up everything after them.",
+        "b": "Learning to ride a bicycle is a threshold. Reading is like a **machine tool**, a tool that makes other tools: once you have it, you can learn anything else faster.",
+        "e": "A child who learns to read can suddenly teach themselves dinosaurs, chess and history from books."
+       },
+       {
+        "t": "Discoveries open whole new fields",
+        "l": "The biggest thresholds are discoveries, because pushing hard at the edge of one field can reveal a new one that you get to explore first.",
+        "k": "join",
+        "b": "This is where compounding and thresholds meet at full strength. Knowledge is **fractal**: zoom into the edge of any area and more structure appears. Whoever crosses into a new field gets first crack at all its discoveries, which then compound. Newton, Dürer and Darwin all did this.",
+        "q": "Knowledge seems to be fractal in the sense that if you push hard at the boundary of one area of knowledge, you sometimes discover a whole new field.",
+        "p": "Essay"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "How to find superlinear work",
+    "l": "You can look for superlinear returns on purpose, with a few rules of thumb.",
+    "c": [
+     {
+      "t": "Seek work that compounds",
+      "l": "Pick work where each round of success makes the next round easier, or where you learn a lot.",
+      "b": "Work compounds **directly** when doing well now helps you do better next time, as with building infrastructure, an audience or a brand. It compounds **by teaching you**, because learning compounds.\n\nThe second kind can feel like failure while it happens. This is why Silicon Valley tolerates failure, but only from people who learn from it. Your company may not have grown, but you have.",
+      "q": "But if you're learning a lot, then you're getting exponential growth nonetheless.",
+      "p": "Essay"
+     },
+     {
+      "t": "Always learn, but don't prune too hard",
+      "l": "If you're not learning you're probably off the superlinear path, but don't limit yourself to things already known to be useful.",
+      "b": "Most forms of exponential growth are mixed up with learning, so Graham treats learning as the rule. Yet you can't know in advance what will turn out valuable. Learning only the safe, proven things cuts off the surprising ones.",
+      "q": "if you're too strict you'll lop off the outliers.",
+      "p": "Essay"
+     },
+     {
+      "t": "Thresholds need a worth-it test",
+      "l": "A threshold alone doesn't make a game worth playing, so you need a check that the prize is real.",
+      "b": "Russian roulette has a threshold, and the best case leaves you no better off. \"Seek competition\" fails too, since the prize may be worthless. Fast enough exponential growth guarantees both the shape and the size of the reward. A threshold only guarantees the shape.\n\nOne test that works: find something **mediocre yet popular** and replace it. If people buy a product they dislike, they'd probably buy a better one. But watch for hidden reasons it survives, such as monopoly, regulation, or buyers with bad taste or broken buying procedures.",
+      "q": "thresholds only guarantee the shape.",
+      "p": "Essay",
+      "e": "A clunky booking app everyone complains about but still uses is a hint that a better one could win."
+     },
+     {
+      "t": "Chase mystifying, unimportant-looking questions",
+      "l": "Questions that hide new fields tend to look puzzling but minor, while dead-end questions look respectable but dull.",
+      "b": "If a question were mystifying and obviously important, it would already be a famous open problem with crowds working on it. So the promising ones look strange and small. The practical rule: be driven by **curiosity rather than careerism**, and work on what fascinates you, not on what you're supposed to.",
+      "q": "Whereas the kind that do lead to new discoveries tend to seem very mystifying, but perhaps unimportant.",
+      "p": "Essay"
+     },
+     {
+      "t": "Look where a few winners dominate",
+      "l": "If a handful of people vastly outperform everyone else in a field, it probably has superlinear returns.",
+      "b": "Examples: sports, politics, art, music, acting, directing, writing, math, science, starting companies and investing. Where everyone does about the same, returns are likely linear.\n\nSports owe it to imposed thresholds, politics to empire-like power, and several fields to fame.",
+      "q": "A kind of work where everyone does about the same is unlikely to be one with superlinear returns.",
+      "p": "Essay"
+     },
+     {
+      "t": "The shared signature is novel ideas",
+      "l": "Set aside sports, politics and fame, and the fields left are exactly those where you must be independent-minded, with ideas that are both right and new.",
+      "k": "join",
+      "b": "All the rules of thumb point at the same place. Compounding learning, worth-it thresholds, puzzling questions and lopsided fields all describe work where originality pays.\n\nIn science you can't publish what's already been said. In investing, believing a company will do well only makes money if most investors disagree, because otherwise the price already reflects it.",
+      "q": "where your ideas have to be not just correct, but novel as well.",
+      "p": "Essay"
+     }
+    ]
+   },
+   {
+    "t": "The territory is expanding",
+    "l": "More kinds of work now offer superlinear returns, and the returns themselves are growing.",
+    "c": [
+     {
+      "t": "Organizations used to damp variation",
+      "l": "Fifty years ago you usually needed an organization for money, colleagues and reach, so outcomes were evened out.",
+      "b": "In 1970 your prestige was mostly your employer's prestige, and that was an accurate predictor, since outside an organization you rarely achieved much. Artists and writers were the main exception, working alone with cheap tools and their own brands, though even they needed publishers and galleries to reach audiences.",
+      "q": "A world dominated by organizations damped variation in the returns for performance.",
+      "p": "Essay"
+     },
+     {
+      "t": "Technology frees individuals",
+      "l": "Progress in technology lets many more people work like those old artists and writers, on their own terms.",
+      "b": "Graham calls the two causes \"one and a half\" because they're so intertwined: technology is what makes organizations less necessary. Many ambitious projects now need little funding, and there are many new ways to learn, earn, find colleagues and reach an audience. The shift has been dramatic by historical standards.",
+      "e": "One person with a laptop can now build software, publish to millions and find collaborators online."
+     },
+     {
+      "t": "More variation isn't for everyone",
+      "l": "Without institutions as a cushion, winners win bigger and losers lose bigger, so most people are better off staying in the pool.",
+      "b": "Two kinds of people should aim for superlinear returns: those who know they're good enough to come out ahead in a riskier world, and those, especially the young, who can afford to try and find out.\n\nIn a sense everyone gets superlinear returns, since everyone learns. Few push that learning far enough for the curve to get steep.",
+      "q": "Exposing oneself to superlinear returns is not for everyone.",
+      "p": "Essay"
+     },
+     {
+      "t": "Outsiders win, and some resent it",
+      "l": "Many new winners will be people institutions would never have admitted, which threatens some interests and ideologies.",
+      "b": "This makes the opening up of opportunity more real than anything institutions would have designed themselves. Graham argues the idea of \"equity\" rose partly because its supporters feel threatened by rising variation in performance.",
+      "q": "Many of the new winners will be people they'd never have let in.",
+      "p": "Essay"
+     },
+     {
+      "t": "A great unlocking of ambition",
+      "l": "Together these shifts change the returns for performance itself, about as fundamental a change as there is.",
+      "k": "join",
+      "b": "Technology loosens the grip of organizations. That removes the damping, which raises variation. Higher variation rewards the strong and the willing, many of them outsiders. For an ambitious person this is good news, provided they know the risk."
+     }
+    ]
+   },
+   {
+    "t": "Superlinear returns imply inequality",
+    "l": "The steeper the reward curve, the more unequal the outcomes, and that is built in, not a sign of cheating.",
+    "c": [
+     {
+      "t": "Science is the clearest case",
+      "l": "Science combines compounding learning with thresholds at the very limits of knowledge, so its outcomes are wildly unequal.",
+      "b": "Inequality in scientific discovery makes the wealth gaps of even very unequal societies look mild.",
+      "q": "Newton's discoveries were arguably greater than all his contemporaries' combined.",
+      "p": "Essay"
+     },
+     {
+      "t": "Wealth now comes from discovery",
+      "l": "People used to get rich like emperors, by seizing resources, and increasingly they get rich like scientists, by making something uniquely valuable.",
+      "b": "Most rich people mix the old and new ways, but in the most advanced economies the balance has shifted sharply toward discovery in just the last half century.",
+      "p": "Note 11"
+     },
+     {
+      "t": "Conventional minds suspect cheating",
+      "l": "People who can't imagine having novel ideas find huge differences in performance unnatural, so they blame foul play.",
+      "b": "If independent thinking drives much of the inequality, conventional-minded people won't just envy it. They literally can't picture how it happens, so they assume cheating or some outside malign force.",
+      "q": "The conventional-minded literally can't imagine what it's like to have novel ideas.",
+      "p": "Note 12"
+     },
+     {
+      "t": "Unequal outcomes are the curve's signature",
+      "l": "Lopsided results follow directly from steep reward curves, so you should expect them rather than treat them as proof of wrongdoing.",
+      "k": "join",
+      "b": "Science shows the effect at its purest, the shift to discovery spreads it through the economy, and conventional suspicion misreads it. Put together, inequality is simply what superlinear returns look like from outside.",
+      "q": "Superlinear returns imply inequality. The steeper the return curve, the greater the variation in outcomes.",
+      "p": "Essay"
+     }
+    ]
+   },
+   {
+    "t": "Ride the curve with exceptional work",
+    "l": "The most direct way to benefit is to do exceptionally good work, which takes interest, technique, persistence and many tries.",
+    "c": [
+     {
+      "t": "At the far end, effort is a bargain",
+      "l": "Near the top of the curve a little extra effort buys a lot, and few people even try to get there.",
+      "b": "Competition thins out at the far end, not only because excellence is hard but because the prospect scares most people off.",
+      "q": "Which means it's not just a bargain to do exceptional work, but a bargain even to try to.",
+      "p": "Essay"
+     },
+     {
+      "t": "Real interest is required",
+      "l": "To be an outlier you must get nearly everything right, and you can't do something exceptionally well without being interested in it.",
+      "b": "So knowing what you're interested in becomes more valuable. Parents who push uninterested kids into prestigious fields like medicine now harm them more than before. Also fit work to your life: do the work that eats huge time and energy while you're young and before you have children.",
+      "q": "Mere diligence is not enough.",
+      "p": "Essay"
+     },
+     {
+      "t": "Great work has a technique",
+      "l": "Doing great work is a learnable method, not just trying hard.",
+      "b": "Graham's one-paragraph recipe:\n\n- Choose work you have natural aptitude for and deep interest in.\n- Habitually work on your own ambitious projects.\n- Work as hard as you can without burning out, until you reach a frontier of knowledge.\n- Frontiers look smooth from afar but are full of gaps. Explore them; one may become a new field.\n- Take as much risk as you can afford. If you never fail, you're too cautious.\n- Find the best colleagues, develop taste, learn from the best examples.\n- Be honest, especially with yourself, and look after your health.\n- When in doubt, follow your curiosity.",
+      "q": "There's a surprising amount of technique to doing great work.",
+      "p": "Essay"
+     },
+     {
+      "t": "Push through the slow start",
+      "l": "Superlinear returns look tiny at first, so it's worth extraordinary effort to get started.",
+      "b": "In startups this is \"do things that don't scale\": lavish attention on your first few customers so word of mouth sets off exponential growth. Learning is the same. You feel lost at the start, but getting a toehold makes everything after it easier.",
+      "q": "Superlinear returns seem small at first.",
+      "p": "Essay",
+      "e": "A founder who personally onboards each of the first twenty users, one by one, so they tell their friends."
+     },
+     {
+      "t": "Take many shots, starting early",
+      "l": "Luck matters even more when you work on your own, and some of it is pure chance, so make many attempts.",
+      "b": "Preparation does help you meet opportunity, but part of luck is truly random. The only defence is more tries, which is another reason to begin taking risks young.",
+      "q": "The solution is to take multiple shots.",
+      "p": "Essay"
+     },
+     {
+      "t": "Your work is not your job",
+      "l": "Think of your work as the body of things you study and make, which you carry from job to job, not as whatever employer you have.",
+      "k": "join",
+      "b": "This ties the advice together. Effort at the far end, genuine interest, technique, patience through the slow start and many shots all accumulate in **your** portfolio, not your employer's. The 20th century merged work and job for almost everyone. Writers, artists and scientists never did, and in a superlinear world everyone can work like them.",
+      "q": "For someone like that, their work is something they carry with them from job to job, if they have jobs at all.",
+      "p": "Essay"
+     }
+    ]
+   },
+   {
+    "t": "Follow curiosity, and expand the territory",
+    "l": "Curiosity carried far enough leads you into superlinear fields and can even create new ones, which is where the biggest returns are.",
+    "k": "join",
+    "b": "Everything joins here. The two causes peak in new discoveries. The heuristics all point at novel ideas. The expanding territory gives individuals room to roam. Exceptional work needs real interest. Curiosity is the force that makes all of these happen in one person.",
+    "c": [
+     {
+      "t": "You needn't aim for lopsided fields",
+      "l": "With enough natural ability and curiosity, you'll end up in a winner-take-most field without deliberately choosing one.",
+      "b": "Entering such a field on purpose is intimidating, and some people do it. But curiosity won't let you stay interested in boring questions, and interesting questions tend to become superlinear fields if they aren't already.",
+      "q": "Your curiosity won't let you be interested in boring questions",
+      "p": "Essay"
+     },
+     {
+      "t": "The extreme returns come from new ground",
+      "l": "The territory of superlinear returns isn't fixed, and the largest rewards go to whoever enlarges it.",
+      "b": "Working in an existing superlinear field is good. Opening up a new one, as Newton or Darwin did, is far better, because you get first claim on everything inside it."
+     },
+     {
+      "t": "A question can become a mountain",
+      "l": "Ambition climbs peaks that already exist, but curiosity, staying close to a good enough question, can raise a new peak under you.",
+      "k": "join",
+      "b": "This is why curiosity may beat ambition. Ambition aims at known prizes that many others are chasing. Curiosity heads into unmapped gaps, and when one opens into a field, it compounds and crosses thresholds all at once with you on top.",
+      "q": "Ambition tends to make you climb existing peaks, but if you stick close enough to an interesting enough question, it may grow into a mountain beneath you.",
+      "p": "Essay"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

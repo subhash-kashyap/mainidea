@@ -1,0 +1,273 @@
+{
+ "slug": "pg-lesson",
+ "title": "The Lesson to Unlearn",
+ "author": "Paul Graham",
+ "year": "2019",
+ "kind": "essay",
+ "themes": [
+  "Learning and memory",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, December 2019. No page numbers; quotes are cited by paragraph of the main text (para N) or by endnote (Note N).",
+  "url": "https://paulgraham.com/lesson.html"
+ },
+ "tree": {
+  "t": "School trains us to win by hacking bad tests",
+  "l": "The worst thing school teaches is a hidden habit: when you face any challenge, look for the trick that beats the test instead of doing the real thing well.",
+  "b": "Graham argues that the most damaging lesson of school isn't in any class. It is the skill of getting good grades. Because grades are high stakes and most tests are easy to game, students learn to treat every challenge as a test to be gamed.\n\nThat habit lasts long after school ends. It shows up years later in places where gaming doesn't work, such as startups. Once you see it, you can unlearn it, and so can society.",
+  "q": "The worst thing it does is to train you that the way to win is by hacking bad tests.",
+  "p": "para 26",
+  "c": [
+   {
+    "t": "Two puzzles with one answer",
+    "l": "Graham only noticed this decades after college, while puzzling over why young startup founders kept making simple things complicated.",
+    "k": "context",
+    "b": "As a student he once met a philosophy grad student who said he cared only about learning, never about grades. Graham remembered it because nobody else ever said such a thing.\n\nLater, running Y Combinator (a program that funds and advises very early startups), he kept seeing bright founders miss obvious advice. He finally realized that this puzzle and an older one, why high school felt so bogus, had the same cause.",
+    "q": "And it wasn't till decades after college, when I was running Y Combinator, that I realized how bad it is.",
+    "p": "para 8"
+   },
+   {
+    "t": "Measuring learning took over from learning",
+    "l": "In school, chasing the grade became the real activity, and learning became a side effect.",
+    "c": [
+     {
+      "t": "Real studying happens only before tests",
+      "l": "Students, even keen ones, work hardest when a test is coming, not while the class is going on.",
+      "b": "In theory a test is like a blood test: it just measures what is already there, so you shouldn't need to prepare. In practice, test prep is when the real studying happens. Diligent students cram hard for tests. Slack ones don't. Nobody pulls an all-nighter two weeks into term.",
+      "q": "In practice, the phrase \"studying for a test\" was almost redundant, because that was when one really studied.",
+      "p": "para 5"
+     },
+     {
+      "t": "We equate a good student with straight As",
+      "l": "Our culture treats \"diligent student\" and \"top grades\" as the same thing, which shows how deeply the two got mixed up.",
+      "b": "Graham says he was a diligent student even though nearly all his work aimed at grades. Many readers won't see why that sentence needs an \"even though\". To them, working for grades simply is what diligence means.",
+      "q": "That's how deeply the conflation of learning with grades has infused our culture.",
+      "p": "para 7"
+     },
+     {
+      "t": "If tests measured learning, this would be harmless",
+      "l": "Cramming is wasteful, but the deeper problem is that most tests don't actually measure what you learned.",
+      "b": "Crammed facts fade fast. Still, if tests really measured understanding, chasing grades and learning would end up at the same place, just a little late. They don't, because tests can be gamed.",
+      "q": "Learning is the naive algorithm for getting good grades.",
+      "p": "Note 3"
+     },
+     {
+      "t": "You must pick grades or learning",
+      "l": "Because grades and real learning point different ways, students have to choose, and they sensibly choose grades.",
+      "k": "join",
+      "b": "Studying for tests instead of learning, the cultural habit of equating the two, and tests that measure the wrong thing combine into a forced choice. Graduate schools, employers, scholarships and parents all judge students by grades. Anyone who wants to do well has to play, or be overtaken by those who do. So at elite colleges students end up competing to widen the gap between learning and grades.",
+      "q": "Getting a good grade in a class on x is so different from learning a lot about x that you have to choose one or the other, and you can't blame students if they choose grades.",
+      "p": "para 15",
+      "e": "Graham enjoyed some papers he wrote in college, but he never wrote another one just for fun. Other assignments were always due."
+     }
+    ]
+   },
+   {
+    "t": "Most tests are easy to hack",
+    "l": "Nearly every test students face can be beaten by studying the test itself rather than the subject.",
+    "c": [
+     {
+      "t": "Study the test, not the subject",
+      "l": "To ace a history exam, reading the best history books is a mistake; you should learn exactly what the professor might ask.",
+      "b": "Experienced students know to ignore interesting digressions and focus on sharp, quizzable chunks, such as \"the three causes of the Schism of 1378\". Whether those really were the causes doesn't matter. For the class, they are.",
+      "q": "It's not good books you want to read, but the lecture notes and assigned reading in this class.",
+      "p": "para 12"
+     },
+     {
+      "t": "Old exams and the professor's opinions",
+      "l": "Past papers narrow what you need to know, and in some subjects you must echo the professor's politics to score well.",
+      "b": "Professors who have taught a course for years often reuse questions, at least by accident, so old exams give away the real target. In math and hard sciences you rarely need to flatter the teacher's views. At the other end of the spectrum, you can't get a good grade without it."
+     },
+     {
+      "t": "Hackable is the default",
+      "l": "Any test set by an authority is full of holes unless someone works hard to close them, and teachers usually don't.",
+      "b": "Graham borrows a programmer's view. Software whose author never thought about security is \"as porous as a colander\". Tests are the same. Teachers aren't to blame, because their job is to teach, not to build unhackable tests.\n\n\"Hacking\" here means the narrow sense of compromising something. There is also a good sense, finding a surprising solution. Some test hacks are ingenious. The trouble is that a hackable test stops testing what it claims to.",
+      "q": "Hackable is the default for any test imposed by an authority.",
+      "p": "para 19"
+     },
+     {
+      "t": "Mass testing makes it worse",
+      "l": "Giving the same test to huge numbers of students forces it into a narrow, gameable shape.",
+      "b": "If a final exam were a long conversation with the professor, reading good books really would be the best preparation. Standard written exams for big classes can't probe that way.",
+      "q": "A lot of the hackability of tests in schools is due to the fact that the same test has to be given to large numbers of students.",
+      "p": "Note 2"
+     },
+     {
+      "t": "Grades do two jobs at once",
+      "l": "The root problem is that grades are both advice and a verdict on you, so students are pushed to game them.",
+      "k": "join",
+      "b": "Studying the test, exploiting old exams, default hackability and mass testing all matter only because grades carry weight. If a grade were just feedback, like a coach telling an athlete what to fix, nobody would bother to hack it. Past a certain age, grades also decide your future. That overload turns every lesson into a judgment and every judgment into something to game.",
+      "q": "After a certain age, whenever you're being taught, you're usually also being judged.",
+      "p": "para 20",
+      "e": "Lambda School had no grades. You either passed each stage and moved on or you didn't, so tests only checked readiness."
+     }
+    ]
+   },
+   {
+    "t": "College admissions is the worst test of all",
+    "l": "Getting into college is the most hackable test students face, and it bends years of their lives out of shape.",
+    "c": [
+     {
+      "t": "It measures whether officers like you",
+      "l": "Elite colleges look for applicants who seem admirable in a vague way, which in practice means people the officers happen to like.",
+      "b": "The popular story is that you get in by being smart. But admissions officers don't claim to select only for that. They select for general admirableness, which they judge by feel. A test of whether you suit a group's taste is bound to be gameable.\n\nGraham contrasts this with picking startups at Y Combinator. That is also a judgment call, but bad picks show up within months or a year or two, so the judges' taste gets corrected by results.",
+      "q": "In other words, they accept who they like.",
+      "p": "para 23"
+     },
+     {
+      "t": "Whole industries exist to game it",
+      "l": "Test-prep firms, admissions counselors and many private schools exist largely to help kids beat this test.",
+      "q": "So hackable that whole industries have grown up to hack it.",
+      "p": "para 22"
+     },
+     {
+      "t": "High school becomes artificial",
+      "l": "Ambitious teens fill their days with strange, specific tasks chosen to impress admissions, not to learn.",
+      "b": "If admissions really measured minds the way scientists measure mass, we could tell teenagers \"learn a lot\" and stop there. Instead they get memorization classes they don't care about, random activities to look \"well-rounded\", standardized tests as artificial as chess, and an essay aimed at a target nobody tells them. The stranger these demands are, the more hackable the test is.",
+      "q": "The shape of their lives is completely artificial.",
+      "p": "para 25"
+     },
+     {
+      "t": "Fake applicants mirror a fake process",
+      "l": "Applicants seem to have no personality because an arbitrary process rewards seeming however you're supposed to seem.",
+      "b": "Graham imagines officers tired of reading applications from shape-shifting kids. They are looking in a mirror, like a dictator complaining that the people around him lack authenticity.",
+      "q": "The lack of authenticity in the applicants is a reflection of the arbitrariness of the application process.",
+      "p": "Note 6"
+     },
+     {
+      "t": "High stakes plus easy gaming bends a life",
+      "l": "Because admissions feels hugely important and is easy to game, kids game it harder than anything else, for years.",
+      "k": "join",
+      "b": "A test of taste is hackable, industries sell the hacks, and teenagers rebuild their lives around them. Applicants lose their genuine selves in the process. Together these make admissions the place where gaming starts earliest and runs longest, so it is also where the habit sinks in deepest.",
+      "q": "And because it's both very hackable and there's (thought to be) a lot at stake, it's hacked like nothing else.",
+      "p": "para 24"
+     }
+    ]
+   },
+   {
+    "t": "Founders carry the habit into startups",
+    "l": "Young founders treat building a company as one more test to game, and so they miss the obvious path.",
+    "c": [
+     {
+      "t": "Looking for the trick to raising money",
+      "l": "Founders first ask how to make investors want them, when the answer is to actually be a good investment.",
+      "b": "Tricking investors into backing a bad startup would also trick yourself, since you are putting your own time into the same company.",
+      "q": "The best way to make VCs want to invest in you, I would explain, is to actually be a good investment.",
+      "p": "para 27"
+     },
+     {
+      "t": "Growth comes from a great product",
+      "l": "Startups win by growing, and they grow when the product is so good that users tell their friends.",
+      "b": "Founders had plenty of tricks for getting users: a big launch for \"exposure\", influencers talking about them, launching on a Tuesday. Graham's answer was plain. Make the product great and growth compounds through word of mouth. They reacted as if it were both genius and too weird to be true, then asked again about the Tuesday launch.",
+      "q": "The way you get lots of users is to make the product really great.",
+      "p": "para 31"
+     },
+     {
+      "t": "Whatever has numbers looks like the test",
+      "l": "Fundraising felt like the real exam because it came at the end and had numbers attached.",
+      "b": "Recent graduates had never faced a test that wasn't artificial. They assumed every challenge starts by finding the trick, so they hunted for the thing that looked most like an exam. It sometimes took them years to see past this. That wasn't laziness or stupidity. It was training.",
+      "q": "It had numbers attached to it, and higher numbers seemed to be better. It must be the test.",
+      "p": "para 35"
+     },
+     {
+      "t": "In startups, good work wins",
+      "l": "Startups are one of the rare places where you mostly win just by making something people truly want.",
+      "k": "join",
+      "b": "Hunting for fundraising tricks, chasing launch tricks and reading any number as the test all fail for the same reason. Startups aren't scored by an authority but by users, and users only care whether the product does what they want. That makes startups a clean contrast to school. Gaming doesn't pay there, so the school habit stands out as a pure handicap.\n\nBy \"good work\" Graham means good the way a craftsman's work is good, not morally good.",
+      "q": "In fact, one of the most striking things about startups is the degree to which you win by simply doing good work.",
+      "p": "para 36"
+     }
+    ]
+   },
+   {
+    "t": "How to spot a bad test",
+    "l": "There is a quick rule for telling gameable tests from honest ones: ask who set the test and what it claims to measure.",
+    "c": [
+     {
+      "t": "Authority tests stand in for something else",
+      "l": "A test set by an authority usually claims to measure something bigger than itself, so gaps open between the score and the goal.",
+      "b": "A class exam claims to measure how much you learned in the whole course, not just how you did on that paper. Because it is a stand-in, or proxy, it has to be deliberately made unhackable, and it usually isn't.",
+      "q": "Whereas tests imposed by authorities are usually proxies for something else.",
+      "p": "para 46"
+     },
+     {
+      "t": "Some tests only claim what they test",
+      "l": "Tests nobody imposes, like a match, can't be hacked because they claim to measure exactly what they measure.",
+      "b": "Commentators sometimes say \"the better team won\", which shows a match only tests who wins. There is no hidden quality to game, so nothing is lost by playing to the score.",
+      "q": "A football match, for example, is simply a test of who wins, not which team is better.",
+      "p": "para 46"
+     },
+     {
+      "t": "Bogus fields slide toward bad",
+      "l": "A bad test isn't evil, only broken, but fields built on broken tests become bogus, and bogus is a step toward wrong.",
+      "b": "\"Good\" here means working well, not morally good. The real difference is that fields with bad tests are bogus. Still, bogus and bad are connected.\n\nSome cases sit on the line. Is raising venture capital more like college admissions, or more like selling to a customer?",
+      "q": "As Tara Ploughman said, the path from good to evil goes through bogus.",
+      "p": "Note 9"
+     },
+     {
+      "t": "Sort all work by one question",
+      "l": "For any job, ask how much you win by gaming bad tests, and you get a sharp new way to judge careers.",
+      "k": "join",
+      "b": "Authority tests act as proxies, unimposed tests are honest by design, and bogus fields drift toward harm. Together they turn into a practical lens. Instead of vaguely liking or disliking kinds of work, you can rank them by how much they reward gaming. Graham realized he had used this lens without knowing it. He avoided big companies, calling them bureaucratic or \"yuck\", and loved startups partly because their tests couldn't be gamed.",
+      "q": "to what extent do you win at this kind of work by hacking bad tests?",
+      "p": "para 44"
+     }
+    ]
+   },
+   {
+    "t": "Naming the habit is the first step to dropping it",
+    "l": "Once you see the test-hacking habit clearly, you can choose work where it doesn't pay, and more and more such work exists.",
+    "k": "join",
+    "b": "This is where the parts meet. Grades overtook learning, tests are hackable, admissions is the most hackable test of all, the habit follows founders into startups, and there is a rule for spotting bad tests. Put together, they show one habit, absorbed early and never named. Naming it is what lets people, and eventually society, drop it.",
+    "c": [
+     {
+      "t": "Its power comes from going unnoticed",
+      "l": "The habit is strong mostly because everyone takes it for granted, so just talking about it weakens it.",
+      "b": "Nobody designed things this way. It is what happens when you combine learning with grades, competition and a naive belief that tests can't be gamed. Once you notice it, it is the elephant in the room, but a well-camouflaged one.",
+      "q": "Merely talking explicitly about this phenomenon is likely to make things better, because much of its power comes from the fact that we take it for granted.",
+      "p": "para 41"
+     },
+     {
+      "t": "Graham unlearned it slowly, by feel",
+      "l": "Graham shed the habit gradually without knowing why; graduates might do it at once just by knowing its name.",
+      "b": "He calls his route \"successive approximations\" toward something that may have a \"closed-form solution\", a math way of saying a slow trial-and-error path to an answer that could be reached directly.",
+      "q": "I had gradually undone my training in hacking bad tests without knowing I was doing it.",
+      "p": "para 40"
+     },
+     {
+      "t": "Getting rich no longer needs the game",
+      "l": "Many people assume gaming bad tests is the price of wealth, but today you can get rich by making good things.",
+      "b": "In the mid-twentieth century the economy was run by a few big firms, and the only way up was to play their game: be an engineer and build cool things, or be an executive and get rich. Now making cool things can make you rich. Graham adds that this, not tax policy, is why different people are getting much richer now.",
+      "q": "Now you can make lots of money by making cool things.",
+      "p": "para 48"
+     },
+     {
+      "t": "Work is coming loose from authority",
+      "l": "More kinds of work now let you reach people directly instead of passing gatekeepers, so gaming matters less.",
+      "q": "Hacking bad tests is becoming less important as the link between work and authority erodes.",
+      "p": "para 49",
+      "e": "Writers no longer need publishers and editors to reach readers; they can publish directly."
+     },
+     {
+      "t": "Talent will move to honest work",
+      "l": "As people refuse to win by gaming, bogus fields will lose talent, and education will stop teaching the habit.",
+      "b": "Graham warns parents who drill their kids to beat tests that they are training them for a world that is fading, \"to fight the last war\".",
+      "q": "The kinds of work where you win by hacking bad tests will be starved of talent, and the kinds where you win by doing good work will see an influx of the most ambitious people.",
+      "p": "para 50"
+     },
+     {
+      "t": "Society unlearns it and frees huge energy",
+      "l": "The habit holds back society as well as individuals, and dropping it would release energy we don't yet know we're missing.",
+      "k": "join",
+      "b": "Because the habit hides in plain sight, naming it weakens it. Graham's own slow escape shows it can be undone. New ways to get rich and work that no longer runs through gatekeepers make escape practical, and as talent moves, institutions follow. Together these point past personal advice to a social shift. Graham expects the whole \"bogus edifice\" to crumble, and expects us to be surprised at how much it was holding us back.",
+      "q": "This is not just a lesson for individuals to unlearn, but one for society to unlearn, and we'll be amazed at the energy that's liberated when we do.",
+      "p": "para 51"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

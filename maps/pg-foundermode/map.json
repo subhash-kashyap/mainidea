@@ -1,0 +1,218 @@
+{
+ "slug": "pg-foundermode",
+ "title": "Founder Mode",
+ "author": "Paul Graham",
+ "year": "2024",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, September 2024. No page numbers; quotes are cited by paragraph of the main text (para 1 to 14) or by endnote (note 1 to 3).",
+  "url": "https://paulgraham.com/foundermode.html"
+ },
+ "tree": {
+  "t": "Founders shouldn't scale by becoming managers",
+  "l": "There is a way to run a growing company that only its founder can use, and it works better than the standard manager's playbook everyone recommends.",
+  "b": "Graham's claim is that running a company has two modes. **Manager mode** is the textbook way: delegate to good people and stay out of the details. **Founder mode** is something founders do instead, still poorly understood, that keeps them involved deep inside the company.\n\nAlmost everyone assumes that growing a startup means switching to manager mode. Graham argues that this advice was written for hired managers, and that founders who follow it hurt their companies.",
+  "q": "There are things founders can do that managers can't, and not doing them feels wrong to founders, because it is.",
+  "p": "para 4",
+  "c": [
+   {
+    "t": "A talk by Brian Chesky",
+    "l": "The essay grew out of a talk by Airbnb's founder at a Y Combinator event, which founders called the best they had ever heard.",
+    "k": "context",
+    "b": "Chesky described how, as Airbnb grew, well-meaning people told him to run it the way big companies are run. He did, and it went badly. He then worked out his own approach, partly by studying how Steve Jobs ran Apple, and Airbnb's cash flow became among the best in Silicon Valley.\n\nGraham doesn't retell the talk. He picks up a question it raised: why was everyone giving founders the wrong advice?",
+    "e": "Ron Conway, a famous investor who always takes notes, forgot to for the first time in his life."
+   },
+   {
+    "t": "The standard scaling advice backfires",
+    "l": "The usual advice for big companies, hire good people and leave them alone, keeps damaging companies run by their founders.",
+    "c": [
+     {
+      "t": "Manager mode treats teams as black boxes",
+      "l": "In manager mode you tell your direct reports what to do and never look inside at how they do it.",
+      "b": "Graham compares it to **modular design** in engineering: each piece of the org chart is a sealed unit with a clean interface. The boss deals only with the people directly below. Looking at the details is called micromanaging, and is treated as a sin."
+     },
+     {
+      "t": "Founder after founder got hurt by it",
+      "l": "Chesky followed the advice with disastrous results, and many of YC's most successful founders said the same happened to them.",
+      "b": "This is Graham's evidence. It's not a study; it's a pattern of reports from people who ran some of the most successful startups, all describing the same damage from the same advice."
+     },
+     {
+      "t": "Room to work becomes room to fake",
+      "l": "In practice, leaving hired executives alone often means letting skilled pretenders run the company into the ground.",
+      "q": "hire professional fakers and let them drive the company into the ground.",
+      "p": "para 8"
+     },
+     {
+      "t": "It's advice for people who didn't found the company",
+      "l": "The advice isn't wrong in general; it's how a hired professional manager runs a company, and founders can do better.",
+      "k": "join",
+      "b": "Black-box delegation is the right tool for someone who lacks a founder's knowledge and authority. Put together with founders' bad experiences and the fakers it lets through, it explains the mystery: people were teaching founders a weaker method built for someone else, and founders felt it was broken because, for them, it was."
+     }
+    ]
+   },
+   {
+    "t": "Founders are gaslit from both sides",
+    "l": "Founders who sense something is wrong get told they're mistaken, both by advisers and by the executives they hired.",
+    "c": [
+     {
+      "t": "Advisers who never founded anything",
+      "l": "Investors who were never founders push manager mode because they don't know how founders should run companies.",
+      "b": "Their advice is well meant, but it comes from people who have only seen companies from outside, or who learned management as a profession."
+     },
+     {
+      "t": "Executives are expert at managing up",
+      "l": "Senior hired executives are often very good at making their bosses believe things are going well.",
+      "b": "Graham puts it bluntly in the main text and more gently in a note: experienced top executives are skilled at **managing up**, meaning handling the people above them. A founder kept at arm's length has no way to check what they say.",
+      "q": "C-level execs, as a class, include some of the most skillful liars in the world.",
+      "p": "para 9"
+     },
+     {
+      "t": "A rare time to trust yourself over everyone",
+      "l": "Normally, if everyone disagrees with you, you're probably wrong, but this is one of the rare exceptions.",
+      "k": "join",
+      "b": "Since outside advisers lack the knowledge and inside executives have reasons to mislead, the agreement of everyone around the founder isn't real evidence. The founder's own sense that something is off is the better signal."
+     }
+    ]
+   },
+   {
+    "t": "Founder mode is real but unmapped",
+    "l": "A second way of running companies exists, even though nobody has written it down yet.",
+    "c": [
+     {
+      "t": "Nobody teaches it",
+      "l": "There are no books on founder mode, and business schools don't even know it exists.",
+      "q": "Business schools don't know it exists.",
+      "p": "para 6"
+     },
+     {
+      "t": "Inferred from dismay and escape",
+      "l": "We can tell founder mode exists because founders hate manager mode and do better when they break out of it.",
+      "b": "It's a kind of indirect proof. If a method made founders miserable and their companies worse, and abandoning it made things better, then something else must be there that they were escaping toward.",
+      "q": "In effect there are two different ways to run a company: founder mode and manager mode.",
+      "p": "para 5"
+     },
+     {
+      "t": "Some founders were already doing it",
+      "l": "Once founder mode is understood, several founders will turn out to have mostly been doing it all along, while being called eccentric.",
+      "e": "Steve Jobs, whose hands-on style was often seen as a flaw, is the model Chesky studied."
+     },
+     {
+      "t": "A practice to study, not invent",
+      "l": "Founder mode has to be discovered by studying what successful founders actually did.",
+      "k": "join",
+      "b": "No theory exists, but evidence does: founders' bad experiences point to the mode, and a few founders' odd habits show what it looks like. The job now is to collect those experiments and find the pattern."
+     }
+    ]
+   },
+   {
+    "t": "Founder mode reaches past the org chart",
+    "l": "The clearest feature of founder mode is that the CEO deals with people throughout the company, not only those reporting directly to them.",
+    "c": [
+     {
+      "t": "Skip-level meetings become normal",
+      "l": "Meeting with people several levels down will become routine instead of a special event.",
+      "b": "A **skip-level meeting** is when a boss meets someone who reports to one of their reports, skipping a level. That it needs a special name shows how firmly manager mode forbids it. Once that rule is dropped, a huge range of new ways to run the company opens up.",
+      "q": "\"Skip-level\" meetings will become the norm instead of a practice so unusual that there's a name for it.",
+      "p": "para 10"
+     },
+     {
+      "t": "Jobs's retreat for the top 100",
+      "l": "Steve Jobs held a yearly retreat for the 100 people he thought mattered most at Apple, regardless of title.",
+      "c": [
+       {
+        "t": "Chosen by importance, not rank",
+        "l": "The 100 people invited were not the 100 highest on the org chart.",
+        "b": "Doing this at an ordinary company would take enormous force of will, because it openly ignores the official hierarchy."
+       },
+       {
+        "t": "It could make a big company feel small",
+        "l": "Gathering the people who really matter could give a large company the energy of a startup.",
+        "q": "It could make a big company feel like a startup.",
+        "p": "para 11"
+       },
+       {
+        "t": "Invite depth could measure company aging",
+        "l": "If stale, political companies ever copied the idea, how far down the org chart they reached would show how old they had grown.",
+        "b": "In a note, Graham jokes that a company dominated by politics would invite only top executives, so the average rank of invitees would measure its **senescence**, its decline with age."
+       },
+       {
+        "t": "A promising test nobody has repeated",
+        "l": "Jobs kept the retreats going, which suggests they worked, but no other company has tried them, so we don't really know.",
+        "k": "join",
+        "b": "The retreat shows founder mode's promise and the depth of our ignorance in one example. It breaks the org chart, it might bring back startup energy, and it might expose rot, yet it has a sample size of one."
+       }
+      ]
+     },
+     {
+      "t": "Delegation still happens, with moving borders",
+      "l": "A founder can't run 2000 people like 20, so some work is handed off, but how much varies by company and grows as managers earn trust.",
+      "b": "Founder mode isn't doing everything yourself. The difference is that the line between what the founder touches and what others own is drawn case by case and shifts over time, instead of being fixed by the org chart."
+     },
+     {
+      "t": "More complicated, but it works better",
+      "l": "Founder mode has fewer simple rules than manager mode, yet it produces better companies.",
+      "k": "join",
+      "b": "Skip-level contact, unusual practices like the retreat, and flexible borders of trust all add complexity. Manager mode is easy to state because it has one rule. Founder mode trades that simplicity for results, which founders groping toward it have already shown.",
+      "q": "So founder mode will be more complicated than manager mode. But it will also work better.",
+      "p": "para 12"
+     }
+    ]
+   },
+   {
+    "t": "The idea will be misused",
+    "l": "Once founder mode becomes a buzzword, people will use it as an excuse for bad management.",
+    "c": [
+     {
+      "t": "Control freaks will claim it",
+      "l": "Founders who can't let go of things they should delegate will call their habit founder mode.",
+      "e": "A CEO who insists on approving every expense report saying it's just founder mode."
+     },
+     {
+      "t": "Managers will play founder",
+      "l": "Hired managers may try to act like founders, which might work a little but gets messy when it fails.",
+      "b": "Founder mode depends on things a hired manager may not have, like deep knowledge of the company and the authority that comes from creating it."
+     },
+     {
+      "t": "Manager mode's real virtue is a safety limit",
+      "l": "The black-box approach is weaker, but it caps the damage a bad CEO can do.",
+      "k": "join",
+      "b": "Both kinds of misuse show the tradeoff. Founder mode gives the CEO more reach, which helps a good founder and amplifies a bad one. Manager mode protects the company from a bad leader by keeping them out of the details.",
+      "q": "the modular approach does at least limit the damage a bad CEO can do.",
+      "p": "note 3"
+     }
+    ]
+   },
+   {
+    "t": "Founders freed from bad advice will do more",
+    "l": "It's encouraging that we know so little about founder mode, because founders have done great things even while being steered wrong.",
+    "k": "join",
+    "b": "This joins the essay: the standard advice backfires, founders who sense it are told they're wrong, the alternative is real but uncharted, it means reaching past the org chart, and it carries its own risks. Together they point to a big untapped gain.",
+    "c": [
+     {
+      "t": "Success against a headwind",
+      "l": "Everything founders have achieved so far, they achieved while fighting advice that pushed them the wrong way.",
+      "b": "If founders built huge companies while hobbled, removing the handicap should let them go further."
+     },
+     {
+      "t": "Now we know what to look for",
+      "l": "Naming founder mode turns scattered founder experiments into something people can study on purpose.",
+      "b": "Graham hopes that within a few years founder mode will be as well understood as manager mode is today."
+     },
+     {
+      "t": "Teach founders to run like Jobs, not Sculley",
+      "l": "The goal is to give founders a clear method based on how great founders actually ran their companies, not how hired executives did.",
+      "k": "join",
+      "b": "John Sculley was the professional executive brought in to run Apple, who pushed Jobs out. Jobs, back in charge, built Apple into a giant. The contrast stands for the two modes. A known headwind plus a clear target means the next generation of founders could be taught the method the best ones had to invent alone.",
+      "q": "Imagine what they'll do once we can tell them how to run their companies like Steve Jobs instead of John Sculley.",
+      "p": "para 14"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

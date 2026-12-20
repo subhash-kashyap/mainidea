@@ -1,0 +1,182 @@
+{
+ "slug": "pg-hw",
+ "title": "The Hardware Renaissance",
+ "author": "Paul Graham",
+ "year": "2012",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Online essay, October 2012. No page numbers, so quotes are cited by paragraph (para 1 is the opening paragraph).",
+  "url": "https://paulgraham.com/hw.html"
+ },
+ "tree": {
+  "t": "Hardware startups are becoming viable again",
+  "l": "Making physical products is turning back into a good way to start a fast-growing company, and founders are seeing it before investors do.",
+  "b": "Paul Graham argues that the long-standing rule \"software beats hardware for startups\" is weakening. Many small changes have made building and selling physical products much easier.\n\nInvestors still distrust hardware, but in his view their opinions lag behind reality. The founders actually building the future are the ones who notice first. So anyone who wants to build hardware should go ahead.",
+  "q": "Maybe the advantage of software will turn out to have been temporary.",
+  "p": "para 4",
+  "c": [
+   {
+    "t": "A startup accelerator's early view",
+    "l": "Graham writes from Y Combinator, which funds so many early, varied startups that it spots trends before most people.",
+    "b": "Y Combinator (YC) funds batches of very young companies across every field. Because it sees companies so early and so broadly, Graham says it notices shifts before the wider investment world does. This essay reports one such shift from the batch YC had just funded.",
+    "q": "One advantage of Y Combinator's early, broad focus is that we see trends before most other people.",
+    "p": "para 1",
+    "k": "context"
+   },
+   {
+    "t": "The trend shows up in the data",
+    "l": "In YC's latest batch, 7 of 84 companies made hardware, and as a group they did better than the rest.",
+    "b": "Graham's evidence is direct. A noticeable share of new companies chose hardware, and they were not lagging behind. On the whole they outperformed the software companies in the same batch. That is what makes the trend worth taking seriously instead of dismissing as a fad.",
+    "q": "Out of 84 companies, 7 were making hardware. On the whole they've done better than the companies that weren't.",
+    "p": "para 1",
+    "e": "If 7 kids in a class of 84 pick the hardest project and still beat the class average, the project may no longer be as hard as people assume."
+   },
+   {
+    "t": "Many small forces lower the barrier",
+    "l": "No single invention explains the trend. Lots of separate changes each make hardware a bit easier.",
+    "b": "Graham lists a pile of developments rather than one breakthrough. Sorted by what they help with, they fall into three groups: reaching customers, getting good parts, and actually making the thing.",
+    "q": "There is no one single force driving this trend.",
+    "p": "para 3",
+    "c": [
+     {
+      "t": "Customers are easier to reach",
+      "l": "Crowdfunding sites and online shopping let hardware makers sell directly, without convincing big stores first.",
+      "b": "Hardware does well on crowdfunding sites, where people pay in advance for a product they like the look of. And as more people buy online, retailers are less of a bottleneck. A small company no longer needs shelf space in a chain store to find buyers.",
+      "e": "A team can show a prototype gadget on a crowdfunding page and collect orders from thousands of people before building a factory run."
+     },
+     {
+      "t": "Better building blocks exist",
+      "l": "Tablets, improved electric motors and reliable wireless give hardware makers powerful parts to build on.",
+      "b": "The spread of tablets means a new device can be controlled by one, or even have one built in, instead of needing its own screen and controls. Electric motors have improved. Wireless connections of various kinds can now be taken for granted, so devices can talk to phones and the internet without special effort.",
+      "e": "A home gadget can skip buttons and a display entirely and just be controlled from an app on the owner's tablet."
+     },
+     {
+      "t": "Prototyping and manufacturing got easier",
+      "l": "Cheap tools like Arduinos and 3D printers make early versions quick to build, and factory production is easier to arrange.",
+      "b": "An Arduino is a cheap, simple circuit board for building electronic prototypes. 3D printers, laser cutters and more accessible CNC milling (computer-controlled cutting machines) let a small team make physical parts quickly. And Graham notes it is getting more straightforward to get things manufactured once the design is ready."
+     },
+     {
+      "t": "Shipping hardware edges toward shipping software",
+      "l": "Together these changes shrink the gap between making a physical product and releasing an app.",
+      "b": "Easier selling, better parts and easier making each attack a different step in getting hardware into people's hands. Put together, they push the effort of shipping a physical product closer to the effort of shipping software. That gap is exactly what decides whether hardware is a good startup bet.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Software's lead may be temporary",
+    "l": "Software has been the better startup path for about two decades, but that edge may not be permanent.",
+    "b": "Graham answers why hardware is \"suddenly cool\" by saying it never stopped being cool. What changed was how hard it was to build a fast-growing business on it.",
+    "c": [
+     {
+      "t": "Hardware always was cool",
+      "l": "People never stopped loving physical things. Hardware just wasn't the easiest way to grow a business fast.",
+      "b": "The appeal of hardware isn't new. Physical things are great, Graham says. The question was never whether people like them but whether a startup could grow quickly by making them.",
+      "q": "One question I can answer is why hardware is suddenly cool. It always was cool.",
+      "p": "para 4"
+     },
+     {
+      "t": "The rule dates only from about 1990",
+      "l": "The idea that software beats hardware for startups is recent, so it isn't a law of nature.",
+      "b": "Graham points out that software's advantage only took hold around 1990. A rule that young could easily be a product of its era. If conditions change, the rule can change with them.",
+      "q": "But that rule may not be permanent. It's not even that old; it only dates from about 1990.",
+      "p": "para 4"
+     },
+     {
+      "t": "Both makers and buyers want hardware",
+      "l": "Programmers enjoy building physical things and customers enjoy buying them, so the desire is already there on both sides.",
+      "b": "The demand doesn't need to be created. Hackers (Graham's word for skilled, playful programmers) already like making hardware, and customers already like owning it. What has held hardware back is cost and difficulty, not lack of interest.",
+      "q": "Hackers love to build hardware, and customers love to buy it.",
+      "p": "para 4"
+     },
+     {
+      "t": "Ease of shipping is the real gate",
+      "l": "If shipping hardware got even close to as easy as shipping software, a flood of hardware startups would follow.",
+      "b": "Because the appeal is permanent and the rule is recent, the only thing standing in the way is how hard hardware is to ship. Lower that barrier and pent-up interest from founders and customers gets released. So the comeback is a barrier falling, not a change in taste.",
+      "q": "So if the ease of shipping hardware even approached the ease of shipping software, we'd see a lot more hardware startups.",
+      "p": "para 4",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Investors trail founders",
+    "l": "Investors resist hardware startups, but their opinions follow trends instead of predicting them.",
+    "b": "The hardware founders in YC's batch faced pushback from investors. Graham treats that pushback as a sign of lag, not as evidence that hardware is a bad idea.",
+    "c": [
+     {
+      "t": "Investors are biased against hardware",
+      "l": "Many investors have a deep, long-held distrust of hardware companies.",
+      "b": "After decades in which software was the better bet, investors learned to avoid hardware. Graham calls this a deep-seated bias, a habit of mind rather than a fresh judgment of each company."
+     },
+     {
+      "t": "Opinions are a trailing indicator",
+      "l": "Investor opinion reflects what has already worked, so it changes after reality does.",
+      "b": "A trailing indicator is a measure that moves only after the thing it tracks has already changed. Investors base their views on past results, so their views reflect the old world, where software clearly won.",
+      "q": "But investors' opinions are a trailing indicator.",
+      "p": "para 2"
+     },
+     {
+      "t": "Founders see the future by making it",
+      "l": "The best founders spot what's coming earlier than investors because they're the ones building it.",
+      "b": "Graham's reason is simple. Investors watch from outside. Founders are inside the change, so they feel which tools have gotten cheaper and which products are now possible before anyone else can see it in the results.",
+      "q": "The best founders are better at seeing the future than the best investors, because the best founders are making it.",
+      "p": "para 2"
+     },
+     {
+      "t": "Bad ideas stay bad only until they aren't",
+      "l": "History is full of ideas that were wrong until conditions changed, and of founders teaching investors that lesson.",
+      "b": "Graham presents this as a familiar pattern rather than a one-off. Something counts as a bad idea, the world shifts, and founders who act on the new reality prove it. Investors catch up later.",
+      "q": "It wouldn't be the first time something was a bad idea till it wasn't.",
+      "p": "para 5"
+     },
+     {
+      "t": "The resistance is a lag, not a verdict",
+      "l": "Investor doubt about hardware says more about the past than about whether hardware works now.",
+      "b": "A deep bias, built from old results, held by people who watch instead of build, is exactly the kind of opinion that falls behind when conditions change. So investor skepticism shouldn't be read as proof that hardware startups fail. It is just the old rule still echoing.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Build the hardware, don't wait for permission",
+    "l": "Since the barriers are falling and investor doubt is just lag, founders who want to make hardware should go ahead.",
+    "b": "Each part feeds this conclusion. The YC data shows hardware companies can win. The many small forces show building and selling has gotten easier. Software's temporary lead shows the old rule is fading. And investors trailing founders shows their doubt is lag, not a verdict.\n\nTogether they point to one practical step. The window is opening, and the people who move first will be founders, not investors.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Don't fear investor discrimination",
+      "l": "Worrying that investors will turn you down for doing hardware is not a good reason to avoid it.",
+      "b": "Graham addresses the main fear directly. If investor bias is a lagging habit, letting it steer your choice means following yesterday's rules. Founders should pick hardware if that's what they want to build.",
+      "q": "So if you want to work on hardware, don't be deterred from doing it because you worry investors will discriminate against you.",
+      "p": "para 6"
+     },
+     {
+      "t": "YC especially wants hardware",
+      "l": "Y Combinator, at least, is actively looking for hardware startups rather than avoiding them.",
+      "b": "Graham backs his argument with his own firm's policy. Having seen hardware companies do well in its batch, YC says it is especially interested in them. So at least one major early funder is on the founders' side of the lag."
+     },
+     {
+      "t": "Room for the first you",
+      "l": "The space isn't only for another Steve Jobs. There is room for new kinds of hardware founders nobody has seen yet.",
+      "b": "Steve Jobs is the classic picture of a hardware visionary. Graham agrees there is room for another one, but stresses that the real opportunity is wider. A new wave means new kinds of founders, people who are the first of their own kind rather than copies of a famous model.",
+      "q": "We know there's room for the next Steve Jobs.",
+      "p": "para 7"
+     },
+     {
+      "t": "The opening belongs to founders who go first",
+      "l": "The people who benefit from hardware's comeback will be those who act before investors and the crowd catch on.",
+      "b": "Ignoring investor bias removes the main fear. Backers like YC show support exists. And the invitation to be \"the first\" you makes clear that being early is the point. Put together, the advice is to move now, while others still think hardware is a bad idea, because that is when going first pays off most.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

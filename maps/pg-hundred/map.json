@@ -1,0 +1,292 @@
+{
+ "slug": "pg-hundred",
+ "title": "The Hundred-Year Language",
+ "author": "Paul Graham",
+ "year": "2003",
+ "kind": "essay",
+ "themes": [
+  "Design and products",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Web essay, April 2003, based on a PyCon 2003 keynote. It has no page numbers, so quotes are cited by paragraph number, counting from \"It's hard to predict\" as paragraph 1.",
+  "url": "https://paulgraham.com/hundred.html"
+ },
+ "tree": {
+  "t": "Steer languages by their hundred-year future",
+  "l": "If we can guess what programming languages will look like in a century, we know which ideas to bet on and build today.",
+  "b": "Graham treats programming languages like species on an evolutionary tree. Some branches die out and some lead far into the future. Guessing where the tree goes is not idle fortune-telling. It tells you which languages are good to use now, and which design choices are right now.\n\nHis forecast rests on a few beliefs. Languages change slowly. The small core of a language matters most. Ever faster computers will let us trade machine speed for programmer convenience. Put together, these point to a language you could start designing today.",
+  "q": "The reason I want to know what languages will be like in a hundred years is so that I know what branch of the tree to bet on now.",
+  "p": "para. 7",
+  "c": [
+   {
+    "t": "A keynote from a Lisp hacker",
+    "l": "The essay began as a 2003 talk to Python programmers, given by someone building his own Lisp dialect called Arc.",
+    "k": "context",
+    "b": "Graham gave this as a keynote at PyCon 2003 and later collected it in *Hackers & Painters*. At the time he was working on **Arc**, a new dialect of Lisp, and many of his examples come from that work.\n\nHe learned to program when memory was tiny. He admits this left him with an instinct to save every byte, and the essay argues against that instinct."
+   },
+   {
+    "t": "Languages evolve as a branching tree",
+    "l": "Programming languages form a family tree with dead ends, and it pays to stay on the main branches.",
+    "c": [
+     {
+      "t": "Some languages are dead ends",
+      "l": "A language can be hugely popular and still leave no descendants, the way Cobol did, and the way Graham guesses Java will.",
+      "b": "Graham separates two kinds of success. One is being widely used: lots of books, lots of students learning it for jobs. The other is having intellectual descendants, meaning later languages build on its ideas.\n\nCobol had the first kind and not the second. Graham guesses Java is the same, while admitting he might be wrong. His real aim is to get people asking where on the tree any given language sits.",
+      "q": "It is an evolutionary dead-end, a Neanderthal language.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Language branches can merge",
+      "l": "Unlike animal species, separate language lines can grow back together, because designers copy good ideas on purpose.",
+      "b": "Fortran's line seems to be merging with Algol's descendants. Species almost never do this. Languages can, for two reasons: there are fewer possible designs, and changes aren't random. A designer who sees a good idea elsewhere simply borrows it.",
+      "q": "Language designers deliberately incorporate ideas from other languages.",
+      "p": "para. 9"
+     },
+     {
+      "t": "The main branches are better now",
+      "l": "Being on a living main branch is not just good for the future, it makes for a better language to work in today.",
+      "b": "A dead-end language is usually a worse place to be even while it is still alive. Graham's joke is that Neanderthals kept getting beaten up by Cro-Magnons long before they disappeared.",
+      "q": "Even when there were still plenty of Neanderthals, it must have sucked to be one.",
+      "p": "para. 6",
+      "e": "A team picking a language for a new product can ask whether its ideas show up in newer languages, not just how many job ads mention it."
+     },
+     {
+      "t": "The tree is a design compass",
+      "l": "Knowing where the tree is heading helps users pick languages, and helps designers make the right design choices.",
+      "k": "join",
+      "b": "Dead ends show that popularity is not the test. Merging shows that designers can steer, since they choose which ideas to take. The fact that main branches are better to use today means the steering pays off now, not in a century. Together they turn \"stay on a main branch\" from shopping advice into a rule for building languages."
+     }
+    ]
+   },
+   {
+    "t": "A language lives or dies by its core",
+    "l": "The few basic operations everything else is built from decide whether a language survives over the long run.",
+    "c": [
+     {
+      "t": "Axioms are the location of the house",
+      "l": "You can fix most of a language later, but not its basic building blocks, just as you can't move a house.",
+      "b": "Graham splits every language into two parts. One is a set of **fundamental operators** that act like axioms in math. The other is everything that could, in principle, be written using those operators. The second part can be changed. The first is the lot the house stands on.",
+      "q": "Everything else you can fix later, but you can't fix the location.",
+      "p": "para. 12"
+     },
+     {
+      "t": "Fewer axioms, less cruft",
+      "l": "The basic building blocks should be not just well chosen but few, because clutter attracts more clutter.",
+      "b": "Mathematicians have long preferred the smallest set of axioms that does the job. Graham thinks they are right, and suggests looking hard at any language's core to see what could be removed. Extra pieces in the core tend to pull in still more extra pieces.",
+      "q": "I've found in my long career as a slob that cruft breeds cruft",
+      "p": "para. 14"
+     },
+     {
+      "t": "Write the language in itself",
+      "l": "The more of a language can be built from its own small core, the better the language.",
+      "b": "If most features are written in the language itself rather than built in, the core stays tiny, and anyone can read and change the rest."
+     },
+     {
+      "t": "Main branches run through small, clean cores",
+      "l": "Graham's hunch is that the languages that last are the ones with the smallest, cleanest cores.",
+      "k": "join",
+      "b": "The house analogy says the core is what lasts. The case for few axioms says a small core stays clean. Writing the language in itself is how you keep the core small while still offering a lot. Together they give the evolutionary tree a direction: it grows toward minimal cores.",
+      "q": "I have a hunch that the main branches of the evolutionary tree pass through the languages that have the smallest, cleanest cores.",
+      "p": "para. 15"
+     }
+    ]
+   },
+   {
+    "t": "A century ahead is guessable for notation",
+    "l": "Predicting languages a hundred years out is reasonable because languages change slowly, like math notation.",
+    "c": [
+     {
+      "t": "We will still write programs",
+      "l": "People in a hundred years will still tell computers what to do with programs we'd recognize, not just by asking.",
+      "b": "Graham considers whether we'll simply tell computers what we want. He notes there has been little progress on that so far. Some tasks may stop needing programs, but plenty of ordinary programming will remain."
+     },
+     {
+      "t": "Languages are notation, not technology",
+      "l": "A program is a precise description of a problem, so languages change at the slow pace of math symbols, not gadgets.",
+      "b": "Transport and communications technology make giant leaps. Mathematical notation changes too, but slowly. A program is a formal statement of what you want solved, so its language sits with notation.",
+      "q": "Languages evolve slowly because they're not really technologies. Languages are notation.",
+      "p": "para. 19"
+     },
+     {
+      "t": "Fifty slow years make a hundred graspable",
+      "l": "We already have about fifty years of language history, and it moved slowly enough that the next hundred can be imagined.",
+      "k": "join",
+      "b": "Because programs will still exist, there is something to predict. Because languages behave like notation, they will change slowly. Half a century of slow change behind us makes it sensible to extend the line forward."
+     }
+    ]
+   },
+   {
+    "t": "Spend speed on simplicity",
+    "l": "Much faster computers should be used to make programming easier, even if the software runs wastefully.",
+    "c": [
+     {
+      "t": "Languages must span a widening speed gap",
+      "l": "Most programs will be able to run slowly, while a few, like rendering or cryptography, will always want every bit of speed.",
+      "b": "Even if computers get only a million times faster rather than the vast figure Moore's Law implies, the rules change. Slow languages become fine for most jobs.\n\nSome problems never get easier. Video made by one computer has to be processed at the speed another computer produces it. Image rendering, cryptography and simulations can absorb any amount of power. So the range between \"fast enough\" and \"as fast as possible\" keeps growing."
+     },
+     {
+      "t": "There is good waste and bad waste",
+      "l": "Wasting computer power is fine when it buys a simpler design, even if old-school programmers find it gross.",
+      "b": "Graham once stripped the spaces from his Basic programs to fit into 4K of memory, so wasteful software feels wrong to him. He thinks that feeling is mistaken, like someone raised poor who won't pay for a doctor.\n\nSome waste really is bad: he calls SUVs the solution to a gross problem. But once phone networks could handle it, counting minutes on long-distance calls became petty. Treating every call as the same kind of thing is simpler and more elegant.",
+      "q": "I'm interested in good waste, the kind where, by spending more, we can get simpler designs.",
+      "p": "para. 27",
+      "e": "A package going from Boston to New York via Memphis would have looked absurd a century ago, but it is how cheap, simple shipping networks work."
+     },
+     {
+      "t": "Programmer time is what's precious",
+      "l": "The real waste is a language that makes people do needless work, not software that burns machine cycles.",
+      "b": "What programmers will want most is to throw together a slow first version with the least effort. In their own words, they will just want a language that is easy to program in. As machines get faster, wasted human time matters more and wasted machine time matters less.",
+      "q": "Wasting programmer time is the true inefficiency, not wasting machine time.",
+      "p": "para. 37"
+     },
+     {
+      "t": "Trade efficiency for any convenience",
+      "l": "Language designers should deliberately look for places to give up speed for even a tiny gain in ease.",
+      "k": "join",
+      "b": "The speed gap shows most code can afford to be slow. The good-waste idea shows that spending power is fine when it simplifies things. Putting programmer time first says what to spend it on. Together they make a design policy: our habit of chasing speed is so deep that we have to fight it on purpose.",
+      "q": "They're nearly all going to be wasted.",
+      "p": "para. 24"
+     }
+    ]
+   },
+   {
+    "t": "Separate meaning from implementation",
+    "l": "A language's core should say what a program means, and speed tricks should be optional hints added later.",
+    "c": [
+     {
+      "t": "Strings are premature optimization",
+      "l": "Strings are really just lists of characters, so a separate string type exists only for speed and clutters the core.",
+      "b": "Most data structures exist because of speed. Graham's fix is to keep only lists and let the programmer give the compiler **optimization advice**, such as \"store this as a tight block of bytes\". The meaning of the program doesn't change. In Arc they dropped strings and found some text tasks got easier, written as recursive functions instead of regular expressions.",
+      "q": "Having strings in a language seems to be a case of premature optimization.",
+      "p": "para. 29"
+     },
+     {
+      "t": "Flattening might even remove numbers",
+      "l": "In principle arrays, hash tables and even numbers could be defined as lists in the core, with fast versions only as optimizations.",
+      "b": "Arrays are hash tables whose keys are lists of integers. McCarthy's original 1960 Lisp had no numbers at all, since the number n can be a list of n items. That paper was a theory exercise, and real Lisps used binary numbers.\n\nGraham is not proposing to do math with lists in practice. He means the core definition could leave numbers out, and binary numbers would be an optimization layered on top. He calls this playing chicken with the future.",
+      "q": "If the idea still seems unbearable in a hundred years, maybe it won't in a thousand.",
+      "p": "para. 42"
+     },
+     {
+      "t": "Layers trade speed for flexibility",
+      "l": "Stacking software in layers costs speed but makes programs smaller, easier to change and more reusable.",
+      "b": "Many new languages compile to byte code that another program then interprets. Bill Woods' rule of thumb was that each layer of interpretation is ten times slower. The first Arc ran on two such layers and was barely usable, but it was only a couple hundred lines and easy to change.",
+      "q": "each layer of interpretation costs a factor of 10 in speed. This extra cost buys you flexibility.",
+      "p": "para. 44",
+      "c": [
+       {
+        "t": "Bottom-up programs build their own language",
+        "l": "Writing a program as layers, each a little language for the one above, is the real route to reusable code.",
+        "b": "In **bottom-up programming** you first build tools that make your kind of problem easy to express, then write the program in those tools. Libraries are reusable because they act as language, whatever style they are written in.",
+        "q": "A language is by definition reusable.",
+        "p": "para. 46"
+       },
+       {
+        "t": "Object orientation suits big organizations",
+        "l": "Object-oriented code gets credit for reusability that really comes from bottom-up design, yet big companies will keep using it.",
+        "b": "Graham thinks object-oriented programming offers good programmers little outside special domains. Large organizations still love it, because it lets programs grow as a pile of patches. He expects that to stay true in a hundred years.",
+        "q": "Object-oriented programming offers a sustainable way to write spaghetti code.",
+        "p": "para. 48"
+       },
+       {
+        "t": "Reuse comes from making language",
+        "l": "The more of an application you push down into a language for that kind of application, the more of it you can reuse.",
+        "k": "join",
+        "b": "Bottom-up layering shows how building a language makes code reusable. The object-oriented case shows that the credit often goes to the wrong idea. Together they explain why paying for extra layers is worth it: each layer is a language, and language is what gets reused."
+       }
+      ]
+     },
+     {
+      "t": "Parallelism is a late optimization",
+      "l": "Most programmers in a hundred years won't build parallel computing into first drafts, they'll add it when tuning for speed.",
+      "b": "Parallel computing has seemed to be \"in the future\" for decades. Chip designers and systems programmers already deal with it. Graham predicts that ordinary programmers will use it only when they ask for it, mostly by forking off a few processes. Building it into everything from the start would be premature optimization, so most of it will go unused, like most extra speed."
+     },
+     {
+      "t": "Programs, like essays, are tries",
+      "l": "Saying less about implementation keeps programs flexible, which matters because you often discover what you're writing as you write it.",
+      "b": "\"Essay\" comes from the French *essayer*, \"to try\". Specs change during writing, and Graham thinks that is good. Lisp hackers write first versions using only lists, so inefficient it takes effort not to think about it, and that leaves them free to reshape the program.",
+      "q": "I think some of the best programs were essays, in the sense that the authors didn't know when they started exactly what they were trying to write.",
+      "p": "para. 34"
+     },
+     {
+      "t": "One core, tuned by advice and profilers",
+      "l": "A few languages could cover everything from slow drafts to fast code, if a profiler guides where to add speed hints.",
+      "k": "join",
+      "b": "Dropping strings and even numbers from the core keeps the meaning minimal. Layers add flexibility on top. Parallelism, like data layout, becomes advice added late. The essay view says first drafts should stay loose. Together these mean one well-made language could span the whole speed gap.\n\nThat makes **profilers**, tools that show where a program spends its time, central. Small domain-specific languages will multiply, but as thin skins over a few general ones.",
+      "q": "the way to get fast applications is to have a good guide from one to the other.",
+      "p": "para. 58"
+     }
+    ]
+   },
+   {
+    "t": "Design by imagining the ideal program",
+    "l": "Good future languages will come from programmers who write down the shortest program they wish they could write.",
+    "c": [
+     {
+      "t": "Hackers, not researchers, will design them",
+      "l": "Open-source languages built by the programmers who use them beat academic design, which favors topics that sound clever.",
+      "b": "Perl, Python and Ruby show language design moving to hackers. The results are messy but full of new ideas. Academic research rewards work that sounds intellectual in papers. Graham's example is type systems, an endless source of papers, even though he thinks static typing rules out true **macros** (code that writes code), and he wouldn't use a language without macros.",
+      "q": "Language design is being taken over by hackers.",
+      "p": "para. 60"
+     },
+     {
+      "t": "Write the program you wish you could",
+      "l": "Ignore whether any compiler or computer could run it, and write the least-effort version you can imagine.",
+      "b": "Assuming unlimited resources is something we can do as well today as in a hundred years. The hard part is that the languages we already know shape what we think is possible. Easier ways to write a program have to be discovered, because they don't come naturally."
+     },
+     {
+      "t": "Shorter means less work",
+      "l": "Measure effort by program length, counted in syntax pieces, and keep asking whether a program could be shorter.",
+      "b": "Length here is not characters but the number of distinct elements, roughly the size of the **parse tree** (the structure a compiler builds from your code). The shortest program may not be exactly the least work, but brevity is a solid target and \"least work\" is a fuzzy one.",
+      "q": "Then the algorithm for language design becomes: look at a program and ask, is there any way to write this that's shorter?",
+      "p": "para. 67"
+     },
+     {
+      "t": "The core is designable now, libraries aren't",
+      "l": "We can't guess what libraries a century will need, but the small core could be designed today.",
+      "k": "join",
+      "b": "Hackers who use languages have the right motives. Imagining the ideal program frees them from today's habits. Brevity gives them a clear test to apply. Together these work best close to the core. Libraries depend on fields that don't exist yet, such as, Graham jokes, talking to aliens.",
+      "q": "some might argue that it was already mostly designed in 1958.",
+      "p": "para. 69"
+     }
+    ]
+   },
+   {
+    "t": "Build the hundred-year language now",
+    "l": "Since we could design that language today and it would be good to use today, we should try to write it now.",
+    "k": "join",
+    "b": "Each part feeds this. The evolutionary tree says to bet on where languages are heading. The small-core idea says what they head toward. Slow, notation-like change makes the target predictable. Spending speed on simplicity and separating meaning from speed describe its shape. Designing from imagined programs gives a method. Put together, the far-off language stops being a fantasy and becomes a project.",
+    "q": "why not try writing the hundred-year language now?",
+    "p": "para. 74",
+    "c": [
+     {
+      "t": "It could be designed today",
+      "l": "Since designing a language means imagining unlimited resources, we can sketch the future core as well now as later.",
+      "b": "Unlike physics a century out, which we can't predict, a language that will appeal to future users may be designable in principle now. It needs no future hardware to write down, only the discipline to imagine programs free of today's habits."
+     },
+     {
+      "t": "It would be good to use today",
+      "l": "Just as the best 1960s programmers would have enjoyed today's languages, we could use the future language now with some speed hints.",
+      "b": "Some modern languages assume things 1960 lacked, such as screens for meaningful indentation. Set those aside, and the smartest early programmers would have done fine with modern languages. Only those who couldn't imagine life without pointer arithmetic or gotos would have struggled.\n\nThe future language will have to produce fast code for some jobs anyway. So it could probably run acceptably on today's machines, with more optimization advice than future users need. At the very least it would be great pseudocode, meaning a clear way to sketch programs."
+     },
+     {
+      "t": "Aim at a far point",
+      "l": "Like a driver who steers by looking far down the road, designers should keep the distant language in view even for near-term choices.",
+      "b": "Driving instructors teach you not to line up the hood with the painted stripes but to look into the distance. Even if you only care about the next ten feet, aiming far keeps you straight.",
+      "q": "align the car not by lining up the hood with the stripes painted on the road, but by aiming at some point in the distance.",
+      "p": "para. 75"
+     },
+     {
+      "t": "The far target steers today's steps",
+      "l": "Keeping the hundred-year language consciously in mind is the right way to make the next small design decision.",
+      "k": "join",
+      "b": "That it can be designed now makes the target real. That it would be usable now makes working toward it pay off immediately. The driving lesson explains why a distant aim gives better short-term results than staring at the road ahead. The essay's practical advice comes down to this: design every language as a step on the path to the one programmers will use a century from now."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,228 @@
+{
+ "slug": "pg-convergence",
+ "title": "Why TV Lost",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2009. It has no page numbers, so citations give the paragraph number in the essay body or the endnote number.",
+  "url": "https://paulgraham.com/convergence.html"
+ },
+ "tree": {
+  "t": "Computers didn't merge with TV, they replaced it",
+  "l": "People once expected TV and computers to blend into something new, but computers simply won, and shows will be watched mostly on them.",
+  "b": "For years people talked about **convergence**: TV and computers meeting halfway to make some new hybrid. Graham says even that word gave TV too much credit.\n\nWhat actually happened is replacement. People may still say they watch \"TV shows\", but the screen, the network and the habits all belong to the computer and the Internet.",
+  "q": "This won't be convergence so much as replacement.",
+  "p": "para 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Around 1990 people saw computers and TV heading toward each other and guessed at the hybrid they would produce.",
+    "b": "Graham writes in 2009, about twenty years after the convergence talk began. Phone companies in particular expected to run on-demand video over their own local networks and make a fortune from it.\n\nBy 2009 the answer was plain enough to write up: the Internet had become the place to watch things. The essay explains why, and what it means for networks and for the people who make shows.",
+    "k": "context"
+   },
+   {
+    "t": "Four forces decided the contest",
+    "l": "Computers beat TV because of an open platform, cheaper bandwidth, piracy and, above all, social apps.",
+    "b": "Graham names four causes. Three were predictable. The fourth, people's urge to talk to each other, was the surprise, and it was the strongest of the four.",
+    "c": [
+     {
+      "t": "An open platform innovates at hacker speed",
+      "l": "Anyone can build anything on the Internet, so new ideas appear far faster than a big company could produce them.",
+      "b": "TV was controlled by a few large players. On the Internet no one needs permission. Many people try things and the market picks the winners.\n\nThat means progress moves at the pace of small, fast teams instead of slow corporate committees.",
+      "q": "So innovation happens at hacker speeds instead of big company speeds.",
+      "p": "para 3"
+     },
+     {
+      "t": "Bandwidth grew faster than incumbents expected",
+      "l": "Moore's Law made Internet connections cheap and fast enough to stream video, which few people had predicted.",
+      "b": "**Moore's Law** is the long-running pattern of computing getting steadily cheaper and more powerful. It hit network capacity too.\n\nIn 1992 the whole cross-country Internet couldn't carry even one video stream, so phone companies assumed video would need their local wiring. Then wide-area bandwidth exploded, and services like iTunes and Hulu beat them to it.",
+      "q": "At the time (1992) the entire cross-country Internet bandwidth wasn't enough for one video stream.",
+      "p": "note 1",
+      "e": "A phone company planning video for local cable lines in the early 90s ended up losing to a website that streamed from a few data centers."
+     },
+     {
+      "t": "Piracy won on convenience, not price",
+      "l": "People pirated shows mostly because it was easier, and that taught a whole generation to watch on computers.",
+      "b": "Copyright owners see the lost money, so they assume people pirate to get things free. Graham disagrees. iTunes showed that people will pay online when paying is easy.\n\nBitTorrent and YouTube offered a better experience than waiting for a broadcast. Along the way they trained young viewers that a computer screen is where you watch shows.",
+      "q": "A significant component of piracy is simply that it offers a better user experience.",
+      "p": "note 2"
+     },
+     {
+      "t": "Social apps made everyone want a computer",
+      "l": "The need to stay in touch with friends pulled ordinary people, not just nerds, onto computers for hours a day.",
+      "b": "This was the surprising force, and Graham calls it the most powerful one.",
+      "c": [
+       {
+        "t": "Teens have endless appetite for talking to friends",
+        "l": "Teenagers want to talk with their friends almost constantly but can't be with them all the time.",
+        "b": "In Graham's high school days the answer was the telephone. Now it is social networks, multiplayer games and messaging apps, and all of them run on a computer, or on a phone that is really a computer.",
+        "q": "The average teenage kid has a pretty much infinite capacity for talking to their friends.",
+        "p": "para 6"
+       },
+       {
+        "t": "Connection reached past nerds and gamers",
+        "l": "Nerds bought computers because they liked them and gamers bought them to play, but connecting with people brought in everyone else.",
+        "b": "Each earlier group had its own narrow reason to own a computer. Social connection was the first reason that applied to nearly everybody.",
+        "q": "that's what made even grandmas and 14 year old girls want computers.",
+        "p": "para 7"
+       },
+       {
+        "t": "So every kid wants, learns and lives on one",
+        "l": "Because friends are reached through a computer, every teen wants one, learns to use it, and spends countless hours on it.",
+        "b": "The two parts combine into a habit. The bottomless urge to talk, plus a computer as the only way to do it from a distance, gives each teen three things:\n\n- a reason to want a connected computer\n- a reason to master it\n- a reason to spend their free time in front of it\n\nTime spent there is time not spent in front of a TV.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Facebook killed TV",
+      "l": "The audience's urge to connect with each other, which the TV industry ignored, is what finally broke TV's hold.",
+      "b": "The open platform supplied the tools, bandwidth made video possible, and piracy built the habit of watching on a computer. Social apps then put a connected computer in front of everyone.\n\nThe entertainment business had fed its audience like an IV drip for decades and came to see viewers as passive, people who would take shows however they were delivered. It underestimated how much those viewers wanted to talk to one another. Graham admits the slogan is wildly oversimplified, but says it is about as close to the truth as three words get.",
+      "q": "After decades of running an IV drip right into their audience, people in the entertainment business had understandably come to think of them as rather passive.",
+      "p": "para 8",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The Internet dissolves broadcast's two cornerstones",
+    "l": "Broadcast TV rested on everyone watching the same thing at the same time from a local source, and the Internet removes both.",
+    "b": "Graham calls these two foundations **synchronicity** (everyone gets the same signal at once) and **locality** (the signal comes from a nearby station).",
+    "c": [
+     {
+      "t": "No need for one signal at one time",
+      "l": "Online, nobody has to be sent the same thing at the same moment, so people watch what they want when they want.",
+      "b": "Broadcasting sends one signal to everyone. The Internet can send each person something different, whenever they ask for it. The schedule, the backbone of TV, stops mattering.",
+      "q": "On the Internet, you don't have to send everyone the same signal, and you don't have to send it to them from a local source.",
+      "p": "para 12"
+     },
+     {
+      "t": "Audiences group by interest, not place",
+      "l": "Freed from local stations, people gather around whatever interest they share most strongly, which is rarely where they live.",
+      "b": "Graham guesses that physical location won't be most people's strongest shared interest. That means local TV is probably dead.\n\nA company starting Internet TV from scratch might make some shows for particular regions, but it wouldn't be a top priority.",
+      "e": "A fan of competitive chess in a small town can now watch with thousands of other chess fans worldwide instead of whatever the local station airs."
+     },
+     {
+      "t": "The two are tied, and that makes TV brittle",
+      "l": "Networks schedule shows to feed viewers into local news, but that link adds fragility rather than strength.",
+      "b": "Affiliates, the local stations that carry a network, care what airs at 10 because it delivers viewers to their 11 o'clock news. Timing and place prop each other up.\n\nBut viewers don't watch the 10 o'clock show in order to stay for the news. Once they can watch that show whenever they like, the news loses its audience too.",
+      "q": "people don't watch what's on at 10 because they want to watch the news afterward.",
+      "p": "para 13"
+     },
+     {
+      "t": "Broadcast was an artifact of old technology",
+      "l": "Fixed schedules and local stations were never what viewers wanted, only limits the old technology imposed.",
+      "b": "Same-time viewing, local sources and the knot that ties them together all existed because broadcasting physically required them. Take the requirement away and the structure has nothing holding it up. Graham says this directly about local TV, and the same logic covers the schedule.",
+      "q": "It was an artifact of limitations imposed by old technology.",
+      "p": "para 12",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The networks are built not to adapt",
+    "l": "TV networks will resist the change because their structure and their self-image keep them from following viewers online.",
+    "c": [
+     {
+      "t": "Incumbents should jump in immediately",
+      "l": "If a new medium frightens incumbents, it is probably strong enough to win, so the smart move is to embrace it at once.",
+      "b": "The networks put their shows online, but grudgingly, still wishing people would watch on TV. Newspapers do the same, wishing readers would wait for the printed paper. Graham says both should accept that the Internet is the primary medium, and both would be better off had they done so sooner.",
+      "q": "When a new medium arises that's powerful enough to make incumbents nervous, then it's probably powerful enough to win, and the best thing they can do is jump in immediately.",
+      "p": "para 11"
+     },
+     {
+      "t": "Affiliates hem the networks in",
+      "l": "Like car companies tied to dealers and unions, networks are bound to local affiliates and lack the flexibility to change.",
+      "b": "Since they can't easily adapt, the people running networks will probably take the easy route and keep the old model going a few more years, as the record labels did."
+     },
+     {
+      "t": "Forcing viewers to watch live fails",
+      "l": "Adding live shows to push people back onto the schedule means bending viewers to an obsolete model, which doesn't last.",
+      "b": "A Wall Street Journal article described networks adding live programming partly so viewers would watch at air time instead of recording. Graham calls this backwards: rather than delivering what viewers want, it tries to change their habits to suit the network.",
+      "q": "That never works unless you have a monopoly or cartel to enforce it, and even then it only works temporarily.",
+      "p": "para 15"
+     },
+     {
+      "t": "Cheap live content calls for more volume",
+      "l": "Networks rightly see that live shows are cheap, but the real lesson is to make far more of them.",
+      "b": "When something becomes dramatically cheaper to make, the way to profit is to make much more of it. Live content can be far cheaper than networks realize.\n\nEmmett Shear adds in a note that sports may have an especially long tail. The **long tail** is the huge number of niche items that each draw a small audience.",
+      "q": "Anyone can broadcast a high school football game that will be interesting to 10,000 people or so, even if the quality of production is not so good.",
+      "p": "note 4"
+     },
+     {
+      "t": "Thinking like a broadcaster blinds them",
+      "l": "Networks still picture themselves as sending one signal to everyone, so they can't see the moves the Internet invites.",
+      "b": "Each failure traces to the same root. They drag their feet online because the broadcast model is what they know. Their affiliates are part of that model. Live shows are an attempt to restore synchronicity. And the idea of making huge volumes of cheap content for small audiences makes no sense to someone who thinks in single signals for everyone.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Power shifts from networks to makers",
+    "l": "With networks weakened, now is the time to compete with them, and the people who make shows gain the upper hand.",
+    "c": [
+     {
+      "t": "Anything that eats leisure time competes with TV",
+      "l": "TV depends on long viewing sessions, so any app that takes up people's free hours is a rival.",
+      "b": "People have only so many leisure hours a day. Many Internet startups already compete with TV without meaning to. Graham contrasts TV with Google, which prides itself on sending users on their way quickly. He expects more direct competitors to appear as well."
+     },
+     {
+      "t": "The long tail grows longer online",
+      "l": "On cable, the cost of starting a channel cut off niche programming, and the Internet removes that barrier.",
+      "b": "Because a new channel had to clear a high threshold, niche content was lopped off early. Online the tail of small audiences will be longer and players will move up and down it more easily.\n\nThe old giants keep only the ordinary advantages any big company has in its market."
+     },
+     {
+      "t": "Networks become service providers",
+      "l": "Producers can now distribute their own shows, so networks are left mainly selling ads rather than deciding what gets seen.",
+      "b": "Networks used to be **gatekeepers**: they distributed your work and sold advertising on it. Now distribution is open to anyone. The main thing networks still supply is ad sales, which makes them more like hired helpers than publishers.",
+      "q": "Which will tend to put them in the position of service providers rather than publishers.",
+      "p": "para 19"
+     },
+     {
+      "t": "The gate opens to newcomers",
+      "l": "Indirect rivals, a longer tail and makers who distribute their own work together turn networks from rulers into one player among many.",
+      "b": "Each part removes a piece of the networks' old control. Competing apps take viewers' time, the long tail takes niche audiences, and producers' own distribution takes away the gatekeeping. What remains is an open market where a good startup has a real chance.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The most imaginative people now decide",
+    "l": "The Internet won because it lets anyone invent the next form of entertainment, and no one can say what that will be.",
+    "b": "The open platform from the first branch comes back as the final answer. The four forces showed why computers won. The loss of synchronicity and locality showed why the broadcast model can't survive. The networks' rigidity and the shift of power showed who loses control. The open platform is what holds all of this together.",
+    "q": "We'll get whatever the most imaginative people can cook up. That's why the Internet won.",
+    "p": "para 20",
+    "k": "join",
+    "c": [
+     {
+      "t": "Shows needn't keep their format",
+      "l": "Online there's no reason for shows to keep one fixed shape, and the more interesting convergence will be between shows and games.",
+      "b": "Half-hour slots and fixed formats came from broadcasting. Freed from those limits, shows can take many forms, and may blend with interactive games.",
+      "q": "Indeed, the more interesting sort of convergence that's coming is between shows and games.",
+      "p": "para 20"
+     },
+     {
+      "t": "The device matters less than the browser",
+      "l": "Whatever replaces TV may be big or phone-sized, but it will have a browser and get its data from the Internet.",
+      "b": "Graham avoids betting on screen size. His claim is only about the channel: the Internet, not broadcasting, will carry what people watch.",
+      "p": "note 3",
+      "q": "I'm not making any predictions about the size of the device that will replace TV, just that it will have a browser and get data via the Internet."
+     },
+     {
+      "t": "The future can't be predicted, only enabled",
+      "l": "Graham won't guess what entertainment will look like in 20 years, only that an open platform lets the best ideas emerge.",
+      "b": "New formats and new devices are exactly the kind of things no single company would plan. On an open platform anyone can try them and the market picks the winners.\n\nThat is why Graham refuses to forecast and still feels sure who wins. He doesn't know what will be made, only that it will be made on the Internet.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

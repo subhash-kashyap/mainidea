@@ -1,0 +1,247 @@
+{
+ "slug": "pg-die",
+ "title": "How Not to Die",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay version of a talk at a Y Combinator dinner, August 2007, as published on paulgraham.com. The text has no page numbers, so p gives the paragraph number, counting the opening note in brackets as paragraph 1.",
+  "url": "https://paulgraham.com/die.html"
+ },
+ "tree": {
+  "t": "A startup that refuses to die gets rich",
+  "l": "Most startups that fail simply give up, so the founders who just keep going usually end up winning.",
+  "b": "Graham's claim is blunt. For a startup that has been funded and has done the early work, success mostly means **not dying**: not running out of money, not losing a founder, not quietly fading away.\n\nHe argues that the visible causes of death hide the real one, which is lost morale. Founders can guard against it. They can expect the lows, keep shipping, find users who love them, cut off escape routes, and stay in touch with people who will ask what they have done lately.",
+  "q": "If you can just avoid dying, you get rich.",
+  "p": "para 4",
+  "c": [
+   {
+    "t": "A grim talk at a party dinner",
+    "l": "Graham gave this talk at the last Y Combinator dinner of summer 2007, hoping to save some startups from deaths that could have been prevented.",
+    "b": "Y Combinator funds batches of young startups and holds a dinner for them every Tuesday. The last dinner of a summer batch is usually a party with no speaker.\n\nGraham decided it was worth spoiling the mood. He wrote the talk at the last minute, in the two hours before dinner, because he thinks fastest while writing. He says it was never meant as an essay.",
+    "k": "context"
+   },
+   {
+    "t": "Survival is the whole game",
+    "l": "For a funded startup, the outcome is close to all or nothing, and the main thing that separates the two is whether the company stays alive.",
+    "c": [
+     {
+      "t": "Half succeed, half get nothing",
+      "l": "Even a great 50% success rate means half the founders in the room will walk away with nothing.",
+      "b": "Graham told a reporter he expected about a third of YC companies to succeed, and privately hoped for half. Put the other way round, that same number means half of them will die.\n\nSuccess here means the founders get rich, so the split is stark. One group gets rich and the other gets nothing, with very little in between."
+     },
+     {
+      "t": "Even Viaweb nearly died while being bought",
+      "l": "Graham's own startup almost lost a funding round it needed to survive at the very moment Yahoo was talking about buying it.",
+      "b": "During the Yahoo acquisition talks, Graham's team had to borrow a Yahoo conference room to talk down an investor who was about to pull out of a new round. Without that round they could not have stayed alive.\n\nHis summary of Viaweb is that they avoided dying until they got rich. Even near the finish line, death was close.",
+      "q": "So even in the middle of getting rich we were fighting off the grim reaper.",
+      "p": "para 5"
+     },
+     {
+      "t": "The preparation is already done",
+      "l": "Luck is opportunity meeting preparation, and these founders have already done the preparation.",
+      "b": "Graham borrows the saying that luck is what happens when opportunity meets preparation. Building a product and getting funded has put these founders in a position where luck can find them. Most people never reach that position.",
+      "q": "You've now done the preparation.",
+      "p": "para 6"
+     },
+     {
+      "t": "Staying alive turns preparation into luck",
+      "l": "Once you are in position, the only job left is to keep the company alive long enough for luck to arrive.",
+      "b": "Because the outcome is all or nothing, and even successful companies come close to death, staying alive is the strategy itself. It is not a side concern.\n\nViaweb shows that the winners are often just the ones who were still standing. The preparation is done, so not dying is how founders collect on it.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Startups die of lost morale, not money",
+    "l": "The listed causes of death are running out of cash or a founder quitting, but underneath both, the team has usually lost heart.",
+    "c": [
+     {
+      "t": "The official causes of death",
+      "l": "On paper, startups die because the money runs out or a key founder walks away, often both at once.",
+      "b": "These are the causes that show up in any post mortem. They are real, but Graham treats them as the last step in the story rather than its beginning."
+     },
+     {
+      "t": "The underlying cause is demoralization",
+      "l": "Before the money runs out or a founder leaves, the team has usually stopped believing the company can work.",
+      "b": "A demoralized team does less. It makes fewer deals, ships fewer features and talks to fewer users. That makes money run out sooner and makes quitting feel reasonable.",
+      "q": "But I think the underlying cause is usually that they've become demoralized.",
+      "p": "para 14"
+     },
+     {
+      "t": "Busy startups rarely die",
+      "l": "You almost never hear of a team that was shipping features and closing deals around the clock and still died because the bills went unpaid.",
+      "b": "Graham's image is a server being unplugged by the ISP while the team is mid keystroke. It basically never happens. Teams that are actively working find ways to keep going.",
+      "q": "Startups rarely die in mid keystroke. So keep typing!",
+      "p": "para 15"
+     },
+     {
+      "t": "Morale is what keeps the money flowing",
+      "l": "Guard your morale and keep working, because a working team rarely hits the official causes of death.",
+      "b": "The official causes come after the morale has already gone. Activity is both the sign of good morale and the thing that keeps money and founders around. So the practical rule is to stay demoralization proof and keep producing.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The lows are normal, so ride them out",
+    "l": "Startups feel terrible and fail at first for everyone, and knowing that in advance keeps you from quitting when it happens.",
+    "c": [
+     {
+      "t": "The low points are unbelievably low",
+      "l": "Running a startup is so painful at times that Graham never did another one, and he bets even Google had hopeless moments.",
+      "b": "Graham says the lows are the reason he never started a second company. If so many founders give up when merely hanging on would make them rich, the experience itself must be crushing.",
+      "q": "The low points in a startup are just unbelievably low.",
+      "p": "para 16"
+     },
+     {
+      "t": "A roller coaster, not drowning",
+      "l": "If you expect terrible stretches, you won't read one as a sign to quit, because the downs are followed by ups.",
+      "b": "The useful thought when things feel awful is that they feel that way for everyone. Then the feeling stops being a signal to give up. Hang on and things will probably get better.",
+      "q": "You don't just sink and sink; there are ups after the downs.",
+      "p": "para 17",
+      "e": "A founder whose launch got no traffic who thinks 'this is the bad part everyone goes through' keeps working. One who thinks 'this means we failed' starts updating a CV."
+     },
+     {
+      "t": "The first launch usually flops",
+      "l": "Feeling that what you built isn't working is normal, because it probably isn't working yet, so iterate instead of stopping.",
+      "b": "Most startups launch something and nobody cares. Graham says this isn't failure. It is the usual first step. The mistake is to sit still afterwards instead of changing the product and trying again.",
+      "q": "Startups almost never get it right the first time.",
+      "p": "para 18"
+     },
+     {
+      "t": "Find the few users who love you",
+      "l": "Following Paul Buchheit, aim to make something that at least a few people truly love, then grow from that core.",
+      "b": "A handful of ecstatic users does two jobs:\n\n- It lifts morale, which startups run on.\n- It shows what to focus on: what they love, how to do more of it, and where to find more people like them.\n\nBlogger and Delicious each took years. But both started with fanatically devoted users, and their founders only had to grow that core step by step. Graham saw Wufoo on the same path.",
+      "q": "It will be good for your morale to have even a handful of users who really love you, and startups run on morale.",
+      "p": "para 19"
+     },
+     {
+      "t": "Every idea hides a winning version",
+      "l": "If no one loves the product yet, tweak it and try again, because somewhere in your space there is a version that works.",
+      "b": "After a quiet launch, look closely. Is there a small group that really loves it, or truly nobody? If nobody, change the product and relaunch. Graham's view is that persistence will eventually find the winning combination.",
+      "q": "Every one of you is working on a space that contains at least one winning permutation somewhere in it.",
+      "p": "para 20"
+     },
+     {
+      "t": "Expecting the dip keeps you iterating",
+      "l": "Knowing the lows and the flops are normal turns them into signals to adjust and continue, not to quit.",
+      "b": "The crushing lows and the roller coaster explain the emotions. The flop of the first launch explains the results. Loving users and hidden winning versions give a way forward. Together they turn despair into a routine: expect it, look for who loves you, iterate.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Cut off every escape route",
+    "l": "Founders try hardest when they have no fallback story and failure would be public and embarrassing.",
+    "c": [
+     {
+      "t": "No sentences ending in 'but'",
+      "l": "Any plan that says 'we're doing X, but we'll keep working on the startup' usually means the startup is already being abandoned.",
+      "b": "Graham's examples: a cofounder going to grad school, moving back to Minnesota, taking consulting work. Each comes with the promise to keep working on the startup. Most of the time this translates to giving up without admitting it.\n\nThe number one thing not to do is other things.",
+      "q": "A startup is so hard that working on it can't be preceded by \"but.\"",
+      "p": "para 21"
+     },
+     {
+      "t": "Grad school gives you a soft excuse",
+      "l": "School is a strong predictor of death because it distracts you and hands you a respectable story if the startup fails.",
+      "b": "If the startup is your only job, its failure is your failure. If you were in grad school, you can later say you had a startup on the side and it 'didn't go anywhere'. Nobody lets you use that phrase about your only occupation. The comfort of the excuse is exactly what makes quitting easier.",
+      "q": "Distraction is fatal to startups.",
+      "p": "para 22"
+     },
+     {
+      "t": "Fear of looking bad beats greed",
+      "l": "YC found that founders are driven more by fear of public embarrassment than by the hope of millions.",
+      "b": "This was one of the most surprising lessons of running Y Combinator. The practical upshot is a trick: if you want the millions, arrange things so that failure would be public and humiliating.",
+      "q": "founders are more motivated by the fear of looking bad than by the hope of getting millions of dollars.",
+      "p": "para 24"
+     },
+     {
+      "t": "Octopart can't fail now",
+      "l": "An Octopart founder who once kept grad school as a backup ended up in Newsweek labeled 'Billionaire', and now failing is unthinkable.",
+      "b": "When YC met Octopart, the founders seemed smart but not very committed, and one was still in grad school. He later dropped out and appeared full length in Newsweek with 'Billionaire' across his chest. Everyone he knows has seen it, including the people who dismissed him in high school.\n\nGraham half jokes that if every startup got such an article, the success rate would be 90%. He says he isn't kidding.",
+      "q": "It would be unthinkably humiliating to fail now.",
+      "p": "para 25"
+     },
+     {
+      "t": "Make failure public and total",
+      "l": "Drop the side options and let everyone see your bet, so quitting costs more than pushing on.",
+      "b": "'But' plans and grad school are fallbacks that make giving up easy and face saving. Fear of embarrassment is a stronger motor than greed, and Octopart shows what happens when the fallback disappears. Remove the soft exits and pride locks in commitment.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Stay in touch to stay alive",
+    "l": "Regular contact with YC and other founders works as a deadline that keeps you shipping, and silence is the clearest sign of death.",
+    "c": [
+     {
+      "t": "Startups die quietly",
+      "l": "Failing startups don't go down in flames; they stop replying, and that silence has predicted every death so far.",
+      "b": "After five batches and about ten deaths, YC's sign of doom was simple: not hearing from or about a startup for a couple of months. An unanswered email asking what's up was an even worse sign. Startups that kept doing deals and releases and kept showing up at events tended to live.",
+      "q": "So far that is a 100% accurate predictor of death.",
+      "p": "para 8"
+     },
+     {
+      "t": "Every dinner is a deadline",
+      "l": "Weekly dinners work like mini Demo Days, because you'd be embarrassed to show up with nothing new.",
+      "b": "Graham wonders whether the link runs both ways: maybe if YC keeps hearing from you, you won't die. It's less naive than it sounds. Founders get more done because each dinner forces a report. If merely staying in contact made you rich, he says, it would be an amazing hack.",
+      "q": "Every dinner is a kind of a deadline.",
+      "p": "para 11"
+     },
+     {
+      "t": "Live near other founders",
+      "l": "Moving to the San Francisco neighborhood full of YC startups keeps the summer's peer pressure working.",
+      "b": "A variant of staying in touch with YC is staying in touch with other funded startups. Being surrounded by people who are visibly making progress keeps up the push to work hard after the program ends."
+     },
+     {
+      "t": "Outside eyes keep you shipping",
+      "l": "Build in people who will ask what you've done lately, and the fear of an empty answer keeps you moving.",
+      "b": "Silence is the symptom of death, and regular check ins and peer neighbors stop the silence by forcing progress. This turns the fear of looking bad into a weekly habit instead of a one time bet.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Smart, promising, and won't give up",
+    "l": "Every funded founder is already smart and working on a good idea, so whether they live or die comes down to not giving up.",
+    "b": "Graham predicts Octopart will succeed for three reasons: they are smart, they are in a promising field, and they cannot give up. The room already has the first two. The rest of the talk is about the third.\n\nEach earlier part serves this. Survival is the whole game. Morale is the real cause of death. The lows are normal. Escape routes weaken commitment. Contact keeps you moving.",
+    "q": "Whether you end up among the living or the dead comes down to the third ingredient, not giving up.",
+    "p": "para 29",
+    "k": "join",
+    "c": [
+     {
+      "t": "Success costs some pain",
+      "l": "Millions of dollars don't come from asking, so expect the work to change you, the way Octopart went from cheerful to grim.",
+      "b": "The Octopart founders started out lighthearted. Now big electronic parts distributors are trying to crush them to protect monopoly pricing, which depends on keeping prices offline in paper catalogs. They have become grimly determined.\n\nGraham feels a little bad about that, but says it comes with the territory.",
+      "q": "You have to assume it takes some amount of pain.",
+      "p": "para 27"
+     },
+     {
+      "t": "Survivors may change shape",
+      "l": "Not dying doesn't mean sticking with the original plan; a startup may have to turn into something totally different to live.",
+      "b": "Graham expects Octopart may have to morph into something new, but it won't crawl off and die. The commitment is to the company staying alive, not to its first idea."
+     },
+     {
+      "t": "Disaster is almost certain",
+      "l": "The odds of reaching a sale or IPO with no disaster on the way are about one in a thousand.",
+      "b": "Graham tells the founders plainly that something bad is coming. Liquidity means the point where founders can turn their stake into money, through a sale or a public listing. Expecting the disaster means it won't come as a shock that seems to prove the company is doomed.",
+      "q": "The odds of getting from launch to liquidity without some kind of disaster happening are one in a thousand.",
+      "p": "para 30"
+     },
+     {
+      "t": "When disaster hits, recall one rule",
+      "l": "When things go wrong, remember this was predicted, and do the one thing advised: don't give up.",
+      "b": "Pain is the price of the reward, changing shape is allowed, and disaster is near certain. So the final instruction is simple enough to remember in a crisis. Graham even scripts the moment: say to yourself that this is what Paul was talking about, and recall that he said not to give up.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

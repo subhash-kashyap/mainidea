@@ -1,0 +1,180 @@
+{
+ "slug": "pg-patentpledge",
+ "title": "The Patent Pledge",
+ "author": "Paul Graham",
+ "year": "2011",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, August 2011. The text has no page or section markers, so quotes are cited by the passage they come from (opening, main text, note 1).",
+  "url": "https://paulgraham.com/patentpledge.html"
+ },
+ "tree": {
+  "t": "A public pledge can curb patent abuse now",
+  "l": "If good tech companies promise publicly not to sue startups with patents, the ones that refuse will stand out, and that pressure can fix part of the patent problem without waiting for the government.",
+  "b": "Graham does not try to settle whether patents are good or bad overall. He picks out one clearly harmful use: big companies suing small ones to keep them off the market.\n\nHis fix is social, not legal. Companies sign a short promise. Signing costs the decent ones nothing, and refusing marks the others as companies that compete by lawsuit instead of by product.",
+  "q": "I realized recently that we may be able to solve part of the patent problem without waiting for the government.",
+  "p": "opening",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2011, when bad uses of patents were on the rise and calls for patent reform were getting louder.",
+    "k": "context",
+    "b": "As a kid he thought patents protected small inventors from big companies stealing their ideas. He suspects that was truer when more inventions were physical objects.\n\nBy 2011 he was no longer sure patents help progress at all. Still, he saw that some ways of using them are plainly bad, whatever you think of patents in general.",
+    "q": "I've never been 100% sure whether patents help or hinder technological progress.",
+    "p": "opening"
+   },
+   {
+    "t": "Attack the problem where patents are used",
+    "l": "Instead of only trying to stop bad patents from being granted, you can stop them being used against people.",
+    "q": "As well as pinching off the stream of patents at the point where they're issued, we may in some cases be able to pinch it off at the point where they're used.",
+    "p": "opening",
+    "c": [
+     {
+      "t": "Government reform is slow",
+      "l": "Changing which patents get granted has to go through lawmakers and agencies, and that takes years.",
+      "q": "The problem with patent reform is that it has to go through the government. That tends to be slow.",
+      "p": "opening"
+     },
+     {
+      "t": "Use is a second place to intervene",
+      "l": "A patent only hurts someone when its owner actually sues, so companies' choices about suing are a separate point of control.",
+      "b": "Picture patents as a stream. Reform tries to narrow it upstream, at the patent office. Graham points out you can also narrow it downstream, at the moment a company decides to take someone to court. That decision belongs to the company, not the government, so outside pressure can reach it directly.",
+      "e": "A company may own hundreds of patents yet never sue anyone with them, so in practice those patents do no harm."
+     },
+     {
+      "t": "Pick an abuse outsiders can reach",
+      "l": "Working downstream means choosing one specific kind of misuse that public pressure on companies can actually change.",
+      "k": "join",
+      "b": "Slow reform pushes you to look elsewhere, and the point of use gives you somewhere to look. Together they lead to a narrow target: a behavior companies choose freely and could be shamed out of."
+     }
+    ]
+   },
+   {
+    "t": "The worst abuse is crushing startups",
+    "l": "The most harmful use of patents is when big companies with worse products sue small companies with better ones to shut them down.",
+    "q": "One way of using patents that clearly does not encourage innovation is when established companies with bad products use patents to suppress small competitors with good products.",
+    "p": "main text",
+    "c": [
+     {
+      "t": "Lawsuits replace better products",
+      "l": "An established company that can't win on quality can still win by tying a small rival up in court.",
+      "b": "Patents are supposed to reward invention. Here they do the reverse: they protect the company that invented less from the one that invented more. Investors watching this can see a company that competes by litigation rather than by making good things."
+     },
+     {
+      "t": "Worse than patent trolls",
+      "l": "Patent trolls, firms that exist only to collect patent fees, want money, but companies suing startups want the startup's product gone.",
+      "b": "A troll is a parasite. It may sometimes kill its host by accident, but it wants the host alive to keep paying. A big company suing a startup usually wants exactly the opposite: to keep the competing product off the market for good.\n\nThe pledge doesn't stop trolls, and doesn't need to. Trolls are already outcasts, so shame has nothing left to do to them.",
+      "q": "Patent trolls are just parasites.",
+      "p": "main text"
+     },
+     {
+      "t": "This attacks innovation at the root",
+      "l": "Startups are where new products come from, so using patents to kill them strikes at the source of progress itself.",
+      "k": "join",
+      "b": "Replacing competition with lawsuits, and aiming to destroy rather than to collect, add up to one thing: the new idea never reaches anyone. That makes this abuse the one most worth fixing.",
+      "q": "Companies that use patents on startups are attacking innovation at the root.",
+      "p": "main text"
+     }
+    ]
+   },
+   {
+    "t": "A short, vague, non-binding promise",
+    "l": "The pledge is one sentence, deliberately loose, and carries no legal force, like Google's motto \"Don't be evil\".",
+    "q": "No first use of software patents against companies with less than 25 people.",
+    "p": "the pledge",
+    "c": [
+     {
+      "t": "No first strike on small companies",
+      "l": "Signers promise never to be the first to sue a company of fewer than 25 people over a software patent.",
+      "b": "\"No first use\" borrows the language of weapons treaties. A signer can still defend itself if a small company sues first. What it gives up is starting the fight against someone tiny.\n\nGraham chose to trade precision for brevity, so the whole promise fits in one line anyone can remember."
+     },
+     {
+      "t": "Modeled on \"Don't be evil\"",
+      "l": "Like Google's motto, the pledge doesn't define its terms but signals a willingness to be held to a higher standard.",
+      "b": "Google never defined evil. By saying it publicly, though, it accepted a standard that a company like the tobacco maker Altria would not. Graham thinks this constraint helped Google rather than hurting it.",
+      "e": "Two employers offer the same salary. One has publicly promised not to bully small rivals. Many strong engineers will pick that one."
+     },
+     {
+      "t": "Vagueness forces common sense",
+      "l": "Leaving the details open is on purpose, so people judge by the spirit of the promise instead of hunting for loopholes.",
+      "b": "Graham doesn't say whether contractors count toward the 25 people. If a company has to argue that finely over whether a lawsuit breaks the pledge, the lawsuit is probably a nasty move anyway.",
+      "q": "the pledge is vague in order to make people use common sense when interpreting it.",
+      "p": "note 1"
+     },
+     {
+      "t": "An open source \"Don't be evil\"",
+      "l": "The pledge is a narrower version of Google's motto that any company can adopt and be judged by.",
+      "k": "join",
+      "b": "A clear target (no first strike on the small), a familiar model (a public moral promise) and loose wording that resists hair-splitting combine into a standard anyone can pick up. It works the way open source code does: free to copy, and stronger the more people use it."
+     }
+    ]
+   },
+   {
+    "t": "Holdouts become conspicuous",
+    "l": "Once decent companies sign, the ones that won't sign stand out, and employees and investors notice.",
+    "q": "Then the ones that won't make such a pledge will be very conspicuous.",
+    "p": "main text",
+    "c": [
+     {
+      "t": "Good companies pay nothing to sign",
+      "l": "Firms like Google and Facebook already don't sue startups, so signing only promises what they'd do anyway.",
+      "b": "Big, successful tech companies don't need patents to beat startups. They win on product. That makes the pledge an easy yes for them, so the list of signers can grow fast.",
+      "q": "So for the better technology companies, the patent pledge requires no change in behavior.",
+      "p": "main text"
+     },
+     {
+      "t": "Silence becomes a signal",
+      "l": "When everyone who wouldn't sue startups has said so, a company that stays quiet is telling you it might.",
+      "b": "Refusing to sign isn't neutral once most peers have signed. It reads as keeping the option open, which marks the company as one that competes by lawsuit."
+     },
+     {
+      "t": "Talent and money follow standards",
+      "l": "Tech companies win by hiring the best people, and the best people prefer employers who hold themselves above the legal minimum.",
+      "b": "Potential employees won't want to work for holdouts. Investors can also see which companies rely on litigation. Both groups matter far more to a tech company than a bad headline does.",
+      "q": "the most productive people are attracted to employers who hold themselves to a higher standard than the law requires.",
+      "p": "main text"
+     },
+     {
+      "t": "Reputation does the enforcing",
+      "l": "No court enforces the pledge. The pull of talent and capital away from holdouts does.",
+      "k": "join",
+      "b": "Signing is cheap for good companies, so many sign. That makes silence a signal, and the signal reaches the people a company most needs. Together these give a non-binding promise real teeth."
+     }
+    ]
+   },
+   {
+    "t": "Anyone can act: ask where companies stand",
+    "l": "Because the pledge runs on public pressure, any individual can help fix patents today just by asking companies whether they've signed.",
+    "k": "join",
+    "b": "The downstream approach gives a target, the startup abuse makes it worth hitting, the pledge supplies a simple standard, and visible holdouts supply the pressure. What's left is people doing the asking.",
+    "q": "Now there's something any individual can do about this problem, without waiting for the government: ask companies where they stand.",
+    "p": "main text",
+    "c": [
+     {
+      "t": "Push your own employer to sign",
+      "l": "If you work at a tech company, urging it to adopt the pledge adds one more signer and makes holdouts stand out more.",
+      "q": "I encourage every technology company to adopt it. If you want to help fix patents, encourage your employer to.",
+      "p": "main text"
+     },
+     {
+      "t": "Question the companies you'd join or fund",
+      "l": "Job seekers and investors can ask a company outright whether it will sue startups, and weigh the answer.",
+      "e": "In an interview, a candidate asks whether the company has taken the patent pledge, and an evasive answer becomes part of the decision."
+     },
+     {
+      "t": "Many small questions make the pressure",
+      "l": "Each person who asks turns a private choice about suing into a public stance a company has to defend.",
+      "k": "join",
+      "b": "Insiders pushing to sign and outsiders asking before they join or invest are the two halves of the same force. Neither needs a law. Together they do, slowly and cheaply, part of the job that reform would do."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

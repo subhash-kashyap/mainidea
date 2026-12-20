@@ -1,0 +1,242 @@
+{
+ "slug": "pg-ecw",
+ "title": "How to Be an Expert in a Changing World",
+ "author": "Paul Graham",
+ "year": "2014",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, December 2014. No page numbers, so quotes are cited by paragraph (counted from the top) or by endnote number.",
+  "url": "https://paulgraham.com/ecw.html"
+ },
+ "tree": {
+  "t": "Expertise goes stale unless you hunt for change",
+  "l": "Experts usually go wrong because the world changed under their knowledge, so being a good expert means actively watching for what has shifted.",
+  "b": "Graham's core point is that knowing a lot is not enough. Knowledge is always knowledge of some moment, and when the world moves on, the expert is still confidently describing the old version.\n\nThe essay gives a handful of habits, most learned from startup investing, for spotting when your beliefs have gone out of date: believe in change without trying to predict it, take weird hunches seriously, put your opinions where they can be tested, and watch the people who make discoveries more than the ideas themselves.",
+  "q": "When experts are wrong, it's often because they're experts on an earlier version of the world.",
+  "p": "para 2",
+  "e": "A taxi company that knew its city perfectly still misjudged the market once everyone carried a smartphone with GPS.",
+  "c": [
+   {
+    "t": "Lessons from a decade of startup investing",
+    "l": "Graham learned these techniques as an early stage investor, where spotting ideas that change has made good is the whole job.",
+    "b": "Graham spent almost ten years funding very young startups at Y Combinator. He noticed that the best startup ideas tend to look bad at first, and often they look bad for one reason: some recent change has quietly turned them from bad ideas into good ones, and most people haven't caught up.\n\nLearning to see those ideas meant learning to catch his own outdated beliefs. He suspects the same skill works for ideas in any field.",
+    "q": "Most really good startup ideas look like bad ideas at first, and many of those look bad specifically because some change in the world just switched them from bad to good.",
+    "p": "para 3",
+    "k": "context"
+   },
+   {
+    "t": "Confidence only builds safely in a static world",
+    "l": "We trust beliefs more the longer they survive, but that habit quietly assumes the world isn't changing.",
+    "c": [
+     {
+      "t": "Surviving tests raises confidence",
+      "l": "If nothing changed, every new experience a belief passed would make it more likely to be true.",
+      "b": "Graham calls this **monotonically increasing confidence**: confidence that only ever goes up, never down. Most people treat their opinions this way without thinking about it.",
+      "q": "The more (and more varied) experience a belief survived, the less likely it would be false.",
+      "p": "para 1"
+     },
+     {
+      "t": "Human nature is the safe exception",
+      "l": "For things that barely change, like how people behave, piling up confidence over time really is justified.",
+      "b": "Human nature is about the only thing Graham treats as stable. Nearly everything else, including technology, markets and institutions, can shift, so long held confidence about those is risky.",
+      "e": "Knowing that people like to feel included held true for your grandparents and will hold for your grandchildren. Knowing which phone brand is best will not."
+     },
+     {
+      "t": "Old confidence hides an old world",
+      "l": "A belief that has been right for years can become wrong overnight, and the long track record makes you slow to notice.",
+      "b": "Treating your opinions as ever more certain is the same as silently concluding that the world is frozen. That silent conclusion is the trap that turns experts into experts on the past.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Believe in change, but don't predict it",
+    "l": "Expect the world to shift, but don't bet on guesses about exactly how, because those guesses make you rigid.",
+    "c": [
+     {
+      "t": "Say out loud that the world changes",
+      "l": "Consciously reminding yourself that things change is what gets you to start looking for change at all.",
+      "b": "The first step is to make the belief in change explicit. An implicit assumption that things stay the same is invisible, so you never check it. Once you name the opposite belief, you start scanning for what is different.",
+      "p": "para 4"
+     },
+     {
+      "t": "Important change comes from nowhere expected",
+      "l": "The changes that matter most are almost by definition the ones nobody saw coming.",
+      "b": "Graham admits this is close to a tautology, something true by definition: if a change had been widely foreseen, people would already have adjusted to it, so it wouldn't catch anyone out. Still, it's worth remembering, because it means forecasting is mostly a losing game.",
+      "q": "change that matters usually comes from an unforeseen quarter.",
+      "p": "para 5"
+     },
+     {
+      "t": "Forecasts cost more rigidity than they're worth",
+      "l": "Beliefs about the future are so rarely right that holding them mostly just locks your thinking in place.",
+      "b": "When interviewers ask Graham to predict the future, he has to make something up on the spot, and he hasn't prepared on purpose. His usual dodge is to talk about parts of the present most people haven't noticed yet, which is more useful than a guess about later.",
+      "q": "beliefs about the future are so rarely correct that they usually aren't worth the extra rigidity they impose",
+      "p": "para 6"
+     },
+     {
+      "t": "Keep hypotheses soft",
+      "l": "Working guesses are fine because they make the hunt exciting, as long as you never let them set into convictions.",
+      "b": "A **working hypothesis** is a guess you act on while you test it. Guesses motivate you, since chasing answers is fun, but they also narrow what you notice.\n\nThe danger grows when a hypothesis becomes known as *yours*. Then you want it to be true, and Graham says you should be extra skeptical of anything you want to believe (Note 2).",
+      "q": "you have to be disciplined about not letting your hypotheses harden into anything more.",
+      "p": "para 7"
+     },
+     {
+      "t": "Be aggressively open-minded",
+      "l": "Instead of steering toward a guessed future, admit you don't know the way and stay alert to every shift around you.",
+      "b": "Each part pushes the same way. Believing in change makes you look. Knowing change is unforeseeable stops you from betting on forecasts. Seeing that forecasts add rigidity tells you to drop them. Keeping hypotheses soft lets you still enjoy guessing. What's left is a deliberately passive stance: sensitivity over prediction.",
+      "q": "admit you have no idea what the right direction is, and try instead to be super sensitive to the winds of change.",
+      "p": "para 6",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "New ideas start as experts' weird hunches",
+    "l": "The same open stance that helps you judge ideas also helps you have them, by taking odd thoughts seriously while you work.",
+    "c": [
+     {
+      "t": "Solve problems, don't hunt for ideas",
+      "l": "You get new ideas by working on real problems and not brushing off the strange hunches that come up along the way.",
+      "b": "Trying directly to be original rarely works. Ideas show up as side effects of working on something, and the skill is simply not dismissing them.",
+      "p": "para 8",
+      "e": "A programmer fixing a slow page wonders why anyone needs the page at all, and that stray question becomes a new product."
+     },
+     {
+      "t": "Change begins in experts' unconscious minds",
+      "l": "Someone deep in a field picks up on shifts before they can explain them, so their odd questions are worth following.",
+      "b": "If you know a field well, your unconscious has absorbed a lot of signals your conscious mind hasn't sorted yet. A weird idea or a seemingly irrelevant question is often that unconscious knowledge surfacing. For a real expert, such hunches are worth exploring just because they occurred.",
+      "q": "The winds of change originate in the unconscious minds of domain experts.",
+      "p": "para 9"
+     },
+     {
+      "t": "Real expertise doesn't need a title",
+      "l": "You can be expert enough for your hunches to count without anyone officially calling you an expert.",
+      "b": "Public recognition is a **trailing indicator**: it shows up long after the knowledge does. In many fields, Graham thinks, a year of focused work plus caring a lot is enough.",
+      "q": "In many fields a year of focused work plus caring a lot would be enough.",
+      "p": "Note 3"
+     },
+     {
+      "t": "Crazy is a compliment",
+      "l": "At Y Combinator, calling an idea crazy is usually higher praise than calling it good.",
+      "b": "An idea that looks crazy may be one that some recent change has made sensible before anyone else noticed. An idea that merely looks good is probably already obvious to everyone.",
+      "q": "Within Y Combinator, when an idea is described as crazy, it's a compliment",
+      "p": "para 9"
+     },
+     {
+      "t": "Trust the strange hunch",
+      "l": "Fresh ideas come from letting a knowledgeable mind wander into odd places and following it there, not from forcing originality.",
+      "b": "Working on problems produces hunches. Expertise, titled or not, makes those hunches meaningful. The YC habit of prizing crazy ideas makes sure they aren't thrown away. Together they turn the passive, open stance into a way of generating ideas, not just judging them.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Turn your opinions into bets",
+    "l": "When you have to stake something on being right, you work much harder at noticing when you're wrong.",
+    "c": [
+     {
+      "t": "Investors get tested fast",
+      "l": "Startup investors must say yes or no, and they soon find out whether they were right.",
+      "b": "Spotting that an unpromising looking startup is actually promising can make an investor a fortune, so the reward for correcting outdated beliefs is huge. And because the answer comes back quickly, they get clear feedback on their judgment.",
+      "p": "para 10"
+     },
+     {
+      "t": "Misses sting beyond money",
+      "l": "The pain of a big wrong call, like turning down Google, sticks with you for life.",
+      "b": "The incentive isn't only financial. Being visibly wrong about something important is memorable in a way that sharpens future judgment.",
+      "q": "The investors who say no to a Google (and there were several) will remember it for the rest of their lives.",
+      "p": "para 10"
+     },
+     {
+      "t": "Write publicly to raise the stakes",
+      "l": "Anyone can create a bet by writing about a topic in a lasting, public form, which makes you care far more about being right.",
+      "b": "Casual talk costs nothing when it's wrong. A published piece does. Oddly, forum posts and tweets don't seem to work this way even though they're public and permanent. Graham guesses the line is whether the writing is substantial enough to deserve a title.",
+      "q": "The threshold may be whether what you write has a title.",
+      "p": "Note 4",
+      "e": "Writing a blog post about where your industry is going makes you check your facts in a way a chat at lunch never would."
+     },
+     {
+      "t": "Stakes force you to update",
+      "l": "Putting something real on the line turns vague opinions into claims you have to keep checking against the world.",
+      "b": "Investors show the effect at full strength: clear decisions, quick results, lasting memories of mistakes. Public writing gives anyone a smaller version of the same pressure. Either way, betting rather than commenting is what keeps your beliefs from quietly going stale.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Bet on people, not ideas",
+    "l": "You can't predict what the next discoveries will be, but you can predict pretty well what kind of people will make them.",
+    "c": [
+     {
+      "t": "Predict who, not what",
+      "l": "Good new ideas come from people who are earnest, energetic and independent-minded.",
+      "b": "**Earnest** means they sincerely care about the thing itself. **Energetic** means they push hard. **Independent-minded** means they don't simply adopt what everyone else thinks. These traits are much easier to spot than the merit of an idea nobody has tried yet.",
+      "q": "Good new ideas come from earnest, energetic, independent-minded people.",
+      "p": "para 12"
+     },
+     {
+      "t": "Airbnb looked like a bad idea",
+      "l": "Graham's team doubted Airbnb's idea but funded it anyway because the founders clearly had the right traits.",
+      "b": "The founders were earnest, energetic and independent-minded, almost to an extreme, so the investors set their doubts aside. Judging the people rather than the idea saved Graham from mistakes countless times.",
+      "q": "We thought Airbnb was a bad idea, for example.",
+      "p": "para 13"
+     },
+     {
+      "t": "Befriend the people who'll prove you wrong",
+      "l": "The fastest way to notice your beliefs going out of date is to stay close to the people whose discoveries will overturn them.",
+      "b": "This turns an investing tactic into a life habit. Surround yourself with the kind of people new ideas come from, and you'll hear about change early, often before it has a name.",
+      "q": "you can't do better than to be friends with the people whose discoveries will make them so.",
+      "p": "para 14"
+     },
+     {
+      "t": "People are the early signal of change",
+      "l": "Since ideas are hard to judge early and people are not, tracking the right people is a reliable way to sense change before it's obvious.",
+      "b": "Knowing the traits of discoverers tells you who to watch. Airbnb shows that judging the people can beat judging the idea. Keeping such people as friends builds this into your daily life, so your own outdated beliefs get exposed sooner.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Escaping the prison of your own expertise",
+    "l": "All these habits aim at one thing: not getting trapped by what you know, a task that keeps getting harder as change speeds up.",
+    "b": "Believing in change without predicting it keeps you looking. Trusting weird hunches lets you generate new ideas from what you sense. Turning opinions into bets makes you care when you're wrong. Watching the right people warns you early. Together they keep expertise tied to the current world rather than an earlier one.",
+    "q": "It's hard enough already not to become the prisoner of your own expertise, but it will only get harder, because change is accelerating.",
+    "p": "para 15",
+    "k": "join",
+    "c": [
+     {
+      "t": "Change has sped up since the Stone Age",
+      "l": "The world's pace of change isn't a new trend, it has been accelerating since the paleolithic era.",
+      "b": "So the problem of stale expertise isn't a modern blip that will pass. Each era gives experts less time before their knowledge expires.",
+      "p": "para 15"
+     },
+     {
+      "t": "Ideas beget ideas",
+      "l": "Every new idea opens the way to more, which is why change keeps speeding up.",
+      "b": "Discoveries build on discoveries. The more ideas exist, the more combinations and next steps become possible, so the rate of new ideas compounds.",
+      "e": "The smartphone made apps possible, apps made ride sharing possible, and ride sharing changed how cities plan streets."
+     },
+     {
+      "t": "Hold even this belief loosely",
+      "l": "Graham expects acceleration to continue but openly admits he could be wrong, applying his own method to his own conclusion.",
+      "b": "Ending on doubt isn't false modesty. It's the essay's advice in action: a working hypothesis, stated with motivation, but not allowed to harden.",
+      "q": "Ideas beget ideas. I don't expect that to change. But I could be wrong.",
+      "p": "para 15"
+     },
+     {
+      "t": "Staying current is a lifelong practice",
+      "l": "Because change keeps compounding, guarding against obsolete beliefs is a habit you keep up forever, not a fix you make once.",
+      "b": "Change has been speeding up for millennia, and ideas feeding on ideas will keep it speeding up. So the gap between what an expert learned and how the world now works opens faster each year. The only defense is ongoing: keep your beliefs, including this one, open to revision.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

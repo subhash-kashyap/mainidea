@@ -1,0 +1,251 @@
+{
+ "slug": "pg-hackernews",
+ "title": "What I've Learned from Hacker News",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Design and products"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, February 2009. It has no page numbers, so citations name the essay's section headings (Growth, Dilution, Submissions, Comments, People) or its numbered endnotes.",
+  "url": "https://paulgraham.com/hackernews.html"
+ },
+ "tree": {
+  "t": "Growth need not ruin an online community",
+  "l": "A discussion site can grow without decaying, if it guards how people behave and who it attracts.",
+  "b": "Paul Graham looks back on two years of running Hacker News, a link-sharing and discussion site. The fear hanging over every such site is **dilution**: as more people arrive, the conversation gets worse, until the place is ruined.\n\nHis answer is cautious optimism. The field is young, so the problem is probably solvable. What decays is behavior more than headcount, and behavior can be shaped. Most of the tools he describes protect what is already good rather than adding something new.",
+  "q": "Including, I hope, the problem that has afflicted so many previous communities: being ruined by growth.",
+  "p": "Growth",
+  "c": [
+   {
+    "t": "A side project that grew",
+    "l": "Hacker News began as a test bed for a new programming language and a place for startup founders to swap news.",
+    "k": "context",
+    "b": "Graham built the site partly to sharpen **Arc**, a programming language he was designing, and partly for current and future founders funded by Y Combinator, his startup investment firm.\n\nIn two years, weekday traffic went from about 1,600 daily unique visitors to about 22,000. That is faster than he wanted. A site that doesn't grow is probably dead, but he didn't want it to get as big as Digg or Reddit. Size would dilute its character, and he didn't want to spend all his time on scaling."
+   },
+   {
+    "t": "Young fields have solvable problems",
+    "l": "Online conversation is only a few decades old, so problems that look permanent are probably just unsolved.",
+    "b": "Sites like Hacker News were only a few years old, and internet conversation in general only a few decades. Graham reasons that in a field this young we have found only a small part of what we eventually will. That is why he treats the whole site as an experiment.",
+    "q": "When a technology is this young, the existing solutions are usually terrible; which means it must be possible to do much better; which means many problems that seem insoluble aren't.",
+    "p": "Growth",
+    "c": [
+     {
+      "t": "\"Always\" means only twenty cases",
+      "l": "Saying open conversations have always died from growth means little when there have been so few of them.",
+      "b": "People point out that every open forum before has been ruined once it got big. Graham's reply is about sample size. When the history of a thing contains about twenty examples, a pattern across all of them is weak evidence that the pattern can't be broken.",
+      "e": "If the first twenty airplanes all crashed, that would say more about early design than about flight being impossible."
+     },
+     {
+      "t": "Fix slowness with elegance, not patches",
+      "l": "When the site got slow, Graham looked for the one bottleneck he could remove with the least code.",
+      "b": "Arc was built for experimenting with language design, not for speed, so traffic growth kept straining it. Rather than piling up special fixes, he hunted for the single smallest change that would clear the jam. Performance stayed \"consistently mediocre\" through 14 times the traffic. He says this is his attitude to the whole site: improvise, keep it simple, trust that he'll think of something.",
+      "q": "The key to performance is elegance, not battalions of special cases.",
+      "p": "Growth"
+     },
+     {
+      "t": "Most new ideas will fail",
+      "l": "Solving a new problem means trying new things, and most of them won't work, like the orange usernames.",
+      "b": "Graham once showed the names of users with the highest average comment scores in orange. It instantly split a united culture into an elite and everyone else, and he dropped it.\n\nHis lesson from an endnote: if you sort people into kinds, you had better do it right, and quick trial and error doesn't work here. He calls this the honest argument against treating types of people differently. It's not that everyone is the same, it's that doing it badly is harmful and doing it well is hard.",
+      "q": "Suddenly a culture that had been more or less united was divided into haves and have-nots.",
+      "p": "Dilution"
+     },
+     {
+      "t": "Expect broken-looking experiments",
+      "l": "A young problem gets solved by many odd experiments, and the ones that work will look as strange as the failures.",
+      "k": "join",
+      "b": "Taken together: the history of failed forums is too short to be fate, simple fixes can carry a site a long way, and failures like the orange names are the price of learning. So Graham commits to more experiments, while warning that a good idea and a bad one can look equally broken in advance."
+     }
+    ]
+   },
+   {
+    "t": "Dilution is about behavior, not users",
+    "l": "What spoils a community is bad behavior spreading, not just more people showing up.",
+    "b": "Graham calls this the most important thing he learned about dilution. The aim is to keep out bad behavior more than bad people, and behavior turns out to be surprisingly easy to shape.",
+    "q": "Probably the most important thing I've learned about dilution is that it's measured more in behavior than users.",
+    "p": "Dilution",
+    "c": [
+     {
+      "t": "People live up to expectations",
+      "l": "If a place expects good behavior, most people behave well there, and the reverse is also true.",
+      "q": "If people are expected to behave well, they tend to; and vice versa.",
+      "p": "Dilution",
+      "e": "People talk quietly in a library and shout at a football match, even though they are the same people."
+     },
+     {
+      "t": "Rules repel bad people gently",
+      "l": "Forbidding bad behavior also drives off bad people, because they feel cramped where they must behave.",
+      "b": "You don't need to screen people at the door. A place where good conduct is required is uncomfortable for those who don't want to give it, so they drift away on their own. Graham thinks this is gentler and probably works better than open barriers."
+     },
+     {
+      "t": "Broken windows apply online",
+      "l": "Small bits of bad behavior invite worse ones, on websites just as in city streets.",
+      "b": "The **broken windows theory** says visible minor disorder signals that nobody cares, which invites bigger trouble. Graham lived in New York when Mayor Giuliani's reforms made the idea famous, and found the change there miraculous. He was also a Reddit user when the opposite happened: Reddit censored nothing but spam and aimed to grow as fast as possible, and it became a free-for-all. He stresses this was a deliberate choice by its founders, not neglect, and that by traffic Reddit is far more successful.",
+      "q": "The theory is that minor forms of bad behavior encourage worse ones: that a neighborhood with lots of graffiti and broken windows becomes one where robberies occur.",
+      "p": "Dilution"
+     },
+     {
+      "t": "Different sites, different manners",
+      "l": "There are several stable kinds of online place, and the same person acts differently in each.",
+      "b": "Reddit's fate is not a law for every site. Graham calls these **local maxima**, several stable peaks rather than one inevitable outcome. Just as in the physical world, some places are rowdy and some are thoughtful, and people adjust.",
+      "q": "a flame for Reddit and a more subdued version for HN.",
+      "p": "Dilution",
+      "e": "Graham saw users who posted the same point on both sites but wrote two separate versions to fit each one."
+     },
+     {
+      "t": "Set the tone and it holds",
+      "l": "Because behavior follows the norms of a place, a site that sets and defends good norms can grow without rotting.",
+      "k": "join",
+      "b": "Expectations shape conduct, rules quietly filter people, small lapses invite big ones, and people adapt to each place. Put together, a community's character is something its keepers can defend, not something growth must wash away. The next two problems, bad stories and bad comments, are where that defense happens."
+     }
+    ]
+   },
+   {
+    "t": "Fluff is the threat to stories",
+    "l": "On a voted news site, the links easiest to judge tend to crowd out the ones worth thinking about.",
+    "b": "Of the two dangers, bad stories have so far been the smaller one. The front page still looks roughly as it did at launch, and Graham never had to weight votes. He guesses that only thoughtful users bother to submit and upvote, or that the front page protects itself by showing what kind of link belongs there. The real hazard is links that cost no effort to upvote.",
+    "c": [
+     {
+      "t": "The Fluff Principle",
+      "l": "Links that take the least effort to judge will take over unless you actively stop them.",
+      "b": "A new theorem takes work to judge before you vote. A funny cartoon takes less. A rant with a rallying cry for a title takes none, because people vote it up without reading it. Votes flow most easily to whatever is easiest, so easy content wins by default.",
+      "q": "on a user-voted news site, the links that are easiest to judge will take over unless you take specific measures to prevent it.",
+      "p": "Submissions"
+     },
+     {
+      "t": "On topic means intellectually curious",
+      "l": "The real test for a link is whether it engages curiosity, not merely whether it is about the right subject.",
+      "b": "Common fluff such as kitten pictures and political rants is banned as off-topic. Some fluff is short yet technically on topic, so editors sometimes kill empty rants anyway, and ban sites whose posts are usually like that. Titles that are bait or rallying cries get rewritten to be matter-of-fact, because otherwise they become \"vote up if you agree\" posts, the purest form of fluff.",
+      "q": "it's not on topic by the real standard, which is to engage one's intellectual curiosity.",
+      "p": "Submissions"
+     },
+     {
+      "t": "Links evolve to game aggregators",
+      "l": "Once sites like HN exist, writers start crafting content to win their traffic, so defenses must keep changing.",
+      "b": "Writers now aim pieces at aggregators, sometimes at a specific one. A nastier mutation is **linkjacking**: posting someone else's article in paraphrase and submitting that instead of the original. It can score well because much of the original's value survives. When Graham catches a bad case he swaps in the original link, and habitual offenders get banned.",
+      "q": "the closer the paraphrase is to plagiarism, the more survives.",
+      "p": "Submissions"
+     },
+     {
+      "t": "Let users see what was killed",
+      "l": "A site that removes posts should let readers view them, which keeps editors honest and users trusting.",
+      "b": "HN users can switch on a setting called **showdead** to see killed submissions. In an endnote Graham contrasts Digg, notorious for secrecy. He blames Digg's ranking method: new stories start at the top and get pushed down, which is easy to game, so Digg needed heavy hidden countermeasures. He suspects its top stories were often chosen by human editors in practice.",
+      "q": "That keeps editors honest, and just as importantly, makes users confident they'd know if the editors stopped being honest.",
+      "p": "Submissions"
+     },
+     {
+      "t": "Visible editing that keeps adapting",
+      "l": "Protecting the front page takes active, evolving editing that users can always inspect.",
+      "k": "join",
+      "b": "The Fluff Principle says easy content wins unless stopped. The curiosity standard says what to stop. The arms race with aggregator bait says the methods must keep changing. Showdead says all of it must be done in the open. Together they make a light but steady hand on the front page."
+     }
+    ]
+   },
+   {
+    "t": "Bad comments are the harder problem",
+    "l": "Comment quality slips more easily than link quality, because bad comments are hard to spot and they spread.",
+    "b": "While front-page links held steady, Graham thinks the typical comment may have got somewhat worse. He splits comment badness into two kinds, meanness and stupidity, which overlap but need different handling.",
+    "c": [
+     {
+      "t": "Meanness is easier to curb",
+      "l": "A rule against being mean can be enforced, but stupidity is much harder to pin down.",
+      "b": "Mean comments are often also dumb, yet the two need different strategies. You can write a rule against meanness and enforce it. Stupidity is harder to define and to see, partly because its authors don't notice it.",
+      "q": "Mean people are more likely to know they're being mean than stupid people are to know they're being stupid.",
+      "p": "Comments"
+     },
+     {
+      "t": "Stupid comments are short jokes",
+      "l": "The worst comment isn't a long wrong argument but a quick dumb joke, often a put-down.",
+      "b": "Long but mistaken arguments are rare. Comment quality tracks length closely, so average length would be a decent way to compare sites. Graham's explanation is that stupidity usually means having few ideas, not wrong ones. A short comment can't stand out for its information, so people try to stand out by being funny, and the easiest humor is the put-down. Banning meanness therefore also cuts down these jokes.",
+      "q": "Probably it's simply that stupidity more often takes the form of having few ideas than wrong ones.",
+      "p": "Comments"
+     },
+     {
+      "t": "Bad comments spread like kudzu",
+      "l": "One dumb comment sets the tone around it, so bad comments multiply in a way bad links don't.",
+      "b": "Kudzu is a vine that smothers whatever it grows over. A lame submission doesn't make the other submissions lame. But a stupid comment shapes the replies near it, and the thread around it goes downhill.",
+      "q": "People reply to dumb jokes with dumb jokes.",
+      "p": "Comments"
+     },
+     {
+      "t": "Tools not yet invented",
+      "l": "Graham suspects most ways of discouraging dumb comments haven't been discovered yet, and sketches a few.",
+      "b": "Ideas he floats:\n\n- A **delay** before anyone can reply to a comment, longer for comments predicted to be low quality, so dumb threads grow slowly.\n- A **stupid filter**, trained like a spam filter but on examples of stupid and non-stupid comments.\n- The xkcd chat rule that **nothing may be said twice**, which hits short comments hardest.\n- **Sorting** by predicted quality, since comments at the bottom of a long thread are rarely read, so you may not need to delete anything."
+     },
+     {
+      "t": "Slow the bad, sink it, ban meanness",
+      "l": "Since bad comments are short, contagious and hard to spot, the fix is to forbid meanness and make weak comments spread and show less.",
+      "k": "join",
+      "b": "Meanness can be ruled out directly, and that also removes many dumb put-downs. Stupidity can't be ruled out, but because it is short and catching, the promising tools act on its spread: delaying replies, filtering, and sorting it out of sight. The approach is to slow contagion rather than police every comment."
+     }
+    ]
+   },
+   {
+    "t": "Draw the right people, repel the rest",
+    "l": "Since good discussion comes from people, a community site's main job is to attract the people it wants and put off everyone else.",
+    "k": "join",
+    "b": "This is where the earlier lessons lead. The site is an experiment in a young field, decay is a matter of behavior, and the defenses against fluff and bad comments all keep bad things out. What fills the space they protect is the people. So the deepest lever is who shows up, and that brings its own danger: a place built to attract smart people can attract them too much.",
+    "c": [
+     {
+      "t": "People make the good, tools block the bad",
+      "l": "What is valuable on a community site comes from its users, while technology mostly prevents harm.",
+      "b": "Technology can improve discussion, for instance nested comments, which let replies sit under the comment they answer. But that's secondary. Graham would take a bare-bones site with good users over a polished one full of trolls.",
+      "q": "I'd rather use a site with primitive features and smart, nice users than a more advanced one whose users were idiots or trolls.",
+      "p": "People"
+     },
+     {
+      "t": "The work is mostly preservation",
+      "l": "Most of the techniques aim to keep the site's character rather than improve it, because HN started out good.",
+      "b": "Graham noticed his methods are conservative and says that is not his personal bias but the shape of the problem. A community that begins well mainly needs protecting. He thinks the same would hold for sites with other origins.",
+      "q": "Hacker News had the good fortune to start out good, so in this case it's literally a matter of preservation.",
+      "p": "People"
+     },
+     {
+      "t": "Plainness filters newcomers",
+      "l": "Plain design and sober titles mean only people who care about ideas find the site interesting.",
+      "b": "A site that wants everyone tries to attract everyone. A site for a particular group must attract just them and, just as much, repel others. HN's graphic design is as plain as possible and its rules discourage dramatic link titles, so there is no flash to draw in the wrong crowd.",
+      "q": "The goal is that the only thing to interest someone arriving at HN for the first time should be the ideas expressed there.",
+      "p": "People"
+     },
+     {
+      "t": "The danger of being too attractive",
+      "l": "A site tuned to the right people can become addictive to exactly those people.",
+      "b": "Graham calls HN a virtual town square: a place he walks into on a break, like Harvard Square or University Avenue in Palo Alto. In a note he adds that what makes most suburbs so demoralizing is having no center to walk to. The square is valuable, but the online version has a trap the physical one lacks.",
+      "c": [
+       {
+        "t": "An online square feels like work",
+        "l": "Loitering online takes one click and looks like working, so you don't notice the hours going.",
+        "b": "Walking a mile to a cafe and sitting there feels plainly different from working, so you'd notice if you spent half the day there. A forum is a click away and arguing on it feels busy and useful.",
+        "q": "You may be wasting your time, but you're not idle. Someone is wrong on the Internet, and you're fixing the problem.",
+        "p": "People"
+       },
+       {
+        "t": "The site is also truly useful",
+        "l": "HN teaches people things and has sparked real work, so the goal is not to end it but to make it worth the time.",
+        "b": "Graham has learned a lot from HN and several of his essays began as comments there. What worries him is the possibility of gathering thousands of smart people at a place that makes them waste lots of time. He says he wishes he could be fully sure that isn't HN."
+       },
+       {
+        "t": "Addiction is the next problem",
+        "l": "We have built very addictive social apps faster than we have learned to protect ourselves from them.",
+        "b": "Graham compares the moment to crack cocaine in the 1980s: a new and highly addictive thing arrived before people had developed defenses against it. He expects those defenses to come, and names this as a problem he hopes to work on next.",
+        "q": "we've invented terribly addictive new things, and we haven't yet evolved ways to protect ourselves from them.",
+        "p": "People",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Gather smart people without wasting them",
+      "l": "Success means a community of the right people that leaves them better off, not one that just holds their attention.",
+      "k": "join",
+      "b": "People supply the value, preservation protects it, and plain design selects the right people. But the pull that brings them can also trap them. So the final measure is not traffic or even quality of talk alone, but whether the site is a net gain for the people it gathers."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

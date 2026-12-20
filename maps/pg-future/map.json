@@ -1,0 +1,206 @@
+{
+ "slug": "pg-future",
+ "title": "The Future of Startup Funding",
+ "author": "Paul Graham",
+ "year": "2010",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, August 2010. No page numbers, so p cites the essay's section heading (Intro for the opening part, Notes for the endnotes).",
+  "url": "https://paulgraham.com/future.html"
+ },
+ "tree": {
+  "t": "Startup funding will become what founders want",
+  "l": "Founders are gaining power over investors, so raising money will turn into smaller, faster, simpler deals run by the startups themselves, and investors will end up better off too.",
+  "b": "Graham's essay is a forecast with one engine behind it. Founders are getting stronger relative to the people who fund them, so every part of fundraising that founders hate is on its way out.\n\nThat gives a simple way to predict the future: list what annoys founders about raising money (waiting, haggling, herd behavior, heavy paperwork, investors meddling) and expect each one to fade.",
+  "q": "So if you want to predict what the future of venture funding will be like, just ask: how would founders like it to be?",
+  "p": "Traction",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2010 as a follow-up to a 2008 essay, from his seat running Y Combinator, a firm built on the bet that founders matter more than investors.",
+    "k": "context",
+    "b": "In 2008 he had pointed to a gap. VCs had to invest millions, while many startups needed only a little. Two years later investors had rushed into that gap, and this essay asks where things go next.\n\nHe limits the argument to software startups, which became cheap to start. Energy or biotech companies still need big money early. He also warns that founder power looks inflated in a boom (a seller's market) and will look overstated in the next downturn, but expects it to keep rising over the long run."
+   },
+   {
+    "t": "Cheap startups opened a door for small investors",
+    "l": "Software startups now need far less money, so a new kind of investor is rushing in and the old venture firms have to change or drift elsewhere.",
+    "c": [
+     {
+      "t": "Startups need hundreds of thousands, not millions",
+      "l": "Many startups can now get a lot done on a couple hundred thousand dollars, which clashes with VC firms built to write multi-million checks.",
+      "b": "A VC (venture capitalist) runs a big fund of other people's money and makes it pay by placing large bets. That model doesn't fit a startup that only needs a small amount.\n\nThese startups will still raise big money later, when they hire many people. What changed is how far they can get before that.",
+      "e": "Two programmers with laptops and rented servers can launch a product that once needed a data center and a sales team."
+     },
+     {
+      "t": "Investors should mirror the startup power law",
+      "l": "Small promising startups vastly outnumber big ones, so there should be far more people investing tens of thousands than millions.",
+      "b": "A **power law** means a few very large cases and a long tail of many small ones. Graham says the count of potentially good deals follows this pattern, so small investors should be the most numerous.\n\nAs angel rounds (small early investments, often from individuals) become more common and respected, they can compete with VC rounds on prestige. Even so, he still tells a startup to take a series A (the first big institutional round) from a good VC over an angel round, because a VC gives more attention. The quality of the investor matters more than the type of round."
+     },
+     {
+      "t": "Super-angels are the invaders",
+      "l": "New investors who act like angels but use pooled money are coming after VCs, the way upstarts usually beat incumbents in a new market.",
+      "b": "When online video became possible, YouTube went all in while media companies joined reluctantly, mostly to protect their turf. Graham sees the same thing here. Small rounds are the super-angels' whole business. VCs who make angel-sized bets mostly do it to line up their bigger series A deals, which can even set them against the founders, since they would like the next round priced low.\n\nThe caveat is that startup investing is strange. Nearly all the returns come from a few huge winners, so super-angels that miss those winners will fail even if they back everything else.",
+      "q": "Despite their name, the super-angels are really mini VC funds, and they clearly have existing VCs in their sights.",
+      "p": "Intro"
+     },
+     {
+      "t": "Board seats cap how many deals VCs can do",
+      "l": "Each VC partner joins the board of every company they fund, and that limits them to about two new deals a year.",
+      "b": "Graham's math: if a startup runs about 6 years and a partner can handle about 12 boards at once, that works out to 2 series A deals per partner per year.\n\nHis fix is to take fewer board seats, or to hold them for shorter stretches. VCs may believe they need board power to protect their money, but they have never tested it. With fewer seats and a quicker selection process, he guesses funds could do 2 to 3 times as many deals with no drop in quality.",
+      "q": "You don't have to be on the board to help a startup.",
+      "p": "VCs"
+     },
+     {
+      "t": "Adapt, or quietly become a later-stage investor",
+      "l": "VCs that don't shrink their deals won't be wiped out, they'll just slide into investing later, when startups are safer and give away less.",
+      "k": "join",
+      "b": "Some VCs will adapt by doing more, smaller deals. They will probably have to take a smaller share of each company, which is good for founders. Others will change only on the surface. Their so-called series A rounds will really be series B rounds, the next and later stage.\n\nInvesting later means fewer losers but smaller wins, so their risk and return may balance out the same or better. They simply become a more conservative kind of investor. The pressure from super-angels in the first three points forces this split, and the board-seat limit decides which side each firm lands on."
+     }
+    ]
+   },
+   {
+    "t": "Startups will run their own rounds",
+    "l": "Instead of one lead investor setting the terms and gathering the money, startups will take checks directly, one at a time, on simple standard terms.",
+    "c": [
+     {
+      "t": "Rolling closes replace fixed-size rounds",
+      "l": "Rather than agreeing on a total and waiting until every investor signs, a startup takes money from investors one by one until it has enough.",
+      "b": "In the old way, a startup found one lead angel, agreed a round size and a valuation (the price of the company), then hunted for the rest together with the lead. Nobody got paid until everyone agreed.\n\nA **rolling close** means each check counts as soon as it's written. That isn't constant fundraising. The point is to finish faster, because no investor can sit waiting for the others.",
+      "e": "Like selling concert tickets as people show up, instead of refusing to sell any until the whole hall is booked."
+     },
+     {
+      "t": "The lead advises but no longer manages",
+      "l": "The first investor is still welcome and may advise the most, but the startup, not the investor, runs the round.",
+      "b": "There will still be investors who take the lead in helping a startup, and they may put in the most money. But they won't have to be the ones who set the terms or the first to pay. Standard paperwork leaves only the valuation to negotiate, and that gets easier too."
+     },
+     {
+      "t": "Convertible notes allow several prices at once",
+      "l": "Startups can raise money as loans that turn into shares later, each with its own price ceiling, so different investors don't have to share one valuation.",
+      "b": "A **convertible note** is a loan that converts into stock at a later round or a sale. Instead of a valuation it has at most a **cap**, the highest price at which it will convert.\n\nSince caps can differ, a startup can issue several notes at once at different terms. Graham predicts this will spread. (A reviewer noted a tax drawback, so in time plain stock rounds may copy the same simplicity.)"
+     },
+     {
+      "t": "Fixed rounds hid investors' herd behavior",
+      "l": "A fixed-size round let investors politely say 'I'll invest only if others do', which stalls startups at the worst moment.",
+      "b": "Clever leads would offer to lead a round of a set size while supplying only part of the money. If the startup couldn't find the rest, the lead walked away too, citing the danger of being underfunded.\n\nFounders hate this because it causes deadlock: everyone waits for everyone else, and delay is what a startup can least afford. Lead-managed rounds also let investors team up to push down the price, and they closed slowly, since the lead cared far less about finishing than the founders did.",
+      "q": "Most investors, unable to judge startups for themselves, rely instead on the opinions of other investors.",
+      "p": "Sheep"
+     },
+     {
+      "t": "Conditional investors go to the back of the line",
+      "l": "Investors who will only commit if others do will be called last, so they'll miss the hot deals and earn less.",
+      "b": "Startups will turn to them only to top up rounds that are nearly full. Hot rounds usually fill up and then some, so these investors get squeezed out. Hot deals aren't the same as winners, but the two are linked.\n\nGraham thinks this may even help them, because following the crowd was never good judgment. The frenzies he has watched form and collapse look mostly random. Investors forced to think about each startup on its own may be surprised how well that works.",
+      "q": "Chasing hot deals doesn't make investors choose better; it just makes them feel better about their choices.",
+      "p": "Sheep"
+     },
+     {
+      "t": "Startup-controlled rounds replace investor-controlled ones",
+      "l": "The real shift isn't angel rounds beating VC rounds, it's that startups rather than investors now set how rounds work.",
+      "k": "join",
+      "b": "Rolling closes, advisory leads and multiple caps are all tools that give the startup the steering wheel. The end of herd-based conditions takes away the investors' main way to hold rounds hostage.\n\nOnly a few startups run their own rounds so far, but those few are the best ones, the ones strong enough to dictate terms. Since those are the startups investors most want, Graham declares the old way already dead.",
+      "q": "What's really happening is that startup-controlled rounds are taking the place of investor-controlled rounds.",
+      "p": "Traction"
+     }
+    ]
+   },
+   {
+    "t": "Investors must judge early and decide fast",
+    "l": "As founders gain power, investors will lose the luxury of waiting for proof and dragging out deals, two things founders hate most.",
+    "c": [
+     {
+      "t": "No more waiting for traction",
+      "l": "Investors like to hold back until a startup is visibly growing, and founders will increasingly make them commit money before that.",
+      "b": "**Traction** means signs that a startup is taking off, such as fast growth in users or revenue. Waiting for it spares investors the hard job of predicting, but it causes deadlock and feels slimy. When growth shows up, the same investors claim they were friends all along.\n\nThe change may come less from old investors changing their habits and more from replacement. People who understand startups well enough to predict them will push out those whose real skill is raising money from the institutions that fund VC firms.",
+      "q": "They all say they love you, but they all wait to invest.",
+      "p": "Traction"
+     },
+     {
+      "t": "Tranched deals are an abuse",
+      "l": "Putting in a little money with more promised only if things go well hands the investor a free bet at the startup's expense.",
+      "b": "In a **tranched deal**, the money arrives in installments tied to progress. That gives the investor a free option on the next round, which they will use only when it's worse for the startup than an open-market deal would be.\n\nMore broadly, Graham expects the same investor to back successive rounds less often. When that happens, the startup often isn't getting market price. As the market gets more efficient, the market price gets easier to reach.",
+      "q": "Tranched deals are an abuse.",
+      "p": "Traction"
+     },
+     {
+      "t": "Fundraising freezes the company",
+      "l": "While a round is open it fills the founders' heads, so every week of fundraising is a week the company stands still.",
+      "b": "A 2-month round, which counts as fast, means 2 months of going nowhere, the worst thing a startup can do. Investors who want the best deals will win them by closing faster.\n\nThey don't need weeks anyway. Y Combinator decides after about 10 minutes reading an application and 10 minutes of interview, and regrets only about 10% of its choices.",
+      "q": "If a round takes 2 months to close, which is reasonably fast by present standards, that means 2 months during which the company is basically treading water.",
+      "p": "Speed"
+     },
+     {
+      "t": "Slowness survives because it helps investors",
+      "l": "The weeks of courting, term sheets and custom paperwork weren't designed to stall deals, but they last because delay favors investors.",
+      "b": "Time gives investors more information about how a startup is doing. It also makes cash-short founders easier to push around in negotiation. Everyone treats these habits as normal, but they persist only because the powerful side benefits. Once founders see there's no need for rounds to take weeks, the delays will stop, in angel rounds and series A rounds alike."
+     },
+     {
+      "t": "Option pools turn the price into two numbers",
+      "l": "Requiring founders to set aside stock for future hires before the investment quietly makes the deal more complicated than it needs to be.",
+      "b": "An **option pool** is a block of shares (usually 10 to 30% of the company) reserved for future employees. Making it before the VC invests means the founders, not the VC, absorb the dilution, the shrinking of everyone's share.\n\nFounders know this is happening, so it isn't dishonest. But it means the valuation is really two numbers. Pools will remain as a convenience. What goes away is investors demanding them."
+     },
+     {
+      "t": "Founders will sell some of their own stock",
+      "l": "Letting founders cash out a little in later rounds, once taboo, is already common and will happen more openly.",
+      "b": "Many investors hated the idea, but nothing bad happened when it spread. It's one more thing founders want, so it keeps growing."
+     },
+     {
+      "t": "Simple deals, standard terms, done quickly",
+      "l": "Put together, the founders' wishes point to one kind of deal: committed early, on standard paperwork, closed in days.",
+      "k": "join",
+      "b": "Ending the wait for traction removes the delay before investing. Killing tranches removes the delay inside a deal. Knowing that delay freezes the company makes speed the thing investors compete on. Seeing that slowness only served investors removes its excuse. Dropping option-pool demands and accepting founder sales strips out the remaining complications.",
+      "q": "The future is simple deals with standard terms, done quickly.",
+      "p": "Speed"
+     }
+    ]
+   },
+   {
+    "t": "Founder power pays investors too",
+    "l": "The surprise is that giving founders more control should make investors more money, because startups do better and many more of them get started.",
+    "k": "join",
+    "b": "Investors will lose control over individual deals, and may end up with less stock in each startup. But that control was hurting startups, and the bad experience of fundraising was scaring off people who might have started companies. Fix both and the overall pie grows.\n\nThis is where the other parts lead. Small investors flooding in, startups running their own rounds, and fast simple deals all shift power to founders, and this part shows why that shift is good for everyone.",
+    "c": [
+     {
+      "t": "Power belongs with whoever knows the company",
+      "l": "Founders understand their companies better than investors do, so the world is better when they hold more of the power.",
+      "b": "An interviewer asked Graham whether founder power was good or bad for the world. He had never thought about it, since it was happening either way, but the answer seemed obvious after a second: decisions go better when the people with the most knowledge make them.",
+      "q": "Founders understand their companies better than investors, and it has to be better if the people with more knowledge have more power.",
+      "p": "Surprise"
+     },
+     {
+      "t": "Investors have been overcontrolling",
+      "l": "Like a beginner pilot jerking the controls, investors push startups too hard, which makes them swing around instead of settling on course.",
+      "b": "Novice pilots overcorrect, so the plane wobbles around the right path instead of easing onto it. Graham suspects investors have done the same to the companies they fund. At his own startup, Viaweb, investors were the biggest source of stress, and investors were James Watt's biggest problem too. Less investor power should mean less wobbling and better results for everyone.",
+      "q": "In a lot of startups, the biggest source of stress for the founders is not competitors but investors.",
+      "p": "Surprise"
+     },
+     {
+      "t": "The real rival is a job",
+      "l": "Investors don't mainly compete with one another, they compete with employers, and so far a regular job wins almost every time.",
+      "b": "Only a tiny share of people who could start a startup do it. An honest pitch for founding a company: more freedom and a chance at far more money than a job, but hard work and at times very stressful.\n\nMuch of that stress comes from investors. The people who make good founders enjoy technical problems but hate the kind of problems investors create. Remove that and the product, starting a startup, becomes much more attractive.",
+      "q": "Nearly all customers choose the competing product, a job.",
+      "p": "Surprise"
+     },
+     {
+      "t": "Squeezing one startup prevents ten",
+      "l": "Each startup investors mistreat quietly discourages many others from ever starting, so squeezing existing deals costs them future ones.",
+      "b": "This is why Y Combinator refuses to treat deal flow, the stream of startups looking for money, as **zero-sum**, where one investor's gain is another's loss. Its focus is making more startups happen, not grabbing a bigger slice of the existing ones. Graham expects this view to spread to later-stage investors as well.",
+      "q": "Investors have no idea that when they maltreat one startup, they're preventing 10 others from happening, but they are.",
+      "p": "Surprise"
+     },
+     {
+      "t": "Make something people want, investors included",
+      "l": "Investors are selling a product to founders, and like any company they win by making that product good rather than squeezing each customer.",
+      "k": "join",
+      "b": "Y Combinator's motto for startups turns back on investors. Founders know their companies best, so ceding control is the right call. Investors who stop overcontrolling get healthier startups. Since the real rival is a job, a better founder experience wins more people over. And because the game isn't zero-sum, treating founders well grows the number of deals. Less power per deal, more and better deals overall.",
+      "q": "\"Make something people want\" applies to us too.",
+      "p": "Surprise"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

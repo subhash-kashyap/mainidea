@@ -1,0 +1,258 @@
+{
+ "slug": "lukes-power-encyclopedia",
+ "title": "Power",
+ "author": "Steven Lukes",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Encyclopedia entry text; page numbers are PDF page indexes (no printed page numbers shown)",
+  "url": "https://stevenlukes.net/wp-content/uploads/2012/06/2-power-for-encyclopedia.pdf",
+  "license": "free copy from the author"
+ },
+ "tree": {
+  "t": "The deepest power is the least visible",
+  "l": "Power over others works best when nobody, not even the powerful, can see it working, and each newer theory of power exposes more of that hidden working.",
+  "b": "Lukes lays out four ways social scientists have pictured power over others. Each one claims to see more than the one before.\n\nThe common thread is a paradox. The more effective power is, the harder it is to notice and to study. That makes the scientist's job one of uncovering what is designed, or simply happens, to stay out of sight.",
+  "q": "Power, thus understood, is arguably the more effective the less perceptible its workings to agents and observers alike",
+  "p": 1,
+  "c": [
+   {
+    "t": "A survey of four rival pictures",
+    "l": "This is a short reference entry in which Lukes walks through the main theories of power from the 1960s on, including the three-dimensional view he made famous.",
+    "b": "The entry moves through a real academic debate. Robert Dahl studied the city of New Haven in 1961. Bachrach and Baratz criticized him in 1962. Lukes proposed his 'radical view', first published in 1974 and expanded in 2004. Michel Foucault's work changed the conversation across many fields.\n\nLukes cites his own book as the source of the third view, so the survey is partly a defense of his own position.",
+    "k": "context"
+   },
+   {
+    "t": "Power over means harming others' interests",
+    "l": "The power that matters here is the capacity to affect people's lives in ways that go against their interests.",
+    "c": [
+     {
+      "t": "Power is a capacity for significant effects",
+      "l": "At its most basic, power is the ability to make important changes happen or to stop them from happening.",
+      "b": "Social and political power is about effects that matter in people's lives. Because power is a capacity, it can exist even when nobody is using it.",
+      "e": "A landlord who could raise the rent has power over tenants even in a year when the rent stays the same."
+     },
+     {
+      "t": "Other kinds of power are set aside",
+      "l": "Power can also mean people working together, or someone using power for others' good, but this entry focuses on power over others.",
+      "b": "**Collective power** is people cooperating toward a shared goal, as in a campaign. **Beneficent power** serves the interests of those it touches, the way parents, teachers and social workers ideally do.\n\nLukes notes that these often mix with power over others in real life. He sets them aside only to keep the focus sharp.",
+      "e": "A union strike combines collective power among workers with power over the employer."
+     },
+     {
+      "t": "The adverse effect is what makes it 'over'",
+      "l": "We call power 'power over' people when its effects damage their interests, and the scientist's job is to reveal how that happens.",
+      "b": "This definition ties power to interests rather than to visible acts. That choice opens the door to every later view. If interests can be harmed without a fight, then power can exist without a fight.",
+      "q": "When these effects of power are such as to affect people’s interests adversely we speak of power being held or exercised over them",
+      "p": 1,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "First view: power is winning open fights",
+    "l": "On the simplest view, power shows up when one side's stated wishes beat another's in a visible conflict.",
+    "c": [
+     {
+      "t": "Conflict between stated preferences",
+      "l": "Power is measured by whose openly expressed preferences win when people want opposite things.",
+      "b": "The conflict can be between individuals, organizations or whole countries. The winner might prevail by the rules of the game, such as votes and markets, or by threats and rewards. The fight might be legitimate or not, and sometimes legitimacy is exactly what is being fought over.",
+      "e": "A city council votes on a new highway, and the business lobby's position beats the residents' position."
+     },
+     {
+      "t": "Having power versus using it",
+      "l": "Winning a fight shows that you have power, but you can have power without ever using it.",
+      "b": "Exercising power proves the capacity. This view still only counts power that becomes visible in behavior, so unused power is hard for it to measure."
+     },
+     {
+      "t": "Dahl found no ruling elite",
+      "l": "Studying New Haven, Robert Dahl concluded that power was spread among many groups, with different winners on different issues.",
+      "b": "Dahl tested whether a hidden 'power elite' ran the city by checking whether one group's preferences won again and again. They did not, so he called the city **pluralist**, meaning power was shared among competing groups.",
+      "q": "They concluded that there was no power elite, since power, in this first sense, was distributed pluralistically, with different groups prevailing over different key issues.",
+      "p": 1
+     },
+     {
+      "t": "Count only fights and power looks shared",
+      "l": "If you only look at visible clashes over big issues, power will seem fairly spread out, because the hidden ways of winning never enter the count.",
+      "b": "The behavior-based method made Dahl's result possible. Critics argued that the result came from the method itself and not from the city, and that is what launched the second view.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Second view: power decides what gets decided",
+    "l": "Power also works by keeping certain issues off the table so that the fight never happens in public.",
+    "c": [
+     {
+      "t": "Agenda control blocks demands early",
+      "l": "The powerful can stop challenges by controlling which questions get discussed at all.",
+      "b": "Bachrach and Baratz called this the second face of power. Its tools range from outright censorship to quietly rigging procedures. The grievances of excluded or marginal groups get no hearing, so potential demands never become actual ones.",
+      "q": "by deciding what gets decided",
+      "p": 1,
+      "e": "A school board never puts a complaint from a poor neighborhood on the meeting agenda, so it never comes to a vote."
+     },
+     {
+      "t": "Conflict can be covert",
+      "l": "There is still a clash of interests, but it is hidden between those in charge and the unheard complaints of those left out.",
+      "b": "This view loosens the first view's demand that conflict show up in open behavior. Conflict is still required, but it can sit below the surface as grievances that exist and never reach the public."
+     },
+     {
+      "t": "Silence leaves no test",
+      "l": "When people simply go along and there is no visible conflict at all, this view cannot tell whether their agreement is real or produced by power.",
+      "b": "This is the second view's weak spot. It can find suppressed grievances, but where no grievance seems to exist, it has nothing to look at.",
+      "q": "In the face of acquiescence, with no observable conflict between parties, there will, on this view, be no way to determine empirically whether their interests are opposed",
+      "p": 2
+     },
+     {
+      "t": "Non-decisions are power too",
+      "l": "Power lies in what never gets decided as well as in what does, yet a view that still needs conflict stops short when people seem content.",
+      "b": "Agenda control widens the field of power beyond visible votes, and covert conflict gives it something to detect. The silence problem shows where it runs out, which is the opening for the third view.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Third view: power shapes what people want",
+    "l": "The deepest power gets people to want what the powerful want them to want, so no conflict ever arises.",
+    "b": "Lukes's own view claims to include the first two and see further. Power can be hidden from those subject to it and even from those who hold it. It works by shaping perceptions, thoughts and so preferences, whether anyone intends this or not.\n\nThe view rejects three assumptions built into the earlier ones.",
+    "q": "getting others to want what they want them to want, shaping their perceptions, cognitions and thus preferences",
+    "p": 2,
+    "c": [
+     {
+      "t": "Power needs no deliberate act",
+      "l": "People may obey the powerful without being told to, by anticipating their reactions or by seeing their own lower place as natural.",
+      "b": "Those under power may censor themselves in advance. They may admire or defer to the powerful and treat the social order as obvious, unchangeable, even good for them.\n\nPierre Bourdieu calls this **symbolic power**. He calls the unreflective habits of seeing things this way **habitus**, meaning dispositions absorbed so deeply that they feel like common sense.",
+      "e": "An employee drops a complaint because she assumes the boss would be annoyed, though the boss has said nothing."
+     },
+     {
+      "t": "Power need not involve conflict",
+      "l": "The most effective power can be the ability to stop a conflict from ever arising.",
+      "b": "Earlier views looked for power where there was conflict. That makes the most complete power invisible, because a world with no disagreement shows no fight to observe.",
+      "q": "sometimes the most effective form of power is the capacity to prevent conflict arising in the first place",
+      "p": 2
+     },
+     {
+      "t": "Power can mislead people about their interests",
+      "l": "Framing issues can steer people into supporting leaders and policies that work against their own interests.",
+      "b": "Lukes calls this the most contested claim of the view. Power can lead people to accept myths and oversimple beliefs by playing on fear, prejudice, limited information and faulty reasoning.\n\nThe claim is controversial because it implies an outsider can judge what someone's real interests are when that person disagrees.",
+      "q": "the power to frame issues and thus help shape beliefs can be the power to mislead",
+      "p": 2,
+      "e": "Voters back a tax cut that mostly benefits the rich because they were persuaded it would help families like theirs."
+     },
+     {
+      "t": "Compliance secured without acting or fighting",
+      "l": "Power at its fullest secures people's dependence, deference, loyalty or obedience without needing to act and without any conflict.",
+      "b": "Anticipation removes the need for an act. Prevention removes the need for conflict. Misleading reaches into what people believe is good for them. Together these turn power from winning contests into shaping the people who might have contested.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Rival stories explain why people go along",
+    "l": "Social scientists disagree sharply about whether visible consent is genuine, imposed, faked or a quiet trimming of hopes.",
+    "b": "The third view raises a hard question. Without visible conflict, how can we know whether people's acceptance was produced by the power to frame and mislead? Lukes lists several answers.",
+    "c": [
+     {
+      "t": "Some theories skip the question",
+      "l": "Mainstream economics and rational choice theory treat people's preferences as given and never ask where they came from.",
+      "b": "Some sociologists do the same with **value consensus**, meaning shared values across a society. They take it as a fact without asking whether power helped produce it."
+     },
+     {
+      "t": "Ruling ideas keep the ruled in line",
+      "l": "Marx and Gramsci argued that the ruling class's ideas spread through society until the subordinate classes believe and follow them.",
+      "b": "Marx wrote that the ideas in every epoch are those of the ruling class. Gramsci developed this as **hegemony**: dominant ideas taught across everyday institutions, so that in normal times the lower classes act in ways that are not their own.",
+      "q": "‘is not independent and autonomous, but submissive and subordinate’",
+      "p": 3
+     },
+     {
+      "t": "Consent is a mask for survival",
+      "l": "James Scott argues that dominated people are constantly resisting in private and only pretend to agree in public.",
+      "b": "Scott studied slavery, serfdom, untouchability, colonialism, peasant societies, prisons and prisoner-of-war camps. He found that the dominated act strategically and hide their real views to survive. They voice dissent offstage, in religion and ritual, and keep inventing ways to undercut the powerful.",
+      "q": "The appearance of consent and unanimity is for the public stage.",
+      "p": 3,
+      "e": "Enslaved people sang spirituals about freedom that sounded religious to masters but carried hopes of escape."
+     },
+     {
+      "t": "People shrink desires to fit options",
+      "l": "Jon Elster's 'adaptive preferences' means people come to want only what seems possible for them, and power can encourage this.",
+      "b": "This is the 'sour grapes' effect, a mental habit of matching wants to what is feasible. A lifetime of socialization can teach those at the bottom to put up with their burdens cheerfully.\n\nMartha Nussbaum describes Indian women who are dependent on men, often face domestic violence and are shut out of skills and promotion. Many of them do not feel wronged and see their situation as normal.",
+      "q": "a disposition to accommodate their desires to what they view as feasible",
+      "p": 3
+     },
+     {
+      "t": "Consent must be explained, not assumed",
+      "l": "The same quiet surface can hide imposed beliefs, strategic pretense or trimmed hopes, so apparent agreement is a puzzle to investigate.",
+      "b": "Ignoring the question takes consent at face value. Hegemony reads it as real but manufactured. Scott reads it as fake. Adaptive preferences read it as real but shrunken. Each is a different claim about what power does inside people.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Fourth view: power makes the people themselves",
+    "l": "Foucault saw power as something that flows through people and forms who they are, rather than something one agent holds over another.",
+    "b": "The first three views all picture power as a relation between agents who can choose and plan. Foucault dropped that picture. Lukes notes his style is often rhetorical and exaggerated, but also hugely influential.",
+    "c": [
+     {
+      "t": "Power works through, not against",
+      "l": "For Foucault, power does not just press on individuals from outside but builds them, making them its carriers.",
+      "b": "He agreed that power is most effective when least seen. But he moved the focus away from rulers and ruled toward the way power **constitutes** individuals, forging the character of the very people it acts on.",
+      "q": "He saw power as operating ‘through’ individuals rather than against them",
+      "p": 4
+     },
+     {
+      "t": "Watching and self-watching enforce normality",
+      "l": "Norms of sanity, health and sexuality are kept in place by marking off the abnormal and by people constantly watching others and themselves.",
+      "b": "Foucault called this **normalizing**: making people able and willing to fit accepted standards. His work on discipline described a 'carceral' or disciplinary society.\n\nIts famous image is Bentham's **Panopticon**, a prison design where inmates might be watched at any moment. The belief alone that they could be watched makes them police themselves.",
+      "q": "a state of permanent and conscious visibility that assures the automatic functioning of power",
+      "p": 4,
+      "e": "Drivers slow down at a speed camera box even when they suspect it is empty."
+     },
+     {
+      "t": "Governing whole populations and lives",
+      "l": "Foucault's later idea of 'governmentality' covers how authorities manage populations while people shape their own selves to match.",
+      "b": "**Governmentality** is the alignment between how institutions administer populations and how individuals manage themselves. **Bio-power** is a 'life-administering power' that uses social science and statistics to regulate the life and health of whole populations.",
+      "e": "Public health campaigns track obesity rates, and people start counting their own steps and calories."
+     },
+     {
+      "t": "Power produces the people it governs",
+      "l": "On this view, power creates the kinds of subjects who willingly follow its norms, so there is no untouched self standing outside it.",
+      "b": "Working through people, enforcing normality by surveillance and administering whole populations all point the same way. The 'agents' earlier views took for granted are themselves partly made by power.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Each view sees deeper by dropping an assumption",
+    "l": "Moving from open fights to agendas to wants to the making of selves, each view lets go of something the last one required and so sees more hidden power.",
+    "b": "The first view drops nothing, the second drops visible conflict, the third drops conflict and intention altogether, and the fourth drops the free-standing agent. Every step widens what counts as power and narrows what can be easily observed.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Depth costs evidence",
+      "l": "The further a view reaches into hidden power, the less observable behavior it has to prove its claims.",
+      "b": "Dahl could count votes. Bachrach and Baratz could look for buried grievances. The third view must judge whether contentment is genuine, which is why Lukes calls its central claim the most contested. The gain in insight comes with a loss of easy proof."
+     },
+     {
+      "t": "The governed help power work",
+      "l": "People under power are active participants in it, not just passive victims.",
+      "b": "Self-censorship, habitus, hidden resistance, adaptive preferences and self-surveillance all have the subordinate doing something. That is why power can run without commands, and also why resistance is always possible.",
+      "q": "those subject to such power are typically themselves active participants or subjects, not just its objects or victims",
+      "p": 2
+     },
+     {
+      "t": "Revealing hidden power is the real task",
+      "l": "Because the most effective power is the least visible, the job of social science is to make that hidden working visible.",
+      "b": "If evidence thins as power deepens, and if the governed take part in their own governing, then studying power cannot stop at what people say they want. It has to ask how those wants were formed.",
+      "q": "the social scientist’s quest is to try to reveal what this involves",
+      "p": 1,
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Encyclopedia entry",
+ "sub": "Everything is political"
+}

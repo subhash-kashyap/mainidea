@@ -1,0 +1,218 @@
+{
+ "slug": "pg-gap",
+ "title": "Mind the Gap",
+ "author": "Paul Graham",
+ "year": "2004",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, May 2004. No page numbers; quotes are cited by section heading (the untitled opening is cited as \"Opening\", endnotes as \"Note N\").",
+  "url": "https://paulgraham.com/gap.html"
+ },
+ "tree": {
+  "t": "A growing income gap can signal health",
+  "l": "In a modern democracy, people earning very different amounts may be a sign that a society is creating wealth well, not a sign that something is broken.",
+  "b": "Graham starts from a puzzle. In chess, painting or novel writing, the best people are far better than everyone else, and nobody minds. When the skill is making money, the same pattern provokes outrage.\n\nHe names three reasons for the outrage and rejects each one:\n- a child's picture of wealth, which is **mistaken**\n- the memory that fortunes used to be stolen, which is **outdated**\n- the fear that big gaps harm society, which he says is **empirically false**\n\nHe then argues that technology widens the gap in income while shrinking almost every other gap between rich and poor.",
+  "q": "Could it be that, in a modern democracy, variation in income is actually a sign of health?",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Making money is a skill like chess",
+    "l": "Earning money is a specialized skill, and in every such skill the best people far outdo the rest.",
+    "b": "When people care enough about something to do it well, the top performers pull far ahead. Leonardo towers over minor painters of his time like Borgognone, and Raymond Chandler over the average detective novelist.\n\nIf the variation in money making looks like the variation in every other skill, Graham asks why we treat it as a special moral problem.",
+    "q": "Like chess or painting or writing novels, making money is a very specialized skill.",
+    "p": "Opening",
+    "e": "A top chess professional could play ten thousand games against an ordinary club player without losing once."
+   },
+   {
+    "t": "The Daddy Model of wealth is mistaken",
+    "l": "Kids see wealth as something handed out by parents, and many adults never drop that picture.",
+    "b": "Children meet wealth only as something they are given. So they confuse it with money, assume there is a fixed amount of it, and think an authority should share it out equally. Graham calls this the **Daddy Model**.\n\nAs a child he thought electricity came from wall sockets. In the same way, kids don't see that wealth has to be generated somewhere.",
+    "c": [
+     {
+      "t": "Wealth is not money",
+      "l": "Wealth is the actual goods and services people want, and money is just a tool for swapping them.",
+      "b": "You don't need to check bank accounts to tell a rich country from a poor one. You can see the wealth in the buildings, the streets, and the clothes and health of the people.",
+      "q": "Money is just a convenient way of trading one form of wealth for another.",
+      "p": "The Daddy Model of Wealth",
+      "e": "A new bridge or a working hospital is wealth. The banknotes that paid for them are only how the trade happened."
+     },
+     {
+      "t": "Wealth is made, not a fixed pie",
+      "l": "People create wealth, so one person getting more doesn't mean someone else got less.",
+      "b": "On a farm this was easy to see. The house, the herds and the full granary were wealth the family had made, and if you wanted more you could make more.\n\nToday most of us make wealth for other people, take money in exchange, and trade that money for what we want. The chain is longer but works the same way. Except for thieves and speculators, wealth is created, not handed out, and because people differ in ability and drive, it gets created unequally."
+     },
+     {
+      "t": "One great person beats a hundred ordinary ones",
+      "l": "Some people really do produce far more than others, because skill concentrated in one person doesn't add up linearly.",
+      "b": "Large US company CEOs earn about 100 times the average wage, and basketball players about 128 times. In ancient Rome the price of a slave varied by a factor of 50 depending on skill, and that was without modern technology multiplying anyone's output.\n\nThe real test is whether a basketball team would trade one player for 100 random people, or whether Apple would be better off with 100 random people in place of Steve Jobs. Someone with perhaps ten times the skill and determination can be worth far more than ten people, because it is all in one head.",
+      "q": "These things don't scale linearly.",
+      "p": "The Daddy Model of Wealth",
+      "e": "Jobs didn't just cut costs at a dying Apple. He decided what its next products should be, which a committee of strangers couldn't have done."
+     },
+     {
+      "t": "Underpaid means people want the wrong things",
+      "l": "In a free market, calling work underpaid really means buyers prefer something else, which can be sad but isn't unjust.",
+      "b": "People like baseball more than poetry, so baseball players earn more than poets. It's a pity people prefer reality TV and corndogs to Shakespeare and steamed vegetables, but calling that *unjust* is a category mistake, like saying blue is heavy.\n\nThe same goes for effort. In the Daddy Model, hard work deserves reward in itself. In reality, value is measured by what you deliver, not by how much it cost you to deliver it.",
+      "q": "To say that a certain kind of work is underpaid is thus identical with saying that people want the wrong things.",
+      "p": "The Daddy Model of Wealth",
+      "e": "If you paint someone's house with a toothbrush, the owner shouldn't pay you extra for all that effort."
+     },
+     {
+      "t": "Words and sheltered jobs keep the myth alive",
+      "l": "Some of the loudest voices on wealth have the least experience making it, and everyday words nudge everyone toward the child's view.",
+      "b": "Students and heirs live on parental money. Professors and politicians are paid a flat rate whatever they produce. Journalists keep themselves apart from the ad sales side that pays them. All of them live in a world where income is handed out by a central authority, so the rest of the economy can look unfair to them.\n\nLanguage helps too. Economists mean *distribution of income* statistically, but the phrase echoes *distribution of alms*, which suggests wealth flows from one central tap."
+     },
+     {
+      "t": "Unequal is not the same as unjust",
+      "l": "If incomes differ because people create different amounts of wealth, the result is uneven but not unfair.",
+      "k": "join",
+      "b": "Each piece of the Daddy Model falls. Wealth isn't money, so counting money misses the point. It isn't a fixed pie, so one person's gain isn't another's loss. Productivity really does vary hugely, so big pay gaps are believable. Pay follows what buyers want, so *unjust* is the wrong word for low pay. The myth survives in sheltered jobs and loaded words.\n\nPut together, these show the right question about any income: where did it come from, and who made the wealth it represents?",
+      "q": "the distribution may be unequal, but it's hardly unjust.",
+      "p": "The Daddy Model of Wealth"
+     }
+    ]
+   },
+   {
+    "t": "The idea that fortunes are stolen is outdated",
+    "l": "For most of history the way to get rich was to take wealth, but in rich countries that stopped being true.",
+    "c": [
+     {
+      "t": "For millennia, fortunes were taken",
+      "l": "In herding and farming societies, people got rich by raiding, seizing estates, or taxing others for a ruler.",
+      "b": "Winners in a conflict got the estates of the losers. William the Conqueror handed out the lands of defeated Anglo-Saxon nobles in the 1060s, and Henry VIII handed out monastery lands to his loyal courtiers in the 1530s. More organized states like China used taxation instead, but the principle was the same. Graham notes the same thing happening in Zimbabwe at the time he wrote.",
+      "q": "the way to get rich was not to create wealth, but to serve a ruler powerful enough to appropriate it.",
+      "p": "Stealing It"
+     },
+     {
+      "t": "Towns let people keep what they made",
+      "l": "The original middle class lived in independent towns where people could keep the wealth they created, so they made a lot of it.",
+      "b": "Feudal society had two classes: warrior aristocrats and the serfs who worked their land. From the tenth and eleventh centuries, a third group formed in towns that grew strong enough to ignore the local lords, and they lived by making and trading.\n\nA serf had little reason to produce more than he could hide, because it all belonged to his master. A townsman kept what he made. Once that was possible, society got rich fast. In the original sense of the word, Graham says, Bill Gates is middle class.",
+      "q": "Any wealth a serf created belonged to his master.",
+      "p": "Stealing It"
+     },
+     {
+      "t": "Technology made creating faster than stealing",
+      "l": "Only with the Industrial Revolution did making things become a quicker route to riches than corruption.",
+      "b": "In seventeenth-century England, government office was a recognized route to wealth, much as in many poor countries today. The minister Robert Cecil took bribes from both the Dutch and the Spanish over the same peace treaty.\n\nBy the nineteenth century the typical rich man was an industrialist, not a courtier. Corruption only became unfashionable, and only started being called corruption, once there were faster honest ways to get rich.",
+      "q": "Technology had made it possible to create wealth faster than you could steal it.",
+      "p": "Stealing It"
+     },
+     {
+      "t": "The old suspicion outlived the facts",
+      "l": "We still distrust the rich because, for most of history, distrust was right.",
+      "b": "Idealistic students find their child's model of wealth confirmed by famous writers of the past. Balzac is often quoted as saying that behind every great fortune there is a crime. What he actually said was narrower: a great fortune *with no apparent cause* was probably a well-hidden crime. Balzac himself made a fortune honestly, as a popular novelist.",
+      "q": "It is a case of the mistaken meeting the outdated.",
+      "p": "Stealing It"
+     },
+     {
+      "t": "Wealth stopped being a zero-sum game",
+      "l": "Where people get rich by creating things, their gain makes others richer too.",
+      "k": "join",
+      "b": "Taking was the old route to wealth. Towns, then industry, made creating possible and finally faster, and the suspicion stayed behind after its reason was gone. The result is a new kind of economy: the rich get rich by selling things people want, so they have to leave buyers better off.\n\nOnly a few countries, the richest ones, have reached this stage. So rising gaps in a rich country aren't a slide back toward a corrupt state like Venezuela. They mark a country a full step ahead of it.",
+      "q": "Jobs and Wozniak didn't have to make us poor to make themselves rich.",
+      "p": "Stealing It"
+     }
+    ]
+   },
+   {
+    "t": "Technology widens pay but narrows lives",
+    "l": "New technology spreads incomes further apart while making the daily lives of rich and poor more alike.",
+    "c": [
+     {
+      "t": "Technology is a lever for the productive",
+      "l": "Each new tool lets those who master it produce far more, so differences in output grow.",
+      "b": "A tractor let an energetic farmer plow six times as much land as a team of horses, but only if he learned a new kind of farming. Graham's teenage jobs were mowing lawns and scooping ice cream. Today some teenagers write software, and the rest still scoop ice cream.\n\nBecause tools build on tools, he thinks productive capacity grows exponentially, so variation in individual output should keep rising.",
+      "q": "It will certainly increase the gap between the productive and the unproductive.",
+      "p": "The Lever of Technology",
+      "e": "When Graham bought his own computer in 1985, he was working as a freelance programmer within months, a job that hadn't existed a few years earlier."
+     },
+     {
+      "t": "Mass production makes the best thing common",
+      "l": "When enough people want something, the mass-produced version ends up as good or better than the luxury one.",
+      "b": "A company selling millions of ordinary cars can spend far more on design than a maker of handmade ones, which tend to keep breaking. Before quartz, expensive watches kept better time. Now a cheap Timex is more accurate than a Patek Philippe costing hundreds of thousands of dollars, and the mechanical one also has to be wound.\n\nThe rich love convenience, so they end up driving the same cars, wearing the same clothes and eating the same food as everyone else.",
+      "e": "A Timex gains or loses about half a second a day, which beats the most accurate mechanical watch money can buy."
+     },
+     {
+      "t": "Brand is the last real difference",
+      "l": "As real differences in what people own disappear, the label on things is what remains, which is why we hear so much about brands.",
+      "b": "In 1900, owning a carriage was enough to show you were rich, and nobody asked its make. If you weren't rich, you walked or took the omnibus. Now even the poorest Americans drive cars, and only advertising teaches us to spot the expensive ones. Having a thing versus not having it matters far more than which label it carries.",
+      "q": "Brand is the residue left as the substantive differences between rich and poor evaporate.",
+      "p": "The Lever of Technology"
+     },
+     {
+      "t": "Social walls between classes have crumbled",
+      "l": "The rich now work, socialize and live much like everyone else, and people sort themselves more by education than by money.",
+      "b": "A hundred years ago, a household manual advised a woman who married into money to drop her old friends. Today that would look barbaric, and it would make for a dull life. Most people rich enough to stop working keep working, because idleness is lonely and demoralizing.\n\nGraham grants one leak: rich parents can partly buy elite college places through private schools. In his figures, about 1.7% of American kids attend private non-religious schools, but 36% of one Princeton class came from them. He thinks this gap is closing, not widening.",
+      "q": "People still tend to segregate themselves somewhat, but much more on the basis of education than wealth.",
+      "p": "The Lever of Technology"
+     },
+     {
+      "t": "Lenin would think communism had won",
+      "l": "In a modern tech company everyone dresses, works and talks alike, and only the bank balances differ.",
+      "k": "join",
+      "b": "The lever of technology pushes incomes apart. Mass production removes the material gap, brand is all that's left of it, and the social gap has faded as well. Together they produce a strange picture: a company like Intel or Cisco would look to Lenin exactly like the equal society he predicted, with identical cubicles and first names all round, until he checked the bank accounts.\n\nSo technology raises one gap and lowers most others, and so far that trade looks like a good one.",
+      "q": "As it increases the gap in income, it seems to decrease most other gaps.",
+      "p": "The Lever of Technology"
+     }
+    ]
+   },
+   {
+    "t": "Rising income variation is a sign of health",
+    "l": "In a modern society, wider pay differences are what you should expect if people are building new things and being rewarded for it.",
+    "k": "join",
+    "b": "The opening skill comparison shows that big gaps are normal. The fall of the Daddy Model shows they aren't unjust. The history of theft shows that today they mostly come from creating wealth. The lever of technology shows the gaps will keep growing while lives grow more alike.\n\nTogether they let Graham turn the usual axiom around: instead of reading a widening gap as a symptom of disease, read it as the visible sign of a society that is innovating and letting creators keep enough to bother.",
+    "c": [
+     {
+      "t": "It isn't an axiom that gaps are bad",
+      "l": "Critics treat a wider income gap as obviously harmful, but that is an assumption, not a proven fact.",
+      "b": "Among serfs and warlords, income differences do point to a deeper problem, namely domination. But domination is not the only cause of different incomes. In an industrial democracy most differences reflect how valuable different skills are.",
+      "q": "His skills are simply much more valuable.",
+      "p": "Alternative to an Axiom",
+      "e": "A jumbo jet pilot earns about 40 times what a checkout clerk does, not because he holds her in thrall like a warlord."
+     },
+     {
+      "t": "Flat incomes mean one of three failures",
+      "l": "If productivity spreads out but incomes don't, then innovation has stopped, top creators have quit, or they aren't being paid.",
+      "b": "Technology spreads productivity apart faster and faster. If incomes stay flat anyway, one of three things must be true:\n- (a) technical progress has stopped\n- (b) the people who would create the most wealth aren't doing it\n- (c) they're doing it without being paid for it\n\nThe first two are plainly bad. Graham invites doubters to live for a year on what a Frankish nobleman had in the year 800. That leaves only (c): people working 20-hour days to build something like the Apple computer, then keeping no more after tax than a 9 to 5 salary."
+     },
+     {
+      "t": "Only fun work gets done for free",
+      "l": "People will do exciting creative work without pay, but not the dull work that makes up most of wealth creation.",
+      "b": "Programmers will write an operating system for free. Nobody volunteers to install it, answer support calls or train customers. Graham estimates that at least 90% of the work even at the most high-tech companies is of this second, unexciting kind, and it slows sharply when people can't keep what they earn.",
+      "q": "Will people create wealth if they can't get paid for it? Only if it's fun.",
+      "p": "Alternative to an Axiom"
+     },
+     {
+      "t": "Switch the reward on and off, wealth follows",
+      "l": "History repeatedly tested what happens when people can or can't keep what they make, and wealth creation tracks it like noise tracks a fan.",
+      "b": "If a noise stops every time you switch a fan off and starts when you switch it on, you conclude the fan causes it. History offers the same experiment:\n- Northern Italy in 800, off (warlords would steal it). In 1100, on.\n- Central France in 1100, off (still feudal).\n- England in 1800, on. England in 1974, off (a 98% tax on investment income). The US in 1974, on.\n- A twin study: West Germany on, East Germany off.\n\nThere is some lag, since it takes about a generation to change how people work. But without the emotional baggage around wealth, nobody would doubt the cause.",
+      "q": "In every case, the creation of wealth seems to appear and disappear like the noise of a fan as you switch on and off the prospect of keeping it.",
+      "p": "Alternative to an Axiom"
+     },
+     {
+      "t": "Absolute poverty is what to avoid",
+      "l": "Being the poorest in a rich society beats being the richest in a poor one, so relative poverty is the lesser evil.",
+      "b": "Graham would rather be materially much better off but near the bottom than at the top of a society worse off than his own. With children, he says, choosing otherwise would arguably be immoral. If the evidence means a society must have either large income gaps or widespread hardship, choose the gaps.",
+      "q": "It's absolute poverty you want to avoid, not relative poverty.",
+      "p": "Alternative to an Axiom"
+     },
+     {
+      "t": "The rich matter for what they build",
+      "l": "Society needs people who get rich, not for the jobs their spending creates, but for the things they had to make to get rich.",
+      "k": "join",
+      "b": "The pieces close the case. Gaps aren't bad by definition. Flat incomes in an innovating world mean creators go unpaid. Unpaid creators do only the fun part. History shows wealth vanishes when the reward is switched off. And absolute poverty is the real harm to avoid.\n\nSo the value of the rich isn't trickle-down spending. It's that, in a society where you get rich by making what people want, getting rich means having made something that leaves everyone better off.",
+      "q": "I'm saying that he'll make you a tractor to replace your horse.",
+      "p": "Alternative to an Axiom",
+      "e": "Henry Ford won't hire you as a waiter at his party, but he'll sell you a car that changes how you live and work."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

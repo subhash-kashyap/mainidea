@@ -1,0 +1,199 @@
+{
+ "slug": "pg-persistence",
+ "title": "The Right Kind of Stubborn",
+ "author": "Paul Graham",
+ "year": "2024",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, July 2024. It has no page numbers, so quotes are cited as \"main text\" or by endnote number.",
+  "url": "https://paulgraham.com/persistence.html"
+ },
+ "tree": {
+  "t": "Good stubbornness clings to goals, not methods",
+  "l": "Persistent people won't give up on where they're going but happily change how they get there, while obstinate people refuse to change their ideas at all.",
+  "b": "Graham asks whether \"persistent\" and \"obstinate\" are just the same behavior, labeled afterwards by whether it worked. He argues they really are different.\n\nObstinacy is a simple reflex that resists every change. Persistence is a rare mix of five qualities that keeps you pushing toward a goal while you keep revising the route.",
+  "q": "The persistent are attached to the goal. The obstinate are attached to their ideas about how to reach it.",
+  "p": "main text",
+  "e": "A founder who refuses to give up on helping small shops take payments, but drops three product designs along the way, is persistent. One who insists the first design must work is obstinate.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this after years of talking to determined founders and noticing that some struck him as determined and others as just stubborn.",
+    "k": "context",
+    "b": "As a startup investor, Graham meets a lot of people who won't quit. After some conversations he thought \"that guy is determined,\" after others \"that guy is stubborn,\" and he felt the difference wasn't only about who seemed right.\n\nHe admits everyday language barely separates the two. He chose to stretch the word \"persistent\" to mean the good kind of stubbornness rather than invent a new word."
+   },
+   {
+    "t": "They are truly different behaviors",
+    "l": "Persistence and obstinacy look alike because both are hard to stop, but the people doing them act differently in the moment.",
+    "c": [
+     {
+      "t": "The hindsight worry",
+      "l": "If the only difference were being right in the end, the advice \"be persistent, not obstinate\" would be useless.",
+      "b": "Maybe we just call people persistent when they win and obstinate when they lose. If so, there would be nothing to learn. You can't act on \"be right rather than wrong.\" Only if the two are different kinds of behavior is it worth pulling them apart.",
+      "q": "Telling someone to be persistent rather than obstinate would just be telling them to be right rather than wrong, and they already know that.",
+      "p": "main text"
+     },
+     {
+      "t": "Listening is the giveaway",
+      "l": "Persistent people get most interested when you point out a problem, while obstinate people tune you out.",
+      "b": "Graham's example is the Collison brothers, founders of Stripe. They are as determined as anyone, yet they listen to criticism with an \"almost predatory intensity,\" because if their boat has a hole, they want to know.\n\nThe obstinate go glassy-eyed and answer like ideologues defending doctrine. In a note Graham allows that obstinacy can win in some fields, like politics. It fails wherever you have to pass outside tests.",
+      "q": "They're never more engaged than when you disagree with them.",
+      "p": "main text",
+      "e": "Tell a persistent founder their pricing seems wrong and they ask ten follow-up questions. Tell an obstinate one and they repeat why their pricing is right."
+     },
+     {
+      "t": "Engine versus rudder",
+      "l": "The persistent can't be slowed down, the obstinate can't be steered.",
+      "b": "Both boats are hard to stop, but for different reasons. The persistent boat has an engine that won't throttle back. The obstinate boat has a rudder stuck in place.\n\nGraham adds that even a persistent person's rudder resists turning a little, because changing direction always costs something.",
+      "q": "The persistent are like boats whose engines can't be throttled back. The obstinate are like boats whose rudders can't be turned.",
+      "p": "main text"
+     },
+     {
+      "t": "Same refusal to stop, different target",
+      "l": "Both refuse to quit, but one refuses to quit the destination and the other refuses to change course.",
+      "k": "join",
+      "b": "The hindsight worry turns out to be wrong. The difference shows in behavior: whether someone listens tells you whether their stubbornness sits on the engine or on the rudder. That gives a real distinction you can see before the outcome is known."
+     }
+    ]
+   },
+   {
+    "t": "Obstinacy is a primitive reflex",
+    "l": "Obstinacy is a simple, built-in resistance to changing your mind that helps in easy situations and hurts on hard problems.",
+    "c": [
+     {
+      "t": "Simple problems hide the difference",
+      "l": "When there's only one way to solve something, persistence and obstinacy both just say \"don't quit,\" so they look identical.",
+      "b": "Graham pictures a problem as a **decision tree**: big choices at the top, small choices branching below. With only one path, the only decision is whether to give up, and both kinds of stubbornness agree. Popular stories assume simple problems like this, which is why they blur the two.\n\nOn complicated problems the difference appears. The persistent care a lot about the high branches and little about the low ones. The obstinate defend every branch equally.",
+      "q": "the obstinate spray \"don't give up\" indiscriminately over the whole tree.",
+      "p": "main text"
+     },
+     {
+      "t": "Stuck on the first, worst ideas",
+      "l": "Because the obstinate won't revise, they stay attached to their earliest ideas, which are the ones made with the least knowledge.",
+      "b": "Your first plan comes before you've learned anything from actually doing the work. So people who never update aren't just stuck on details. They're stuck on the details most likely to be wrong.",
+      "q": "they'll tend to be attached to their first ideas about how to solve a problem, even though these are the least informed by the experience of working on it.",
+      "p": "main text"
+     },
+     {
+      "t": "It comes from within, not the situation",
+      "l": "Obstinacy is a personality trait, not a panic reaction to being in over your head.",
+      "b": "Graham first guessed that obstinate people are just overwhelmed, grabbing ideas like handholds on a rolling ship. The test fails both ways. Give the Collisons a harder problem and they'd get *more* open, not less. Give obstinate people an easier one and they stay obstinate. So the cause must be inside the person."
+     },
+     {
+      "t": "A kind of induced stupidity",
+      "l": "Refusing to change your ideas makes you act dumber and dumber as evidence against you piles up.",
+      "b": "Obstinacy isn't the same as stupidity, but the two are close. It is a way of not giving up that requires no thinking about tradeoffs. You just dig in your heels, and up to a point that even works.",
+      "q": "A reflexive resistance to changing one's ideas becomes a sort of induced stupidity as contrary evidence mounts.",
+      "p": "main text"
+     },
+     {
+      "t": "The right amount isn't zero",
+      "l": "A quick, unthinking \"I won't give up\" after a setback is useful because it stops panic, like the body's emergency energy system.",
+      "b": "Graham compares the two to our two kinds of respiration. **Anaerobic** respiration is ancient and crude, but it powers a sudden leap away from danger. **Aerobic** respiration is the more advanced, sustained kind. Obstinacy is the anaerobic burst, persistence the long-run engine.\n\nIn a note he lists how the obstinate sometimes win anyway: by luck, or when their stubbornness cancels out someone else's error, such as a leader whose cautious advisers always underestimate the odds.",
+      "q": "The optimal amount of obstinacy is not zero.",
+      "p": "main text",
+      "e": "A sprinter's first burst runs on anaerobic energy, but nobody runs a marathon that way."
+     },
+     {
+      "t": "A good first reflex, a bad strategy",
+      "l": "Obstinacy is cheap, built in and fine for simple problems, but the more of it you have, the less likely you are to solve hard ones.",
+      "k": "join",
+      "b": "Simple problems hide it, and it clings to the least informed ideas. It comes from personality, not circumstance, and it makes people act stupider as evidence mounts. Yet as a first reaction it prevents panic. So persistence and obstinacy aren't opposites on a single scale. Obstinacy is the primitive layer, and persistence is something more complex built for harder problems."
+     }
+    ]
+   },
+   {
+    "t": "Persistence is built from five qualities",
+    "l": "Real persistence combines energy, imagination, resilience, good judgement and a focus on a goal.",
+    "c": [
+     {
+      "t": "Energy and imagination feed each other",
+      "l": "The persistent keep trying new things, which takes both the drive to try and the ideas to try.",
+      "b": "Graham stresses that the persistent *persist* rather than merely *resist*. To keep trying things, you need to keep thinking of things to try. Each quality makes the other stronger.\n\nIn a note he says that energy and imagination alone give you the usual caricature of an artist or poet. Solving hard problems takes more.",
+      "q": "Energy creates demand for the ideas produced by imagination, which thus produces more, and imagination gives energy somewhere to go.",
+      "p": "main text"
+     },
+     {
+      "t": "Resilience protects morale, not opinions",
+      "l": "Resilient people don't get crushed by setbacks, but they still let setbacks change their minds.",
+      "b": "Big problems always bring setbacks, so without resilience you can only do good work on a small scale. This is where people confuse resilience with obstinacy. Resilience keeps your spirits from being knocked down. It doesn't stop the evidence from changing your plans.",
+      "q": "Resilience means setbacks can't change your morale, not that they can't change your mind.",
+      "p": "main text"
+     },
+     {
+      "t": "Good judgement decides what to drop",
+      "l": "Persistence often means changing your mind, and good judgement tells you when.",
+      "c": [
+       {
+        "t": "Bet on expected value",
+        "l": "The persistent are rational: they weigh how likely something is to work against how much it would be worth.",
+        "b": "**Expected value** means the payoff multiplied by the chance of getting it. A long shot with a huge payoff can be worth more than a safe bet with a small one. Thinking this way, not recklessness, is what lets the persistent take on projects that will probably fail."
+       },
+       {
+        "t": "Choose the top problem by love",
+        "l": "At the very top of the tree, picking between equally promising problems, the persistent go with what they love, and that works out.",
+        "b": "They even sort projects into deliberately wide bands of expected value so the one they want still qualifies. Graham thinks this is fine for two reasons. People work harder on problems they love. And our tastes aren't random: we often love a problem because we've unconsciously noticed it matters more than others think.",
+        "q": "When we love a problem that other people don't, it's often because we've unconsciously noticed that it's more important than they realize.",
+        "p": "main text"
+       },
+       {
+        "t": "Rational below, personal at the top",
+        "l": "Judgement prunes the lower branches coldly, while the top branch is held by preference and love.",
+        "k": "join",
+        "b": "Expected value lets the persistent drop any lower-level idea that stops paying off. Love picks the top-level problem and supplies the drive to stick with it. Together they explain how someone can be both very flexible and very hard to stop."
+       }
+      ]
+     },
+     {
+      "t": "Aim at a goal of the right size",
+      "l": "Effort needs a target that's specific enough to tell you what to do today but broad enough to catch nearby discoveries.",
+      "b": "\"Do something great\" sounds like the ultimate motivator, but it includes so much that it never tells you what to do next. Too narrow a goal can make you miss a breakthrough right beside what you were looking for.\n\nIn a note Graham advises beginners to start small. If the goal is too broad you go nowhere, but a small goal at least gets you moving, and you can widen it once you are.",
+      "q": "Not too specific, or you might miss a great discovery adjacent to what you're searching for, but not too general, or it won't work to motivate you.",
+      "p": "main text",
+      "e": "\"Make education better\" won't tell you what to build on Monday. \"Help kids learn fractions with a game\" will, and you can widen it later."
+     },
+     {
+      "t": "Pushed by drive, steered by thought",
+      "l": "Energy and resilience push you toward the goal, while imagination finds routes and judgement picks the best ones.",
+      "k": "join",
+      "b": "Energy and imagination generate attempts. Resilience keeps morale up through failures. Judgement drops low-level ideas when their expected value falls. The goal gives all of it a direction. The result looks like obstinacy from outside, because you don't give up, but it works in a completely different way.",
+      "q": "you're driven toward a goal by energy and resilience, through paths discovered by imagination and optimized by judgement.",
+      "p": "main text"
+     }
+    ]
+   },
+   {
+    "t": "Rare, and it gets magical results",
+    "l": "Because persistence needs five qualities at once and obstinacy needs none, the right kind of stubborn is much rarer and works much better.",
+    "k": "join",
+    "b": "Seeing the two as truly different behaviors, one a primitive reflex and the other a complex structure, explains both why good stubbornness is uncommon and why it succeeds where the bad kind fails.",
+    "c": [
+     {
+      "t": "Anyone can be obstinate",
+      "l": "Obstinacy takes no skill at all, and the people least able to think are often the best at it.",
+      "b": "Obstinacy is so simple that animals have it. It needs no imagination, no weighing of options, just refusal.",
+      "q": "Anyone can do obstinacy. Indeed, kids and drunks and fools are best at it.",
+      "p": "main text"
+     },
+     {
+      "t": "Few have all five at once",
+      "l": "Each of the five qualities is uncommon, and having enough of every one of them is far rarer.",
+      "b": "Energy and imagination together are already rare. Adding resilience, judgement and a well-sized goal narrows the group much further. That scarcity is why the wrong kind of stubbornness is so much more common than the right kind."
+     },
+     {
+      "t": "Flexible on the path, unshakable on the goal",
+      "l": "The rare people who combine all five give way on any small point but keep pushing toward their chosen aim, and that is what solves hard problems.",
+      "k": "join",
+      "b": "Obstinacy's simplicity makes it common and weak. Persistence's complexity makes it scarce and strong. The payoff of telling them apart is knowing what to build in yourself: hold the top of the decision tree, and let everything below it bend to the evidence."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

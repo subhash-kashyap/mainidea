@@ -1,0 +1,200 @@
+{
+ "slug": "pg-founders",
+ "title": "What We Look for in Founders",
+ "author": "Paul Graham",
+ "year": "2010",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2010, written for Forbes. No page numbers; citations name the essay's numbered sections.",
+  "url": "https://paulgraham.com/founders.html"
+ },
+ "tree": {
+  "t": "Founders win on character, not raw IQ",
+  "l": "Once a founder is smart enough, what decides success is character: stubborn but flexible drive, an inventive rule-bending mind, and a strong bond with co-founders.",
+  "b": "Paul Graham runs Y Combinator (YC), a program that funds very early startups. He expected the best founders to be the smartest ones. Experience taught him otherwise.\n\nHe lists five qualities: determination, flexibility, imagination, naughtiness and friendship. They group into three things: how you push through obstacles, how you think, and who you build with.",
+  "q": "as long as you're over a certain threshold of intelligence, what matters most is determination.",
+  "p": "Section 1, Determination",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2010 for Forbes, drawing on five years of picking founders at Y Combinator.",
+    "b": "Forbes asked him what qualities YC looks for in founders. The print edition cut the last item, friendship, for lack of space. Each quality comes with a real YC company as an example.",
+    "k": "context"
+   },
+   {
+    "t": "Drive that bends but never stops",
+    "l": "Founders need to refuse to quit while staying willing to change course.",
+    "c": [
+     {
+      "t": "Determination matters most",
+      "l": "Of all the qualities, sheer refusal to be stopped turned out to be the most important.",
+      "c": [
+       {
+        "t": "Intelligence is a threshold, not the edge",
+        "l": "You need to be smart enough, but beyond that more brains matter less than more grit.",
+        "b": "YC started out believing the Silicon Valley myth that intelligence is the key trait. They found that being clever only gets you in the door. Above that bar, the founders who keep going beat the founders who are slightly smarter."
+       },
+       {
+        "t": "Startups are a long run of obstacles",
+        "l": "Founders hit setback after setback, so they can't be people who get discouraged easily.",
+        "b": "Startups that depend on deals with big companies face a special kind of resistance. Big, slow organisations can seem to be ignoring a small company out of existence."
+       },
+       {
+        "t": "Persistence wears down even bureaucracies",
+        "l": "A founder who simply won't go away eventually gets what he asks for.",
+        "q": "when Bill Clerico starts calling you, you may as well do what he asks, because he is not going away.",
+        "p": "Section 1, Determination",
+        "e": "WePay, a payments startup, had to negotiate endlessly with big financial firms and got through by never letting up.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Flexibility about the plan",
+      "l": "The goal stays fixed, but the founder must be ready to change the dream itself.",
+      "c": [
+       {
+        "t": "Not \"never give up on your dreams\"",
+        "l": "Clinging to your original vision is the wrong kind of determination.",
+        "b": "Graham warns against the kind of determination that the slogan \"don't give up on your dreams\" suggests. Refusing to change the plan is stubbornness, not persistence."
+       },
+       {
+        "t": "The startup world is unpredictable",
+        "l": "No one can foresee what will work, so plans have to change as you learn.",
+        "q": "The world of startups is so unpredictable that you need to be able to modify your dreams on the fly.",
+        "p": "Section 2, Flexibility"
+       },
+       {
+        "t": "Switching ideas fast can pay off",
+        "l": "A founder who drops a bad idea quickly can still land on a good one in time.",
+        "b": "Daniel Gross applied to YC with a weak e-commerce idea. YC said they'd fund him if he did something else, and he agreed on the spot. He tried two more ideas before settling on Greplin, worked on it only a couple of days before Demo Day, and still drew a lot of investor interest.",
+        "q": "He always seems to land on his feet.",
+        "p": "Section 2, Flexibility",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Be a running back",
+      "l": "Like a football runner, keep heading for the goal while dodging sideways or even backwards.",
+      "b": "Determination supplies the direction and flexibility supplies the path. Without determination, flexibility is just drifting. Without flexibility, determination is just running into walls.",
+      "q": "He's determined to get downfield, but at any given moment he may need to go sideways or even backwards to get there.",
+      "p": "Section 2, Flexibility",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A mind free of convention",
+    "l": "The intelligence that counts is the kind that invents surprising ideas and ignores pointless rules.",
+    "c": [
+     {
+      "t": "Imagination beats quick problem-solving",
+      "l": "Coming up with surprising new ideas matters more than solving set puzzles fast.",
+      "c": [
+       {
+        "t": "Good startup ideas look bad at first",
+        "l": "The ideas that turn into great companies usually seem foolish when you first hear them.",
+        "q": "In the startup world, most good ideas seem bad initially.",
+        "p": "Section 3, Imagination"
+       },
+       {
+        "t": "Obvious ideas are already taken",
+        "l": "If an idea were clearly good, someone would already be working on it.",
+        "b": "This is why speed at solving known problems isn't enough. The open opportunities are the ones most people have dismissed, so a founder has to be able to see value where others see nonsense."
+       },
+       {
+        "t": "Aim for just the right craziness",
+        "l": "The best ideas sit on the right side of crazy: odd enough to be untaken, sound enough to work.",
+        "e": "YC thought Airbnb was too crazy, since few people would want to stay in strangers' homes. It turned out to be a huge success.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "A naughty streak",
+      "l": "The best founders are good people who enjoy breaking rules that don't really matter.",
+      "c": [
+       {
+        "t": "Serious about the big moral questions",
+        "l": "The most successful founders are usually good people who care about getting what really matters right.",
+        "b": "Graham stresses that this is not about being unethical. On the questions with real moral weight, these founders want to do the right thing."
+       },
+       {
+        "t": "A pirate's gleam, not a halo",
+        "l": "They don't care about politeness and proprieties, which makes them naughty rather than evil.",
+        "b": "They aren't goody two-shoes. Graham picks the word *naughty* on purpose: a playful disregard for convention, with no wish to harm anyone."
+       },
+       {
+        "t": "Break the rules that don't matter",
+        "l": "They delight in bending trivial rules while keeping the ones that matter.",
+        "q": "They delight in breaking rules, but not rules that matter.",
+        "p": "Section 4, Naughtiness",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Naughtiness may just be imagination",
+      "l": "Seeing ideas others miss and seeing rules others accept as optional may be the same gift.",
+      "b": "Graham says naughtiness might be redundant, already implied by imagination. Both come from not taking the existing way of doing things as fixed. One questions what products should exist, the other questions what you're allowed to do.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Co-founders who are real friends",
+    "l": "Startups need two or three founders who genuinely like each other and work well together.",
+    "c": [
+     {
+      "t": "Going solo is hard",
+      "l": "Looking at the evidence, very few big startup successes had just one founder.",
+      "b": "Most of the big successes Graham has seen had two or three founders. He presents this as something observed, not a theory."
+     },
+     {
+      "t": "Startups test every weak bond",
+      "l": "The stress of a startup will tear apart any founder relationship that can be torn.",
+      "q": "Startups do to the relationship between the founders what a dog does to a sock: if it can be pulled apart, it will be.",
+      "p": "Section 5, Friendship"
+     },
+     {
+      "t": "Old friends can read each other's minds",
+      "l": "Founders with a deep shared history argue without leaving tension behind.",
+      "e": "Emmett Shear and Justin Kan of Justin.tv had known each other since second grade. Graham never sensed unresolved tension between them.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Bet on the founders, not the idea",
+    "l": "Since ideas change and look crazy at first, YC judges the people and the character they've already shown.",
+    "c": [
+     {
+      "t": "Fund people even when the idea looks wrong",
+      "l": "YC sometimes backs founders it loves despite doubting their idea.",
+      "b": "Airbnb's founders had kept themselves going by selling breakfast cereal branded for Obama and McCain during the 2008 election. That showed determination and imagination in one stunt, and it sold YC on them.",
+      "q": "We funded them because we liked the founders so much.",
+      "p": "Section 3, Imagination"
+     },
+     {
+      "t": "Ask for stories of beating the system",
+      "l": "YC's application asks about a time the applicant hacked something to their advantage.",
+      "b": "YC asked Sam Altman of Loopt, one of its most successful alumni, what question would find more people like him. He suggested asking about a time they had hacked something, meaning beating the system, not breaking into computers. It became one of the answers YC weighs most."
+     },
+     {
+      "t": "Past behaviour reveals character",
+      "l": "What founders have already done shows whether they're unstoppable, adaptable, original and loyal.",
+      "b": "The idea will probably change, as Greplin's and Airbnb's show. The people won't. So the five qualities are best judged from evidence: the cereal boxes, the hacked systems, the friendship since childhood.",
+      "k": "join"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,290 @@
+{
+ "slug": "pg-start",
+ "title": "How to Start a Startup",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2005, from a talk at the Harvard Computer Society. It has no page numbers, so citations give the essay's section headings (Introduction, The Idea, People, What Customers Want, Raising Money, Not Spending It, Should You?).",
+  "url": "https://paulgraham.com/start.html"
+ },
+ "tree": {
+  "t": "Startup success takes three doable things",
+  "l": "A startup that starts with good people, makes something customers want and spends very little will probably succeed, and none of that needs genius.",
+  "b": "Graham says most failed startups fail at one of three things: the people, the product, or the spending. Get all three right and you will **probably** succeed.\n\nThe hopeful part is that each one is hard but ordinary. Startups usually make their founders rich, so if startups are doable, getting rich is doable too.",
+  "q": "There is no magically difficult step that requires brilliance to solve.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham co-founded Viaweb, an online store builder sold to Yahoo, and turned what he learned into a talk for Harvard students.",
+    "k": "context",
+    "b": "In 1995 Graham was a Lisp programmer. The company he consulted for was in trouble, and few others used Lisp, so starting his own company seemed the only way to keep using the language he loved.\n\nViaweb launched in 1996 and was bought by Yahoo. The essay came out in 2005, the year he started Y Combinator to fund young founders."
+   },
+   {
+    "t": "Ideas are cheap, people are not",
+    "l": "The starting idea matters far less than the people who will keep reworking it.",
+    "c": [
+     {
+      "t": "You only need an idea that doesn't suck",
+      "l": "Most existing technology is so bad that simply doing it well is enough of an idea.",
+      "b": "Google's plan was just a search site that worked: index more of the Web, rank by links, keep pages clean. Graham names dating sites as another field run on a lazy model, built around database matching rather than how people actually meet.",
+      "q": "look at something people are trying to do, and figure out how to do it in a way that doesn't suck.",
+      "p": "The Idea"
+     },
+     {
+      "t": "Ideas can't be handed over",
+      "l": "An idea is a starting question for the people who had it, not a finished plan someone else can carry out.",
+      "b": "Investors won't even sign a nondisclosure agreement to hear an idea, which shows its market price. Plans also change on the way: Microsoft first meant to sell programming languages, and its real business came five years later when IBM dropped it in their lap.",
+      "e": "Pitch a 'secret' idea to a venture firm on condition they sign an NDA, and most will tell you to get lost."
+     },
+     {
+      "t": "Hire animals",
+      "l": "Look for people who take their work a little too seriously, past professional and into obsessive.",
+      "b": "Picture the person and say 'so-and-so is an animal.' If you laugh, they aren't. For programmers Graham added three checks: are they really smart, do they get things done, and can you stand them?\n\nThe last check filters out few people, because the ones with attitude are mostly not that smart. Really smart people feel free to say 'I don't know' and 'Maybe you're right.'",
+      "q": "someone who does what they do so well that they pass right through professional and cross over into obsessive.",
+      "p": "People",
+      "e": "A hacker who stays up till 4 AM rather than go to bed with a bug left in the code."
+     },
+     {
+      "t": "Two to four founders, friends, hackers among them",
+      "l": "Start with a small group of people you already know, and make sure some of them can build the technology.",
+      "b": "A few days of friendship tells you more than any interview, which is why startups grow up around universities, where smart people meet. Don't schmooze. Work on your own projects with people you like.\n\nOne founder bears too much weight alone. Too many founders let arguments harden into factions. Business people hiring hackers can't tell good ones from bad, so for them it's roulette.",
+      "q": "You don't want mere voting; you need unanimity.",
+      "p": "People"
+     },
+     {
+      "t": "Business is not a mystery",
+      "l": "The business side of a startup is common sense that people knew before business schools existed.",
+      "b": "Graham avoided business out of distaste and built up a *protective incompetence*, pretending to be bad at something so others do it for you. Forced to run Viaweb, he found business neither hard nor boring.\n\nThe Forbes 400 backs him up: few MBAs near the top, many technical people. Learning to program is a better two-year investment than an MBA.",
+      "q": "You just try to get people to pay you for stuff.",
+      "p": "People"
+     },
+     {
+      "t": "Good people can fix bad ideas",
+      "l": "Obsessive, smart, close-knit founders who can build and can sell will repair whatever idea they start with.",
+      "k": "join",
+      "b": "Since the idea is only a starting question, everything rides on who keeps asking it. The animals do the work, the small group of friends can agree fast, the hackers know what is technically possible, and dropping the fear of business means nothing is left to outsiders.",
+      "q": "Good people can fix bad ideas, but good ideas can't save bad people.",
+      "p": "The Idea"
+     }
+    ]
+   },
+   {
+    "t": "Make something customers want",
+    "l": "Nearly every startup that dies does so because people didn't want what it made.",
+    "c": [
+     {
+      "t": "Great products don't die",
+      "l": "Behind 'ran out of funding' usually lies a product nobody wanted.",
+      "b": "Think of restaurants: about a quarter fail in their first year, yet it's hard to name one with really good food that closed. Great food survives bad service and a bad location.\n\nRunning out of money is only the immediate cause of death. Startups can't raise more because the product is a dog, or looks like it will never be finished.",
+      "q": "But can you think of one that had a massively popular product and still failed?",
+      "p": "What Customers Want"
+     },
+     {
+      "t": "Prototype first, then follow reactions",
+      "l": "Your first plan is almost certainly wrong, and only building it shows you where.",
+      "b": "The opposite is the *Hail Mary* strategy: plan carefully, hire engineers, and find a year and two million dollars later that nobody wants the result.\n\nViaweb expected to sell to Web consultants and catalog companies. The consultants disliked software that made them easy to fire, and catalog managers saw the Web as extra work. The real users were small merchants, so Viaweb turned toward them.",
+      "q": "The only way to make something customers want is to get a prototype in front of them and refine it based on their reactions.",
+      "p": "What Customers Want"
+     },
+     {
+      "t": "Ease of use multiplies sales",
+      "l": "Making software a bit easier to use can bring in far more customers than the improvement seems to deserve.",
+      "b": "Hackers are so used to computers they forget how frightening software is to normal people. Stephen Hawking's editor told him every equation would halve his book's sales. Making things easier rides that curve the other way.",
+      "q": "A 10% improvement in ease of use doesn't just increase your sales 10%. It's more likely to double your sales.",
+      "p": "What Customers Want"
+     },
+     {
+      "t": "Watch users who aren't like you",
+      "l": "Software sold for money is usually for people unlike the founders, so you have to go and watch them.",
+      "b": "Viaweb used trade shows as research, building real stores in front of visitors and watching them work. Software made for people like the founders tends to end up open source.\n\nThe best openings are where things are worst, such as corporate IT. Graham suggests spending a couple of weeks watching how a mid-sized, non-technical company uses computers.",
+      "e": "Asking 'what do people who are not like me want from technology?' is itself a way to find startup ideas."
+     },
+     {
+      "t": "Start small and cheap, at the low end",
+      "l": "Sell simple, inexpensive products to smaller customers, because that end of the market eventually swallows the rest.",
+      "b": "You can out-build a giant like Oracle but not outsell its salesmen, so aim at small firms. Cheap products also get more powerful faster than powerful products get cheaper, so the low end rises like water and squeezes the high end against the ceiling.\n\nSun did it to mainframes, Microsoft Word to desktop publishing, Henry Ford to earlier carmakers. Let anyone get under you and you are in their sights.",
+      "q": "In technology, the low end always eats the high end.",
+      "p": "What Customers Want"
+     },
+     {
+      "t": "Understanding users is what sinks or saves you",
+      "l": "Someone among the founders must truly understand users, or the startup will build the wrong thing.",
+      "k": "join",
+      "b": "Each part is a way of finding out what people need. Failure starts with unwanted products, prototypes show where you're wrong, ease of use is what outsiders need most, watching shows it directly, and the low end is where needs go unmet. Hackers can do this as well as business people. If nobody on the team can, learn it or find a co-founder who can.",
+      "q": "That is the single most important issue for technology startups, and the rock that sinks more of them than anything else.",
+      "p": "People"
+     }
+    ]
+   },
+   {
+    "t": "Raise money to improve your odds",
+    "l": "Taking investment is a tedious, not mysterious, way to buy a better chance of success.",
+    "c": [
+     {
+      "t": "A startup is pass/fail",
+      "l": "You get rich by making success more likely, not by keeping the biggest share of stock.",
+      "b": "Self-funding usually means starting as a consulting firm, and switching from that to a product company is hard. Giving up stock for something that improves your odds is usually a good trade.",
+      "q": "Financially, a startup is like a pass/fail course.",
+      "p": "Raising Money"
+     },
+     {
+      "t": "Seed money comes fast from angels",
+      "l": "The first few tens of thousands come from rich individuals who decide quickly and want only a short plan.",
+      "b": "*Seed capital* pays expenses while you build a prototype. *Angels* are individual investors, often people who got rich from technology. A business plan at this stage is just what you plan to do, how you'll make money, and who you are, written in a couple of hours.",
+      "e": "Viaweb began with $10,000 from a friend, Julian, who also gave legal help, business advice and an introduction to their next investors."
+     },
+     {
+      "t": "Split stock carefully and check IP history",
+      "l": "When you form the company, divide shares fairly and make sure nobody's past contracts claim your work.",
+      "b": "Stock splits tend to be set in stone, so try hard to get them right. Have every founder agree that their ideas belong to the company and that it is their only job.\n\nViaweb nearly died when, mid-acquisition, a team member turned out to have signed his ideas over to the giant company paying for his grad school. Investors circled, the buyer backed out, and only luck saved them.",
+      "q": "When everyone feels they're getting a slightly bad deal, that they're doing more than they should for the amount of stock they have, the stock is optimally apportioned.",
+      "p": "Raising Money"
+     },
+     {
+      "t": "Valuation is a bet, not a measurement",
+      "l": "An early company's value includes its ideas and all its future work, not just the code written so far.",
+      "b": "Offering x percent for y dollars implies a value for the whole company. Graham thought a couple thousand lines of code couldn't be worth millions. He missed that the price also covered ideas that proved right and years of work still to come.",
+      "q": "There is no rational way. At this stage the company is just a bet.",
+      "p": "Raising Money"
+     },
+     {
+      "t": "VCs are mostly just money",
+      "l": "Venture firms are slower and stricter than angels, you have more leverage than you think, and their advice is often overrated.",
+      "b": "Approach them early, since they take months. Too much money chases too few good deals, so it's a seller's market. Beware VCs who install a polished 'newscaster' CEO, which is why Viaweb took only angel money and never went public.\n\nTake the most money, soonest, with fewest strings. Talk to many VCs, telling them a lot but not everything.",
+      "q": "Basically, a VC is a source of money.",
+      "p": "Raising Money"
+     },
+     {
+      "t": "Money on terms that keep founders in control",
+      "l": "The point of raising money is to fuel the founders' own plan without giving away the decisions that make it work.",
+      "k": "join",
+      "b": "Treating success as pass/fail justifies selling stock. Quick angels, a clean company setup and a sensible valuation get you funded without disaster. Staying wary of VCs keeps technical decisions with the people who understand the technology."
+     }
+    ]
+   },
+   {
+    "t": "Spend as little as possible",
+    "l": "Investor money isn't wealth, so keep the company cheap in its offices, habits and above all its headcount.",
+    "c": [
+     {
+      "t": "Funding doesn't make you rich",
+      "l": "A rich company has large revenues, and investor money is only a hope of future revenue.",
+      "b": "Build a culture of cheapness. Yahoo's David Filo, with a market cap in the billions, still asked whether Viaweb needed so much expensive disk storage. The model is the grad student, not the law firm. Expensive Aeron chairs marked the Bubble startups playing house with VC money.",
+      "q": "So despite those millions in the bank, you're still poor.",
+      "p": "Not Spending It"
+     },
+     {
+      "t": "Work from an apartment near restaurants",
+      "l": "A cheap apartment in a lively neighborhood beats a corporate office for building software.",
+      "b": "It's easier to program at home than in a cube farm, so make work like home. The best hours come after dinner when the phone stops ringing, so be where people can eat together, talk ideas over and walk back to code. Graham named only a few neighborhoods in Cambridge, Palo Alto and Berkeley.",
+      "q": "Professional means doing good work, not elevators and glass walls.",
+      "p": "Not Spending It"
+     },
+     {
+      "t": "Hiring is the worst thing a company does",
+      "l": "Each hire is a recurring cost that also slows everyone down, so hire only for things you truly can't do yourselves.",
+      "b": "Employees outgrow your space and turn a quick chat into an eight-person meeting. Don't fill boxes on an imagined org chart. People hire anyway because headcount impresses others, even reporters.",
+      "q": "The only reason to hire someone is to do something you'd like to do but can't.",
+      "p": "Not Spending It",
+      "e": "Viaweb had twenty people. Its main competitor, which it regularly beat, had a hundred and forty."
+     },
+     {
+      "t": "Be impressive rather than seem impressive",
+      "l": "Fancy offices, big budgets and big headcounts only look good, while lean companies do better work.",
+      "k": "join",
+      "b": "Remembering you're poor, choosing a scruffy apartment and refusing extra hires are one choice made three times. With equal revenue, the company with fewer people is the more impressive one. Graham compares it to the choice nerds already make in high school.",
+      "q": "the number of your employees is a choice between seeming impressive, and being impressive.",
+      "p": "Not Spending It"
+     }
+    ]
+   },
+   {
+    "t": "More people should start startups",
+    "l": "Many people who would be good at it never try, because it looks scarier than it is.",
+    "b": "Graham only started his company out of necessity, which suggests many capable people are too intimidated.",
+    "q": "There could be ten times more startups than there are, and that would probably be a good thing.",
+    "p": "Should You?",
+    "c": [
+     {
+      "t": "The right founder: a good hacker, 23 to 38",
+      "l": "The ideal founder programs well and is old enough to have seen a real business but young enough for the strain and risk.",
+      "b": "Looking at existing technology and thinking 'don't they realize they should do x?' is both what drives founders and a sign of a good hacker.\n\nBefore 23, you haven't seen a business up close and people won't take you seriously. Graham's year in a bad software company taught him what to avoid. Past 38, stamina fades and risk weighs more, especially with kids."
+     },
+     {
+      "t": "A startup compresses a working life into a few years",
+      "l": "Instead of working at a normal pace for forty years, you work flat out for about four, and might end up with nothing.",
+      "b": "Graham did almost nothing but work for three years. The work was fun about 10% of the time. The total hassle may be no more than an ordinary career, just squeezed together.",
+      "q": "So mainly what a startup buys you is time.",
+      "p": "Should You?"
+     },
+     {
+      "t": "Grad school and startups can coexist",
+      "l": "You can start a company without wrecking an academic career, and a failed startup fails fast enough to go back.",
+      "b": "Two of Viaweb's three original hackers stayed in grad school throughout and got their degrees.",
+      "q": "There are few sources of energy so powerful as a procrastinating grad student.",
+      "p": "Should You?"
+     },
+     {
+      "t": "If you want to do it, do it",
+      "l": "If you are a good hacker of the right age who wants to solve the money problem in one shot, a startup makes sense.",
+      "k": "join",
+      "b": "The right profile, the trade of years for wealth, and the low cost of trying from school add up to a simple test: do you actually want it? If so, nothing about 'business' should stop you."
+     }
+    ]
+   },
+   {
+    "t": "Get big slow, and learn your business",
+    "l": "The three needs meet in one habit: stay small and cheap long enough to learn exactly what your users need.",
+    "k": "join",
+    "b": "Good people, especially hackers who talk to users, do the learning. Making what customers want is the thing being learned. Raising money on your own terms and spending little buy the time to learn it. The founders Graham describes in 'Should You?' are hackers willing to live inside that process for a few years.",
+    "q": "The slower you burn through your funding, the more time you have to learn.",
+    "p": "Not Spending It",
+    "c": [
+     {
+      "t": "Small companies can still change",
+      "l": "While you have few users and staff, you can keep reshaping the product.",
+      "b": "Viaweb ended 1996 with about 70 users and worried about being obscure. That year was really a laboratory, and by its end Viaweb was so far ahead that competitors never caught up. Growing slowly also taught the founders every job in the company.",
+      "q": "Once you get big (in users or employees) it gets hard to change your product.",
+      "p": "Not Spending It"
+     },
+     {
+      "t": "Being first and buying a brand matter little",
+      "l": "In most markets a better product arriving later wins over a brand that arrived first.",
+      "b": "Google arrived in 1998, when search seemed owned by Yahoo, Lycos, Excite and others, and never advertised. Users drifted to the better product. The losers should have spent their ad millions on their software. Unless your product is as interchangeable as vodka, heavy brand advertising signals something is broken.",
+      "q": "spending a lot on brand advertising is a sign of breakage.",
+      "p": "Not Spending It"
+     },
+     {
+      "t": "Early smart users tell you what to build",
+      "l": "The first users who find you on their own are smart, and if you listen they show you how to win, while paying you.",
+      "b": "Graham was a poor salesman but great at support: he knew everything, apologized for bugs and fixed them while the customer was still on the phone. Growth by word of mouth brings exactly the users worth hearing.",
+      "q": "There is nothing more valuable, in the early stages of a startup, than smart users.",
+      "p": "Not Spending It"
+     },
+     {
+      "t": "Put users before advertisers",
+      "l": "Design to please users first and work out the money afterward, even when advertisers pay and users don't.",
+      "b": "Graham adapts a bumper sticker, 'if the people lead, the leaders will follow.' A company that puts anyone else first leaves a gap for a competitor who puts users first.",
+      "q": "get all the users, and the advertisers will follow.",
+      "p": "Not Spending It"
+     },
+     {
+      "t": "Understanding your business beats everything",
+      "l": "The deepest advantage a startup can have is simply understanding its own field better than anyone.",
+      "k": "join",
+      "b": "Staying changeable, ignoring brand races, listening to smart early users and serving users first are all ways of coming to understand the business. You might assume every company understands its own business. Graham, working at Yahoo, saw it treat search as a fading sideline because it was a small share of page views. He argued those views mattered because Web sessions start with them. Google's secret weapon was that it understood search.",
+      "q": "There is nothing more important than understanding your business.",
+      "p": "Not Spending It"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

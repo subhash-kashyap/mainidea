@@ -1,0 +1,489 @@
+{
+ "slug": "pg-greatwork",
+ "title": "How to Do Great Work",
+ "author": "Paul Graham",
+ "year": "2023",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, July 2023. There are no page numbers, so citations name the part of the essay by topic, or the numbered note.",
+  "url": "https://paulgraham.com/greatwork.html"
+ },
+ "tree": {
+  "t": "Great work is a dance with curiosity",
+  "l": "You do great work by following an unusually strong curiosity to the edge of a field you're suited for, spotting the gaps there, and exploring them hard.",
+  "b": "Graham collected what people who did great work in many fields have in common, from painters to physicists. The overlap turned out to be a recipe, not just \"work hard\".\n\nThe recipe covers how to pick the work, how to get to the edge of what's known, how to keep going for years, how to hold yourself to a high standard, and how new ideas actually show up. Each part keeps pointing back to one force, curiosity.",
+  "q": "The whole process is a kind of dance with curiosity.",
+  "p": "closing",
+  "c": [
+   {
+    "t": "A recipe shared across every field",
+    "l": "Graham asked what lists of techniques for great work in many different fields would have in common, and found the overlap had a definite shape.",
+    "k": "context",
+    "b": "The essay is written for very ambitious readers in any field. Graham doesn't define great work precisely. In a note he says it means doing something important so well that you expand people's ideas of what's possible, and that importance is a matter of degree that is often judged only later.\n\nSo he tells readers to develop their interests, try to do something amazing, and leave it to future generations to say if they succeeded.",
+    "q": "it does have a definite shape; it's not just a point labelled \"work hard.\"",
+    "p": "opening"
+   },
+   {
+    "t": "Four steps: field, frontier, gaps, exploration",
+    "l": "Nearly everyone who did great work chose a field, learned enough to reach its edge, noticed gaps there, and explored the promising ones.",
+    "q": "Four steps: choose a field, learn enough to get to the frontier, notice gaps, explore promising ones.",
+    "p": "on the four steps",
+    "c": [
+     {
+      "t": "Pick work you're good at and love",
+      "l": "The work has to suit your natural ability and grip your deep interest. Ambitious people can mostly stop worrying about whether it offers enough scope.",
+      "b": "There are three tests: **aptitude** (you're naturally good at it), **deep interest**, and **scope** for great work. Ambitious people tend to be too cautious about scope already, so the first two are what count.\n\nInterest matters because steps two and four take enormous effort. Graham names three strong motives: curiosity, delight, and the wish to do something impressive. When all three point the same way, they're strongest.",
+      "q": "Interest will drive you to work harder than mere diligence ever could.",
+      "p": "on the four steps"
+     },
+     {
+      "t": "The frontier is full of gaps up close",
+      "l": "Knowledge grows like a fractal, so its edges look smooth from far away but turn out to be full of holes once you get near.",
+      "b": "A **fractal** is a shape that keeps showing new detail the closer you zoom in, like a coastline. Graham's point is that you only see what's missing in a field after you've learned enough to stand right at its edge.",
+      "q": "Knowledge expands fractally, and from a distance its edges look smooth, but once you learn enough to get close to one, they turn out to be full of gaps.",
+      "p": "on the four steps"
+     },
+     {
+      "t": "Noticing gaps fights your brain's tidiness",
+      "l": "Your brain likes to ignore gaps so it can keep a simple picture of the world, so seeing them takes deliberate effort.",
+      "b": "Many discoveries came from questioning something everyone took for granted. Graham compares it to stand-up comedy's \"Did you ever notice...?\", done about serious things. That may be why people often react to a new idea with the first half of a laugh: \"Ha!\"\n\nIf the answers come out strange, that's a good sign. Great work often has a touch of strangeness, though faking it is affectation.",
+      "q": "Many discoveries have come from asking questions about things that everyone else took for granted.",
+      "p": "on the four steps"
+     },
+     {
+      "t": "Chase outliers you can explain precisely",
+      "l": "Bet on ideas everyone else ignores, but only when you can say exactly what they're all missing.",
+      "b": "The second condition is the safeguard. If all you can say is \"they don't get it\", you're drifting toward being a crank. Expertise is what turns a contrarian hunch into a strong bet.",
+      "q": "If you're excited about some possibility that everyone else ignores, and you have enough expertise to say precisely what they're all overlooking, that's as good a bet as you'll find.",
+      "p": "on the four steps"
+     },
+     {
+      "t": "Prying open a new fractal bud",
+      "l": "When suited interest and hard work meet a gap at the frontier, you can find a whole new area of knowledge inside one small crack.",
+      "k": "join",
+      "b": "Aptitude and love get you to the frontier and keep you working. Up close, you see the gaps. Fighting your brain's urge to smooth them over lets you notice them, and expertise tells you which outliers deserve a bet. Together they can open a new branch of knowledge, which Graham calls the big prize.",
+      "q": "You notice a crack in the surface of knowledge, pry it open, and there's a whole world inside.",
+      "p": "on the four steps"
+     }
+    ]
+   },
+   {
+    "t": "You find your work by working",
+    "l": "You can't know what a kind of work is like until you do it, so you have to guess, try things, and follow your interest instead of following a plan.",
+    "q": "The main reason it's hard is that you can't tell what most kinds of work are like except by doing them.",
+    "p": "on figuring out what to work on",
+    "c": [
+     {
+      "t": "Schools pretend you can choose at fourteen",
+      "l": "Education expects you to commit to a field long before you could know what it's really like, so you have to figure this out yourself.",
+      "b": "Because of this, an ambitious person on a great path can look to the system like something has broken. The search is genuinely hard. In a note Graham says you often have to grow along with the problem, and the space of possibilities is every kind of work, known or not yet invented, times every future version of you.\n\nAmbition that comes before interest makes this harder. Ambition that grows out of interest makes it easier.",
+      "q": "when it comes to figuring out what to work on, you're on your own.",
+      "p": "on figuring out what to work on"
+     },
+     {
+      "t": "Work on your own excitingly ambitious projects",
+      "l": "Don't let \"work\" mean only what others assign you. Pick projects that seem excitingly ambitious to you, at whatever level you're at.",
+      "b": "As your taste matures, \"exciting\" and \"important\" come to mean the same thing. Graham's advice is to always keep the excitement.\n\nYou rarely get paid for exactly what you want early on. You can either take a job close to it and push it closer, or do something else and build your own projects on the side.",
+      "e": "At 7 it's huge Lego builds, at 14 teaching yourself calculus, at 21 exploring unanswered questions in physics.",
+      "q": "If you do manage to do great work one day, it will probably be on a project of your own.",
+      "p": "on the four steps"
+     },
+     {
+      "t": "Make yourself a big target for luck",
+      "l": "Biographies show that people often find their work by chance, so try lots of things and follow whatever keeps getting more interesting.",
+      "b": "There's no step-by-step procedure, but drifting and waiting doesn't work either. Try lots of things, meet lots of people, read lots of books, ask lots of questions.\n\n- A field should get more interesting the more you learn. If it doesn't, it's probably not for you.\n- Strange tastes are fine. They're often strong ones, and they point where few have looked.\n- A good sign of fit is liking even the parts others find tedious or scary.\n- Fields aren't people. You owe them no loyalty, so switch if something more exciting turns up.",
+      "q": "So you need to make yourself a big target for luck, and the way to do that is to be curious.",
+      "p": "on figuring out what to work on"
+     },
+     {
+      "t": "Make the thing you yourself want",
+      "l": "The surest way to make something people want is to make what you want, not what an imagined sophisticated audience might want.",
+      "b": "This follows from choosing what excites you. The most exciting story to write is the one you want to read. Your friends probably share your interests, so they become your first audience.\n\nIt's also a trap to talk down to an audience you think is less sophisticated. That can make money, but it isn't the route to great work.",
+      "q": "Write the story you want to read; build the tool you want to use.",
+      "p": "on figuring out what to work on"
+     },
+     {
+      "t": "Stay upwind instead of planning",
+      "l": "Plans only work for goals you can describe in advance, so at each stage do what's most interesting and keeps the most options open.",
+      "b": "Graham calls this **staying upwind**. A sailor upwind can still reach many places downwind. Instead of writing a plan and executing it, you keep a few things constant: work hard, keep it excitingly ambitious, follow interest. Then something good tends to come of it.",
+      "q": "You can win a gold medal or get rich by deciding to as a child and then tenaciously pursuing that goal, but you can't discover natural selection that way.",
+      "p": "on planning"
+     },
+     {
+      "t": "Genuine interest keeps you on course",
+      "l": "If you stick to what you truly find interesting, you're protected from the forces that pull people toward the wrong work.",
+      "k": "join",
+      "b": "Schools won't choose for you, so you choose by doing your own ambitious projects, casting a wide net for luck, making what you want, and keeping options open. All of these are guided by one compass: interest.\n\nThat compass resists pretentiousness, fashion, fear, money, politics, other people's wishes, and impressive frauds. It also cuts through prestige, which lags behind quality. Do anything well enough and you make it prestigious. Competitors should never make you do anything more specific than work harder. Following interest isn't passive, though. It means pushing past rejection and failure, which takes boldness.",
+      "q": "If you're interested, you're not astray.",
+      "p": "on figuring out what to work on"
+     }
+    ]
+   },
+   {
+    "t": "Sustain the work over years",
+    "l": "Great work takes a seemingly unreasonable amount of time, so you need a technique for daily work and you need to look after your morale.",
+    "q": "Great work usually entails spending what would seem to most people an unreasonable amount of time on a problem.",
+    "p": "on consistency",
+    "c": [
+     {
+      "t": "Working has a technique, like sailing",
+      "l": "Inspiration won't carry you all the way, so you have to manage your hours, your starts, your finishes and your focus.",
+      "q": "You don't just put out your sail and get blown forward by inspiration.",
+      "p": "on working",
+      "c": [
+       {
+        "t": "Big blocks of work, then idle walks",
+        "l": "The hardest work may only last four or five hours a day, ideally in one block, and the mind keeps solving problems while you walk or shower.",
+        "b": "Working too hard gives diminishing returns: fatigue makes you stupid and can damage your health. You'll avoid hard tasks if you might be interrupted, so arrange big uninterrupted blocks.\n\nThe off-hours count too. Letting your mind wander often cracks problems a frontal attack couldn't, but only if real work feeds it questions. Avoid distractions that push your work out of the top spot in your mind (love excepted). Graham's ideal setup is an office you walk to and from.",
+        "q": "The daydreaming has to be interleaved with deliberate work that feeds it questions.",
+        "p": "on working"
+       },
+       {
+        "t": "Fib your way past the starting barrier",
+        "l": "Starting is harder than continuing, so it's fine to trick yourself over that first hump, and then to finish what you start.",
+        "b": "Work has an **activation energy**, a starting cost, both each day and for each project. That cost is higher than the effort needed to keep going, so a matching small lie is fair. Graham tells himself he'll \"just read over\" yesterday's work, and five minutes later he's fixing something.\n\nOther permitted lies: underestimating how big a project is, and inflating its importance in your own head. Still, finish things. Much of the best work happens in what was meant to be the last stage.",
+        "q": "Lots of great things began with someone saying \"How hard could it be?\"",
+        "p": "on working"
+       },
+       {
+        "t": "Beware procrastination measured in years",
+        "l": "Putting off an ambitious project year after year is the dangerous kind of procrastination, because it hides behind being busy.",
+        "b": "Skipping a day sets off alarms. Spending years on something else doesn't, because you're working hard, just not on the thing. The fix is to stop now and then and ask: am I working on what I most want to work on? A \"no\" is fine when young and riskier with age.",
+        "q": "When you're procrastinating in units of years, you can get a lot not done.",
+        "p": "on procrastination"
+       },
+       {
+        "t": "Consistency compounds exponentially",
+        "l": "Small daily progress adds up far more than it feels like, because work such as learning and growing an audience builds on itself.",
+        "b": "Learning compounds: the more you know, the easier it is to learn more. Fans bring new fans. The catch is that an exponential curve feels flat at first, so people underrate the early phase. If they saw it as an investment, many more would push through it on purpose.",
+        "e": "A page a day doesn't sound like much, but it's a book a year.",
+        "q": "People who do great things don't get a lot done every day. They get something done, rather than nothing.",
+        "p": "on consistency"
+       },
+       {
+        "t": "Steady days add up to surprising distance",
+        "l": "Focused blocks, easy starts, no years lost and compounding progress together carry you much further than you'd notice day to day.",
+        "k": "join",
+        "b": "Each technique protects the long run. Big blocks and idle walks make each day productive. Small self-tricks get each day and each project started. Asking the big question stops years from slipping away. Compounding then turns many ordinary days into something large.",
+        "q": "When you pause to take stock, you're surprised how far you've come.",
+        "p": "on consistency"
+       }
+      ]
+     },
+     {
+      "t": "Protect morale like a living thing",
+      "l": "On ambitious projects morale is the base of everything, so you have to nurture and defend it on purpose.",
+      "b": "Morale starts with how you see life. Optimists, and people who see themselves as lucky rather than as victims, are more likely to do great work. Pure, hard work can even shelter you from life's other troubles, a productive kind of escapism.",
+      "q": "You have to nurture and protect it like a living organism.",
+      "p": "on morale",
+      "c": [
+       {
+        "t": "Morale and good work feed each other",
+        "l": "High morale helps you do good work, which raises morale, and the same loop can spiral downward when you're stuck.",
+        "b": "Because the direction of the loop matters so much, it can help to switch to easier work when stuck, just to get something done and restart the upward spiral.",
+        "q": "Morale compounds via work: high morale helps you do good work, which increases your morale and helps you do even better work.",
+        "p": "on morale"
+       },
+       {
+        "t": "Setbacks belong to a depth-first search",
+        "l": "Hard problems always involve backtracking, so count setbacks as part of the process instead of letting them pop your morale all at once.",
+        "b": "Graham pictures great work as a **depth-first search**: you go down one path as far as it leads, and if it dead-ends you step back to the last fork and try another. The starting point is the wish to do great work.\n\nSo \"try, try again\" becomes: try again, or back up and then try again. \"Never give up\" becomes: don't back up further than you need to, and never abandon the root. Struggle isn't always bad. Good pain signals effort, bad pain signals damage.",
+        "q": "Never let setbacks panic you into backtracking more than you need to.",
+        "p": "on morale"
+       },
+       {
+        "t": "A small devoted audience is enough",
+        "l": "An audience sustains morale, but its value doesn't grow with its size, so a handful of people who love your work can carry you.",
+        "b": "For a scholar the audience may be peers, for an artist a public. Try not to let middlemen stand between you and them. Going direct is so freeing that it may be worth switching to a nearby kind of work to get it. By the same logic, building tools that let people skip middlemen is probably a good idea.",
+        "q": "If a handful of people genuinely love what you're doing, that's enough.",
+        "p": "on morale"
+       },
+       {
+        "t": "Your people and your body set your energy",
+        "l": "Great colleagues, energizing company, a partner who accepts your work, and a well-kept body all hold your morale up.",
+        "b": "- **Colleagues:** one or two great ones beat a building of pretty good ones. Great work clusters in history. You know you have enough when they surprise you with insights you couldn't reach. Visiting where the best people gather raises both ambition and confidence, and earnest newcomers are usually welcomed.\n- **Energy:** some people raise your energy and some drain it, not always who you'd expect.\n- **Partner:** don't marry someone who treats your work as competition for your attention.\n- **Body:** you think with your body. Exercise, eat and sleep well, avoid the more dangerous drugs. Running and walking are good for thinking.\n\nLarge projects that need many people require you to manage, which takes its own aptitude and interest.",
+        "q": "So work with people you want to become like, because you will.",
+        "p": "on colleagues"
+       },
+       {
+        "t": "Productive beats idle for the ambitious",
+        "l": "With morale protected, the loop keeps turning toward work, and smart, ambitious people who stay productive are happier than they'd otherwise be.",
+        "k": "join",
+        "b": "The upward loop, a calm view of setbacks, a loyal audience, and good people and health all keep you producing. People who do great work aren't necessarily happier than everyone else, but they're happier than they would be if they didn't do it. For the ambitious, not producing is the real danger.",
+        "q": "People who are smart and ambitious but don't achieve much tend to become bitter.",
+        "p": "on morale"
+       }
+      ]
+     },
+     {
+      "t": "Time that feels like engagement, not cost",
+      "l": "Good technique and strong morale let you spend unreasonable time on a problem because the work grips you while you're doing it.",
+      "k": "join",
+      "b": "Technique gets the hours done and compounding. Morale keeps you willing to come back after setbacks. Together they turn years of effort into something you want to do, not a price you pay. Graham says great work doesn't come from slogging for years at things you hate. It comes from steady focus on something you genuinely care about.",
+      "q": "You can't think of this time as a cost, or it will seem too high.",
+      "p": "on consistency"
+     }
+    ]
+   },
+   {
+    "t": "Aim to be the best, earnestly",
+    "l": "Aim at the very best in your field and do the work honestly, without spending energy on seeming a certain way.",
+    "q": "if you don't try to be the best, you won't even be good.",
+    "p": "on taste",
+    "c": [
+     {
+      "t": "Taste tells you what to aim for",
+      "l": "Study the best work in your field until you know what makes it best, because that's your real target.",
+      "b": "Graham offers three reasons aiming for best works better than aiming for good: almost all misses fall short, wanting to be the best is a different kind of ambition, and \"good\" is too vague. Oddly, aiming for best is often easier. It's exciting, freeing and simplifying.\n\nA useful test: would people still care about this in a hundred years? Something that lasts that long is more likely to be genuinely good.",
+      "q": "Until you know which is the best and what makes it so, you don't know what you're aiming for.",
+      "p": "on taste"
+     },
+     {
+      "t": "Style comes from not trying for it",
+      "l": "Just do the best job you can and your work will be distinctive on its own, because chasing a style is affectation.",
+      "b": "**Affectation** means putting on an impressive but fake persona. The fakeness is what shows in the work. Young people feel the pull most because they feel like nobodies, but ambitious projects fix that: succeed and you're the person who did it.\n\nThe positive version is being **earnest**, which includes being **informal**: focusing on what matters rather than how you look. Nerds have an edge here because they spend little effort on seeming anything. Keep the childlike boldness to put things out there rather than offer clever criticism, and risk looking like a fool by sharing ideas.",
+      "q": "Style is doing things in a distinctive way without trying to. Trying to is affectation.",
+      "p": "on style"
+     },
+     {
+      "t": "Intellectual honesty is a source of power",
+      "l": "To see truths others haven't, you need a sharp eye for truth, so lean hard toward admitting your mistakes.",
+      "b": "We learn honesty as an unselfish sacrifice, but for discovery it's a tool. A small push in the opposite direction keeps you honest: be eager to say you were wrong.\n\nIn a note Graham adds that it's only safe to hold beliefs as unquestionable if no evidence could ever disprove them, like a principle with \"should\" in it. Affectation tends to fade with age; dishonesty is more of a character flaw.",
+      "q": "Once you've admitted you were mistaken about something, you're free.",
+      "p": "on earnestness"
+     },
+     {
+      "t": "Keep it consistent, and cut to essence",
+      "l": "Great work is all of a piece, so be willing to redo and cut whatever doesn't fit, even if you're proud of it.",
+      "b": "When choosing mid-project, pick what's more consistent. Laziness and attachment to what exists will hide the need to redo things. Ask the reversal question below.\n\nStripping work to its essence makes it more concentrated, easier to understand, and impossible to fool yourself about. Graham suspects mathematical **elegance** is the core of artistic elegance too. Elegance is a long-term bet, since laborious solutions often impress people more at first.",
+      "q": "If I'd already made the change, would I want to revert to what I have now?",
+      "p": "on consistency of work"
+     },
+     {
+      "t": "Discover rather than create, and build to be built on",
+      "l": "The best work feels like it was already there waiting to be seen, and it tends to be tool-like, something others can use.",
+      "b": "When work could be seen as creating or discovering, lean toward discovering. Think of yourself as a channel through which ideas take their natural shape. The one exception is choosing a problem, which at its best is like creating a field as you explore it.\n\nIf you're building a powerful tool, leave out restrictions, since it will be used in ways you can't foresee. Ideas others can build on, and questions others can answer, are good signs. State ideas in their most general form and they'll be truer than you meant.",
+      "q": "It's a very good sign when it's hard to say whether you're creating something or discovering it.",
+      "p": "on elegance"
+     },
+     {
+      "t": "Earnestness leaves no margin wasted",
+      "l": "Great work is so hard that you can't afford the distortions that come from posing, dishonesty, fashion or coolness.",
+      "k": "join",
+      "b": "Taste sets the target. Skipping affectation and keeping honest put all your energy into the work. Cutting and consistency keep it true to itself. Aiming at discovery lets the idea take its real shape. Earnestness ties these together. Some people are naturally earnest and some must work at it, and either will do.",
+      "q": "You don't have enough margin for error to accommodate the distortions introduced by being affected, intellectually dishonest, orthodox, fashionable, or cool.",
+      "p": "on earnestness"
+     }
+    ]
+   },
+   {
+    "t": "New ideas hide in plain sight",
+    "l": "Great ideas must be both true and new, and new ones usually seem obvious afterwards because finding them meant first changing how you see.",
+    "b": "Graham treats originality as partly a separate skill from technical ability. You can have lots of one and little of the other. This branch covers how to get the most out of whatever originality you have, and why the question you ask matters as much as the answer.",
+    "q": "they're easy to see after you do something hard.",
+    "p": "on originality",
+    "c": [
+     {
+      "t": "Fix the broken model and ideas appear",
+      "l": "We see the world through mental models, and new ideas become obvious once you notice and repair a model that is broken.",
+      "q": "When you fix a broken model, new ideas become obvious.",
+      "p": "on originality",
+      "c": [
+       {
+        "t": "Originality is a habit, not a process",
+        "l": "Original thinkers throw off new ideas about whatever they focus on, and the ideas come from working on something slightly too hard.",
+        "b": "Graham dislikes the phrase \"creative process\". Originality works like an angle grinder throwing off sparks. Without expertise, though, the sparks can be wild: a very original friend turned his mind to dating after a divorce with about a 15-year-old's knowledge, and the results were spectacularly colorful.\n\nYou don't have to be working at the exact moment an idea arrives, but you were probably working recently.",
+        "q": "Original ideas don't come from trying to have original ideas. They come from trying to build or understand something slightly too difficult.",
+        "p": "on originality"
+       },
+       {
+        "t": "Feed the grinder: words, places, topics",
+        "l": "Talking and writing, changing your surroundings, and exploring many subjects all give your mind new material to make ideas from.",
+        "b": "- **Words:** putting ideas into words leaves a gap where a missing idea should be, and that gap pulls it out of you.\n- **Places:** a trip, or even a walk, often knocks new ideas loose.\n- **Topics:** more subjects give the grinder more surface, and analogies between them are rich in ideas.\n\nDon't spread attention evenly, though. Give most to a few topics and a little to many, roughly a **power law**, where each further topic gets a much smaller share. Be professionally curious about a few things and idly curious about many.",
+        "q": "Indeed, there's a kind of thinking that can only be done by writing.",
+        "p": "on originality"
+       },
+       {
+        "t": "Strictness spots where models break",
+        "l": "Broken models leave clues where they clash with reality, and being stricter than others lets you notice clues they look away from.",
+        "b": "People don't just hold their model of the world, they think in it, so they ignore evidence that it's failing even when it's glaring in hindsight. Einstein saw the wild consequences of Maxwell's equations less because he hunted for new ideas than because he was stricter about what the equations implied.",
+        "q": "To find new ideas you have to seize on signs of breakage instead of looking away.",
+        "p": "on originality"
+       },
+       {
+        "t": "Rule-breaking lets you fix them",
+        "l": "A new model usually breaks the old one's unspoken rules, so you need to be comfortable breaking rules to adopt it.",
+        "b": "Successful new ideas look tame afterwards, but they weren't at the time. The sun-centered model of the solar system took most of a century to be accepted, even by astronomers, because it felt so wrong.\n\nThere are two kinds of independence. The **aggressively** independent enjoy breaking rules, and the audacity energizes them. The **passively** independent just don't care about rules or don't know them, which is why novices and outsiders often discover things. Strictness and rule-breaking look like opposites only in trivial matters.",
+        "q": "But in questions that really matter, only rule-breakers can be truly strict.",
+        "p": "on originality"
+       },
+       {
+        "t": "Search the shadows of cherished beliefs",
+        "l": "Ideas often get shot down by your own inner filters, and many sit unexplored behind principles people hold too dearly.",
+        "b": "An overlooked idea often reaches your mind, then gets rejected as too weird, risky or controversial. One way around the filter is to ask what would be good ideas for *someone else* to explore.\n\nAnother is to start from what hides them. Anything that works like a religion, a set of cherished but mistaken principles, has valuable ideas in its shadow. Copernicus and Darwin found theirs there. Ask what people in your field are religious about, and what becomes possible if you drop it.",
+        "q": "Every cherished but mistaken principle is surrounded by a dead zone of valuable ideas that are unexplored because they contradict it.",
+        "p": "on originality"
+       },
+       {
+        "t": "Novel and obvious at once, the right crazy",
+        "l": "A good new idea must look bad to most people at first, and the good ones feel exciting and full of consequences rather than depressing.",
+        "k": "join",
+        "b": "Working on hard things generates ideas. Feeding your mind widens them. Strictness finds the cracks, rule-breaking lets you step through, and dodging your filters and cherished beliefs uncovers what was hidden. What comes out seems crazy, but the right kind of crazy: rich in implications. Once seen, it seems obvious, and you wonder why no one thought of it before.",
+        "q": "When an idea seems simultaneously novel and obvious, it's probably a good one.",
+        "p": "on originality"
+       }
+      ]
+     },
+     {
+      "t": "The insight is often in the question",
+      "l": "People think big ideas are answers, but the real breakthrough is often in asking the right question.",
+      "q": "People think big ideas are answers, but often the real insight was in the question.",
+      "p": "on questions",
+      "c": [
+       {
+        "t": "Unfashionable problems are undervalued",
+        "l": "Even bold thinkers pick fashionable problems, so neglected ones, and ones people wrongly think are exhausted, are good places to look.",
+        "b": "Choosing a problem is a bigger bet than trying a solution, but people are more cautious than the risk justifies because fashion pulls at them too. Great work often shows the hidden potential of something that already exists, as Dürer and Watt did. Unfashionable work is calm: no hype, no hurry.\n\nThe most common overlooked problem just seems less important than it is. To find it, indulge your curiosity. Ask: if I took a break from serious work to do something just because it's interesting, what would it be?",
+        "q": "Unfashionable problems are undervalued.",
+        "p": "on choosing problems"
+       },
+       {
+        "t": "A good question is a partial discovery",
+        "l": "Schools treat questions as things to answer right away, but just asking a deep question can already put you on new ground.",
+        "b": "In school, questions vanish quickly like unstable particles. But asking \"How do new species arise?\" or whether the force that makes things fall also holds planets in orbit was itself a leap.\n\nCarrying many unanswered questions raises the odds of spotting a solution, or noticing two questions are the same. Great work often comes from a question first noticed in childhood. Keep your youthful questions alive, not just your youthful dreams.",
+        "q": "A really good question is a partial discovery.",
+        "p": "on questions"
+       },
+       {
+        "t": "Puzzlement is the expert's edge",
+        "l": "Real experts aren't certain; the more puzzled you are the better, as long as the puzzle matters and nobody else understands it either.",
+        "b": "Just before a discovery, someone with enough expertise is usually confused about something. So originality is partly puzzlement. You must be comfortable enough with puzzles to see them, but not so comfortable you stop wanting to solve them.\n\nIn a note Graham observes that the conventional are more certain than the independent-minded, which wins them arguments even when they're wrong.",
+        "q": "In the popular picture, experts are certain. But actually the more puzzled you are, the better",
+        "p": "on questions"
+       },
+       {
+        "t": "Pull many threads, start many small things",
+        "l": "The best questions grow as you answer them, and you can't tell in advance which ones, so tug a little at many.",
+        "b": "Answering questions breeds more questions, so the question-rich get richer. Pull a thread sticking out of current thinking and it may keep getting longer. Don't demand that a question look big first.\n\nBig things often started as experiments, side projects or talks. Being prolific is underrated, following Linus Pauling's line that to have good ideas you must have many. That also means lots of bad ones.",
+        "q": "The best questions grow in the answering.",
+        "p": "on questions"
+       },
+       {
+        "t": "Choosing the problem is the whole game",
+        "l": "What seems like the first step, deciding what to work on, is what separates people who discover entire new fields.",
+        "k": "join",
+        "b": "Neglected problems, deep questions held for years, honest puzzlement, and many threads pulled all show that the question carries much of the insight. So originality in choosing is worth even more than originality in solving.",
+        "q": "Originality in choosing problems seems to matter even more than originality in solving them.",
+        "p": "on choosing problems"
+       }
+      ]
+     },
+     {
+      "t": "Curiosity at its best is creative",
+      "l": "Curiosity is to questions what originality is to answers, so together they form one creative force.",
+      "k": "join",
+      "b": "Fixing broken models produces new answers. Asking neglected questions produces the problems those answers solve. Curiosity feeds originality new material, and since good questions are a big part of answers, curiosity is itself a kind of originality.",
+      "q": "since questions at their best are a big component of answers, curiosity at its best is a creative force.",
+      "p": "on originality"
+     }
+    ]
+   },
+   {
+    "t": "Start small and learn by trying",
+    "l": "Rather than studying everything or planning first, start small things, evolve them, take risks, and unlearn the habits school gave you.",
+    "q": "you'll learn faster and have more fun by trying stuff.",
+    "p": "on starting",
+    "c": [
+     {
+      "t": "Successive versions beat plans",
+      "l": "Great things usually start small and evolve through versions into something cleverer and more ambitious than any plan.",
+      "b": "Start with the simplest thing that could possibly work. It often does. Put early versions in front of people and adapt to how they respond. Don't cram too much new into one version.\n\nWhen people dismiss an early version as a toy, that's a good sign: it has everything but scale. Planning is a necessary evil, needed for rigid materials or big teams. Keep projects small and media flexible, and designs can evolve.",
+      "q": "Great things are almost always made in successive versions.",
+      "p": "on starting"
+     },
+     {
+      "t": "Take as much risk as you can afford",
+      "l": "Look for bets with high expected payoff rather than certainty, because if you never fail you're being too cautious.",
+      "b": "Young people tend to be the cautious ones, out of inexperience, though they can afford the most risk. Even failed projects pay: you cross territory few have seen and meet questions few have asked, especially when attempting something slightly too hard.",
+      "q": "If you're not failing occasionally, you're probably being too conservative.",
+      "p": "on risk"
+     },
+     {
+      "t": "Spend youth's time and fresh eyes",
+      "l": "The young are rich in time and see ideas freshly, so they should spend time on slightly frivolous curiosity and note what seems wrong.",
+      "b": "Youth brings energy, time, optimism and freedom. Age brings knowledge, efficiency, money and power. The young rarely know how much time they have. Use it to learn what you don't need, build what would be cool, or get freakishly good at something. \"Slightly\" frivolous matters: producing beats consuming.\n\nFresh eyes notice parts of an idea that jab awkwardly. It's probably your fault, but not always. Note it, and come back later. If it still holds up, it may be an undiscovered idea.",
+      "q": "The young have no idea how rich they are in time.",
+      "p": "on youth"
+     },
+     {
+      "t": "Unlearn school's passivity and test-hacking",
+      "l": "School trains you to wait for instructions, solve problems already known to be solvable, and game tests, none of which works for great work.",
+      "b": "Treat your education as your project and teachers as working for you. In real life you must find the problems yourself and may not know if they can be solved. Gaming the test won't fool reality. The way to beat the system is to find overlooked problems, not to skimp on work.\n\nDon't wait for a gatekeeper's \"big break\", and don't take committee rejections to heart. What impresses them differs from what great work needs. Also learn what you *don't* need to worry about, which the young haven't yet sorted.",
+      "q": "You can't trick God.",
+      "p": "on school"
+     },
+     {
+      "t": "Copy openly, and across fields",
+      "l": "Copying is a fine way to learn, as long as you do it consciously, skip the flaws, and borrow especially from distant fields.",
+      "b": "Early work is usually a reaction to someone else's, just as later work reacts to your own. The danger is copying unconsciously, running on someone else's tracks. Other traps: copying outdated things, copying features that make you ridiculous, and copying flaws great people succeeded *despite*, such as being a jerk.\n\nThe most powerful copying moves an idea from one field into another, as metaphor. Bad examples teach too. Graham notes Van Dyck repainted a rival's scene just to show he could do it better.",
+      "q": "Originality is the presence of new ideas, not the absence of old ones.",
+      "p": "on copying"
+     },
+     {
+      "t": "Err on the side of starting",
+      "l": "Small versions, affordable risks, free time, active learning and open copying all make it easy to begin, and beginning is what teaches you.",
+      "k": "join",
+      "b": "Starting small lowers the cost of starting at all, and the two ideas fit like puzzle pieces. Risk you can afford keeps you from waiting for certainty. Youth's time and fresh eyes are best spent doing. Shedding school's passivity puts you in charge. Copying openly gives you something to start from. After you've tried, previous work makes more sense too.",
+      "q": "So err on the side of starting.",
+      "p": "on starting"
+     }
+    ]
+   },
+   {
+    "t": "Curiosity, the oracle's one word",
+    "l": "If great work had a one-word secret, it would be curiosity, the thread running through every part of the recipe.",
+    "k": "join",
+    "b": "The four steps, choosing work, sustaining it, aiming high, finding new ideas and starting small all keep coming back to curiosity. It chooses the field, drives the effort, generates questions and keeps you honest about what's interesting. Your curiosity never lies, and it knows more than you do about what's worth attention.",
+    "q": "If you asked an oracle the secret to doing great work and the oracle replied with a single word, my bet would be on \"curiosity.\"",
+    "p": "closing",
+    "c": [
+     {
+      "t": "Curiosity powers all four steps",
+      "l": "Curiosity picks your field, carries you to its frontier, makes you notice the gaps, and pushes you to explore them.",
+      "b": "Curious people also cast a wider net, so they're more likely to find the right thing to work on in the first place.",
+      "q": "it will choose the field for you, get you to the frontier, cause you to notice the gaps in it, and drive you to explore them.",
+      "p": "closing"
+     },
+     {
+      "t": "Ability times interest is the real question",
+      "l": "Great work multiplies ability, interest, effort and luck, and since luck is out of your hands and effort is a given, it comes down to finding where ability and interest combine.",
+      "b": "Graham means factors in the mathematical sense: they multiply, so a zero in any one sinks the whole. There are so many kinds of work, many not yet invented, that the one you fit is probably a comically close match. You only find out how far it takes you by trying.",
+      "q": "Can you find a kind of work where your ability and interest will combine to yield an explosion of new ideas?",
+      "p": "closing"
+     },
+     {
+      "t": "Decide, consciously, to try",
+      "l": "Modesty and fear quietly stop most people from even trying, so make the choice out loud, at least to yourself.",
+      "b": "It feels presumptuous to aim at being Newton or Shakespeare, and failure feels likely, so people dodge the question without noticing. Graham asks it directly. You needn't tell anyone. If you fail, many people have worse problems. And if the work truly interests you, the hard work will feel lighter than your peers' work.",
+      "q": "The discoveries are out there, waiting to be made. Why not by you?",
+      "p": "closing"
+     },
+     {
+      "t": "Nurture curiosity and let it drive you",
+      "l": "You can't order yourself to be curious, but once you've chosen to try, feeding your curiosity and following it is the whole method.",
+      "k": "join",
+      "b": "Curiosity drives the four steps. Ability and interest set the ceiling. A conscious decision to try removes the hidden brake. What's left is to tend curiosity like the morale it fuels: give it room, follow it past obstacles, and let it steer. Curiosity alone isn't enough, but nothing in the recipe works without it.",
+      "q": "But you can nurture it and let it drive you.",
+      "p": "closing"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

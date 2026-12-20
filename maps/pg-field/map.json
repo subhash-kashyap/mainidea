@@ -1,0 +1,182 @@
+{
+ "slug": "pg-field",
+ "title": "The Shape of the Essay Field",
+ "author": "Paul Graham",
+ "year": "2025",
+ "kind": "essay",
+ "themes": [
+  "Story, art and craft",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Web essay on paulgraham.com, June 2025. It has no page numbers, so quotes are cited by paragraph of the main text (para 1 begins \"An essay has to tell people\") or by the endnote.",
+  "url": "https://paulgraham.com/field.html"
+ },
+ "tree": {
+  "t": "Important essays for smart readers reach the young",
+  "l": "If you write for smart people about things that matter, the readers you will change most are young ones.",
+  "b": "Graham starts from a simple rule: an essay has to tell people something they don't already know. He then asks why readers might not know it. Once you rule out trivial topics and slow readers, the only reason left is that the readers haven't lived long enough to learn it.\n\nSo a writer aiming at **smart readers** and **important topics** ends up, without meaning to, writing mostly for the young.",
+  "q": "If you're writing for smart people about important things, you're writing for the young.",
+  "p": "para 5",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham noticed he seemed to write for the young long before he understood why, and only saw the reason while writing this essay.",
+    "b": "He had always wanted to write for smart people about important things. Over the years he saw that his readers skewed young, but he treated these as two separate facts. The essay is the moment he saw that the second follows from the first.",
+    "q": "In fact I only really figured it out as I was writing this essay.",
+    "p": "para 10",
+    "k": "context"
+   },
+   {
+    "t": "Readers miss things for three reasons",
+    "l": "People don't know something because it's unimportant, because they're obtuse, or because they're inexperienced.",
+    "b": "Each reason produces a very different kind of essay. Sorting them out is the tool Graham uses to reach his main claim.",
+    "q": "(a) that it's not important, (b) that they're obtuse, or (c) that they're inexperienced.",
+    "p": "para 4",
+    "c": [
+     {
+      "t": "Unimportant facts are unknown by default",
+      "l": "Nobody needs a reason for not knowing a random fact, since ignorance of trivia is the normal state.",
+      "q": "Not knowing random facts is the default.",
+      "p": "para 3",
+      "c": [
+       {
+        "t": "Small topics can still make good essays",
+        "l": "An essay on something unimportant can still teach readers something and even spark an insight for a few.",
+        "e": "A good essay about one particular model of car adds to your picture of the world, even though most people never need to know about that car."
+       },
+       {
+        "t": "Great essayists drag small topics deeper",
+        "l": "A really good writer can't stay on a trivial subject, because they pull it toward bigger questions.",
+        "b": "Graham's endnote says this is why a *really* good essay about an unimportant topic is hard to write. The topic stops being the subject and becomes a starting point.",
+        "e": "E. B. White could write about boiling potatoes and end up with timeless wisdom, at which point the essay isn't really about potatoes.",
+        "q": "a really good essayist will inevitably draw the topic into deeper waters.",
+        "p": "Note 1"
+       },
+       {
+        "t": "Unimportant topics cap an essay's reach",
+        "l": "Trivial subjects can be pleasant and useful, but an essay only grows large by moving toward what matters.",
+        "b": "The first part shows small topics can still be worth reading. The second shows the best writers escape them anyway. Together they push serious essays toward important subjects, where the question of why readers don't already know becomes real.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Some readers are too obtuse to see it",
+      "l": "An important idea can be missed because a reader is slow or stubborn, not short of facts.",
+      "b": "Graham names this as one of the two reasons people fail to know important things. If you write for smart readers, you have deliberately set this group aside."
+     },
+     {
+      "t": "Some readers just haven't lived it yet",
+      "l": "An important idea can be missed simply because the reader hasn't had the experience that teaches it.",
+      "b": "Inexperience isn't a flaw in the reader. It's a matter of time. It is also the one gap a good essay can fill quickly."
+     },
+     {
+      "t": "Only inexperience is left to explain",
+      "l": "Rule out trivia and dull readers, and the remaining reason smart people don't know something important is youth.",
+      "b": "Choosing important topics removes reason (a). Choosing smart readers removes reason (b). What remains is (c), inexperience, and inexperience is mostly found in the young. Graham notes this would sound controversial as an opening line but seems obvious after the breakdown.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Impact is change times importance",
+    "l": "How much an essay matters equals how much it shifts readers' thinking, multiplied by how important the topic is.",
+    "q": "The impact of an essay is how much it changes readers' thinking multiplied by the importance of the topic.",
+    "p": "para 8",
+    "c": [
+     {
+      "t": "Surprise comes in degrees",
+      "l": "Reading can do anything from flipping your whole worldview to just putting words to what you already thought.",
+      "b": "At one end, an idea rearranges how you see everything. At the other end, an essay merely names something readers were already thinking, or believed they were.",
+      "e": "For Graham, *The Selfish Gene* was like seeing the other reading of an ambiguous picture: treat genes, not organisms, as the main characters, and evolution gets easier to understand.",
+      "q": "you can treat genes rather than organisms as the protagonists, and evolution becomes easier to understand when you do.",
+      "p": "para 7"
+     },
+     {
+      "t": "Big ideas about big topics are rare",
+      "l": "It's hard to change minds a lot about something very important, so writers face a tradeoff.",
+      "b": "In practice you can shift readers' thinking a lot on moderately important topics, or a little on very important ones. Doing both at once is rare."
+     },
+     {
+      "t": "Young minds have more room to move",
+      "l": "Younger readers' thinking is less settled, so an essay can change it more.",
+      "b": "An idea that would only nudge an older reader may be a real revelation to a younger one, because they haven't met it yet."
+     },
+     {
+      "t": "With the young, important topics pay most",
+      "l": "Because young readers can be changed more, writing to them about important things gives the biggest total impact.",
+      "b": "The impact formula multiplies change by importance. The tradeoff usually forces you to give up some of one to get the other. Young readers loosen it: there's more room to change their thinking, so the payoff for tackling important topics grows.",
+      "q": "There's more room to change their thinking, so there's a bigger payoff for writing about important things.",
+      "p": "para 8",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "An essay must surprise its writer too",
+    "l": "A real essay has to tell the author something new as well, not just the readers.",
+    "c": [
+     {
+      "t": "Essays are for figuring things out",
+      "l": "You write an essay to work out something you didn't already understand.",
+      "b": "If the writer already knew everything in it, Graham says, it isn't an essay at all. That holds however old the writer is.",
+      "q": "It's not an essay otherwise, because an essay is something you write to figure something out.",
+      "p": "para 6"
+     },
+     {
+      "t": "Your discovery is bigger news to the young",
+      "l": "Whatever a writer figures out will usually surprise younger readers more than it surprised the writer.",
+      "b": "An older writer reaching a new insight still brings years of background to it. A younger reader often meets both the insight and much of that background for the first time."
+     },
+     {
+      "t": "Write at your own frontier, the young feel it most",
+      "l": "The writer's own learning is the source, and the young are where that learning lands hardest.",
+      "b": "The essay has to be new to the writer, so it's honest exploration rather than lecturing. Because the writer is older, the same discovery reaches younger readers as a larger surprise. This is why Graham calls the young the place where you'll have the *most effect*, not the only audience.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Follow curiosity, the field sets the audience",
+    "l": "Graham won't change how he writes, because the pull toward young readers happens on its own.",
+    "b": "Having found the pattern, he asks whether he should act on it, and mostly decides not to. The pattern explains his audience. It doesn't need to steer his choices.",
+    "c": [
+     {
+      "t": "The field works whether you see it or not",
+      "l": "The tradeoff isn't a choice writers make. It acts on them like gravity.",
+      "q": "It's more like a kind of gravitational field that writers work in. But every essayist works in it, whether they realize it or not.",
+      "p": "para 9"
+     },
+     {
+      "t": "Aim to surprise yourself, not a market",
+      "l": "Graham isn't trying to maximize impact on any age group. His target is his own surprise.",
+      "b": "Seeing the field clearly reminded him that he isn't *optimizing for returns* in it. Chasing a particular readership would turn the essay into a product rather than a way of thinking.",
+      "q": "I'm not trying to surprise readers of any particular age; I'm trying to surprise myself.",
+      "p": "para 11"
+     },
+     {
+      "t": "Curiosity stays the way to pick topics",
+      "l": "He chooses subjects by noticing something new and digging in, and changing that would probably be a mistake.",
+      "b": "Curiosity is what keeps essays new to the writer, which the essay form requires."
+     },
+     {
+      "t": "A new question: what do people learn late?",
+      "l": "The field still suggests a promising question: which important things do people usually figure out only when older?",
+      "b": "Graham ends by treating this as something worth thinking about. If important truths tend to arrive late in life, writing them down early could save young readers years.",
+      "e": "Something like how to judge which friends or projects are worth your time, which many people only work out after a decade of mistakes."
+     },
+     {
+      "t": "Knowing the field adds a question, not a rule",
+      "l": "Seeing the shape of the essay field leaves Graham's method alone but gives his curiosity a new place to look.",
+      "b": "The field acts whether or not you notice it. Surprising yourself keeps essays honest, and curiosity is how you find those surprises. So the right response to the discovery isn't to retarget readers. It's to let the field feed one more curious question: what important things do people learn late?",
+      "k": "join"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

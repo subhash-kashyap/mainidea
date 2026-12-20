@@ -1,0 +1,187 @@
+{
+ "slug": "pg-segway",
+ "title": "The Trouble with the Segway",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Design and products",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, July 2009. It has no page numbers, so quotes are cited by paragraph (para 1 is the one starting 'The Segway hasn't delivered').",
+  "url": "https://paulgraham.com/segway.html"
+ },
+ "tree": {
+  "t": "Too much ease sank the Segway twice",
+  "l": "The Segway flopped because riding it looks smugly effortless, and its makers missed this because building the company was too effortless too.",
+  "b": "Graham makes two linked points. First, a product problem: people don't want to be seen on a Segway, because a rider who glides along doing nothing looks smug.\n\nSecond, a company problem: Segway raised so much money so easily that it never had to sell early versions to real people, so it never heard the jeers that would have shown the flaw. The same flaw, ease, shows up in the machine and in the business.",
+  "q": "Curiously enough, what got Segway into this problem was that the company was itself a kind of Segway.",
+  "p": "para 7",
+  "c": [
+   {
+    "t": "A hyped machine that underdelivered",
+    "l": "The Segway was launched with grand hopes of changing how people get around, and it fell far short.",
+    "k": "context",
+    "b": "Graham opens by noting, with understatement, that the Segway hasn't lived up to its early promise. He admits there are several reasons and picks out just one to examine: how riders look to everyone else."
+   },
+   {
+    "t": "People won't be seen looking like dorks",
+    "l": "A big reason the Segway didn't catch on is that riding one makes you look foolish in public.",
+    "b": "A vehicle is something you use in front of strangers, so how it makes you look is part of what it does. If a product embarrasses its user, many people simply won't use it, however clever the engineering.",
+    "q": "Someone riding a Segway looks like a dork.",
+    "p": "para 1",
+    "c": [
+     {
+      "t": "Same rider, opposite reactions",
+      "l": "Graham's friend rode two homemade self-balancing machines into town, and strangers treated him completely differently on each.",
+      "b": "Trevor Blackwell built his own Segway, nicknamed the Segwell, and a one-wheeled version called the Eunicycle. The Eunicycle looks like an ordinary unicycle until you notice the rider isn't pedaling.\n\nOn the Eunicycle people smiled at him. On the Segwell, drivers yelled insults from their cars, mocking him as too lazy to walk. Same person, same errand, same kind of technology. Only the look of the ride changed.",
+      "q": "When he rides the Eunicycle, people smile at him.",
+      "p": "para 2"
+     },
+     {
+      "t": "Mockery is market data",
+      "l": "The shouted insults aren't just rudeness. They show what ordinary people really think of the product.",
+      "b": "The abuse is crude, but it is honest feedback nobody would give politely. It tells you the public reads the rider as lazy, which is exactly the reaction that keeps buyers away.",
+      "e": "A new gadget that gets laughed at on the street will struggle to sell, even if reviewers praise its specs."
+     },
+     {
+      "t": "Image can outweigh engineering",
+      "l": "A vehicle can work perfectly and still fail if people feel silly being seen on it.",
+      "k": "join",
+      "b": "The Segway's general flop plus the Segwell's rough reception add up to one lesson: social perception is part of the product. The street test shows the perception problem is real, and the insults show just what that perception is: laziness."
+     }
+    ]
+   },
+   {
+    "t": "Dorkiness means looking smug",
+    "l": "Segway riders look like dorks because they seem pleased with themselves while doing no work.",
+    "b": "Graham pins the problem down precisely. It isn't speed, price or technology. It's that the rider doesn't seem to be making enough effort, and someone carried along effortlessly comes across as smug.",
+    "q": "The reason you look like a dork riding a Segway is that you look smug.",
+    "p": "para 3",
+    "c": [
+     {
+      "t": "Not seeming to work hard enough",
+      "l": "Onlookers judge you by how much effort you appear to put in, and a Segway rider appears to put in none.",
+      "b": "Standing upright and gliding forward with no visible motion of your body reads as doing nothing. People resent seeming idleness, especially when it looks deliberate."
+     },
+     {
+      "t": "The motorcycle looks like effort",
+      "l": "A motorcyclist works no harder than a Segway rider, but sitting astride the bike makes him seem engaged.",
+      "b": "Straddling a machine and leaning into it looks active and physical, even though the engine does the work. The Segway rider, by contrast, is just standing there.",
+      "e": "A jet skier and someone standing on a moving walkway both let a motor do the work, but only one of them looks lazy."
+     },
+     {
+      "t": "The sedan chair problem",
+      "l": "Anyone visibly carried along without effort, like a noble in a sedan chair, looks smug.",
+      "b": "A sedan chair is a seat carried on poles by servants. The passenger is whisked along doing nothing, and that image of pampered ease is what a Segway rider accidentally copies.",
+      "q": "And someone who's being whisked along while seeming to do no work, someone in a sedan chair, for example, can't help but look smug.",
+      "p": "para 4"
+     },
+     {
+      "t": "The skateboard stance test",
+      "l": "Imagine the same machine ridden with one foot in front of the other, and it suddenly seems much less uncool.",
+      "b": "This thought experiment isolates the cause. Keep the technology identical and change only the rider's stance to a skateboarder's. The smugness mostly disappears, which shows that posture, not the machine, is the problem."
+     },
+     {
+      "t": "Seeming effort, not real effort, decides",
+      "l": "People judge a ride by how hard it looks, not how hard it actually is.",
+      "k": "join",
+      "b": "The lack of visible effort is the charge. The motorcycle shows that real effort doesn't matter, the sedan chair shows what effortlessness signals, and the skateboard test shows that changing only the look changes the verdict. Put together, coolness comes from apparent effort."
+     }
+    ]
+   },
+   {
+    "t": "Fix it by making it look harder",
+    "l": "Segway could win more of its intended market by designing a version that doesn't look so easy to ride.",
+    "b": "Once the cause is known, the fix follows. If smugness comes from looking effortless, make riding look more active and borrow the look of things people already find cool.",
+    "q": "make a version that doesn't look so easy for the rider.",
+    "p": "para 6",
+    "c": [
+     {
+      "t": "Change the posture",
+      "l": "Put the rider in a stance that looks engaged, like skateboarding, instead of standing stiffly upright.",
+      "b": "This applies the skateboard test directly. A stance that implies balance and effort makes the same ride look sporty instead of lazy."
+     },
+     {
+      "t": "Style it like a skateboard, not a walker",
+      "l": "The Segway's look echoed medical mobility aids, when it should have echoed bikes and skateboards.",
+      "b": "Styling sends a message about who uses something and why. Gear that looks medical suggests someone who can't walk, while gear that looks like a bike or board suggests fun and skill.",
+      "q": "It would also be helpful if the styling was in the tradition of skateboards or bicycles rather than medical devices.",
+      "p": "para 6",
+      "e": "An electric scooter styled like a kick scooter feels playful. The same motor in a beige frame with a padded handle looks like a hospital aid."
+     },
+     {
+      "t": "Design for the onlooker too",
+      "l": "A personal vehicle must please the people watching the rider, not only the rider.",
+      "k": "join",
+      "b": "Posture and styling both work on the audience. A better stance removes the look of idleness, and better styling removes the medical associations. Together they make the rider look cool to strangers, which is what decides whether people will ride at all."
+     }
+    ]
+   },
+   {
+    "t": "The company was itself a Segway",
+    "l": "Segway, the company, had things too easy, just like its riders, and that ease kept it from seeing its mistake.",
+    "b": "Graham turns the metaphor on the business. The rider glides without effort, and the company glided too, carried along by money instead of by contact with customers.",
+    "c": [
+     {
+      "t": "Too much money too early",
+      "l": "Segway raised so much funding that it never had to earn its way by selling to people.",
+      "b": "Lots of early money feels like success, but it removes pressure. A company that needn't sell anything soon can go a long time without finding out whether people actually want what it makes.",
+      "q": "It was too easy for them; they were too successful raising money.",
+      "p": "para 7"
+     },
+     {
+      "t": "Secrecy and focus groups",
+      "l": "With money to spare, Segway built in secret and tested ideas on focus groups instead of the public.",
+      "b": "A focus group is a small, paid, polite audience asked for opinions in a room. It won't tell you how strangers on the street will react to seeing you on the product, which was the very thing that mattered.",
+      "q": "They had focus groups aplenty, I'm sure, but they didn't have the people yelling insults out of cars.",
+      "p": "para 7"
+     },
+     {
+      "t": "Iterating with real users reveals truth",
+      "l": "Selling rough early versions to real people would quickly have shown that riders looked stupid.",
+      "b": "Iterating means releasing a version, watching how it's used, improving it and releasing again. Each round puts the product into real life, where problems like public ridicule surface fast.",
+      "q": "If they'd had to grow the company gradually, by iterating through several versions they sold to real users, they'd have learned pretty quickly that people looked stupid riding them.",
+      "p": "para 7"
+     },
+     {
+      "t": "Confidence down a blind alley",
+      "l": "Without real feedback, the company charged ahead sure of itself toward a dead end.",
+      "k": "join",
+      "b": "Easy money made secrecy possible, secrecy meant focus groups instead of real users, and without real users no one heard the jeers. The result was confident motion in the wrong direction, just like a smug rider gliding along.",
+      "q": "So they never realized they were zooming confidently down a blind alley.",
+      "p": "para 7"
+     }
+    ]
+   },
+   {
+    "t": "Friction is what keeps you honest",
+    "l": "Effort and struggle, whether seen by others or felt yourself, are what connect you to reality.",
+    "k": "join",
+    "b": "The image problem explains why the Segway failed with the public. The smugness diagnosis names the cause. The design fix shows the cause can be addressed. The company story explains why no one fixed it in time. All of it points to one idea: ease is dangerous, both as a look and as a way of working.",
+    "c": [
+     {
+      "t": "Ease is a signal others read",
+      "l": "When you seem to coast, people read it as smugness or laziness and judge you for it.",
+      "b": "Apparent effort earns respect and apparent ease draws resentment. That's why a rider who seems to strain a little is accepted and one who seems to float is mocked."
+     },
+     {
+      "t": "Ease cuts you off from feedback",
+      "l": "When you don't have to struggle, you stop hearing the harsh truths that struggle would bring.",
+      "b": "A company forced to sell early meets reality early. One that is comfortably funded can stay insulated, and insulation feels like confidence until it turns out to be blindness.",
+      "e": "A student who never takes practice tests can feel well prepared right up until the real exam."
+     },
+     {
+      "t": "Seek the bumpy road early",
+      "l": "Some visible effort and some real-world friction are worth choosing, because they reveal problems while you can still fix them.",
+      "k": "join",
+      "b": "Ease as a signal and ease as insulation are the same trap seen from outside and inside. The way out of both is friction: a product that shows effort, and a company that grows through contact with real, blunt users."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

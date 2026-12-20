@@ -1,0 +1,288 @@
+{
+ "slug": "pg-early",
+ "title": "Early Work",
+ "author": "Paul Graham",
+ "year": "2020",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, October 2020. It has no page numbers, so citations name Part 1 (other people's skepticism, before the divider), Part 2 (your own skepticism, after it) or the numbered Notes.",
+  "url": "https://paulgraham.com/early.html"
+ },
+ "tree": {
+  "t": "Early work is better than it looks",
+  "l": "Great projects often look lame at first, and our harsh judgment of them is a fixable habit that stops people from starting at all.",
+  "b": "Paul Graham argues that the biggest thing holding people back from great work is the fear of making something lame. The fear is not silly, because ambitious projects really do pass through an embarrassing early stage.\n\nThe mistake is in how we judge that stage. We hold a rough first version to the standard of finished work. Other people do it to us, and we do it to ourselves. Both habits are shallow, and both can be unlearned.",
+  "q": "One of the biggest things holding people back from doing great work is the fear of making something lame.",
+  "p": "Part 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this after years at Y Combinator, judging thousands of strange ideas from unknown founders.",
+    "k": "context",
+    "b": "Y Combinator is a startup program Graham co-founded. Every six months it reviews thousands of applications. Startup outcomes follow a power law, which means a few winners matter far more than everything else combined. Missing one great idea is very costly, so Graham trained himself to look for what could work.\n\nThe essay also draws on his own project Bel, a programming language he built out of curiosity, and on comments from friends like John Carmack, Patrick Collison and Lisa Randall."
+   },
+   {
+    "t": "Fear of lameness kills projects early",
+    "l": "Most ambitious work dies before it starts, because people are afraid the first version will be embarrassing.",
+    "c": [
+     {
+      "t": "The lame stage is real",
+      "l": "Many great projects really do look unimpressive early on, even to the people making them.",
+      "b": "Graham isn't saying the fear is imaginary. Early versions often are weak. The point is that this weak stage sits on the road to something good, and you have to pass through it to get there."
+     },
+     {
+      "t": "Most people never even start",
+      "l": "The fear works so well that people quit before making anything embarrassing at all.",
+      "q": "Most people don't even reach the stage of making something they're embarrassed by, let alone continue past it.",
+      "p": "Part 1"
+     },
+     {
+      "t": "Switching the fear off would unlock huge output",
+      "l": "If this fear could be turned off, far more ambitious work would get done.",
+      "k": "join",
+      "b": "The real lame stage explains why the fear exists. The fact that it stops people even before that stage shows how costly it is. Together they make the problem worth solving, and Graham thinks it can be solved because the habits behind it are not deeply rooted."
+     }
+    ]
+   },
+   {
+    "t": "Why other people dismiss new ideas",
+    "l": "Others judge early ambitious work harshly out of inexperience, a wish to look clever, and quiet envy.",
+    "c": [
+     {
+      "t": "We've had no practice with new things",
+      "l": "Until a few centuries ago new ideas came too slowly to notice, so we never built customs for judging them.",
+      "b": "Because we lack experience, we judge an early ambitious project the way we'd judge finished work or a modest project. We don't see that it's a special case that needs its own kind of judgment.",
+      "q": "Making new things is itself a new thing for us as a species.",
+      "p": "Part 1"
+     },
+     {
+      "t": "Doubters are usually right, but miss the big wins",
+      "l": "Dismissing risky ideas makes you look smart most of the time, yet it fails once you weigh results by size.",
+      "b": "Most startups fail, so a cynic who predicts failure is right more often than not. But if one success is worth a hundred failures, being right on the small cases and wrong on the giant one is a bad record. That is what Graham means by predictions *weighted by outcome*.",
+      "q": "And in a field where the new ideas are risky, like startups, those who dismiss them are in fact more likely to be right.",
+      "p": "Part 1",
+      "e": "Someone who laughed off every early internet company was mostly right, but missed the few that mattered most."
+     },
+     {
+      "t": "Some hope you fail",
+      "l": "People around you may want your ambitious project to fail, because your success would put you above them.",
+      "b": "Graham calls this the more sinister reason. It can be conscious or unconscious. In some countries it's not only a personal flaw but part of the national culture.",
+      "q": "They worry that if you try something ambitious and succeed, it will put you above them.",
+      "p": "Part 1"
+     },
+     {
+      "t": "Dismissal is a habit, not human nature",
+      "l": "Each of these reasons is shallow enough that a culture can learn its way out of it.",
+      "k": "join",
+      "b": "Inexperience can be fixed by experience. Looking clever stops paying once people count outcomes properly. Envy can be outweighed when others stand to gain from your success. None of the three is fixed in our nature, which sets up the evidence that customs really can change."
+     }
+    ]
+   },
+   {
+    "t": "Silicon Valley shows customs can change",
+    "l": "One place already treats strange ideas from unknown people with real interest, and it pays off.",
+    "c": [
+     {
+      "t": "Switch polarity, not standards",
+      "l": "The right response to a new idea is to ask how it could work, not to list why it won't.",
+      "b": "This isn't the same as lowering your standards. It's treating the idea as a test of your imagination. Graham got good at this through practice at Y Combinator, where missing a great idea would be painfully obvious later.",
+      "q": "switch polarity entirely, from listing the reasons an idea won't work to trying to think of ways it could.",
+      "p": "Part 1"
+     },
+     {
+      "t": "Self-interest grew into kindness",
+      "l": "People in the Valley first encouraged founders because they hoped to rise with them, and over time that became a habit of goodwill.",
+      "b": "Investors want you to succeed so you'll make them rich. Others hope to benefit, or at least to say they knew you early. Graham doesn't claim the Valley is morally better. But the habit has lasted so long that encouraging startups now just seems like what one does.",
+      "q": "Encouraging startups has been practiced for so long that it has become a custom.",
+      "p": "Part 1"
+     },
+     {
+      "t": "The optimism is well tuned",
+      "l": "Critics say the Valley is easily fooled, but judged by revenue its optimism beats everyone else's.",
+      "b": "Journalists who call it naive cite short lists of impostors full of exceptions. Their favorite example, Theranos, had almost no Silicon Valley investment firms among its backers.",
+      "q": "Journalists were fooled by Theranos, but Silicon Valley investors weren't.",
+      "p": "Note 2"
+     },
+     {
+      "t": "A profitable custom will spread",
+      "l": "Because optimism about new ideas works and pays, it can become a widespread social custom, not a specialist's trick.",
+      "k": "join",
+      "b": "Switching polarity is the skill. Self-interest turning into custom shows how a culture picks it up. Good results show it isn't foolish. Together they show that dismissing new ideas can be unlearned, in startups and in every other field.",
+      "q": "It is after all an extremely lucrative trick, and those tend to spread quickly.",
+      "p": "Part 1"
+     }
+    ]
+   },
+   {
+    "t": "Getting past your own skepticism",
+    "l": "The strongest doubter is you, and there are proven tricks for muting your harsh judgment of early work.",
+    "b": "Graham says your own skepticism is a more powerful force than anyone else's. You'll judge your early work too harshly too. The challenge is that you don't want to lose your horror of lameness for good, because it's what steers you toward quality.",
+    "c": [
+     {
+      "t": "Errors that cancel errors",
+      "l": "Being slightly wrong in the hopeful direction can balance out being too harsh about early results.",
+      "c": [
+       {
+        "t": "Overrate the goal",
+        "l": "Thinking your project matters more than it does balances out thinking you've made less progress than you have.",
+        "b": "G. H. Hardy, the mathematician, said a professor should exaggerate a little both the importance of his subject and his importance in it. Two wrong numbers can multiply to the right answer.",
+        "q": "your estimate of its expected value is correct even though both components are wrong.",
+        "p": "Part 2",
+        "e": "Work that is really 20% of the way to a goal worth 100, judged as 10% of the way to a goal worth 200, still comes out at the right value."
+       },
+       {
+        "t": "Be slightly overconfident",
+        "l": "The most successful people in many fields think a bit too highly of their abilities, and it helps them.",
+        "b": "It seems like an exact self-estimate would be best. But a little overconfidence offsets the pressure pushing the other way.",
+        "q": "being slightly overconfident armors you against both other people's skepticism and your own.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Ignorance protects the young",
+        "l": "If you're a lax judge of finished work, mistaking early work for finished work does no harm.",
+        "b": "Graham doubts you can cultivate this on purpose, but in practice it's a real advantage, especially for beginners who don't yet know how high the bar is."
+       },
+       {
+        "t": "Tilt your self-judgment toward hope",
+        "l": "A deliberate hopeful bias corrects a built-in harsh one.",
+        "k": "join",
+        "b": "Overrating the goal fixes the value estimate. Overconfidence fixes the estimate of your own ability. Ignorance lowers the bar you'd compare against. Each tilts your judgment hopeful to cancel the harshness you'd otherwise feel."
+       }
+      ]
+     },
+     {
+      "t": "Surround yourself with the right people",
+      "l": "Colleagues and teachers who can spot real promise create shelter from the social headwind.",
+      "c": [
+       {
+        "t": "Peers on similar projects",
+        "l": "People doing new things of their own are the best judges of your early work.",
+        "b": "Constant cheerleaders don't help, because you learn to ignore them. You need people who can actually tell the difference. That's why university departments and research labs work so well. Such groups form naturally, but it's worth seeking them out.",
+        "q": "You need colleagues who can actually tell an ugly duckling from a baby swan.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Rare good teachers",
+        "l": "A good teacher sees the promise in early work and pushes you to keep going, so learn from one if you can.",
+        "b": "Graham admits he once chose professors for their research rather than their teaching, and thought good teaching simply meant explaining well. He now sees that spotting and encouraging promise is the real job."
+       },
+       {
+        "t": "Encouragement you can trust",
+        "l": "What helps is praise from people whose judgment you believe.",
+        "k": "join",
+        "b": "Peers know the problem from the inside, and good teachers are trained to see potential. Both give encouragement that counts because it comes from someone who could tell if the work were hopeless."
+       }
+      ]
+     },
+     {
+      "t": "Lower the stakes at the start",
+      "l": "Call the new thing something less serious and use a medium that makes starting cheap.",
+      "c": [
+       {
+        "t": "It's just a sketch",
+        "l": "Label new work as a rough, less exacting type so you judge it by a lower bar, then quietly upgrade it later.",
+        "b": "Patrick Collison adds that you can even make the project's implausibility a feature, half a joke: let's see how far this naive approach gets. Graham says Y Combinator itself started that way.",
+        "q": "To start a painting saying that it's just a sketch, or a new piece of software saying that it's just a quick hack.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Pick a fast, cheap medium",
+        "l": "Tools that need little commitment up front make it easier to start and give results sooner.",
+        "b": "Graham says much of the gain from digital tools is just low upfront commitment. John Carmack points to game mods: the crude look of Minecraft and Roblox let single creators' rough ideas compete with big professional teams.",
+        "q": "It's easier to convince yourself that something is just a sketch when you're drawing in a notebook than when you're carving stone.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Make the first step feel small",
+        "l": "When starting costs little and means little, the fear has nothing to grab.",
+        "k": "join",
+        "b": "The sketch label lowers the standard you apply. The cheap medium lowers the commitment and speeds up results. Both shrink the stakes of the lame phase until it's easy to begin."
+       }
+      ]
+     },
+     {
+      "t": "Change what you're aiming for",
+      "l": "Reframe the project around learning, progress or curiosity so a weak result isn't a loss.",
+      "c": [
+       {
+        "t": "Treat it as learning",
+        "l": "If the project is a way to learn, even total failure teaches you something.",
+        "b": "Lisa Randall suggests treating new things as experiments: if one really rules something out, move on, and if it can be varied to work better, do that.",
+        "q": "If the problem is sharply enough defined, failure itself is knowledge",
+        "p": "Part 2",
+        "e": "A theorem that turns out false, or a beam that breaks under load, still tells you something true."
+       },
+       {
+        "t": "Watch the rate of change",
+        "l": "Focus on how fast the work is improving, not how good it is today.",
+        "b": "Faster improvement makes this easier, so it helps to spend big blocks of time on something new. Young people tend to have those.",
+        "q": "You won't worry so much about doing bad work if you can see it improving.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Follow curiosity",
+        "l": "Try things just to see how they turn out.",
+        "b": "Graham says curiosity drove Y Combinator and kept him going on Bel, where he wanted to see the true shape of Lisp if built from first principles all the way down."
+       },
+       {
+        "t": "Discipline is harder than it sounds",
+        "l": "Simply telling yourself to push through the bad phase can work, but it gets harder with age as standards rise.",
+        "b": "Older people do have one edge: they've been through the lame phase before and know it ends."
+       },
+       {
+        "t": "A goal that a bad draft can't spoil",
+        "l": "When the aim is learning, progress or curiosity, a weak early version still counts as success.",
+        "k": "join",
+        "b": "Learning turns failure into knowledge. Rate of change turns bad work into visible progress. Curiosity makes any outcome interesting. Discipline is the fallback when none of these is enough."
+       }
+      ]
+     },
+     {
+      "t": "Mute the fear, don't kill it",
+      "l": "Your horror of lameness steers you toward good work, so the aim is to switch it off only for a while.",
+      "k": "join",
+      "b": "Hopeful errors, the right people, low stakes and new aims all work the same way: they dull your harsh judgment during the lame phase without removing your standards for later.",
+      "q": "You just want to turn it off temporarily, the way a painkiller temporarily turns off pain.",
+      "p": "Part 2"
+     }
+    ]
+   },
+   {
+    "t": "Our attitudes are early work too",
+    "l": "Judging everything by one standard is a crude first version of how to treat new ideas, and we can grow past it.",
+    "k": "join",
+    "b": "The fear stops great work. Other people's doubts turn out to be shallow habits. Silicon Valley proves customs can improve. The tricks for self-doubt show we can work around our own harshness. Put together, they show that our whole way of judging new things is itself a lame early version, one that is already improving.",
+    "q": "Holding everything to the same standard is a crude version 1.",
+    "p": "Part 2",
+    "c": [
+     {
+      "t": "The trick is actually the truth",
+      "l": "All the mind games try to make you believe something already true: early versions are worth more than they seem.",
+      "b": "So the deepest fix is not tricking yourself but teaching yourself to see the real value.",
+      "q": "The thing you're trying to trick yourself into believing is in fact the truth.",
+      "p": "Part 2"
+     },
+     {
+      "t": "Study great work's first steps",
+      "l": "Look at what people who did great things made at the very start, and you'll find it was often feeble.",
+      "b": "This is hard because people hide their earliest work, misjudging it just as we do. Michael Nielsen notes the internet now helps, since you can see programmers' first commits and musicians' first videos.",
+      "q": "But when you can get an accurate picture of the first steps someone made on the path to some great work, they're often pretty feeble.",
+      "p": "Part 2"
+     },
+     {
+      "t": "See early work for what it is",
+      "l": "With enough examples you become a true judge of early work, immune to others' doubts and your own fear.",
+      "k": "join",
+      "b": "Knowing the truth behind the tricks tells you what to learn. Studying real histories supplies the evidence. Together they replace a crude, single standard with an accurate sense of how promising work looks at the start, for you and eventually for whole cultures."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

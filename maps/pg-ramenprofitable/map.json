@@ -1,0 +1,248 @@
+{
+ "slug": "pg-ramenprofitable",
+ "title": "Ramen Profitable",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, July 2009. It has no page numbers, so quotes are cited by part: Part 1 (definition), Part 2 (advantages), Part 3 (limits and downside), Notes.",
+  "url": "https://paulgraham.com/ramenprofitable.html"
+ },
+ "tree": {
+  "t": "Ramen profitability buys time, not victory",
+  "l": "A startup that earns just enough to feed its founders no longer has to beg investors to survive, and that gives it time to grow.",
+  "b": "Graham defines a modest milestone: revenue that covers the founders' own living costs. It doesn't mean the company has succeeded. It means the company can't be killed by running out of cash.\n\nThe essay explains what this milestone gives you, what it does *not* mean, and the one trap it sets. The thread running through all of it is that survival is a tool for reaching growth, never the goal itself.",
+  "q": "the main importance of ramen profitability is that it buys you time.",
+  "p": "Part 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this because his term had spread widely by 2009 and he wanted to pin down what it meant.",
+    "k": "context",
+    "b": "Graham ran Y Combinator, which funds very early startups. He had watched the startups YC funded grind to a halt whenever they switched to fundraising. He only fully understood why when YC raised money for itself.\n\nThe name comes from instant ramen, about the cheapest food there is. In a note he warns readers not to take it literally, because living on instant noodles is unhealthy. He suggests rice and beans instead."
+   },
+   {
+    "t": "A low bar with a big effect",
+    "l": "Covering the founders' living costs is a small amount of money, but it changes the startup's whole position.",
+    "c": [
+     {
+      "t": "Enough to cover the founders' rent",
+      "l": "Ramen profitable means the company makes just enough to pay the founders' living expenses, and nothing more.",
+      "q": "Ramen profitable means a startup makes just enough to pay the founders' living expenses.",
+      "p": "Part 1",
+      "e": "Two 25 year old founders who live on almost nothing reach it after two months with $3000 a month in revenue."
+     },
+     {
+      "t": "Unlike the old kind of profitability",
+      "l": "Traditional profit meant a huge bet had paid off, while ramen profit only means you can keep going.",
+      "b": "A hardware company might burn $50 million over five years before turning a profit. When it finally did, revenue might be $50 million a year, and that profit meant success.\n\nA $3000 a month startup has not succeeded. But it shares one thing with the hardware company: neither needs to raise money to survive."
+     },
+     {
+      "t": "Cheap software made it possible",
+      "l": "This only became doable recently, because building software got so cheap that founders' living costs are often the only real expense.",
+      "b": "It still isn't realistic for many startups. Most biotech companies, for example, need expensive labs and trials long before anyone pays them.",
+      "q": "For many, the only real cost is the founders' living expenses.",
+      "p": "Part 1"
+     },
+     {
+      "t": "No longer at the mercy of investors",
+      "l": "Once you cover your costs, you no longer face the choice between raising more money and shutting down.",
+      "k": "join",
+      "b": "The tiny definition, its contrast with old style profit, and the cheapness that makes it reachable all lead here. A company losing money will eventually have to raise money or die. Reaching ramen profitability removes that deadline. You can still raise, you just don't have to right now.",
+      "q": "The main significance of this type of profitability is that you're no longer at the mercy of investors.",
+      "p": "Part 1"
+     }
+    ]
+   },
+   {
+    "t": "Four payoffs of not needing money",
+    "l": "Not needing cash gets you better deals, more investor trust, higher morale and freedom from distraction.",
+    "c": [
+     {
+      "t": "Better terms from investors",
+      "l": "Investors who know you are desperate can squeeze you, and some even wait on purpose until you get desperate.",
+      "q": "Some may even deliberately stall, because they know that as you run out of money you'll become increasingly pliable.",
+      "p": "Part 2"
+     },
+     {
+      "t": "Proof against investors' three fears",
+      "l": "Small profits show investors you have already avoided the three most common ways promising startups die.",
+      "c": [
+       {
+        "t": "Someone will actually pay",
+        "l": "Getting any customer to pay proves you can sell, even if the product is hard to sell or the market is early."
+       },
+       {
+        "t": "You build what users want",
+        "l": "Paying users show you are solving a real problem, not one the founders imagined."
+       },
+       {
+        "t": "You keep costs low",
+        "l": "Being profitable on a tiny budget shows the discipline not to burn through money before revenue arrives."
+       },
+       {
+        "t": "Already dodging the usual killers",
+        "l": "Investors often back smart founders in big markets who still fail, and ramen profit shows you are avoiding the usual reasons why.",
+        "k": "join",
+        "b": "Each sibling answers one of the three failure modes: nobody pays, the wrong problem gets solved, or the money runs out. A ramen profitable company has visibly handled all three, which makes it more attractive to the very investors it no longer needs."
+       }
+      ]
+     },
+     {
+      "t": "A company that finally feels real",
+      "l": "Covering your own living costs is a huge morale boost, and morale is what startups run short of most.",
+      "c": [
+       {
+        "t": "The company stops feeling like a lie",
+        "l": "A new company feels theoretical, and paying customers are what make it feel real.",
+        "b": "Legally it is a company from day one, but founders feel like frauds calling it one. Real payments change that, and reaching your own living expenses is the milestone you feel most."
+       },
+       {
+        "t": "Responsibility, not risk, is the hard part",
+        "l": "People avoid startups less because of money or long hours than because the weight of responsibility is so heavy.",
+        "b": "Plenty of 25 year olds save nothing anyway, so the financial risk is small. Plenty of people work long hours in ordinary jobs. What really stops them is the burden of being responsible for everything, and Graham says that fear is rational.",
+        "q": "What keeps people from starting startups is the fear of having so much responsibility.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Survival becomes the default",
+        "l": "Once costs are covered the future flips: staying alive is what happens unless something goes wrong, not the reverse.",
+        "k": "join",
+        "b": "The company feeling real and the weight of responsibility combine here. Because that weight is what makes startups hard, anything that lifts it greatly raises your chance of making it, and flipping the default from dying to surviving lifts it most.",
+        "q": "Now survival is the default, instead of dying.",
+        "p": "Part 2"
+       }
+      ]
+     },
+     {
+      "t": "No fundraising to hijack your mind",
+      "l": "Graham calls this the least obvious payoff and maybe the most important: you don't have to stop building to go raise money.",
+      "c": [
+       {
+        "t": "Fundraising eats months of focus",
+        "l": "Raising money is so distracting that founders lose most of their productivity, often for months.",
+        "b": "Graham saw this when YC raised money itself. The first people he asked said yes, yet working out the details took months, and he got hardly any real work done.",
+        "q": "You're lucky if your productivity is a third of what it was before.",
+        "p": "Part 2"
+       },
+       {
+        "t": "One problem owns your shower",
+        "l": "A founder's mind holds one most-urgent problem at a time, and fundraising pushes the product out of that slot.",
+        "b": "It is the thing you think about while falling asleep and in the morning shower. When investors take that place, the product gets none of your best thinking.",
+        "q": "You only take one shower in the morning, and if you're thinking about investors during it, then you're not thinking about the product.",
+        "p": "Part 2"
+       },
+       {
+        "t": "Raise on your own schedule",
+        "l": "If you don't need the money, you can pick a calm moment, push the round to close fast, and maybe not even care if it closes.",
+        "k": "join",
+        "b": "Fundraising costs months of focus because it captures the one slot in your head. Not needing money shrinks both costs: you choose when it happens, it ends quickly, and if you don't care about the outcome it may not take over your thoughts at all."
+       }
+      ]
+     },
+     {
+      "t": "Control over whether and when to raise",
+      "l": "All four payoffs come from the same source: the money decision is now yours, not forced on you.",
+      "k": "join",
+      "b": "Better terms come from having no deadline. Investor trust comes from proof you aren't desperate. Morale comes from knowing you won't die by default. Focus comes from raising only when you choose. Each is a different face of being in control."
+     }
+    ]
+   },
+   {
+    "t": "No more than the definition says",
+    "l": "Ramen profitable only means covering costs, not refusing investors and not earning money the final way.",
+    "c": [
+     {
+      "t": "Not a vow to skip investors",
+      "l": "Being ramen profitable is not bootstrapping, and in practice few startups succeed without outside money.",
+      "b": "As startups get cheaper, going without investment might become more common. But the money is out there waiting. If startups need it less, they can get it on better terms, which makes them more willing to take it. Graham expects these forces to balance out.",
+      "q": "Few startups succeed without taking investment.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Founders with leverage could grow venture",
+      "l": "If power shifted from investors to founders, Graham thinks the whole venture business might get bigger.",
+      "b": "He believes investors are too harsh on founders and cause them a lot of pain. If being a founder hurt less, more people would do it, much as trade grows when restrictive laws are lifted.",
+      "p": "Notes"
+     },
+     {
+      "t": "Not charging from day one",
+      "l": "Graham rejects the rule that you must make users pay from the very start, since that can hold a good product back.",
+      "b": "Joe Kraus argued you should put your business model in beta along with your product. Graham finds that too constraining. Facebook didn't charge early and charging would probably have hurt it. Still, he sometimes suggests the rule to unfocused founders, because chasing payment can push them into action."
+     },
+     {
+      "t": "Any revenue counts, even temporary",
+      "l": "The money doesn't have to come the way the company will earn in the end, it just has to come in.",
+      "e": "Google first made money by licensing its search to sites like Yahoo, not from the ads that later made it rich.",
+      "q": "a ramen profitable company doesn't have to be making money the way it ultimately will. It just has to be making money.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Survival money, with every door left open",
+      "l": "Ramen profitability is a narrow condition that leaves you free to take investment and to change how you earn.",
+      "k": "join",
+      "b": "It doesn't shut out investors, and wider founder leverage may even make investing healthier. It doesn't lock in a business model, since any income counts. What remains is just the core: enough cash to stay alive while keeping every later choice open."
+     }
+    ]
+   },
+   {
+    "t": "The trap of becoming a consultancy",
+    "l": "The biggest danger is that easy service income quietly turns your startup into a consulting shop.",
+    "c": [
+     {
+      "t": "Startups are fast-growing product companies",
+      "l": "A startup makes one thing that many people use, because only a product can grow as fast as a startup must.",
+      "b": "Consulting sells hours, so it grows only as fast as you hire. In a note Graham allows that someone might turn consulting into a form that scales, but then they would really be a product company.",
+      "q": "consulting just can't scale the way a product can.",
+      "p": "Part 3"
+     },
+     {
+      "t": "$3000 a month is easy consulting money",
+      "l": "Contract programming can cover ramen costs with little effort, which makes the slide tempting.",
+      "b": "That amount is a low rate for contract work. Founders can earn it, call themselves a ramen profitable startup, and not notice they have stopped being a startup at all."
+     },
+     {
+      "t": "A little odd work early is fine",
+      "l": "Doing some consulting-type work at first is acceptable, since startups usually do something odd at the start."
+     },
+     {
+      "t": "Covering costs must not replace the product",
+      "l": "Use service income to stay alive, but don't let it become what the company is.",
+      "k": "join",
+      "b": "Because only products scale, because consulting money is easy, and because some early odd work is normal, the line is easy to cross without noticing. The test is whether the income is buying time for a product or has become the business."
+     }
+    ]
+   },
+   {
+    "t": "A trick for not dying en route",
+    "l": "Ramen profitability is a way to survive the journey, and the journey's real goal is to become very big.",
+    "k": "join",
+    "b": "Each part feeds this. The definition shows it removes the forced choice to raise or die. The four payoffs show what that freedom is worth. The limits show it leaves investors and business models open. The consulting trap shows what happens when survival gets mistaken for the goal.",
+    "q": "A startup's destination is to grow really big; ramen profitability is a trick for not dying en route.",
+    "p": "Part 3",
+    "c": [
+     {
+      "t": "Survival can tip the odds",
+      "l": "A ramen profitable startup may be more likely to succeed than fail, which matters a lot in an all-or-nothing game.",
+      "b": "Startup outcomes are bimodal, meaning they bunch at two extremes: you either fail or make a lot of money. Anything that makes survival the default pushes you toward the good extreme."
+     },
+     {
+      "t": "Ramen money is a waypoint",
+      "l": "Covering living costs is a stop along the way, never the place you were trying to reach."
+     },
+     {
+      "t": "Spend the bought time getting big",
+      "l": "The point of not dying is to use the extra time to build something that grows enormously.",
+      "k": "join",
+      "b": "Better odds of surviving are only worth having if you use them. Since ramen money is just a waypoint, the time it buys has to go into the growth that makes a startup a startup."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

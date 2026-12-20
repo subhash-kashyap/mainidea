@@ -1,0 +1,258 @@
+{
+ "slug": "pg-better",
+ "title": "Better Bayesian Filtering",
+ "author": "Paul Graham",
+ "year": "2003",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com (January 2003), first given as a talk at the 2003 Spam Conference. It has no page numbers, so citations name the essay's sections (Intro, Tokens, Performance, Future) or its endnotes.",
+  "url": "https://paulgraham.com/better.html"
+ },
+ "tree": {
+  "t": "Spam filtering is not just text classification",
+  "l": "A statistical spam filter works best when it is built for email in particular: it uses all of a message's structure, treats blocking real mail as far worse than missing spam, and expects a human opponent.",
+  "b": "Graham argues that the general tools for sorting text into categories do work on spam, but the best filters bend those tools to three facts.\n\n- **Email has structure.** Headers, subject lines and links carry clues that plain prose doesn't.\n- **The two kinds of error are not equal.** Losing a real email (a *false positive*) is much worse than letting one spam through (a *false negative*).\n- **The noise is a person.** A spammer is actively changing messages to get past your filter. The errors aren't just random.\n\nWith that mindset, a simple word-counting filter catches over 99% of spam.",
+  "q": "Email is not just text; it has structure.",
+  "p": "Intro",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "This is a follow-up talk to Graham's 2002 essay \"A Plan for Spam\", reporting what he improved over the following months.",
+    "k": "context",
+    "b": "\"A Plan for Spam\" spread widely after it appeared on Slashdot, and readers sent Graham earlier research he hadn't cited. Two 1998 papers had already tried Bayesian spam filtering, one by Pantel and Lin and one by a Microsoft Research group. Graham wondered why nobody used the method if it had been around for four years.\n\nThe math underneath is a simplified *Bayes' rule*, a formula for updating a probability as evidence comes in. Graham makes two simplifications. He treats each word as independent evidence, which is called *naive Bayes*. He also assumes spam and real mail are equally likely to begin with, because the real share of spam in his inbox swung too much from hour to hour to be a useful starting guess.",
+    "q": "Just write whatever you want and don't cite any previous work, and indignant readers will send you references to all the papers you should have cited.",
+    "p": "Intro"
+   },
+   {
+    "t": "Why earlier Bayesian filters looked weak",
+    "l": "Pantel and Lin's 1998 filter caught 92% of spam with 1.16% false positives, Graham's caught 99.5% with under .03%, and five design choices explain the gap.",
+    "b": "The gap matters because the two sets of numbers point to opposite conclusions. For many people, 92% with more than one real email lost per hundred means filtering isn't worth it. At 99.5% with almost nothing lost, it clearly is.\n\nGraham didn't rerun the old experiment. He read the paper and found five likely causes.",
+    "c": [
+     {
+      "t": "Too little training data",
+      "l": "The 1998 filter learned from only 160 spams and 466 real emails, too few for it to reach its real performance.",
+      "b": "A statistical filter gets better as it sees more examples. With a few hundred messages it is still improving fast, so its scores measure the small dataset more than the method."
+     },
+     {
+      "t": "Headers carry the strongest clues",
+      "l": "Ignoring the message headers, the technical lines about who sent the mail and how it travelled, throws away some of the best evidence of spam.",
+      "b": "Graham admits his own first filters ignored headers too. He didn't understand them, they looked like random junk, and leaving them out kept the problem tidy. Tidiness turned out to cost accuracy.",
+      "q": "There is a lesson here for filter writers: don't ignore data.",
+      "p": "Intro"
+     },
+     {
+      "t": "Stemming throws away signal",
+      "l": "Reducing words to their roots, like turning \"mailing\" and \"mailed\" into \"mail\", blurs differences the filter could have used.",
+      "b": "Stemming can help when there's very little data, because it pools rare word forms together. Graham calls it a *premature optimization*, a fix for a problem you shouldn't have in the first place. Once the dataset is large, the different forms carry their own information."
+     },
+     {
+      "t": "Judge by the most telling words",
+      "l": "Graham scores a message using only its 15 most significant words, while the old filter averaged over every word.",
+      "b": "Averaging over all the words has two weaknesses. Long spams, the kind that tell a whole rags-to-riches story before the pitch, drown their spammy words in ordinary text. And a spammer can beat the filter on purpose by pasting in a big block of random innocent text.",
+      "e": "A get-rich email that rambles for three pages about the sender's childhood still gets caught, because the filter only looks at the handful of words that scream spam."
+     },
+     {
+      "t": "Build in a knob against false positives",
+      "l": "A filter should have an easy setting that trades a little spam-catching for fewer lost real emails.",
+      "b": "Graham does this by counting every word in his real mail twice when computing probabilities. That tilts the filter toward calling things legitimate. The old filter had no such bias."
+     },
+     {
+      "t": "Small design choices decide whether filtering works",
+      "l": "Each of these choices quietly cost accuracy, so the 1998 results measured design mistakes, not the limits of Bayesian filtering.",
+      "k": "join",
+      "b": "Too little data kept the filter immature. Ignoring headers and stemming threw away evidence. Averaging all words made it easy to dilute. With no bias against false positives, it lost real mail. Fix all five and the same basic method goes from unacceptable to nearly solved."
+     }
+    ]
+   },
+   {
+    "t": "Smarter tokens sharpen single-word filtering",
+    "l": "Without moving to multiword phrases, a richer definition of what counts as a word got Graham close to the best filters around.",
+    "b": "A *token* is the unit the filter counts, roughly a word. Most of Graham's progress since \"A Plan for Spam\" came from changing how he cuts messages into tokens.",
+    "c": [
+     {
+      "t": "Single words go surprisingly far",
+      "l": "A rival filter that looked at word sequences was nearly perfect, but Graham found single words could get close.",
+      "b": "Bill Yerazunis's CRM114 is a pure text classifier that looks at sequences of words. It filters spam almost perfectly without knowing it is filtering spam, which makes it a counterexample to Graham's rule about designing for email. Graham expected to move to sequences eventually, but first wanted to see how far single words could go. His techniques and CRM114's are mostly independent, so the best filter might combine them."
+     },
+     {
+      "t": "A token now keeps its context",
+      "l": "Graham's new tokens remember capitalization, punctuation and where in the message they appeared.",
+      "b": "The old filter lowercased everything and split on most punctuation. The new one keeps much more detail.",
+      "c": [
+       {
+        "t": "Capital letters matter",
+        "l": "Keeping upper and lower case separate lets the filter notice that spammers capitalize words differently.",
+        "b": "Spam is full of commands, and a command sentence starts with a verb. So capitalized verbs are much spammier than the same verbs in lowercase.",
+        "e": "In Graham's filter, \"Act\" has a 98% spam probability, while \"act\" has only 62%."
+       },
+       {
+        "t": "Punctuation can be part of a word",
+        "l": "Exclamation points stay attached to words, and dots or commas between digits stay too, so prices and internet addresses survive intact.",
+        "b": "\"free!!\" is now a different token from \"free\". A price range like $20-25 becomes two tokens, $20 and $25."
+       },
+       {
+        "t": "Where a word appears changes its meaning",
+        "l": "Words in the To, From, Subject and Return-Path lines or inside links get labelled with that location.",
+        "b": "\"foo\" in the subject line becomes the token \"Subject*foo\", which the filter tracks separately from \"foo\" in the body.",
+        "e": "\"free\" in the subject line has a 98% spam probability, but only 65% in the body."
+       },
+       {
+        "t": "A bigger vocabulary discriminates better",
+        "l": "Keeping case, punctuation and location grew the filter's vocabulary from about 23,000 tokens to about 187,000, each with its own sharper probability.",
+        "k": "join",
+        "b": "Case, punctuation and location each split one old token into several more precise ones. In the old filter every version of \"free\" scored the same, .7602. Now they range from .65 for plain \"free\" up to .9999 for \"FREE\" in a subject line or \"free!!\"."
+       }
+      ]
+     },
+     {
+      "t": "Degeneration fills the gaps",
+      "l": "When the filter has no data for a very specific token, it falls back to less specific versions of it.",
+      "b": "More tokens spread the same emails thinner, which works like having less data. The filter might know \"free!!\" but never have seen \"free!!!!!!!\".\n\nGraham's fix, which he calls *degeneration*, treats extra exclamation points, capital letters and a marked location as making a token more specific. If \"Subject*free!\" is unknown, the filter looks up \"Subject*free\", \"free!\" and \"free\", and uses whichever is farthest from a neutral .5. It tries initial capitals as well as all caps and all lowercase.\n\nIn a note he flags a flaw. Falling back from \"Subject*foo\" to \"foo\" really means \"foo anywhere except the marked lines\". It should fall back to an \"Anywhere*foo\" count."
+     },
+     {
+      "t": "Counting a word twice is fine",
+      "l": "With a finer vocabulary, one word can count several times in a message, and that turns out to help.",
+      "b": "Logically these are now different tokens anyway. In practice, the words that get double-counted are the spammy ones you'd want weighted more heavily.",
+      "q": "the words you seem to be counting multiple times tend to be exactly the ones you'd want to.",
+      "p": "Tokens"
+     },
+     {
+      "t": "Break ties in favor of frequent evidence",
+      "l": "When many tokens look maximally spammy, ones seen often should outrank ones seen only a few times.",
+      "b": "With a big vocabulary, a message can contain more than 15 tokens that appear only in spam. Then which 15 get picked depends on arbitrary ordering. Graham now gives tokens seen more than 10 times in only one pile a probability of .9999, and rarer ones .9998, so frequent evidence sorts first.\n\nAnother option is to use every token above some high threshold, as Steven Hauser's filter does. The threshold must be very high, or spammers can pack messages with innocent words.",
+      "e": "\"dalco\" appeared 3 times in Graham's spam and \"optmails\" inside a link appeared 1,223 times. Under the old rules both got the same score."
+     },
+     {
+      "t": "Read some HTML, not all",
+      "l": "The filter looks only at link, image and font tags in a web-formatted email and ignores the rest.",
+      "b": "*HTML* is the code that formats web pages and fancy emails. Ignoring it wastes good spam signs. Parsing all of it risks a filter that just detects HTML. Links and images matter most because they contain web addresses. Graham doesn't invest much here, because HTML-heavy spam is easy to catch and smarter spammers already avoid it."
+     },
+     {
+      "t": "More precise evidence, safely backed off",
+      "l": "Finer tokens give the filter sharper evidence, and degeneration plus careful tie-breaking keep that precision from turning into blind spots.",
+      "k": "join",
+      "b": "CRM114 shows how good a filter can get, and single words carry much of the way there. Context-aware tokens supply the sharper signals. Degeneration covers tokens the filter has never seen. Double counting and tie-breaking decide how the evidence is weighed. Selective HTML reading adds the useful parts of formatting. Together they push a simple method close to the best one available."
+     }
+    ]
+   },
+   {
+    "t": "Misses are rare, false positives are bugs",
+    "l": "Over one month the filter caught 99.75% of spam, and the few errors in each direction teach different lessons.",
+    "b": "Between December 10, 2002 and January 10, 2003, Graham received about 1,750 spams and only 4 got through. He studied every error.",
+    "c": [
+     {
+      "t": "What got through",
+      "l": "Two missed spams happened to use words common in Graham's real mail, and one abused a website form to send mail with innocent headers.",
+      "b": "The form-abuse spam scored .88, just under the .9 cutoff. Looking at word sequences would have caught it easily, since a phrase like \"Below is the result of your feedback form\" gives it away."
+     },
+     {
+      "t": "Spam of the future is a neutral note and a link",
+      "l": "The hardest spam to filter says nothing suspicious and just points to a web page.",
+      "b": "Graham's fourth miss claimed to be from someone who had finished their homepage and wanted him to look. The page was an ad for a porn site. With clean headers and a fresh web address, a filter has nothing to notice. A program could visit the page, but that may not be needed. Such messages probably get very few responses, or every spammer would send them, and if responses are low enough they won't pay.",
+      "q": "some completely neutral text followed by a url",
+      "p": "Performance"
+     },
+     {
+      "t": "False positives sound like spam",
+      "l": "The real mail a statistical filter wrongly blocks tends to be mail that reads like spam, which is mail you'd least mind losing.",
+      "b": "Two of the three false positives that month were newsletters from shops Graham had bought from. Both had just switched to bulk email services, which made their headers and wording spammier. The third, a bad one, was from someone in Egypt writing in all capitals, a direct cost of making tokens case sensitive.\n\nIn a note Graham contrasts this with *blacklists*, lists of banned servers. They also block mail that is near spam, but near in a physical sense: you lose mail from anyone who picked the wrong internet provider.",
+      "q": "False positives yielded by statistical filters turn out to be mails that sound a lot like spam, and these tend to be the ones you would least mind missing",
+      "p": "Performance"
+     },
+     {
+      "t": "The false positive rate is lost in noise",
+      "l": "Graham's rate of about .06% is too small a sample, and too muddied by unclear cases, to be trusted.",
+      "b": "Once a filter is tight, the mail it catches is often mail that is neither clearly spam nor clearly real. Examples were emails sent to him by typo, one sent to him by mistaken identity, and a reply from an executive at a bulk-mail company Graham had contacted while posing as a customer. He calls that last one a kind of uncertainty effect: he only got it because he studies spam.\n\nLeaving those out, he had 5 false positives in about 7,740 real emails. He treats this as an upper bound at most."
+     },
+     {
+      "t": "Misses are optimization, false positives are debugging",
+      "l": "The share of spam caught measures how good the filter is, while each false positive is a specific bug to fix.",
+      "b": "The Egypt email shows how. The filter saw dozens of capitalized words and read the mail as a Nigerian-style scam. But \"the whole email is in capitals\" is really one feature, not a separate clue for every word. That is a fixable flaw in how case is handled, not a law of Bayesian filtering.",
+      "q": "I approach improving the filtering rate as optimization, and decreasing false positives as debugging.",
+      "p": "Performance"
+     },
+     {
+      "t": "Each error points to a specific fix",
+      "l": "Studied one by one, both missed spams and blocked mail reveal concrete improvements, so the error rates say more about the code than about the method.",
+      "k": "join",
+      "b": "The misses show where word sequences or page visits would help. Spam of the future shows the limit of reading text alone. The false positives turn out to be mild, near-spam cases. The noisy rate warns against trusting small numbers. Treating false positives as bugs turns all of it into a to-do list."
+     }
+    ]
+   },
+   {
+    "t": "Improve by studying the spam that slips through",
+    "l": "The next steps come from looking closely at the spams the filter misses, not from guessing what spammers might do.",
+    "c": [
+     {
+      "t": "Profile the misses",
+      "l": "Just as programmers measure where code is slow instead of guessing, filter writers should study what actually gets past.",
+      "b": "Spammers are already breaking up and misspelling words, but Graham still catches those, so they aren't a priority. If they become one, a note suggests stripping out spaces and punctuation and using a dictionary to find words again. Finding hidden words would itself be evidence of spam, and research on human vision might help, since human reading is the limit such tricks push toward.",
+      "q": "look at the spams you miss, and figure out what you could have done to catch them.",
+      "p": "Future"
+     },
+     {
+      "t": "Fake personal ads can still be caught",
+      "l": "Spam posing as a woman inviting you to chat gets through because it uses everyday words, but it likely has other tells.",
+      "b": "This is the one sales pitch that needs no sales talk. Still, its writing style differs, though catching that may need word sequences. These messages also repeat their link, which real correspondents rarely do. A note adds that spam in general is more repetitive than real mail, so the filter should notice repeated tokens, carefully, since a spammy word can also be someone's name."
+     },
+     {
+      "t": "Some spam needs a list of advertised sites",
+      "l": "Offers of contract programming look exactly like a programmer's real mail, so they may only be stoppable by a shared list of spam-advertised websites.",
+      "b": "Even visiting the advertised site wouldn't reveal a statistical giveaway. But this kind of spam is rare. If it were the only spam left, Graham says, everyone could move on to other problems."
+     },
+     {
+      "t": "Network-level filters are fixed targets",
+      "l": "Filters run centrally by mail servers present one fixed obstacle, and spammers are good at getting past fixed obstacles.",
+      "b": "A company already sells a service that checks whether your mail will pass the popular SpamAssassin filter. Network filters can still stop so-called opt-in spam from bulk mailers by their headers alone. Anyone willing to fake headers can get something through, though not necessarily the message they wanted.\n\nIn a note Graham rejects the argument that network filtering is more efficient. It usually means \"we already do it this way\", and scarce-resource arguments have historically lost debates about software design.",
+      "q": "When there is a static obstacle worth getting past, spammers are pretty efficient at getting past it.",
+      "p": "Future"
+     },
+     {
+      "t": "The open question is how spammers adapt",
+      "l": "Spam is nearly solved for Graham today, but spammers have not yet seriously tried to fool statistical filters, and what matters is how hard that will be for them.",
+      "k": "join",
+      "b": "Profiling the misses keeps improving the filter. The personal-ad and outsourcing cases show where text-based filtering runs out. The weakness of network filters shows the deeper danger: any filter a spammer can test against freely will eventually be beaten. The real question is which kind of filter is hardest to test against."
+     }
+    ]
+   },
+   {
+    "t": "Personal filters beat a human adversary",
+    "l": "Filters that learn from each person's own mail win both because they know more and because no two are alike, which cripples the spammer's trial-and-error.",
+    "k": "join",
+    "b": "This is where the whole argument lands. Using all of email's structure, fearing false positives, and studying real errors all work best when each person's filter is trained on their own mail. That also answers the problem of the live opponent: when filters differ, spammers lose their fast way to learn.",
+    "c": [
+     {
+      "t": "Personal filters see more",
+      "l": "A filter trained on one person's mail catches more spam and blocks less real mail than a shared one.",
+      "b": "It knows that person's normal vocabulary, so it rarely mistakes their real mail for spam. It can also use clues only that person's filter would think of.",
+      "e": "Finding your own email address hidden in a message in an encoded form called base-64 is a strong sign of spam."
+     },
+     {
+      "t": "Every filter is different",
+      "l": "If each user's filter has its own word probabilities, there is no single copy a spammer can download and practice against.",
+      "b": "Today a spammer can tweak a message until it passes a copy of some filter on their own computer. With personal filters, each tweak means sending a test mailing to real people and waiting to see what gets through."
+     },
+     {
+      "t": "A slow loop starves the spammer",
+      "l": "Making spammers test against real inboxes turns their quick try-and-fix cycle into a painfully slow one.",
+      "b": "Programmers call the cycle of changing code, building it and testing it the *edit-compile-test* loop. The faster it runs, the faster you improve. Graham compares the spammer's position to programming in a language where you can't try things out interactively, a fate he wouldn't wish on anyone.",
+      "q": "If everyone's filters have different probabilities, it will make the spammers' optimization loop, what programmers would call their edit-compile-test cycle, appallingly slow.",
+      "p": "Future"
+     },
+     {
+      "t": "Diversity tilts the arms race toward filters",
+      "l": "Because spam has a human author who improves by testing, the best defense is to make testing slow and uncertain, and personal filters do exactly that.",
+      "k": "join",
+      "b": "Personal filters are more accurate, so less spam gets through to begin with. Their variety means no single target exists. That variety slows the spammer's learning to a crawl. The result answers the essay's starting point: since the error source is a person, not random noise, a good filter must be built against that person's way of improving."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

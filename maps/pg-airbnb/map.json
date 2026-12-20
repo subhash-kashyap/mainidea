@@ -1,0 +1,215 @@
+{
+ "slug": "pg-airbnb",
+ "title": "Airbnb",
+ "author": "Paul Graham",
+ "year": "2011",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2011. No page numbers; quotes are cited by the intro or by the date of the email they come from.",
+  "url": "https://paulgraham.com/airbnb.html"
+ },
+ "tree": {
+  "t": "Judge early startups by founders and path",
+  "l": "The Airbnb emails show a careful, respected investor passing on a huge company because he weighed the idea as it stood, while Paul Graham weighed the founders and where the idea could grow.",
+  "b": "In early 2009 Paul Graham, who runs the startup program Y Combinator (YC), tried for weeks to persuade the investor Fred Wilson to back a tiny company then called AirbedAndBreakfast. Wilson was interested but never invested. Two years later Wilson wrote publicly about missing it, and Graham published the emails.\n\nRead side by side, the two men are using different measuring sticks. Wilson asks how big this business is and who it competes with. Graham asks who these founders are and what the idea could turn into.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham published the 2009 emails after Fred Wilson openly wrote about passing on Airbnb, something investors almost never admit.",
+    "k": "context",
+    "b": "In March 2011 Wilson, a well-known venture capitalist (VC, someone who invests other people's money in young companies), posted about missing Airbnb. Graham went back to his old emails, and with Wilson's and the founders' permission he published them, cutting one sentence about something strategically important to Airbnb.\n\nThe founders themselves never saw these messages at the time.",
+    "q": "VCs miss good startups all the time, but it's extraordinarily rare for one to talk about it publicly till long afterward.",
+    "p": "Intro"
+   },
+   {
+    "t": "Investors quietly lobby other investors",
+    "l": "A hidden part of startup life is early investors working to talk other investors into backing their companies.",
+    "b": "Founders pitch investors, but investors also pitch each other. Graham says hundreds or thousands of these conversations happen all the time, and he had never seen one published.",
+    "q": "an element of the startup ecosystem that few except the participants ever see: investors trying to convince one another to invest in their portfolio companies.",
+    "p": "Intro",
+    "c": [
+     {
+      "t": "YC invests too early to look obvious",
+      "l": "Because YC backs companies at their very start, outside investors often need a lot of persuading to see why they matter.",
+      "b": "YC funds many companies at once, at the stage where there is little more than a team and a rough product. Nothing about them looks proven yet, so Graham does a lot of convincing behind the scenes. He admits he doesn't usually push as hard as he pushed here.",
+      "q": "we invest so early that investors sometimes need a lot of convincing to see their merits.",
+      "p": "Intro"
+     },
+     {
+      "t": "Pick the investor who might get it",
+      "l": "Graham steered Airbnb to Wilson because he thought most VCs would dismiss it and Wilson was the exception.",
+      "b": "At first Graham planned to send Airbnb only to angels (individuals who invest their own money), sure that VCs would never go for it. Then he decided Wilson deserved more credit. He also warned the founders that Wilson likes to watch a company for a while, so they shouldn't be discouraged if he seemed unsure.",
+      "q": "He is the least suburban-golf-playing VC I know.",
+      "p": "Email, 23 Jan 2009",
+      "e": "It's like sharing a strange new band with the one friend whose taste is adventurous enough to give it a fair listen."
+     },
+     {
+      "t": "Matchmaking is part of backing a company",
+      "l": "For an early investor, finding and persuading the right next investor is as much a part of the job as writing the first check.",
+      "k": "join",
+      "b": "YC's early stage makes outside persuasion necessary, and choosing the most open-minded investor is how that persuasion gets a fair chance. Together they make the investor a matchmaker as well as a funder, which is exactly the role Graham plays through the whole exchange."
+     }
+    ]
+   },
+   {
+    "t": "Graham's bet is on the founders",
+    "l": "Graham's first and strongest argument is that the team is good, whatever doubts the idea raises.",
+    "c": [
+     {
+      "t": "Meet the people before debating the idea",
+      "l": "Wilson's partners were arguing about the idea without having met the founders, and Graham told him to reverse the order.",
+      "b": "Wilson wrote that his partnership was debating \"the airbed concept\" and would decide at its weekly meeting. Graham answered that YC had been just as doubtful until it met the founders in person.",
+      "q": "We had big doubts about this idea, but they vanished on meeting the guys.",
+      "p": "Email, 25 Jan 2009"
+     },
+     {
+      "t": "Ideas change, so the first one matters less",
+      "l": "Most big startups end up doing something different from their original plan, so judging the starting idea too harshly misses the point.",
+      "b": "Graham's point is that the idea is a starting position, not a fixed product. A strong team will reshape it as they learn, so the question is whether they are the kind of people who can do that.",
+      "q": "Practically every really big startup could say, five years later, \"believe it or not, we started out doing ___.\"",
+      "p": "Email, 26 Jan 2009"
+     },
+     {
+      "t": "Going out to find users is a strong signal",
+      "l": "The founders flew to New York, their biggest market, to meet and understand their users in person, which Graham saw as a very good sign.",
+      "b": "Many founders stay behind their screens. These ones went to where their customers were. Graham adds that this came on top of several earlier good signs, including how they had funded themselves by selling breakfast cereal.",
+      "q": "It just seemed a very good sign to me that these guys were actually on the ground in NYC hunting down (and understanding) their users.",
+      "p": "Email, 26 Jan 2009"
+     },
+     {
+      "t": "Their peers rated them highest",
+      "l": "Airbnb won YC's first poll of all the startups in its batch by a landslide.",
+      "b": "The other founders in the same YC group voted on each other's companies. Graham is careful not to oversell it: the poll is not a guarantee, but it has a better record than guessing.",
+      "q": "In the past this has not been a 100% indicator of success (if only anything were) but much better than random.",
+      "p": "Email, 9 Feb 2009"
+     },
+     {
+      "t": "The team outlasts the first pitch",
+      "l": "Since the idea will change, what an early investor is really buying is a team that has shown it can learn fast from users.",
+      "k": "join",
+      "b": "Meeting the founders shows what kind of people they are. The fact that ideas change explains why that matters more than the plan. Their trip to find users is evidence they are good at learning, and the peer poll is outside evidence that others see it too. Together they shift the decision from \"is this a good idea?\" to \"are these the people who will find the good version of it?\""
+     }
+    ]
+   },
+   {
+    "t": "Graham's bet is on where it could grow",
+    "l": "Graham's second argument is that the business could grow far beyond couch-surfing into the whole market for places to stay.",
+    "c": [
+     {
+      "t": "The eBay of accommodation",
+      "l": "Graham pitched the long-term goal as becoming the main marketplace for places to stay, the way eBay became the marketplace for stuff.",
+      "b": "A marketplace connects buyers and sellers and takes a cut, without owning the goods. eBay did this for second-hand items. Graham's vision is a site that does the same for beds, rooms and homes.",
+      "q": "There's no reason this couldn't be as big as Ebay.",
+      "p": "Email, 23 Jan 2009"
+     },
+     {
+      "t": "Hotels waste capacity like old airlines",
+      "l": "Graham argued that hotels were where airlines were in the 1970s, before airlines learned to fill their empty seats.",
+      "b": "\"Load factor\" means the share of seats (or rooms) actually filled. Airlines later got much better at filling planes. Graham's point is that the lodging business still had a lot of unused capacity, and a marketplace could put empty space to use.",
+      "q": "Hotels now are like airlines in the 1970s before they figured out how to increase their load factors.",
+      "p": "Email, 14 Feb 2009"
+     },
+     {
+      "t": "From sofas to hotels is one continuum",
+      "l": "Private sofas and hotel rooms sit at two ends of one scale, and Airbnb was already creeping toward the professional end.",
+      "b": "Only a few months in, Graham spotted a listing from a more professional host. He predicted small hotels would come next, starting with things like 10-room guesthouses in Rome, and asked where along the scale of chain size it would ever stop.",
+      "q": "Once something becomes a big marketplace, you ignore it at your peril.",
+      "p": "Email, 20 Feb 2009",
+      "e": "A family renting out a spare room today, a small guesthouse listing its rooms tomorrow, then a boutique hotel that can't afford to stay off the site."
+     },
+     {
+      "t": "Cheap to run, stronger in bad times",
+      "l": "The company needed little money and could grow during a recession, because hosts rented space to help pay their own rent.",
+      "b": "\"Capital efficient\" means it can grow without spending much. \"Counter-cyclical\" means it does well when the economy does badly. This was early 2009, in a deep recession, and the founders' main finding in New York was how many hosts needed the rentals to cover their rent.",
+      "q": "They're very capital efficient. They would make an investor's money go a long way.",
+      "p": "Email, 18 Feb 2009"
+     },
+     {
+      "t": "A marketplace that climbs toward everything",
+      "l": "Starting cheap and from the low end, a lodging marketplace could keep moving up the scale until it covered most of the market.",
+      "k": "join",
+      "b": "The eBay comparison sets the goal. Wasted hotel capacity shows there is room to grab. The sofa-to-hotel scale shows the route, and low costs plus recession demand show the company could survive long enough to travel it. Put together, the small couch-rental site is the bottom step of a very large market."
+     }
+    ]
+   },
+   {
+    "t": "Wilson's doubts were reasonable",
+    "l": "Wilson was not foolish; his hesitations were sensible questions about how big the market was and how crowded it was.",
+    "c": [
+     {
+      "t": "The idea itself looked suspect",
+      "l": "Wilson's firm doubted the concept from the start, and its senior partners in particular didn't get it.",
+      "b": "Wilson agreed to meet the founders only because Graham suggested it. Later he reported a split: the two junior members of his team were enthusiastic, and the three \"old guys\" didn't get it.",
+      "q": "We are still very suspect of this idea but will take a meeting as you suggest",
+      "p": "Email, 26 Jan 2009"
+     },
+     {
+      "t": "An Etsy for rooms, not hotels",
+      "l": "Wilson saw Airbnb as a person-to-person marketplace that could win bed and breakfasts but probably not hotels.",
+      "b": "Etsy is a site where individuals sell handmade goods directly to other people. Wilson thought Airbnb worked the same way, so it could grow across the B&B market. Adding room rentals and second homes, he granted it was a pretty big opportunity, just not hotel-sized.",
+      "q": "So I think it can scale all the way to the bed and breakfast market",
+      "p": "Email, 17 Feb 2009"
+     },
+     {
+      "t": "Other marketplaces already served this",
+      "l": "Wilson pointed out that several sites already offered the same kind of lodging, and many Airbnb hosts listed on them too.",
+      "b": "If hosts list everywhere, no one site owns them, which makes it harder for any one marketplace to dominate.",
+      "q": "If you look at many of the people who list at ABNB, they list elsewhere too",
+      "p": "Email, 21 Feb 2009"
+     },
+     {
+      "t": "Still gathering data",
+      "l": "Wilson kept watching and asking around, introducing the company to other investors and to a friend who once had a similar idea, rather than deciding.",
+      "b": "This matches Graham's early warning that Wilson likes to observe before acting. Wilson was active, passing the deal to investors at Foundry and talking to Mark Pincus, but stayed in research mode.",
+      "q": "I am not negative on this one, I am interested, but we are still in the gathering data phase.",
+      "p": "Email, 21 Feb 2009"
+     },
+     {
+      "t": "Caution that measured the idea as it stood",
+      "l": "Each doubt was fair on its own, but all of them sized up the business as it was that month rather than what it could become.",
+      "k": "join",
+      "b": "Suspicion of the concept, a ceiling at bed and breakfasts, crowded competition, and a wish for more data are all judgments about the present. None of them engages Graham's two real claims: that this team would change the idea, and that the market had a path upward."
+     }
+    ]
+   },
+   {
+    "t": "Sizing the present misses the path",
+    "l": "The deal was lost in the gap between judging today's business and judging the team's future, which is where early investors win or lose.",
+    "k": "join",
+    "b": "Graham's case rests on the founders and on a path from sofas to hotels. Wilson's case rests on the current market and current rivals. Both are thoughtful, but at the earliest stage the evidence that would settle Wilson's questions does not exist yet. By the time it does, the chance to invest early is gone.",
+    "c": [
+     {
+      "t": "\"How big is it now?\" is the wrong question",
+      "l": "Asking how big an early company's market is today tends to undercount it, because the market it will grow into isn't visible yet.",
+      "b": "After meeting the founders, Wilson's verdict was that the business was interesting but he couldn't tell its size. Graham's whole reply is that the size lies further along the path.",
+      "q": "I'm just not sure how big it's going to be",
+      "p": "Email, 13 Feb 2009"
+     },
+     {
+      "t": "Waiting for proof costs the early chance",
+      "l": "An investor who waits for data that settles the doubts is, by then, no longer early.",
+      "b": "Early investing pays because you commit before things are obvious. Wilson's habit of watching before acting is sensible in general, but here it meant the question stayed open until the opportunity had passed."
+     },
+     {
+      "t": "Good investors miss, and the best admit it",
+      "l": "Missing Airbnb did not make Wilson a bad investor, and saying so in public is what makes the lesson usable.",
+      "b": "Graham calls Wilson probably the nicest VC he knows and treats his public admission as proof of what a rare bird he is. Because Wilson owned the miss, everyone else gets to see how a careful mind can still reach the wrong answer.",
+      "q": "So that post is further evidence what a rare bird Fred is.",
+      "p": "Intro"
+     },
+     {
+      "t": "Early conviction has to come from people",
+      "l": "Since the numbers can't prove an early startup yet, the conviction to invest has to come from the founders and the path they could take.",
+      "k": "join",
+      "b": "If the present size misleads, and waiting for proof means arriving too late, then the only usable evidence at the start is the people and the route ahead of them. Even very good investors miss this, which is why Graham bothered to push so hard, and why Wilson's candor about missing it is worth reading."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

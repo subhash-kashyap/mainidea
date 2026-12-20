@@ -1,0 +1,225 @@
+{
+ "slug": "pg-vb",
+ "title": "Life Is Short",
+ "author": "Paul Graham",
+ "year": "2016",
+ "kind": "essay",
+ "themes": [
+  "Mind and consciousness",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, January 2016. It has no page numbers, so citations give the paragraph number counted from the top of the essay (para 1 to 25), or the note number.",
+  "url": "https://paulgraham.com/vb.html"
+ },
+ "tree": {
+  "t": "Life really is short, so spend it deliberately",
+  "l": "When you count the actual chances you get to do things, life turns out to be short, so you should cut waste, do what matters now, and savor what you have.",
+  "b": "Graham starts with an old doubt. Maybe 'life is short' is just a complaint that it ends at all. He decides it is literally true, and then draws practical rules from that.\n\nThe essay has three moves: prove the shortness, cut the stuff life is too short for, and fill the freed time with things that matter, done promptly and enjoyed fully.",
+  "q": "Then I had kids. That gave me a way to answer the question, and the answer is that life actually is short.",
+  "p": "para 2",
+  "c": [
+   {
+    "t": "A childhood question answered by parenthood",
+    "l": "As a kid Graham wondered whether life only feels short because it ends, and having children finally gave him a way to settle it.",
+    "b": "He dropped the question for years because it seemed unanswerable. Becoming a father changed how he saw time.\n\nTwo personal facts run through the essay. His mother had died, and he regretted not spending more time with her. His oldest son was nearly 7. The online-arguing example is also personal: in note 2 he calls it a note to self, because he gets attacked online a lot and has done a mediocre job of not answering back."
+   },
+   {
+    "t": "Life is short when you count it",
+    "l": "Once you count the specific occasions you'll get, the numbers are small however long you live.",
+    "c": [
+     {
+      "t": "Time alone can't feel long or short",
+      "l": "A smooth, continuous quantity like time gives you no natural sense of a lot or a little, so complaints about shortness could just be about ending.",
+      "b": "The test Graham imagined as a child: if we lived 10 times as long, would we still say life is short? With time measured only in years, there's no way to tell."
+     },
+     {
+      "t": "Count occasions, not years",
+      "l": "Children turn vague time into countable chances, such as how many weekends or Christmases you'll share with them at a given age.",
+      "q": "Having kids showed me how to convert a continuous quantity, time, into discrete quantities.",
+      "p": "para 3",
+      "e": "You only get 52 weekends with your 2 year old, and if Christmas feels magical from about age 3 to 10, you watch your child live it only 8 times."
+     },
+     {
+      "t": "Eight of anything is few",
+      "l": "Small counts feel limited no matter what your lifespan is, the way a handful of 8 peanuts or a shelf of 8 books clearly does.",
+      "b": "Converting time into counts is what makes the question answerable. We have no gut sense of whether 30 years is a lot. We do have one for 8."
+     },
+     {
+      "t": "'Too short for this' is a real argument",
+      "l": "Since life truly is short, feeling that life is too short for something is a signal to cut it, not just a way of saying it's annoying.",
+      "k": "join",
+      "b": "Counting shows the shortness is real, and real scarcity turns the phrase into a rule for action. Everything else in the essay follows from taking that rule seriously.",
+      "q": "If you find yourself thinking that life is too short for something, you should try to eliminate it if you can.",
+      "p": "para 5"
+     }
+    ]
+   },
+   {
+    "t": "Prune the bullshit",
+    "l": "The things life is too short for share a fake quality, and you should cut them whether they are forced on you or tempting you.",
+    "c": [
+     {
+      "t": "Bullshit is the junk food of experience",
+      "l": "Time-wasters have something fake about them: they fill you up and leave nothing worth having.",
+      "b": "Graham admits the word is almost circular, since bullshit nearly means 'what life is too short for'. It still has a recognizable feel. His list: unnecessary meetings, pointless disputes, bureaucracy, posturing, cleaning up other people's mistakes, traffic jams, and addictive but unrewarding pastimes.\n\nIn note 1 he says this sense of the word is close to intellectual bullshit. Both are fakes.",
+      "q": "It's the junk food of experience.",
+      "p": "para 6"
+     },
+     {
+      "t": "Forced bullshit can be shrunk",
+      "l": "Some waste comes with earning a living, but you can usually pick settings that impose less of it.",
+      "c": [
+       {
+        "t": "Paid work is mostly errands",
+        "l": "Supply and demand means the most enjoyable work pays the least, so work that pays tends to be full of chores.",
+        "q": "the more rewarding some kind of work is, the cheaper people will do it.",
+        "p": "para 8"
+       },
+       {
+        "t": "Opt out of the default grind",
+        "l": "Some people move somewhere with fewer conventional opportunities but a more authentic life, and Graham thinks this could become more common."
+       },
+       {
+        "t": "Choose employers by how little they waste",
+        "l": "If you rank avoiding bullshit above money and prestige, you can usually find workplaces that waste less of your time.",
+        "b": "Most large organizations, and many small ones, are steeped in waste. The amount varies a lot, though, which means you have a choice."
+       },
+       {
+        "t": "Fire toxic customers",
+        "l": "Freelancers and small companies can drop difficult clients and lose more waste than income.",
+        "q": "If you fire or avoid toxic customers, you can decrease the amount of bullshit in your life by more than you decrease your income.",
+        "p": "para 10"
+       },
+       {
+        "t": "Less is forced on you than you think",
+        "l": "Where you live, who you work for and whom you serve are all choices, so much 'unavoidable' waste can be reduced.",
+        "k": "join",
+        "b": "Work does guarantee some errands. Moving away, choosing a better employer and turning away toxic clients each remove a slice of the rest, at a smaller cost than people expect."
+       }
+      ]
+     },
+     {
+      "t": "Tempting bullshit is the harder kind",
+      "l": "The waste you choose is your own fault, yet it is harder to cut, because whatever lures you has to be very good at tricking you.",
+      "c": [
+       {
+        "t": "Arguing online takes your life",
+        "l": "Being contradicted feels like an attack and triggers an instinct to defend yourself, an instinct that wasn't built for the internet.",
+        "b": "It feels wrong, but Graham's advice is that most of the time it's better not to defend yourself. Each reply hands your hours to someone else.",
+        "q": "Otherwise these people are literally taking your life.",
+        "p": "para 11"
+       },
+       {
+        "t": "Progress makes pleasures more addictive",
+        "l": "Technology keeps refining the things we like until they hook us, so these traps will keep getting stronger.",
+        "b": "Arguing online is only incidentally addictive. Graham points to an earlier essay of his: a byproduct of technical progress is that things we enjoy are engineered or selected to be harder to stop."
+       },
+       {
+        "t": "Step outside yourself and ask",
+        "l": "Against well-built traps, the defense is a deliberate habit of asking whether this is really how you want to spend your time.",
+        "k": "join",
+        "b": "Instinct drives the argument and engineered pull drives the addiction, so neither will stop by itself. The answer is conscious effort: noticing from the outside what you are doing.",
+        "q": "is this how I want to be spending my time?",
+        "p": "para 12"
+       }
+      ]
+     },
+     {
+      "t": "Cut waste wherever it comes from",
+      "l": "Imposed or chosen, bullshit should be pruned relentlessly, which frees scarce time for things that matter.",
+      "k": "join",
+      "b": "The fake quality tells you what to cut. Forced waste shrinks through choices about work and place. Tempting waste shrinks through self-awareness. Together they clear room, and the next question is what to fill it with."
+     }
+    ]
+   },
+   {
+    "t": "Seek what matters, and don't wait",
+    "l": "Besides cutting waste, you have to find out what actually matters to you and do it now, before the chance is gone.",
+    "c": [
+     {
+      "t": "Most people learn what matters slowly",
+      "l": "A lucky few know early that they love math, animals or writing, but most start with a mix and only gradually sort out what counts.",
+      "b": "Different things matter to different people, so nobody can hand you the list. You have to learn it, usually over years."
+     },
+     {
+      "t": "Artificial settings fake importance",
+      "l": "School makes what other kids think seem like everything, yet nearly every adult says they cared too much about it.",
+      "b": "Young people get confused partly because their situations are artificial. Inside them, the wrong things look huge."
+     },
+     {
+      "t": "Ask whether you'll care later",
+      "l": "Fake importance spikes sharply and then vanishes, while real importance lasts, so ask if it will still matter to you in the future.",
+      "b": "Picture a graph of how much something seems to matter over time. The fake kind has a tall, thin spike. The total, the area under the curve, is small, but the spike is what grabs you.",
+      "q": "The area under the curve is small, but its shape jabs into your consciousness like a pin.",
+      "p": "para 15"
+     },
+     {
+      "t": "What matters is often small",
+      "l": "Things that matter aren't always the ones people call important, such as coffee with a friend or playing with your child.",
+      "b": "Graham praises small children for pulling you toward what matters, which is them. When they interrupt you, saying yes is usually the option with the least bullshit.",
+      "q": "Having coffee with a friend matters.",
+      "p": "para 16",
+      "e": "A child grabs your sleeve while you stare at your phone and asks 'will you play with me?'"
+     },
+     {
+      "t": "Shortness takes you by surprise",
+      "l": "You assume you can always do something later, and then the window closes, most painfully when someone you love dies.",
+      "b": "The book you meant to write, the mountain you meant to climb, are things you take for granted until they're gone. Other people's lives are short too. Graham's mother quietly encouraged his illusion that she'd always be around, and he thinks many people make the same mistake.",
+      "q": "I lived as if she'd always be there.",
+      "p": "para 18"
+     },
+     {
+      "t": "Cultivate impatience for what you want most",
+      "l": "Instead of brooding on death, just refuse to delay the things you most want to do: climb the mountain, write the book, visit your mother.",
+      "k": "join",
+      "b": "Normally you avoid being surprised by staying aware of a danger. When life was more precarious, people kept death in mind constantly. Graham finds that morbid and comes at it from the other end.\n\nYou've learned what matters, tested it against whether you'll care later, and seen how fast windows close. The practical result is a habit of not waiting, without needing reminders of why.",
+      "q": "You don't need to be constantly reminding yourself why you shouldn't wait. Just don't wait.",
+      "p": "para 19"
+     }
+    ]
+   },
+   {
+    "t": "Leave nothing you'll regret undone",
+    "l": "Pruning frees time, not waiting fills it with what matters, and savoring gets the most from each moment, so when windows close you have nothing to wish back.",
+    "k": "join",
+    "b": "The three branches add up to one way of living with scarcity. Shortness explains why cutting waste matters. Cutting waste makes room. Seeking what matters and acting now fills that room. The last step is getting as much as possible out of the time itself.",
+    "q": "Relentlessly prune bullshit, don't wait to do things that matter, and savor the time you have.",
+    "p": "para 25",
+    "c": [
+     {
+      "t": "Scarce things call for more and for savoring",
+      "l": "When you don't have much of something, you try to get more of it and you savor what you have, and both apply to time.",
+      "b": "These are the two remaining responses to scarcity Graham adds after cutting waste and not waiting."
+     },
+     {
+      "t": "Live in ways that lengthen life",
+      "l": "How you live affects how long you live, and most people, Graham included, could do better."
+     },
+     {
+      "t": "Don't burn the days",
+      "l": "Busy routine has a dark side: it lets days rush past without a pause to notice them, which Salter's title 'Burning the Days' sums up.",
+      "b": "Graham thinks paying attention probably does more than adding years. 'Flow', the absorbed state creative people prize, has a cousin that is just being swept along by errands and alarms. He says the title of James Salter's book struck him more than most things he has read.",
+      "q": "The \"flow\" that imaginative people love so much has a darker cousin that prevents you from pausing to savor life amid the daily slurry of errands and alarms.",
+      "p": "para 22"
+     },
+     {
+      "t": "Time slows when you notice it",
+      "l": "You can learn to pause and slow time down a little, and small children supply moments too perfect to miss.",
+      "b": "Graham says he has gotten better at this. Kids help, because they keep producing moments that make you stop."
+     },
+     {
+      "t": "Squeeze each experience dry",
+      "l": "Regret comes from what you didn't do, so living a stage of life fully lets you miss it without wishing it had gone differently.",
+      "k": "join",
+      "b": "Graham contrasts two losses. He is sad about his mother partly because of all the things they could have done together and didn't. He misses his son at 3, but without regret, because they used that time completely.\n\nLonger life, attention and slowed time all feed this. The aim isn't to hold on to moments. It's to have used them so well that losing them leaves no 'what if'.",
+      "q": "We had the best time a daddy and a 3 year old ever had.",
+      "p": "para 24"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

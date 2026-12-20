@@ -1,0 +1,211 @@
+{
+ "slug": "pg-wisdom",
+ "title": "Is It Worth Being Wise?",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Online essay, February 2007. No page numbers, so citations name the essay's section headings (Curve, Split, New, Limits, Recipes, Different) or its numbered notes.",
+  "url": "https://paulgraham.com/wisdom.html"
+ },
+ "tree": {
+  "t": "Wisdom and intelligence are pulling apart",
+  "l": "Wisdom and intelligence are two ways the same skill of knowing what to do can be high, and as more work becomes inventing new things, they drift so far apart that we may have to choose between them.",
+  "b": "Graham starts from a puzzle: plenty of people are smart but not wise, yet the two plainly seem related. His answer is that both describe how well someone knows what to do. They differ in *which part* of a person's performance they measure.\n\nFrom that one move he draws several consequences. The gap between the two is growing. They are built by opposite methods. They come with opposite moods, calm for the wise and restlessness for the inventive. So we should stop judging one by the other's standards.",
+  "c": [
+   {
+    "t": "A 25-year puzzle, finally cracked",
+    "l": "Graham had wondered for 25 years how wisdom and intelligence relate, and this essay records the answer he finally reached.",
+    "k": "context",
+    "b": "The essay leans on Confucius and Socrates as the classic voices of wisdom. Graham notes that we can't be sure what they really believed, so he uses their names the way we use \"Homer\": to mean whoever said the things credited to them.\n\nHe admits the title is deliberately provocative. Of course it is worth being wise. The real question is how the two qualities relate."
+   },
+   {
+    "t": "Same curve, two kinds of high",
+    "l": "Picture a graph of how well someone does across every situation: wisdom is a high average, intelligence is high peaks.",
+    "c": [
+     {
+      "t": "The usual explanations don't hold up",
+      "l": "Wisdom isn't simply \"for human problems\" and it isn't simply \"from experience\", because both claims break on easy counterexamples.",
+      "b": "**Human versus abstract problems:** an engineer who knows which structures tend to fail has wisdom that has nothing to do with people. Smart people also find clever fixes for human problems.\n\n**Experience versus inborn talent:** people aren't wise in proportion to how much they have lived. Some contributors to wisdom, like a reflective temperament, may be partly inborn.\n\n**Solving versus using solutions:** some say intelligence solves problems and wisdom judges how to use the answers. That is a real relationship, but it isn't the difference between them, since each helps with both jobs."
+     },
+     {
+      "t": "Judge wisdom by average, intelligence by peaks",
+      "l": "A wise person does well in most situations, and a smart person does brilliantly in a few where hardly anyone else could.",
+      "b": "Plot situations along the bottom and outcomes up the side. The wise person's line runs high almost everywhere. The smart person's line has tall spikes.\n\nThis echoes the old rule that you judge talent at its best and character at its worst. Here you judge intelligence at its best and wisdom by its average.",
+      "q": "Except you judge intelligence at its best, and wisdom by its average.",
+      "p": "Curve",
+      "e": "Told to add the numbers 1 to 100, the young Gauss saw 50 pairs that each summed to 101 and simply multiplied. That is a spike: knowing what to do where the rest of the class didn't."
+     },
+     {
+      "t": "Inside information doesn't count",
+      "l": "Knowing what to do only because you hold a private fact, like a safe's combination, is neither wise nor smart.",
+      "b": "Some knowledge clearly is part of wisdom, such as understanding human nature. Graham's suggested line is to discount knowledge whose usefulness drops off a cliff at some point.\n\nKnowing French helps a lot until nobody else present speaks it, and then it is worthless. Understanding vanity loses value only gradually. Cliff-edge knowledge is the kind cut off from other knowledge: conventions, codes, and random facts like how to tell a 1956 Studebaker from a 1957 one."
+     },
+     {
+      "t": "Neither is one single thing",
+      "l": "\"Wise\" and \"smart\" describe how someone performs, but no single hidden organ called wisdom or intelligence produces it.",
+      "b": "Wisdom is a grab-bag of qualities that help you choose well: self-discipline, experience, empathy, selflessness, knowledge of human nature. Some of these come from meditating in an empty room, others from drunken parties. The many rival schools of wisdom each focused on a different piece.\n\nIntelligence is likewise not one inborn thing. There may be an inborn *predisposition*, but that is not intelligence itself. Researchers measure the inborn part because it stays still during a study, and then wrongly call it intelligence.",
+      "q": "People seeking some single thing called \"wisdom\" have been fooled by grammar.",
+      "p": "Note 4",
+      "e": "Calling a three year old \"smart\" really means smarter than other three year olds. No three year old actually knows what to do where few others could."
+     },
+     {
+      "t": "One curve explains the old stories",
+      "l": "The average-versus-peaks picture predicts both popular explanations it replaces, and it shows that people can grow smarter as well as wiser.",
+      "k": "join",
+      "b": "The failed explanations each held a grain of truth, and the curve explains why. Human problems are the most common kind, so handling them well matters most for a high average. A high average comes mostly from experience, while dramatic peaks need rarer inborn traits. Almost anyone can learn to swim well, but an Olympic swimmer needs a certain body.\n\nOnce inside information is set aside and both words are understood as grab-bags rather than single things, one more point follows. An inborn leaning is not intelligence itself, so intelligence can be developed, just as wisdom can."
+     }
+    ]
+   },
+   {
+    "t": "More situations, wider gap",
+    "l": "The more different situations our abilities are tested in, the further apart a person's average and their peaks can drift.",
+    "c": [
+     {
+      "t": "Few points converge, many diverge",
+      "l": "With only one situation, the average and the best are the same number, but every new kind of situation lets them separate.",
+      "b": "This is plain arithmetic about the curve. One point means average equals maximum, so wise equals smart. Add points and the two numbers can differ more and more. Historically the number of points has risen, because people are tested in an ever wider range of tasks."
+     },
+     {
+      "t": "Specialization sharpened the distinction",
+      "l": "The ancients barely separated wisdom, learning and intelligence, and we now do because specialized knowledge has created more points on the curve.",
+      "b": "Telling \"wise\" apart from \"smart\" is a modern habit. Even in English, our sense of the word \"intelligence\" is surprisingly recent, and older words like \"understanding\" covered more ground.",
+      "q": "As knowledge gets more specialized, there are more points on the curve, and the distinction between the spikes and the average becomes sharper, like a digital image rendered with more pixels.",
+      "p": "Split"
+     },
+     {
+      "t": "We now admire the genius, not the sage",
+      "l": "Society has voted for intelligence, partly because being wise without being smart doesn't look very impressive.",
+      "b": "The opening point has a harsh flip side. You can be smart without being wise, and you can also be wise without being very smart. That is James Bond, who handles most situations but needs Q for anything involving math.\n\nMeanwhile very smart people are so often unwise that popular culture treats it as the rule. The absent-minded professor may be wise in his way, but not in the way Confucius or Socrates meant.",
+      "q": "Society seems to have voted for intelligence.",
+      "p": "Split"
+     },
+     {
+      "t": "We may have to pick one",
+      "l": "As the gap grows, old recipes need rechecking and we may not be able to maximize wisdom and intelligence at once.",
+      "k": "join",
+      "b": "More points on the curve make divergence possible. Specialization has supplied those points, and society's preference for the genius shows the divergence is real. A high average can still support high peaks, and the two are not mutually exclusive. But past some point, optimizing for one may cost the other.\n\nOne practical result: old recipes handed down as \"how to become wise\" deserve a second look. Some may really be recipes for intelligence, others only for wisdom."
+     }
+    ]
+   },
+   {
+    "t": "Inventing has no ceiling",
+    "l": "Work that means choosing between options has a perfect score, but work that means making new things has no upper limit, and that changes how it feels.",
+    "c": [
+     {
+      "t": "The ancients tied wisdom to happiness",
+      "l": "For Confucius and Socrates, the wise person always made the right and moral choice, and so was always content.",
+      "b": "Almost no ancient philosopher disagreed. Yet Graham recalls a mathematician who said he went to bed most nights discontented about his progress. That contradicts the ancient view, even allowing that the old words for \"happy\" leaned toward calm contentment.\n\nThe mathematician isn't a small man. He just does a kind of work that was rare in Confucius's day.",
+      "q": "The superior man is always happy; the small man sad,",
+      "p": "New"
+     },
+     {
+      "t": "Knowledge grows fractally",
+      "l": "Areas that once looked tiny keep opening up into whole fields, and many of these new fields are about inventing and discovering.",
+      "b": "Again and again, something that looked minor and dull, even experimental error, turns out up close to contain as much as all earlier knowledge.",
+      "e": "Math used to be something a handful of people did part-time. Now it is the career of thousands."
+     },
+     {
+      "t": "Choosing differs from making",
+      "l": "Advising means weighing options with prudence, but writing or inventing means searching a space too big for prudence or duty to guide.",
+      "b": "When Graham advises people, the ancient rule works: understand the situation, give your best advice, then stop worrying because you did all you could. When he writes essays he lacks that calm and goes to bed discontented four nights out of five.\n\nA judge or an officer can lean on duty. Makers have to rely on inspiration, which is precarious. Like the poor farmer of Confucius's day, one bad harvest from hunger, they are at the mercy of something they can't control: their own imagination.",
+      "q": "But prudence can't tell me what sentence to write next. The search space is too big.",
+      "p": "New"
+     },
+     {
+      "t": "Bounded work allows a perfect game",
+      "l": "If your job is to pick the best option, picking it every time is a perfect score, and almost all ancient work was like that.",
+      "b": "The peasant decided whether a garment was worth mending, and the king whether to invade. Neither was expected to invent anything. In theory the king could have invented firearms first, but innovation was so rare that nobody expected it.\n\nConfucius even boasted that he had invented nothing and only passed on tradition accurately. Early philosophers like Confucius and Plato mostly taught future administrators, which tilted ancient thought further toward wisdom.",
+      "e": "A goalkeeper isn't expected to score. Stop every shot and you have played a perfect game."
+     },
+     {
+      "t": "Unbounded work is endlessly tiring",
+      "l": "In inventive work there's no way to do your best, because there's no limit to what you could do, so feeling unsatisfied is built in.",
+      "b": "The only measuring stick left is other people, and it matters less the better you get. An undergraduate who publishes a paper feels like a star, but what counts as doing well at the top of a field? A sprinter can win gold and rest content. A novelist has no such race.",
+      "q": "Good runners still get tired; they just get tired at higher speeds.",
+      "p": "Limits"
+     },
+     {
+      "t": "Discontent marks unbounded work, not failure",
+      "l": "Intelligence matters more than ever because inventive work leaves room for spikes, and its restlessness is a feature of that work, not proof you're doing badly.",
+      "k": "join",
+      "b": "The ancient link between wisdom and calm held because ancient work was bounded. Fractal growth in knowledge created more jobs where you make things up. In those jobs prudence and duty can't guide you, and no score counts as perfect. Most people still do choosing work, but the share of unbounded work keeps rising.\n\nFor Graham the realization itself was a relief. The old idea that a successful person should feel easy confidence simply doesn't apply to makers."
+     }
+    ]
+   },
+   {
+    "t": "The recipes run in opposite directions",
+    "l": "Wisdom is mostly built by curing childish traits, while intelligence is mostly built by cultivating them.",
+    "q": "Wisdom seems to come largely from curing childish qualities, and intelligence largely from cultivating them.",
+    "p": "Recipes",
+    "c": [
+     {
+      "t": "Wisdom clears away the junk",
+      "l": "Becoming wise mostly means removing the random biases left by your nature and your upbringing.",
+      "b": "Old recipes for wisdom are remedial: cut away the debris that fills your head after childhood and keep only what matters. Self-control strips biases that come from your own nature. Experience strips biases that come from how you were raised.\n\nMuch of what a sage knows is already in a twelve-year-old's head. In the child it is just mixed up with a lot of random junk."
+     },
+     {
+      "t": "Intelligence grows one quirk into a tree",
+      "l": "Becoming smart means working on hard problems that genuinely interest you, picking one odd leaning and nurturing it.",
+      "b": "Intelligence builds like muscle, through exercise. But you can't force it, because curiosity drives the exercise. Instead of erasing your quirks to become a neutral vessel for truth, you choose one and grow it from a seedling into a tree.\n\nAn inflated view of your own ability can even help, because it keeps you working until you discover how wrong you were. That is also one reason learning new skills late is hard: adults have higher standards.",
+      "q": "No amount of discipline can replace genuine curiosity.",
+      "p": "Recipes"
+     },
+     {
+      "t": "The wise resemble each other, the smart don't",
+      "l": "Because wisdom strips quirks away and intelligence grows them, wise people end up alike while smart people are smart in their own peculiar ways.",
+      "q": "The wise are all much alike in their wisdom, but very smart people tend to be smart in distinctive ways.",
+      "p": "Recipes"
+     },
+     {
+      "t": "Schools use wisdom recipes to make intelligence",
+      "l": "Schools may work badly because they try to produce smart students with methods built for producing wise ones.",
+      "b": "Wisdom recipes involve subjection: do what the teacher says, and in extreme forms have your individuality broken down like basic training. Traditionally the student is the audience who absorbs a set body of material. The college term \"recitation\" is a fossil of this.\n\nThe fix is not empty self-esteem, which breeds laziness and doesn't fool smart kids, who know a contest where everyone wins is a fraud. The teacher should become the audience for what students invent. That means knowing well enough what kids can do at each age to recognize when to be surprised.",
+      "q": "You have to be a good audience: appreciative, but not too easily impressed.",
+      "p": "Recipes"
+     },
+     {
+      "t": "Discipline versus chosen self-indulgence",
+      "l": "Wisdom comes through humility and discipline, intelligence through carefully choosing which of your own interests to indulge.",
+      "k": "join",
+      "b": "Put the recipes side by side. Wisdom removes the personal, so it ends up universal and is well served by obedience and humility. Intelligence amplifies the personal, so it ends up idiosyncratic and is served by curiosity, some self-belief, and an audience that is moved only by real surprises.\n\nThat these recipes pull in opposite directions is further evidence that, at some point, you may have to choose.",
+      "q": "The path to wisdom is through discipline, and the path to intelligence through carefully selected self-indulgence.",
+      "p": "Different"
+     }
+    ]
+   },
+   {
+    "t": "Don't judge intelligence by wisdom's rules",
+    "l": "Wisdom is universal and brings calm, intelligence is idiosyncratic and often brings discontent, so we should stop applying wisdom's standards to people doing inventive work.",
+    "k": "join",
+    "b": "Everything combines here. The curve shows the two are different senses of \"knowing what to do\". Specialization drives them apart. Unbounded work explains why intelligence rarely feels calm. The opposite recipes show why the methods for one won't produce the other.\n\nThe practical lesson is to recognize which game you are in, and not to grade yourself, your students, or your mood by rules written for the other one.",
+    "c": [
+     {
+      "t": "Wisdom is still worth having",
+      "l": "The provocative title isn't a real rejection, because being wise is plainly valuable and the point is to understand the growing gap.",
+      "b": "Graham's aim is not to rank the two. It is to keep rules and standards meant for wisdom from being wrongly applied to intelligence."
+     },
+     {
+      "t": "Frustration can be boxed up",
+      "l": "If we accept that some frustration comes with certain work, we can keep it separate instead of letting it pool with ordinary sadness.",
+      "b": "A physicist friend told Graham that half his department was on Prozac. Graham suggests that work-frustration, left unlabeled, flows together with everyday sadness into an alarmingly large pool. Naming it as an expected part of the job lets you put it away some of the time."
+     },
+     {
+      "t": "Stop being discontented about discontent",
+      "l": "Feeling restless in inventive work doesn't mean something is wrong with you, it may just mean you're working at a high level.",
+      "k": "join",
+      "b": "Valuing wisdom while seeing its limits, and treating frustration as a normal part of certain work, together lead to a smaller and kinder goal. You may not remove the discontent of making things, but you can stop adding a second layer of worry about feeling it.",
+      "q": "If you feel exhausted, it's not necessarily because there's something wrong with you. Maybe you're just running fast.",
+      "p": "Different"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,240 @@
+{
+ "slug": "pg-boss",
+ "title": "You Weren't Meant to Have a Boss",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2008, revised June 2008. No page numbers; citations name the essay's section headings (Introduction, Trees, Corn Syrup, Programmers, Consequences, Notes).",
+  "url": "https://paulgraham.com/boss.html"
+ },
+ "tree": {
+  "t": "A normal job is junk food for the mind",
+  "l": "Working inside a big company feels normal but goes against how humans evolved to work, the way processed food feels normal but goes against how we evolved to eat.",
+  "b": "Graham's claim is that the ordinary big-company job is to the mind what white flour and sugar are to the body. It is common, convenient and appealing, and it quietly harms us.\n\nThe cause is structural. Humans evolved to work in small groups with plenty of individual freedom. Large organizations have to be built as trees of bosses, and that structure squeezes freedom out of everyone in them. The cure is to work for yourself, or at least for something small.",
+  "q": "a normal job may be as bad for us intellectually as white flour or sugar is for us physically.",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this after working closely with over 200 startup founders at Y Combinator and noticing how different they were from big-company programmers.",
+    "b": "By 2008 Graham's startup funder, Y Combinator, had backed enough founders to show patterns. He saw that programmers on their own startups seemed more alive than those in large organizations. They weren't always happier, since startups are stressful, but they were happier the way a body is during a long run compared with lying on the sofa.\n\nThe essay also revises his own earlier advice. A couple of years before, he had told graduating seniors to work for another company for a few years before starting their own.",
+    "k": "context"
+   },
+   {
+    "t": "Founders are abnormal but natural",
+    "l": "Startup founders are a statistical oddity, yet they work in the way humans are actually built for.",
+    "b": "Graham separates two words we usually blur together. *Normal* means what most people do. *Natural* means what we evolved for. Modern technology has pulled the two apart, so the unusual choice can be the natural one.",
+    "c": [
+     {
+      "t": "Technology splits normal from natural",
+      "l": "Modern life makes things common that our bodies and minds were never designed for.",
+      "b": "Our bodies weren't designed for the food rich countries eat or for so little exercise. Graham suggests work may have the same problem. When he says humans were \"meant\" or \"designed\" for something, he means by evolution, not by any purpose or plan.",
+      "e": "Sitting at a desk all day is perfectly normal now, and plainly not what a human body evolved to do."
+     },
+     {
+      "t": "Wild lions seem far more alive",
+      "l": "Animals in the wild look strikingly more alive than the same animals in zoos, even though zoo life is easier.",
+      "b": "On a trip to Africa, Graham saw animals in the wild that he had only seen in zoos. The lions especially seemed like different animals. The zoo gives safety and regular meals, but it isn't the life a wide-ranging predator was designed for. He suspects working for yourself feels better to humans in the same way.",
+      "q": "Lions in the wild seem about ten times more alive.",
+      "p": "Introduction"
+     },
+     {
+      "t": "Easier is not the same as better for you",
+      "l": "Both the zoo lion and the big-company employee trade the life they were built for in exchange for comfort.",
+      "b": "Technology shows what has become normal, and the lion shows what natural looks like. Put together, they reframe founders. Founders are not odd risk-takers. They are the ones living closest to the human design, even if that life is harder.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Big companies ration freedom by size",
+    "l": "Because large companies must be organized as trees of bosses, each person's freedom shrinks as the whole organization grows.",
+    "b": "This is the mechanical heart of the essay. The problem is not bad managers. It is the shape that any large group of humans is forced into.",
+    "c": [
+     {
+      "t": "Humans work best in small groups",
+      "l": "Like every species, humans thrive in groups of a certain size, and for us that is roughly eight people.",
+      "b": "Impalas might herd in groups of 100, baboons about 20, lions rarely 10. For humans, research on hunter-gatherers, studies of organizations and Graham's own experience point the same way. Whatever the exact upper limit is, we clearly aren't meant to work in groups of several hundred, yet technology has put many people in companies of thousands.",
+      "q": "groups of 8 work well; by 20 they're getting hard to manage; and a group of 50 is really unwieldy.",
+      "p": "Trees"
+     },
+     {
+      "t": "Big groups get split and given bosses",
+      "l": "Companies break into small teams so people can work together, and they need bosses to tie those teams together.",
+      "b": "Companies know a group of thousands can't work as one, so they divide into units of workable size. Coordinating those units requires something new: bosses. The units are always arranged as a **tree**, and your boss is the point where your group attaches to the branch above."
+     },
+     {
+      "t": "Each team becomes one virtual person",
+      "l": "One level up, your boss stands in for your whole team, so the team is pushed to act as if it were a single person.",
+      "b": "Graham calls this something he had never heard anyone say outright. A group of 10 managers is really a group of groups. For those managers to work together like 10 ordinary individuals, each manager's team would have to behave as one person. No team ever manages that completely, but the pressure always points that way.",
+      "q": "the workers and manager would each share only one person's worth of freedom between them.",
+      "p": "Trees"
+     },
+     {
+      "t": "Managers are squeezed too",
+      "l": "The constraint doesn't only press down on workers; it also stops managers from simply doing things themselves.",
+      "b": "The people at the bottom of the tree are not the only ones who suffer. Instead of acting directly, managers have to act through subordinates, which is its own loss of freedom.",
+      "q": "The constraint propagates up as well as down.",
+      "p": "Notes"
+     },
+     {
+      "t": "Freedom shrinks as the tree grows",
+      "l": "Stack these constraints level upon level and each person's freedom of action falls in proportion to the size of the whole organization.",
+      "b": "Each piece feeds this result. Small groups are the human ideal, so companies split. Splitting creates bosses. Bosses make each team act as one person. The squeeze runs in both directions. Carry that pressure through every level and the bigger the tree, the less any one person can do.\n\nThat is why a 10-person team feels different inside a company of 100 than inside one of 10,000.",
+      "q": "each person gets freedom of action in inverse proportion to the size of the entire tree.",
+      "p": "Trees",
+      "e": "Two engineers on identical 10-person teams: one at a 100-person firm ships a change in a day, the other at a 10,000-person firm waits weeks for approvals.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A big-company job is corn syrup",
+    "l": "A team inside a big company imitates the right kind of human group but lacks its most important ingredient, just as corn syrup imitates real food.",
+    "b": "Food turns out to be a precise metaphor. It explains both what is missing from the job and why so many people choose it anyway.",
+    "q": "A job at a big company is like high fructose corn syrup: it has some of the qualities of things you're meant to like, but is disastrously lacking in others.",
+    "p": "Corn Syrup",
+    "c": [
+     {
+      "t": "A fake tribe without initiative",
+      "l": "Your team is the right size to feel like a tribe, but unlike a real tribe, someone tells you what to do and when.",
+      "b": "In hunter-gatherer tribes, leaders have a little more power than others but don't usually give orders the way a boss can. So a team of 10 inside a large organization feels right and wrong at once. The number of people is right, but individual initiative is missing.\n\nGraham insists this isn't your boss's fault. Your boss is just the channel through which the tree's constraint reaches you.",
+      "q": "It's not your boss's fault.",
+      "p": "Corn Syrup"
+     },
+     {
+      "t": "Junk wins on appeal and scale",
+      "l": "Bad options dominate because they feel good right away and because they scale cheaply, which pays for heavy marketing.",
+      "b": "Junk food wins for two reasons. It tastes great in the first few bites, and producing it scales while growing fresh vegetables doesn't, so it is cheap and worth advertising.\n\nJobs work the same way. The average MIT graduate wants Google or Microsoft because the brand is recognized, the job is safe and the salary arrives at once. The cost shows up later, only as a vague sense of malaise.",
+      "q": "It's the job equivalent of the pizza they had for lunch.",
+      "p": "Corn Syrup",
+      "e": "Choosing between a famous company with a big starting salary and an unknown five-person startup, most graduates pick the famous name."
+     },
+     {
+      "t": "Only extremists live naturally",
+      "l": "When the default is artificial, living the way humans are built for looks extreme.",
+      "b": "Missing initiative explains why the big-company job is bad for you, and immediate appeal plus scale explain why it is the default anyway. Together they make the natural life a fringe choice. Founders and early startup employees are like the few health-food eccentrics of Berkeley: a tiny minority, and the ones actually living as humans are meant to.",
+      "q": "In an artificial world, only extremists live naturally.",
+      "p": "Corn Syrup",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Programmers are hit hardest",
+    "l": "Big companies hurt programmers most, because programming is about making new things and big structures resist new things.",
+    "b": "Some jobs are repetitive by nature, so a rigid structure costs them less. Programming is the opposite, which makes the clash with bigness sharp.",
+    "c": [
+     {
+      "t": "Programming means always making new things",
+      "l": "Once code is written it never needs writing again, so a programmer doing the job properly is always building something new.",
+      "b": "Salespeople make much the same pitch every day and support staff answer much the same questions. Code is different: solve a problem once and it stays solved. The real work is always the next new thing, which is exactly what a freedom-rationing tree pushes back against."
+     },
+     {
+      "t": "Bigness blocks learning by doing",
+      "l": "Even at the smartest big companies, old code, overhead and other teams' rules stop programmers from trying most of what they want to.",
+      "b": "Graham tells of a founder who joined Google straight out of college to learn more, and learned less than he expected. Programmers learn by doing, and he couldn't do most things, sometimes because the company wouldn't let him and often because its code wouldn't.\n\nThree drags held him back: **legacy code** (old systems everything depends on), the overhead of working in a huge organization, and **interfaces owned by other groups** that he wasn't allowed to change. In his own startup he learned far more, despite running all the errands too."
+     },
+     {
+      "t": "Blocked action kills ideas",
+      "l": "If you're not allowed to act on new ideas, you gradually stop having them.",
+      "b": "Graham's phrase is that an obstacle downstream propagates upstream. The limit isn't only on what you can build. It reaches back into what you bother to imagine. The reverse also holds: when you can do whatever you want, ideas come more often.",
+      "q": "If you're not allowed to implement new ideas, you stop having them.",
+      "p": "Programmers"
+     },
+     {
+      "t": "Freedom makes the mind more powerful",
+      "l": "Working for yourself lets your brain run at full power, the way an engine produces more power when its exhaust flows freely.",
+      "b": "Programming demands novelty, big companies block the trying, and blocked trying dries up the ideas. Remove the blockage and the whole chain reverses: more doing, more learning, more ideas.\n\nGraham's image is a low-restriction exhaust system. Cut the back-pressure and the same engine performs better. This is why a programmer choosing between a big company and a startup will probably learn more at the startup.",
+      "e": "A developer who can push a fix to production the same afternoon starts noticing ten more things worth fixing.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Aim small",
+    "l": "Since size itself is the problem, both companies and individuals should keep things as small as they can.",
+    "b": "Graham draws practical consequences for organizations and for the people choosing where to work.",
+    "c": [
+     {
+      "t": "Big companies inevitably slow down",
+      "l": "However hard a growing company tries to keep its startup spirit, the tree structure will slow it down.",
+      "b": "The only escape Graham can imagine is to drop the tree entirely: let groups be truly independent and cooperate the way businesses in a market economy do. He suspects some highly divisible businesses lean that way, but he knows of no technology company that does.",
+      "q": "companies will inevitably slow down as they grow larger, no matter how hard they try to keep their startup mojo.",
+      "p": "Consequences"
+     },
+     {
+      "t": "Mediocre hires hurt twice",
+      "l": "A company that wants to stay small must hire only the best, because weaker hires both do less and force the company to grow.",
+      "b": "Short of becoming a market of independent units, a company can stay as small as possible at every stage. That makes hiring doubly important. You need more mediocre people to solve the same problem, and needing more people is exactly what drags you into a bigger, slower tree.",
+      "q": "Mediocre hires hurt you twice: they get less done, but they also make you big, because you need more of them to solve a given problem.",
+      "p": "Consequences"
+     },
+     {
+      "t": "Size sets a ceiling, not a floor",
+      "l": "A small company doesn't guarantee freedom, but a large one is forced by its structure to limit it.",
+      "b": "The head of a small company can still choose to be a tyrant. The difference is that a large organization has no choice. Its tree structure caps how much freedom anyone inside can have.",
+      "q": "The tree structure of large organizations sets an upper bound on freedom, not a lower bound.",
+      "p": "Programmers"
+     },
+     {
+      "t": "Failing beats a big-company job",
+      "l": "An ambitious young programmer is better off starting a startup and failing than joining a big company.",
+      "b": "Graham changes his earlier advice. Work for another company if you want, but only a small one, and if you want to start your own, go ahead. Most graduates who start startups will fail, but they will learn more, and they may even be better off financially. Many people in their twenties sink into debt as spending outruns a salary that once seemed huge, while a failed startup at least leaves you at zero.\n\nHe adds a sharp warning never to fund a startup with debt, and credit cards least of all.",
+      "q": "ambitious programmers are better off doing their own thing and failing than going to work at a big company.",
+      "p": "Consequences"
+     },
+     {
+      "t": "Choose your freedom by company size",
+      "l": "Freedom is a dial you set by choosing how big an organization you join: founders get the most, and it falls off as headcount rises.",
+      "b": "These lessons come down to one rule. Big companies slow down, staying small takes strong hires, small size only makes freedom possible, and failing small beats succeeding big. So the size of the organization you choose largely decides how much freedom you can have.\n\nStart the company and you have the most. As one of the first 10 employees you have almost as much. Even 100 people feels different from 1,000. Graham's blunt summary: it will always be bad to work for large organizations, and the larger, the worse.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Environment, not character, makes the founder",
+    "l": "The gap between timid employees and confident founders comes mostly from where they work, so changing the environment changes the person.",
+    "b": "This is where the whole argument lands, and each branch feeds it:\n\n- Founders being abnormal but natural says the founder's life is the human default, not a personality quirk.\n- The tree of bosses explains why big companies drain freedom whoever works there.\n- The corn-syrup job explains why people walk into that drain willingly.\n- Programmers lose the most because their work is invention.\n- Aiming small is the fix.\n\nIf all that is right, moving someone out of a big company should visibly change them. Graham says it does, and watching it happen is his strongest evidence.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Big-company caution is mostly learned",
+      "l": "People who come from big companies tend to be conservative, and much of that caution was taught by the job, not born in them.",
+      "b": "Graham admits it is hard to separate the two causes. Some people were cautious to begin with, which is why they joined big companies. But he is sure much of it is learned, because he has watched it disappear once they work on their own.",
+      "q": "But certainly a large part of it is learned. I know because I've seen it burn off.",
+      "p": "Consequences"
+     },
+     {
+      "t": "Refugees who grow taller",
+      "l": "Founders arrive looking beaten down, and three months later they carry themselves like different people.",
+      "b": "Within weeks of working on their own startup, founders seem to come to life. After three months they have so much more confidence that they seem inches taller. When the founders were younger, Graham half wondered whether they were literally growing.",
+      "q": "Founders arriving at Y Combinator often have the downtrodden air of refugees.",
+      "p": "Consequences"
+     },
+     {
+      "t": "More worried and happier at once",
+      "l": "Transformed founders are both more anxious and more alive, exactly like lions in the wild.",
+      "b": "This brings the essay back to its opening image. Freedom doesn't remove stress. The wild lion has more to worry about than the zoo lion and is still far more alive. Founders show the same mix: the worry of real responsibility together with the vitality of working as humans evolved to."
+     },
+     {
+      "t": "Big companies are toxic to programmers",
+      "l": "Since a change of setting transforms the same people so quickly, the big-company environment itself must be what was harming them.",
+      "b": "The parts point one way. Caution that burns off was learned, not innate. Fast transformations show the change came from the setting. The worried-but-alive mix matches the wild animal, not the caged one. So the problem was never the people. It was the place, and working for yourself or a small group is simply the natural way for programmers to live.",
+      "q": "the environment in big companies is toxic to programmers.",
+      "p": "Consequences",
+      "e": "A programmer leaving a 20,000-person company for a six-person startup isn't only switching jobs; by Graham's account she is leaving the zoo.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

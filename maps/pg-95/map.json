@@ -1,0 +1,198 @@
+{
+ "slug": "pg-95",
+ "title": "Let the Other 95% of Great Programmers In",
+ "author": "Paul Graham",
+ "year": "2014",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay, December 2014. No page numbers: citations give the paragraph of the main text (para 1 to 12) or the endnote (note 1 to 3).",
+  "url": "https://paulgraham.com/95.html"
+ },
+ "tree": {
+  "t": "Great programmers must be let in, not trained",
+  "l": "The US cannot train its way to enough great programmers, so it should let the world's great programmers immigrate.",
+  "b": "Graham takes a side in the fight over tech immigration. Tech companies say they cannot find enough programmers. Opponents say America should train its own people instead. He argues the companies are right.\n\nHis case rests on two facts. Exceptional ability can't be produced by training. And almost all of the world's people, and so almost all of its exceptional people, live outside the US. Add the signs that companies really are short of talent, and the risk that talent could gather somewhere else, and the policy follows.",
+  "q": "while you can train people to be competent, you can't train them to be exceptional.",
+  "p": "para 2",
+  "c": [
+   {
+    "t": "A 2014 fight over tech visas",
+    "l": "The essay answers a live US debate over whether tech companies should get easier immigration for programmers.",
+    "k": "context",
+    "b": "In 2014 American tech companies were lobbying for easier skilled immigration, including H-1B visas. Critics said companies just wanted cheaper workers, and that Americans should be trained for these jobs instead.\n\nGraham ran Y Combinator, a startup accelerator, so he talked with many startups about hiring. Founders and investors such as Sam Altman, the Collison brothers and Fred Wilson read drafts. A Spanish translation was published too."
+   },
+   {
+    "t": "Exceptional ability can't be trained",
+    "l": "Training can make someone a competent programmer, but the gap between competent and exceptional comes from something training can't supply.",
+    "c": [
+     {
+      "t": "The gap between good and great is huge",
+      "l": "Competent programmers and exceptional ones differ in ability far more than outsiders assume.",
+      "b": "Graham says this is the thing the anti-immigration side misses. They treat programmers as interchangeable units you can turn out in greater numbers. In his view the range of ability is so wide that the top and the middle are hardly the same job."
+     },
+     {
+      "t": "Greatness comes from aptitude and interest",
+      "l": "Exceptional programmers have a natural knack for programming and a real love of it, and classes don't create either.",
+      "b": "Training raises people to a solid level. What lifts a few far above that level is **aptitude**, a natural ability, together with genuine **interest**, the kind of fascination that makes someone keep working on problems for their own sake. Neither comes out of a course."
+     },
+     {
+      "t": "Great programmers invent, not just work faster",
+      "l": "A great programmer doesn't only finish the same tasks sooner, they think of things an ordinary one never would.",
+      "q": "A great programmer will invent things an ordinary programmer would never even think of.",
+      "p": "note 1",
+      "b": "This is why the difference is so hard to measure. Speed can be compared. An idea that would otherwise never exist can't be compared on the same scale.\n\nGraham adds that a great programmer isn't infinitely valuable, because any invention has a limited market value. Still, one great programmer could easily invent things worth 100 or 1000 times an average programmer's salary.",
+      "e": "Two people asked to speed up a slow website: one tunes the existing code, the other redesigns it so the problem disappears."
+     },
+     {
+      "t": "The scarcest talent is worth the most",
+      "l": "Because greatness can't be manufactured and is worth so much, the real question is where great programmers are, not how many we can train.",
+      "k": "join",
+      "b": "The huge gap shows what's at stake. Aptitude and interest explain why training can't close the gap. The value of invention explains why companies fight so hard for the few who have it. Together they turn the debate from a matter of education into a matter of supply: the great ones already exist, and the question is where they live."
+     }
+    ]
+   },
+   {
+    "t": "Most great people are born elsewhere",
+    "l": "The US has under 5% of the world's people, so most great programmers will always be born outside it.",
+    "c": [
+     {
+      "t": "The 95 to 5 arithmetic",
+      "l": "If talent is spread evenly across humanity, 95% of great programmers are born outside the US.",
+      "q": "if the qualities that make someone a great programmer are evenly distributed, 95% of great programmers are born outside the US.",
+      "p": "para 3",
+      "b": "The argument needs only one assumption: being born American doesn't make you more likely to have programming talent. Given that, the share of great programmers born in the US roughly matches its share of the world's population, which is under 5%."
+     },
+     {
+      "t": "Training can't flip the ratio",
+      "l": "Training more Americans is good, but it can't beat a 19 to 1 disadvantage, especially when other countries train people too.",
+      "q": "no amount of training can flip a ratio as overwhelming as 95 to 5.",
+      "p": "para 6",
+      "b": "Graham isn't against training. His point is about size. Even a very successful training program works on the US's small share of people, and other countries are training their own programmers at the same time. Short of some disaster, most great programmers will keep being born elsewhere. So will most people who are great at anything."
+     },
+     {
+      "t": "It's really about all digital talent",
+      "l": "The same logic covers designers and electrical engineers, not just programmers.",
+      "q": "It seemed better to make the argument a little too narrow than to confuse everyone with a neologism.",
+      "p": "note 3",
+      "b": "The group the US needs is wider than programmers. Graham suggests \"digital talent\" as the nearest general term, but he sticks with \"programmers\" so the essay stays clear instead of introducing a new word."
+     },
+     {
+      "t": "Exceptional performance implies immigration",
+      "l": "A small country can only be the best at something if many immigrants work in that field.",
+      "k": "join",
+      "q": "Exceptional performance implies immigration.",
+      "p": "para 7",
+      "b": "The arithmetic shows where talent is born. The limits of training show that can't be changed at home. The wider scope shows it holds in every field. Combined, they give a general rule: any country with a few percent of humanity that wants to lead a field has to bring in people from outside."
+     }
+    ]
+   },
+   {
+    "t": "Companies want great people, not cheap ones",
+    "l": "How tech companies actually behave shows they are short of great programmers, not hunting for cheap labor.",
+    "c": [
+     {
+      "t": "The low-wage story is invented",
+      "l": "Opponents claim companies just want to push down salaries, because they need some reason for all the lobbying.",
+      "b": "Tech companies have spent a lot of effort trying to make immigration easier. If you don't accept that talent is scarce, you have to explain that effort some other way. Graham says the anti-immigration side made up the cheap-labor motive to fill that gap."
+     },
+     {
+      "t": "Startups pay immigrants the same",
+      "l": "Startups go through legal hoops to bring programmers over and then pay them what they would pay an American.",
+      "q": "Why would they go to extra trouble to get programmers for the same price?",
+      "p": "para 4",
+      "b": "Almost every startup past a certain size has done this. If the aim were cheap labor, the immigrant would cost less. Instead the company pays the same salary plus legal costs and hassle. Paying more in total to get someone only makes sense if that person can't be found locally."
+     },
+     {
+      "t": "A hot startup would hire 30 tomorrow",
+      "l": "Even startups that win most hiring battles could add dozens of great programmers right away if they could find them.",
+      "q": "We'd hire 30 tomorrow morning.",
+      "p": "para 5",
+      "b": "Graham asked the CEO of a startup with about 70 programmers how many more he would hire if he could get all the great ones he wanted. The answer, 30, means the company could grow by almost half. And this was a desirable employer, not one struggling to recruit. Graham says it's the same across Silicon Valley."
+     },
+     {
+      "t": "Visa body shops are a separate problem",
+      "l": "A few consulting firms do import cheap programmers in bulk, and laws should target them, not real tech companies.",
+      "q": "An influx of inexpensive but mediocre programmers is the last thing they'd want; it would destroy them.",
+      "p": "note 2",
+      "b": "Some firms bring in large pools of foreign programmers on H-1B visas, a US visa for skilled workers, and rent them out. Graham is happy to see a crackdown on those firms. They differ so much from companies like Google and Facebook that the law could easily tell them apart. Mixing the two together is, he says, dishonest."
+     },
+     {
+      "t": "The shortage of great programmers is real",
+      "l": "Once cheap labor is ruled out, the only explanation left is that companies are telling the truth.",
+      "k": "join",
+      "b": "Equal pay rules out the cheap-labor motive for real tech companies. The CEO's answer shows how big the unmet demand is. The note on body shops sets aside the cases where the critics have a point. What remains is a plain conclusion: there are not enough great programmers to go around."
+     }
+    ]
+   },
+   {
+    "t": "The chance to attract them could vanish",
+    "l": "Great programmers want to come to the US today, but that could change if talent gathers in some other hub.",
+    "c": [
+     {
+      "t": "We're lucky they want to come",
+      "l": "The whole debate takes for granted that great programmers want to move to the US, and that isn't guaranteed.",
+      "b": "Every argument so far assumes that if the doors opened, the talent would walk in. Graham says that is true now, and Americans don't realize how lucky that is. It is an option, and options can expire."
+     },
+     {
+      "t": "Talent clusters in a few hubs",
+      "l": "Leverage, an easier global job market, and people's wish to work with good colleagues could pull the best programmers into very few places.",
+      "q": "since good people like good colleagues, that means the best programmers could collect in just a few hubs. Maybe mostly in one hub.",
+      "p": "para 9",
+      "b": "Three forces push this way:\n\n- **Leverage**: technology lets one great programmer have a huge effect.\n- **Liquidity**: it is getting much easier for programmers to move between countries and jobs.\n- **Attraction**: good people want good colleagues, so wherever many are gathered, more follow.\n\nTogether these favor a winner-take-most pattern in where talent lives.",
+      "e": "Young actors move to Hollywood or London because that's where the other good actors, and the work, already are."
+     },
+     {
+      "t": "The hub might not be the US",
+      "l": "If the main talent hub ends up in another country, the US could lose its tech lead badly.",
+      "b": "Graham uses strong language here because he thinks people delaying the decision don't feel how powerful these forces are. A hub somewhere else may seem unlikely now. But if the next 50 years change as much as the last 50 did, it could happen."
+     },
+     {
+      "t": "Use the pull or lose it",
+      "l": "The best way to keep great programmers wanting to come is to let them in now, because talent attracts more talent.",
+      "k": "join",
+      "q": "the more of the world's great programmers are here, the more the rest will want to come here.",
+      "p": "para 8",
+      "b": "Today's luck is the opening. The clustering forces mean whoever gathers the most talent keeps gathering more. The threat of a foreign hub shows what losing looks like. So the attraction works like a flywheel: spin it now and it keeps spinning, neglect it and another country's starts turning instead."
+     }
+    ]
+   },
+   {
+    "t": "A free fix for a historic mistake",
+    "l": "Letting in a few thousand great programmers a year would keep the US a tech superpower, and failing to do it would be a huge blunder.",
+    "k": "join",
+    "b": "This is where the four parts meet. Greatness can't be trained, so the US has to find it. Most of it is born abroad, so finding it means immigration. Companies' behavior proves the need is real. And the fact that talent clusters means waiting is dangerous. The policy that follows is small, cheap and urgent.",
+    "c": [
+     {
+      "t": "A few thousand people a year is enough",
+      "l": "The US doesn't need mass immigration here, just a few thousand great programmers each year.",
+      "b": "Because the value is concentrated in a small number of exceptional people, the numbers involved are modest. That makes the payoff, staying a technology superpower, very large compared with the size of the change."
+     },
+     {
+      "t": "It costs nothing to fix",
+      "l": "Unlike most mistakes of this size, this one needs no spending, only a change in the rules.",
+      "q": "And unlike other potential mistakes on that scale, it costs nothing to fix.",
+      "p": "para 11",
+      "b": "Most big national problems need money, sacrifice or years of effort. This one needs lawmakers to allow something companies are already trying to do, while paying the same wages they would pay Americans."
+     },
+     {
+      "t": "It could define a generation of politicians",
+      "l": "Missing this chance could become the mistake today's American politicians are remembered for.",
+      "b": "Graham calls letting the chance slip a colossal mistake. Because the hub effect could make the loss permanent, later generations might look back on this hesitation as the turning point."
+     },
+     {
+      "t": "So get on with it",
+      "l": "With a huge upside, no cost and a closing window, the only sensible move is to act now.",
+      "k": "join",
+      "b": "The small numbers make it doable, the zero cost makes it easy, and the risk of becoming a historic failure makes it urgent. Graham's closing line is a plain request to lawmakers to stop dithering and open the door."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

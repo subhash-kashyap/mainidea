@@ -1,0 +1,170 @@
+{
+ "slug": "pg-venturecapital",
+ "title": "A Unified Theory of VC Suckage",
+ "author": "Paul Graham",
+ "year": "2005",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2005. No page numbers; quotes cite the main text or the numbered notes.",
+  "url": "https://paulgraham.com/venturecapital.html"
+ },
+ "tree": {
+  "t": "VCs act like jerks because of how they're paid",
+  "l": "Venture capitalists behave badly toward founders mostly because their pay structure forces them into huge, risky deals, not because they are bad people.",
+  "b": "Founders widely dislike venture capitalists (VCs), the investors who fund startups in exchange for a share of the company. Graham says the usual explanations, that the job attracts jerks or that power corrupts, miss the real cause.\n\nThe cause is the fund structure. Because VCs earn a cut of the money they manage, they want enormous funds. Enormous funds force each partner to make very large investments. Nearly every trait founders hate follows from that one fact.",
+  "q": "It's not so much that the business attracts jerks, or even that the power they wield corrupts them. The real problem is the way they're paid.",
+  "p": "main text",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham turned down a job at a VC fund and remembered meeting arrogant VCs while running his own startup, Viaweb.",
+    "k": "context",
+    "b": "A recruiter asked Graham to be a \"technologist in residence\" at a new VC fund. He considered it for about four seconds.\n\nHe recalled visiting Greylock, a famous Boston VC firm, during his startup years and finding them the most arrogant people he had ever met. Even a VC friend of his disliked VCs. Learning more about how funds work later made him see a structural reason behind it.",
+    "e": "Graham's startup Viaweb was later sold to Yahoo, so he had seen the funding world from the founder's side."
+   },
+   {
+    "t": "Fund pay makes every deal huge",
+    "l": "Since VCs earn a percentage of the money they manage, they build giant funds, and giant funds force giant deals.",
+    "c": [
+     {
+      "t": "VCs are paid like fund managers",
+      "l": "VCs take about 2% a year of the money they manage plus a share of the gains, so a bigger fund means more pay.",
+      "b": "This is the same model as mutual funds and hedge funds. The **management fee** is a yearly cut of the total pot, earned whether or not the investments do well. So the natural goal is a fund of hundreds of millions of dollars.",
+      "q": "The problem with VC funds is that they're funds.",
+      "p": "main text"
+     },
+     {
+      "t": "One partner can only handle so many deals",
+      "l": "A partner has limited time, so a huge fund split among a few people means each deal must be worth millions.",
+      "b": "Every investment takes meetings, research and board work. A person can only follow a small number of companies. Divide hundreds of millions among a handful of partners and their few deals, and each check has to be very large.",
+      "e": "If a partner must place $50 million and can only watch about ten companies, each company gets roughly $5 million whether it needs that much or not."
+     },
+     {
+      "t": "The fund, not the startup, sets the check size",
+      "l": "How much a startup receives depends on what the VC's business requires, not on what the company needs.",
+      "k": "join",
+      "b": "The fee structure pushes toward big funds, and the limits on a partner's time turn big funds into big individual deals. The amount invested becomes a side effect of the investor's economics. This mismatch is the root of everything else in the essay.",
+      "q": "VCs don't invest $x million because that's the amount you need, but because that's the amount the structure of their business requires them to invest.",
+      "p": "main text"
+     }
+    ]
+   },
+   {
+    "t": "High stakes breed bad behavior",
+    "l": "With millions riding on each deal, VCs become paranoid, sneaky and controlling toward the founders they fund.",
+    "c": [
+     {
+      "t": "Slow, invasive due diligence",
+      "l": "VCs take ages to decide and pick everything apart, because a wrong bet costs them a fortune.",
+      "b": "**Due diligence** is the checking an investor does before putting money in. Graham compares it to a body cavity search. Since most VCs aren't technical, the technical checking is also often clumsy and wrong.",
+      "q": "With so much at stake, they have to be paranoid.",
+      "p": "main text",
+      "e": "VCs kept asking Viaweb about its database. It had none and stored data in plain files on the free FreeBSD system, which VCs found suspicious. Then at Yahoo, Graham found Yahoo did the same."
+     },
+     {
+      "t": "They pass your secrets to competitors",
+      "l": "VCs may share your ideas with rival companies they fund, and sometimes meet you only to learn things for a rival.",
+      "b": "Naive founders respond by being clumsily secretive. Experienced ones accept it as a cost of doing business. Graham says either way it's bad, and big deal sizes are what make VCs this devious."
+     },
+     {
+      "t": "They take board seats and install CEOs",
+      "l": "VCs join your board to watch you and often bring in their own CEO, who answers to them.",
+      "b": "A board seat gives a VC a say in major decisions. A CEO the investors install may have real business experience, but Graham compares him to a political commissar placed in an army unit to make sure it stays loyal. Big stakes make VCs unable to resist micromanaging."
+     },
+     {
+      "t": "Together they make a classic villain",
+      "l": "Taken together, the stakes-driven behaviors add up to a character who is cowardly, greedy, sneaky and overbearing.",
+      "k": "join",
+      "b": "Slow, fearful checking is the cowardly part. Leaking ideas is the sneaky part. Board control and installed CEOs are the overbearing part. The pressure to deploy and protect huge sums is the greedy part. Each comes from the same cause.",
+      "q": "In fact, it's the classic villain: alternately cowardly, greedy, sneaky, and overbearing.",
+      "p": "main text"
+     }
+    ]
+   },
+   {
+    "t": "Too much money harms the startup",
+    "l": "Huge investments and the high valuations that come with them often damage the very companies they fund.",
+    "c": [
+     {
+      "t": "Big money works like steroids",
+      "l": "A sudden flood of cash usually gets wasted unless the company truly has a use for it.",
+      "b": "Google could absorb huge funding because it really needed many servers and much bandwidth to crawl the whole Web. Most startups just hire crowds of people who sit around in meetings.\n\nIn theory you could park the money in safe government bonds and keep living frugally. Graham's point is that in practice almost nobody manages it.",
+      "e": "A ten-person startup handed $20 million hires a hundred people and spends its days in meetings instead of building."
+     },
+     {
+      "t": "Big investments force big valuations",
+      "l": "To invest millions and still leave founders a meaningful stake, VCs must value the company very highly.",
+      "b": "The **valuation** is what the company is said to be worth. If an investor puts in a lot of money for a share, the company has to be priced high, or the founders would own too little to stay motivated."
+     },
+     {
+      "t": "A high valuation narrows your ways out",
+      "l": "You only benefit from a valuation when you can actually sell or go public, and a high price rules out modest sales.",
+      "b": "A **liquidity event** is when shares turn into real money, through a sale of the company or a public stock offering (IPO). Investors who paid a high price won't accept a sale below it, so the founder has to keep gambling for a bigger outcome.",
+      "q": "But you can't eat paper.",
+      "p": "main text",
+      "e": "A founder happy to sell for $15 million can't, because VCs who just invested at an $8 million pre-money valuation won't agree."
+     },
+     {
+      "t": "Viaweb's frugality beat a $20 million rival",
+      "l": "A competitor raised more than Viaweb's entire value, while Viaweb spent about $2 million and kept the freedom to sell.",
+      "b": "In 1997 a competitor raised $20 million in one round. Graham was delighted, seeing them trapped. Their best move would have been to buy Viaweb outright, but they likely assumed Viaweb was too expensive.\n\nViaweb sold to Yahoo for $50 million and everyone was happy. The rival couldn't do the same without its last investors losing money, and an IPO against Yahoo would have been hard. So they had to ride the company down.",
+      "q": "It was like watching a car you're chasing turn down a street that you know has no outlet.",
+      "p": "main text"
+     },
+     {
+      "t": "VCs pushed Bubble companies into IPOs",
+      "l": "During the dot-com bubble, VCs who had invested at high prices pushed weak companies to go public as their only exit.",
+      "b": "Graham says these companies weren't only pulled in by investment bankers. They were also pushed by their own VCs, because a high valuation left a public offering as the only way to cash out. Retail investors who bought the shares fared worst of all.",
+      "q": "So it was literally IPO or bust. Or rather, IPO then bust, or just bust.",
+      "p": "main text"
+     },
+     {
+      "t": "Big money locks founders into all or nothing",
+      "l": "Oversized funding wastes cash and blocks modest, happy exits, leaving founders forced to gamble on a giant outcome.",
+      "k": "join",
+      "b": "Steroid-like cash invites waste. Forced high valuations close off the sales a founder might happily take. Viaweb shows the alternative: spending little kept every exit open. The Bubble shows the extreme: companies pushed to IPO because nothing else could repay the price. Founders end up rolling the dice whether they want to or not."
+     }
+    ]
+   },
+   {
+    "t": "The job makes the jerk, not the person",
+    "l": "VCs aren't jerks by nature. The structure of their work turns them into jerks, and only the very best funds escape it.",
+    "k": "join",
+    "b": "The pay structure creates huge deals. Huge deals make VCs act like villains toward founders, and they also harm the startups themselves. Put together, the badness belongs to the system, not to the people in it.",
+    "q": "VCs are like car salesmen or bureaucrats: the nature of their work turns them into jerks.",
+    "p": "main text",
+    "c": [
+     {
+      "t": "Jerkiness used to seem a law of nature",
+      "l": "Graham once took VC rudeness for granted, like users not reading the manual, before seeing it had a cause.",
+      "b": "Complaining about VCs once seemed naive to him, since of course they were jerks. The theory changes that. If behavior comes from incentives, it isn't fixed, and it could in principle be different."
+     },
+     {
+      "t": "Top VCs can afford to be decent",
+      "l": "The best funds get first pick of the best deals, so they don't need to be paranoid or sneaky.",
+      "b": "Graham likes a few VCs, such as Mike Moritz and John Doerr, who both work at the very best funds. Because they can choose rare companies like Google, which can really use giant sums, the pressures that warp other VCs barely touch them.",
+      "q": "just as the very most popular kids don't have to persecute nerds, the very best VCs don't have to act like VCs.",
+      "p": "main text"
+     },
+     {
+      "t": "Too much money chases too few deals",
+      "l": "VCs complain of too much money chasing too few deals across the industry, but the same flaw exists inside each deal.",
+      "b": "Each partner has more money to place than good uses for it, so each startup gets more than it can sensibly absorb. The industry-wide complaint is the same problem seen at a larger scale."
+     },
+     {
+      "t": "Outside the top funds, VCs are the bad guys",
+      "l": "Unless a fund is among the very best, its structure condemns its partners to play the villain.",
+      "k": "join",
+      "b": "Since the cause is structural, good intentions aren't enough. The very top funds escape because their deal flow is strong enough to absorb the money. Everyone else, still forced to place too much money in too few deals, keeps acting the way founders hate.\n\nGraham adds a joke: this was maybe the kind of insight a technologist in residence was meant to provide, and the fund is getting it for free."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

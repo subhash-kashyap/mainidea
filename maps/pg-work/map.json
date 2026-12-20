@@ -1,0 +1,149 @@
+{
+ "slug": "pg-work",
+ "title": "What Doesn't Seem Like Work?",
+ "author": "Paul Graham",
+ "year": "2015",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, January 2015. No page numbers, so quotes are cited by paragraph (para. 1 is \"My father is a mathematician\").",
+  "url": "https://paulgraham.com/work.html"
+ },
+ "tree": {
+  "t": "Others' chores you enjoy reveal your calling",
+  "l": "If a task feels like work to most people but not to you, that is a strong clue it is the kind of work you should do.",
+  "b": "Graham offers a simple rule for the hard problem of choosing what to work on. Don't ask what you're good at in the abstract. Look for the places where your feelings differ from everyone else's.\n\nA task that others dread and you quietly enjoy is evidence about you. The odder that enjoyment looks to other people, the more it tells you.",
+  "q": "If something that seems like work to other people doesn't seem like work to you, that's something you're well suited for.",
+  "p": "para. 7",
+  "c": [
+   {
+    "t": "A walk through his father's childhood",
+    "l": "The essay grew out of conversations with Graham's father, a mathematician who knew at twelve what he loved.",
+    "k": "context",
+    "b": "Graham's father modelled nuclear reactors for Westinghouse for most of Graham's childhood. He grew up in Pwllheli, a small seaside town in Wales.\n\nWhile the two retraced his walk to school on Google Street View, Graham kept asking about his youth. His father's answers made the heuristic click for Graham."
+   },
+   {
+    "t": "Choosing your work is a detective puzzle",
+    "l": "Most people don't simply know what to work on, so they have to work it out from small hints.",
+    "c": [
+     {
+      "t": "A few people just know early",
+      "l": "Graham's father found maths at about twelve and never looked back, but that kind of certainty is rare.",
+      "b": "There was a clear turning point in his father's life when he \"got interested in maths.\" After that, even a quiet country town didn't feel dull, because he had something absorbing to do.\n\nGraham calls such people lucky. Most of us get no clear turning point like that.",
+      "q": "\"No,\" he said, \"by then I was interested in maths.\"",
+      "p": "para. 5",
+      "e": "A kid who starts building model rockets at ten and becomes an engineer never had to wonder what to study."
+     },
+     {
+      "t": "The clues are small and easy to miss",
+      "l": "For everyone else the answer hides in subtle signals you have to piece together.",
+      "b": "Graham admits he didn't realize how hard it can be to decide what to work on. The evidence is rarely a loud calling. It is more like scattered details that only make sense once you treat them as clues.",
+      "q": "you sometimes have to figure it out from subtle clues, like a detective solving a case in a mystery novel.",
+      "p": "para. 9"
+     },
+     {
+      "t": "So you need a reliable test",
+      "l": "Since most of us won't get a clear calling, we need a practical way to read the clues we do have.",
+      "k": "join",
+      "b": "The rare early knower shows what a good fit looks like. The subtlety of the clues shows why the rest of us can't just wait for it to appear. Together they create the need for a heuristic, a rule of thumb anyone can apply."
+     }
+    ]
+   },
+   {
+    "t": "The same task feels different to different people",
+    "l": "One person's drudgery is another person's fun, and Graham gives three cases of it.",
+    "c": [
+     {
+      "t": "For his father, problems were the prize",
+      "l": "Where most students see textbook exercises as chores, his father saw them as the reward for reading the chapter.",
+      "b": "He would work through every problem in a new textbook as soon as he got it, which mildly annoyed his teacher, since the class was meant to go slowly. The chapter text was just advice on how to solve the problems.",
+      "q": "To him the problems were the reward. The text of each chapter was just some advice about solving them.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Graham wrote his friends' papers for fun",
+      "l": "In college Graham found writing essays for classes he wasn't even taking interesting, while his friends found it a relief to hand off.",
+      "q": "It was quite interesting to write a paper for a class I wasn't taking. Plus they were always so relieved.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Some programmers like debugging",
+      "l": "Hunting down bugs is something most people avoid, yet many programmers, Graham included, enjoy it.",
+      "b": "Debugging means tracking down why a program misbehaves. Nobody volunteers for it, and Graham compares the pleasure to popping zits: a little gross, oddly satisfying.",
+      "e": "Someone who happily spends an evening figuring out why a spreadsheet formula gives the wrong number."
+     },
+     {
+      "t": "The gap between people is a signal",
+      "l": "When a task is painful for others and pleasant for you, that imbalance carries information about where you fit.",
+      "k": "join",
+      "b": "His father's textbook problems, Graham's ghost-written papers and the debugging programmers all have the same shape: the task is identical, but the feeling about it splits. That split, not raw talent, is what Graham wants us to notice."
+     }
+    ]
+   },
+   {
+    "t": "The test: what isn't work for you",
+    "l": "Graham turns the pattern into a rule anyone can use to find work they are suited for.",
+    "c": [
+     {
+      "t": "Work that doesn't feel like work fits you",
+      "l": "If something others experience as effort feels easy or enjoyable to you, you're probably well suited for it.",
+      "b": "The test is relative. It doesn't ask whether a task is fun in general. It asks whether it feels less like work to you than it does to other people."
+     },
+     {
+      "t": "Stranger tastes are stronger evidence",
+      "l": "The more baffling your enjoyment looks to others, the more strongly it points to what you should do.",
+      "b": "If everyone likes something, liking it tells you little about yourself. A taste that makes people raise their eyebrows is far more specific to you, so it is better evidence.",
+      "q": "The stranger your tastes seem to other people, the stronger evidence they probably are of what you should do.",
+      "p": "para. 8"
+     },
+     {
+      "t": "You must like a field's daily grind",
+      "l": "To enjoy a field you may have to enjoy its least glamorous core task, because that is most of what you'll do.",
+      "b": "Programming consists largely of debugging. So whatever you imagine programming to be, liking it in practice probably means liking the bug hunting.",
+      "q": "But you may have to like debugging to like programming, considering the degree to which programming consists of it.",
+      "p": "para. 7",
+      "e": "A would-be chef who loves inventing dishes but hates chopping vegetables will struggle, since kitchens run on chopping."
+     },
+     {
+      "t": "Your odd pleasures mark your edge",
+      "l": "Tasks you enjoy that others shun, especially the core grind of a field, show where you can thrive.",
+      "k": "join",
+      "b": "The rule tells you what to look for. Strangeness tells you how much weight to give it. The grind point tells you which tastes matter most: the ones about the everyday bulk of the work, not its glamorous edges."
+     }
+    ]
+   },
+   {
+    "t": "Ask yourself the question on purpose",
+    "l": "Because these clues are easy to overlook, it helps to ask directly what seems like work to others but not to you.",
+    "k": "join",
+    "b": "The hard search for your work, the imbalance between people and the rule that reads it all lead to one practical step. Ask the question deliberately instead of hoping the answer shows up.",
+    "c": [
+     {
+      "t": "You miss what you aren't looking for",
+      "l": "Graham noticed his odd enjoyment of writing papers but didn't see what it meant, because he wasn't searching.",
+      "b": "He found it curious that a task could be painful for one person and pleasant for another, then moved on. The clue was right there, but without a question to fit it into, it stayed a curiosity.",
+      "q": "I didn't realize at the time what this imbalance implied, because I wasn't looking for it.",
+      "p": "para. 9"
+     },
+     {
+      "t": "Pose the question explicitly",
+      "l": "Graham bets many people would gain a lot just by asking themselves this question outright.",
+      "q": "What seems like work to other people that doesn't seem like work to you?",
+      "p": "para. 9",
+      "e": "Listing the chores friends and coworkers complain about, then marking the ones you secretly don't mind."
+     },
+     {
+      "t": "Once asked, your quirks become a map",
+      "l": "Asking on purpose turns stray odd preferences into usable directions for your life's work.",
+      "k": "join",
+      "b": "Unexamined, the gaps between your tastes and other people's are just trivia. Asking the question gives those gaps a job: they become the detective's clues, pointing toward the work you're suited for."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

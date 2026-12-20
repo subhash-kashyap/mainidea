@@ -1,0 +1,168 @@
+{
+ "slug": "pg-judgement",
+ "title": "Two Kinds of Judgement",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Love, desire and persuasion"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, April 2007. No page numbers; quotes cited by paragraph number in the essay.",
+  "url": "https://paulgraham.com/judgement.html"
+ },
+ "tree": {
+  "t": "Most judgements of you aren't about you",
+  "l": "Most of the time someone judges you, they are really just trying to pick something for themselves, so rejection is rarely a verdict on your worth.",
+  "b": "Graham splits judgements into two kinds. In one kind, getting you right is the whole point. In the other, much more common kind, judging you is only a step toward something else, like building a team or filling a job.\n\nWe treat every judgement as the first kind. If we saw which judgements were really the second kind, he argues, we would be calmer about rejection and better at getting chosen.",
+  "q": "There are two different ways people judge you.",
+  "p": "para 1",
+  "c": [
+   {
+    "t": "Judgements differ by their goal",
+    "l": "What matters is whether the judge's goal is to get you right, or to get something else done.",
+    "c": [
+     {
+      "t": "Some judgements exist to judge you",
+      "l": "Court cases, school grades and most competitions are meant to measure you correctly, so complaining about unfairness makes sense.",
+      "b": "These judgements can still be wrong. But because accuracy is the goal, they usually come with an **appeals process**, a way to protest and get a second look if you think you were misjudged.",
+      "e": "A student who thinks an exam was marked wrongly can ask for a remark."
+     },
+     {
+      "t": "Most judgements use you as a means",
+      "l": "College admissions, hiring, investing and dating judge you only to reach some other goal.",
+      "b": "Here nobody is running a service to estimate your ability. They are trying to build a class, a team, a portfolio or a relationship, and you are one input among many.",
+      "q": "This kind of judgement is not really about you.",
+      "p": "para 4",
+      "e": "A startup hiring one engineer from fifty applicants wants a good hire, not a perfect ranking of all fifty."
+     },
+     {
+      "t": "Ask what the judge is trying to produce",
+      "l": "To know whether a rejection says anything about you, ask whether the judge wanted an accurate verdict or just a good outcome.",
+      "k": "join",
+      "b": "The first kind of judgement gives you a fair claim to accuracy. The second kind never promised you one. Sorting each judgement into the right kind is the first step in the essay's argument."
+     }
+    ]
+   },
+   {
+    "t": "Selection errors at the margin barely matter",
+    "l": "When picking a group, mistakes only happen near the cutoff, and there the candidates are nearly equal anyway.",
+    "c": [
+     {
+      "t": "Only the borderline cases are in doubt",
+      "l": "Stars obviously get picked and weak candidates obviously don't, so the selector's judgement only changes anything near the line.",
+      "b": "Graham imagines picking 20 players for a national team in a game with no positions. A few stars are certain, many players are clearly out, and only the ones around 20th place take real judgement."
+     },
+     {
+      "t": "Neighbours near the cutoff are nearly equal",
+      "l": "With a normal spread of ability, the 20th best player is only slightly better than the 21st.",
+      "b": "Ability in most groups follows a **normal distribution**: lots of people in the middle, few at the extremes. Near the cutoff, players are packed close together, often closer than any test can reliably tell apart. That gap is called **measurement error**.",
+      "q": "Probably the difference between them will be less than the measurement error.",
+      "p": "para 5"
+     },
+     {
+      "t": "A wrong pick still makes a good team",
+      "l": "Swapping the 20th player for the 21st leaves the team just as good, so the selector has still done the job well.",
+      "b": "The 20th player may feel wronged. But the selector's goal was the team, and the team came out essentially the same. Calling this unfair borrows a word that only fits the first kind of judgement.",
+      "q": "It's a false analogy even to use the word unfair to describe this kind of misjudgement.",
+      "p": "para 7"
+     },
+     {
+      "t": "Accuracy matters least where it decides most",
+      "l": "The cases where a judgement actually changes the outcome are exactly the cases where getting it right matters least to the judge.",
+      "k": "join",
+      "b": "The borderline is the only place a decision flips, and also the place where a mistake costs the selector almost nothing. So if you were rejected near the line, it was close to a coin toss, not a careful verdict on you.",
+      "q": "it matters least to judge accurately in precisely the cases where judgement has the most effect",
+      "p": "para 9"
+     }
+    ]
+   },
+   {
+    "t": "Why we mistake one kind for the other",
+    "l": "Childhood habits, self-centredness and the selector's apparent power all make us feel judged when we are only being chosen or passed over.",
+    "c": [
+     {
+      "t": "Childhood trains us to expect fair verdicts",
+      "l": "Nearly every judgement made on children, like grades and contests, is the first kind, so we grow up assuming all judgements are.",
+      "q": "Nearly all the judgements made on children are of this type, so we get into the habit early in life of thinking that all judgements are.",
+      "p": "para 3"
+     },
+     {
+      "t": "Self-centredness makes it feel personal",
+      "l": "We naturally assume that anyone looking at us is focused on us, when they are mostly focused on their own goal.",
+      "b": "Early training and self-centredness reinforce each other. Together they make us believe every judgement of us is about us, though most are not."
+     },
+     {
+      "t": "Power makes a chooser look like a judge",
+      "l": "Because the person choosing seems to hold power over us, we cast them as a judge owing us fairness.",
+      "b": "An admissions officer or hiring manager decides our fate, and that position feels like a judge's bench. But holding power over the outcome is not the same as having a duty to measure you correctly."
+     },
+     {
+      "t": "See the judge as a customer",
+      "l": "Treat the people judging you as customers making a choice, and the expectation of fairness disappears.",
+      "k": "join",
+      "b": "Customers can be shallow, rushed or swayed by packaging. That can be stupid, but nobody calls it unfair. Seen this way, rejection stops being an injustice and becomes a lost sale.",
+      "q": "If you regard someone judging you as a customer instead of a judge, the expectation of fairness goes away.",
+      "p": "para 8",
+      "e": "A fine novelist doesn't call readers unfair for buying a trashy thriller with a racy cover instead."
+     }
+    ]
+   },
+   {
+    "t": "Customers can be won, so sell yourself",
+    "l": "Since most judges are fickle choosers rather than careful magistrates, you can stop taking rejection to heart and start working to influence the outcome.",
+    "k": "join",
+    "b": "This is where the parts meet. The two kinds of judgement, the near-randomness at the cutoff, and the customer view all point the same way: rejection says little about you, and the outcome is open to persuasion.",
+    "c": [
+     {
+      "t": "Less self-centred means more confident",
+      "l": "Realising that most judges barely care about judging you accurately makes rejection sting less.",
+      "b": "Usually we think confidence means thinking more of ourselves. Here it comes from thinking of ourselves less: we are not the centre of the judge's attention, so a no is not a statement about our worth.",
+      "q": "This is a rare case where being less self-centered will make people more confident.",
+      "p": "para 9"
+     },
+     {
+      "t": "Random factors mean you can act",
+      "l": "If outcomes hinge on quick, outside factors, then how you present yourself can change them.",
+      "b": "If you trust the judge to work hard at seeing the real you, you can sit back and wait. Once you see that judgements are shaped by chance and surface details, passivity looks like a mistake and effort starts to pay.",
+      "q": "most people judging you are more like a fickle novel buyer than a wise and perceptive magistrate",
+      "p": "para 10"
+     },
+     {
+      "t": "College applicants get both things wrong",
+      "l": "Students applying to college show the mistake clearly, with a child's mix of feeling small and feeling central.",
+      "c": [
+       {
+        "t": "Inferiority: committees seem all-seeing",
+        "l": "Applicants assume admissions committees can see exactly how good they are, so there is no point trying to persuade them."
+       },
+       {
+        "t": "Self-centredness: committees seem to care deeply",
+        "l": "Applicants assume committees dig carefully into each application to work out whether that person is good."
+       },
+       {
+        "t": "Impersonal processes reward selling yourself",
+        "l": "Knowing that selection is quick and impersonal would make applicants push harder to stand out and hurt less when turned down.",
+        "k": "join",
+        "b": "The two false beliefs together make applicants passive while applying and wounded when rejected. Drop both, and the result flips: more effort up front, less pain afterward.",
+        "q": "If college applicants realized how quick and impersonal most selection processes are, they'd make more effort to sell themselves, and take the outcome less personally.",
+        "p": "para 11"
+       }
+      ]
+     },
+     {
+      "t": "Taking rejection lightly brings less of it",
+      "l": "The same insight that softens rejection also pushes you to act, which makes you get rejected less often.",
+      "k": "join",
+      "b": "Confidence and effort come from one realisation. Because the judge is a customer and not a magistrate, a no hurts less, and because customers can be persuaded, you try harder to get a yes. Each makes the other easier.",
+      "q": "And curiously enough, taking rejection less personally may help you to get rejected less often.",
+      "p": "para 10"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

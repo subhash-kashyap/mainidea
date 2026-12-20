@@ -1,0 +1,276 @@
+{
+ "slug": "pg-popular",
+ "title": "Being Popular",
+ "author": "Paul Graham",
+ "year": "2001",
+ "kind": "essay",
+ "themes": [
+  "Design and products",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay from paulgraham.com, May 2001. No page numbers; citations give the essay's own numbered sections (1 to 12), or 'Opening' for the text before section 1.",
+  "url": "https://paulgraham.com/popular.html"
+ },
+ "tree": {
+  "t": "Popular languages are the ones expert hackers like",
+  "l": "A programming language succeeds when skilled programmers find it lets them do what they want, and a well-designed one can win that way.",
+  "b": "An expert once told the author's friend that designing a good language was pointless, because languages don't rise or fall on merit. Graham disagrees. He thinks the way to find out what makes a language good, and popular, is to study what hackers want.\n\nBy **hackers** he means skilled programmers who love building things, not people who break into systems. His bet is that over the long run their taste decides which languages win.",
+  "q": "Programming languages are for hackers, and a programming language is good as a programming language … if and only if hackers like it.",
+  "p": "Opening",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this as a business plan for a new Lisp dialect he wanted to build, later called Arc.",
+    "b": "Because it was a plan for a language he meant to build, the essay takes for granted the feature he thinks matters most of all: very powerful abstractions, meaning ways to say a lot with a little. It focuses instead on everything else a language needs to catch on.\n\nThe essay grows out of his long experience with Lisp, a language from the late 1950s that he loved but saw losing ground to Perl, Python and Java.",
+    "k": "context"
+   },
+   {
+    "t": "Expert hackers decide what wins",
+    "l": "Bosses, hype and old code all play a part, but over time the judgment of a small group of skilled programmers matters most.",
+    "c": [
+     {
+      "t": "Languages are tools shaped for people",
+      "l": "A language is judged by how well it fits human strengths and weaknesses, not by how elegant it looks on paper.",
+      "b": "Many language designers treat a language like a mathematical object to be made beautiful. Graham says it is a tool, closer to a shoe than a theorem, and the person using it is the final judge.",
+      "q": "If a shoe pinches when you put it on, it's a bad shoe, however elegant it may be as a piece of sculpture.",
+      "p": "Section 1"
+     },
+     {
+      "t": "A tiny minority sets everyone's choice",
+      "l": "Most programmers use whatever language they are told to use, and the people telling them are often the experts.",
+      "b": "It's true that most programmers can't tell a good language from a bad one. But expert hackers can, and they write the good software. Others copy them, and often the experts are the bosses or professors who choose the language for everyone else.",
+      "q": "Expert hackers are a tiny minority, admittedly, but that tiny minority write all the good software",
+      "p": "Section 1"
+     },
+     {
+      "t": "A language must be popular to be good",
+      "l": "Real users find a language's flaws and push it to improve, so a language with no users stops getting better.",
+      "b": "Every popular language changes a lot during its life. Lisp's **macros**, code that writes code, only appeared after MIT hackers had spent years writing real programs with it. Graham notes that Lisp has barely changed since the mid-1980s, the last time it had a large, demanding group of users.",
+      "q": "So whether or not a language has to be good to be popular, I think a language has to be popular to be good.",
+      "p": "Section 1"
+     },
+     {
+      "t": "Twenty real users is critical mass",
+      "l": "Once about twenty people choose a language on their own, word of mouth can carry it the rest of the way.",
+      "b": "Hackers hear about languages from other hackers, so a language needs some first group of users before anyone else notices it. Graham guesses that going from zero to twenty is harder than going from twenty to a thousand.\n\nHis suggested trick is a **trojan horse**: give people an application they want that happens to be written in the new language.",
+      "e": "A useful tool written in a new language gets people reading and changing its code, and some of them start using the language for their own projects."
+     },
+     {
+      "t": "A language ends up as popular as it deserves",
+      "l": "Given a starting crowd and enough time, expert taste and user feedback lift good languages and leave bad ones behind.",
+      "b": "Each part feeds the same loop. Because languages are tools, experts can judge them. Because experts lead, their judgment spreads. Because popularity brings feedback, the chosen language keeps improving. And a critical mass of twenty gets the loop started. Over the long run, merit and popularity line up.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Every language needs things outside itself",
+    "l": "Before hackers will even consider a language, it needs a system to work on, a free implementation and a good book.",
+    "c": [
+     {
+      "t": "A language needs something to hack",
+      "l": "Popular languages have always been the built-in scripting language of some popular system.",
+      "b": "Fortran and Cobol came with IBM mainframes. C, and later Perl, came with Unix. Javascript came with web browsers. Lisp was popular when it was the language of MIT, and later of Emacs and AutoCAD.\n\nCommon Lisp lost its system when Lisp Machines were overtaken by ordinary processors, and it was a very bad scripting language for Unix. So it was left an orphan. A new language has to come with its own system, or replace the scripting language of an existing one.",
+      "q": "To hack is a transitive verb, hackers are usually hacking something",
+      "p": "Section 2"
+     },
+     {
+      "t": "A free implementation and a thin book",
+      "l": "Individual hackers won't pay for a language, and they learn it from a short book full of good examples.",
+      "b": "Companies pay for software but hackers don't, and hackers are the ones you need to win over. The ideal book is short, well written and full of examples, like Kernighan and Ritchie's classic book on C. Graham says an O'Reilly book was becoming the test of whether a language mattered to hackers. Online documentation helps too, but bookstores were still key places to discover languages."
+     },
+     {
+      "t": "The basics are part of what a language is",
+      "l": "Needing a system, a free implementation and a book isn't unfair; it is simply what counts as a real language.",
+      "b": "It might seem that languages aren't judged on their own merits. Graham sees it the other way round. A language without something to hack is no more a complete language than one without an implementation. A system to work on, a free implementation and a book are the entry ticket that lets hackers judge the language itself.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "What hackers want inside the language",
+    "l": "With the basics in place, hackers favor languages that are short to write, let them do anything, and suit quick jobs.",
+    "c": [
+     {
+      "t": "Brevity: no extra characters",
+      "l": "Hackers hate typing and reading anything unnecessary, so the shortest way to say something usually wins.",
+      "b": "Hackers are lazy in the way mathematicians are: they hate anything extra. Graham half-jokingly says a hacker picks a language by how many characters he'll have to type.\n\nSo don't use wordy English-like code, as Cobol does. Don't force long declarations; anything that can be left implicit should be. Keep built-in names short, because a long name costs time to type, time to read and space on the screen. He prefers Lisp's terse `car` and `cdr` over `first` and `rest`, partly because equal-length names line up neatly on successive lines.",
+      "q": "something between an insult to his intelligence and a sin against God.",
+      "p": "Section 3",
+      "e": "Writing `z = x+y` instead of Cobol's `add x to y giving z`."
+     },
+     {
+      "t": "Hackability: let programmers do anything",
+      "l": "More than brevity, hackers want to be able to do whatever they need, even things the designer thought improper.",
+      "c": [
+       {
+        "t": "Design for the genius, not the bumbler",
+        "l": "Assume your user is brilliant and will need things you never imagined, rather than someone to be protected.",
+        "b": "Much language design has gone into stopping programmers from doing 'improper' things. Graham calls this presumptuous: the designer can't know what will be needed. A careless programmer will make a mess anyway, so the rules only get in the way of good ones.\n\nHe gives an example from Common Lisp: he often wanted to loop through all the fields of a **struct** (a record with named fields). He knew structs were simple lists of values underneath, but the language wouldn't let him write one general function to do it.",
+        "q": "consider their target user to be a genius who will need to do things they never anticipated, rather than a bumbler who needs to be protected from himself.",
+        "p": "Section 4"
+       },
+       {
+        "t": "Classic macros beat hygienic macros",
+        "l": "Simple, dangerous macros that you fully understand serve hackers better than safe ones that hide what they do.",
+        "b": "A classic Lisp macro is easy to explain: a function runs on the macro's arguments, and whatever it returns replaces the macro call in the code. **Hygienic macros** add protections, for example against **variable capture**, where the generated code accidentally uses a name from the surrounding code. Graham has never heard them explained in one sentence, and sometimes variable capture is exactly what he wants.\n\nThere is pleasure in this too, he says: the surgeon's grim fun in poking at insides, like the satisfaction of hunting down a juicy bug."
+       },
+       {
+        "t": "Clean in design, dirty in use",
+        "l": "The best languages have a small, tidy core but let hackers get their hands on everything.",
+        "b": "Designing for geniuses and keeping dangerous tools both point here. Graham wants a small set of well-understood operators that don't overlap (**orthogonal**), plus full access to the internals underneath. C and the early Lisps were like this. Ada and Pascal, by contrast, are proper and safe, good for teaching and little else.",
+        "q": "A real hacker's language will always have a slightly raffish character.",
+        "p": "Section 4",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Good for throwaway programs",
+      "l": "A language must make quick one-off scripts easy, because that's what hackers write most.",
+      "c": [
+       {
+        "t": "Big programs grow from small ones",
+        "l": "The best large programs often start as quick scripts that keep getting improved, not as huge planned projects.",
+        "b": "A **throwaway program** is something quick, like converting a file from one format to another. Like the 'temporary' buildings American universities put up in World War II, many never get thrown away. They grow real features and real users.\n\nBuilding something big from scratch is overwhelming, and the result is often lifeless: 'Brasilia rather than Rome.' Growing a program lets its design evolve. Programs are rarely rewritten in another language, so whatever language they started in tends to stay.\n\nPerl is the striking case. It began as a set of report-making utilities, was hugely popular before it was fit for serious work, and grew as the scripts people wrote in it grew."
+       },
+       {
+        "t": "Already there, interactive, fast to start",
+        "l": "For a one-hour job, the language must already be installed and let you type commands and see results right away.",
+        "b": "Nobody installs a new language to write a script they expect to finish in an hour. C came with the operating system; Perl was already set up by your system administrator. A language you can talk to at a command line, that starts up fast, is more available than one you must compile and run separately. Brevity matters most of all here."
+       },
+       {
+        "t": "Big systems need an hour-long-hack language",
+        "l": "Because big programs grow out of quick scripts, a language for big systems must first be great for small ones.",
+        "b": "This is the paradox the two parts produce. If big programs start as throwaway scripts, and quick scripts need a language that is already at hand, then the language that wins small jobs also ends up running big systems.",
+        "q": "if you want to make a language that is used for big systems, you have to make it good for writing throwaway programs, because that's where big systems come from.",
+        "p": "Section 5",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Libraries are the future of language design",
+      "l": "The shortest program is one already written for you, so great ready-made functions matter more and more.",
+      "b": "Perl won largely because of its strong tools for handling text, perfect for scripts that convert or extract data. Graham predicts that over the next fifty years the big advances will be in **libraries**, collections of ready-made functions, designed as carefully as the core language.\n\nBig isn't enough. If a library is too large, finding a function takes longer than writing it. Good libraries use a small set of consistent pieces, so you can guess the right call. Common Lisp falls short here: weak text handling and almost no way to talk to the operating system.",
+      "q": "Languages are for programmers, and libraries are what programmers need.",
+      "p": "Section 6"
+     },
+     {
+      "t": "Syntax is about density, not strangeness",
+      "l": "Lisp's unusual notation isn't its real problem; experts can learn it, but it can be wordier than it needs to be.",
+      "b": "Lisp writes the operator first, as in `(+ 1 2)`, called **prefix notation**. Most assume people avoid Lisp because this looks strange. Graham doubts it: experts decide, and Perl is popular despite odd syntax. He knows programmers fluent in Lisp who still use Perl for its libraries.\n\nThe real issue is length. Nobody wants `(aref a x y)` when they could write `a[x,y]`. He suggests fixes: treat data structures as functions so you can write `(a x y)`, let indentation replace many parentheses, and allow infix math as optional syntax that translates cleanly into ordinary Lisp."
+     },
+     {
+      "t": "Speed comes from profilers, not language rules",
+      "l": "Fast programs come mostly from tools that show where the slow spots are, not from strict language design.",
+      "b": "As Knuth said, speed matters only in a few bottlenecks, and programmers often guess wrong about where they are. So a good **profiler**, a tool that measures where time goes, helps more than strict typing everywhere. Designers like building fast compilers because that's how they measure their skill.\n\nGraham imagines active profilers that highlight slow code in red or even make sounds. He also foresees a shift to server-based applications, where what counts is how many users one machine can serve, so memory and fast input and output matter.",
+      "q": "They do a really good job of solving slightly the wrong problem.",
+      "p": "Section 8"
+     },
+     {
+      "t": "Terse, hackable and ready for quick work",
+      "l": "Together these traits make a language hackers reach for first, for small jobs that grow into big ones.",
+      "b": "Brevity keeps code short. Hackability means the language never blocks you. Suitability for throwaway programs puts it on hand for everyday work. Libraries make programs shorter still. Syntax only needs to be dense enough. And profilers make speed something you fix where it matters, rather than something that shapes the whole design. The result is a language people choose freely, which is what brings the expert users who make it popular.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Good languages need time and redesign",
+    "l": "A new language wins slowly, by staying around, growing with a few demanding users and being rewritten again and again.",
+    "c": [
+     {
+      "t": "People notice you when you're still there",
+      "l": "Most people ignore new things until they've heard of them many times, so inventors must keep repeating their message for years.",
+      "b": "Hackers won't use a language that might vanish, so they wait a couple of years. More generally, people filter out new things until they hear about them about ten times, and they're right to, since most hot new things fade. Graham's company built what he believes was the first web-based application, and it took years to convince people it didn't need downloading. Simple repetition fixes this.",
+      "q": "It's not when people notice you're there that they pay attention; it's when they notice you're still there.",
+      "p": "Section 9"
+     },
+     {
+      "t": "Organic growth beats the big bang",
+      "l": "Technologies that start small with a few devoted users usually end up better than heavily marketed launches.",
+      "b": "Slow starts are a blessing. Early adopters are demanding, find flaws fast, and forgive changes that break things. In the **organic growth** model, a few people in a garage improve their product while word of mouth spreads it. In the **big bang** model, a well-funded company launches with huge publicity. Garage founders envy the big bang crowd, yet organic growth tends to produce better technology and richer founders.",
+      "e": "Unix and MacLisp grew organically and thrived; Multics and Common Lisp were big bang projects."
+     },
+     {
+      "t": "Redesign runs on hope and worry",
+      "l": "Good work comes from cycling between confidence that you can solve a problem and doubt that your current solution is good enough.",
+      "b": "Quoting E. B. White's line that the best writing is rewriting, Graham says the most important part of design is redesign. You need the young hacker's 'how hard can it be?' and the veteran's 'it will never work.' These don't contradict each other, because they aim at different things.\n\nThey work like two legs pedaling a bicycle: build furiously, then see the flaws in the cold light of morning, then believe you can finish. Young hackers lean too far toward optimism and never improve their work. Old hackers lean too far toward doubt and never start anything ambitious.",
+      "q": "You have to be optimistic about the possibility of solving the problem, but skeptical about the value of whatever solution you've got so far.",
+      "p": "Section 10"
+     },
+     {
+      "t": "Users and committees freeze a design",
+      "l": "Every user and co-owner makes change harder, so delay growing your user base and avoid design by committee.",
+      "b": "Prose has readers who don't mind if an essay is rewritten, but software has users whose programs break. So choose users carefully and add them slowly. And you can usually change more than you think; like pulling off a bandage, the pain passes fast.\n\nCommittees are worst because changing anything takes so much work that nobody bothers. Even two people sharing an **interface**, the boundary where their code meets, tend to leave it frozen. Graham suggests stacking modules in layers so each interface is owned by one side.",
+      "q": "Having users is like optimization: the wise course is to delay it.",
+      "p": "Section 10"
+     },
+     {
+      "t": "Grow slowly while rewriting relentlessly",
+      "l": "A language matures best in a long, quiet period with a few demanding users and the freedom to keep changing.",
+      "b": "Patience about being noticed buys the quiet early years. Organic growth fills them with a small, demanding crowd. The hope-and-worry cycle drives constant improvement. Keeping users few and committees away preserves the freedom to change. Together they explain how a language actually becomes as good as it can be.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A new Lisp for web servers could win",
+    "l": "Nothing dooms Lisp itself; a new, terse, hackable Lisp with strong libraries for server software could become popular.",
+    "b": "This is where the essay's parts lead. If expert hackers decide what wins, a language that truly serves them can win, even a Lisp. The outside basics say the new Lisp must come with something to hack, and server applications supply it. The inside traits say it must be terse, hackable and rich in libraries, which is what Common Lisp lacked. And the lessons on time and redesign say to grow it slowly with a few demanding users, as the classic Lisps once grew at MIT.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Common Lisp failed, not Lisp",
+      "l": "Lisp isn't unpopular because it looks strange but because Common Lisp lacks what hackers need.",
+      "b": "Lisp fans comforted themselves that hackers were scared off by the parentheses. Graham says the real problem was that Common Lisp has neither powerful libraries nor something to hack, and it is neither terse nor hackable. Fix those and hackers will use it, because they use whatever does the job.",
+      "q": "The good news is, it's not Lisp that sucks, but Common Lisp.",
+      "p": "Section 11"
+     },
+     {
+      "t": "Newer languages keep converging on Lisp",
+      "l": "Each new popular language borrows more of Lisp's features, so a new Lisp is the natural next step.",
+      "b": "There is little left to copy before a language simply is Lisp. Lisp still has quiet respect among the best hackers, and Eric Raymond called it worth learning for the enlightenment it brings. Graham reasons that a language that makes you a better programmer must be better for programming. So he would call the new language Lisp, not disguise it.",
+      "q": "The latest hot language, Python, is a watered-down Lisp with infix syntax and no macros.",
+      "p": "Section 11"
+     },
+     {
+      "t": "Server apps give Lisp something to hack",
+      "l": "Supplying Lisp with a complete system for building web applications would give it a home and its killer libraries.",
+      "b": "Much new software would run on servers and be used through web pages. A new Lisp could match Perl's text handling and add strong server libraries, or even build support for multiple users into the language itself. Following Tcl's model, it could ship with a whole system for server applications.\n\nLisp fits naturally. **Closures**, functions that remember their surroundings, can stand in for subroutines when the interface is a series of web pages. Lisp's nested lists map neatly onto HTML, and macros are good at generating it."
+     },
+     {
+      "t": "The dream language: you share in its design",
+      "l": "The ideal language does nearly all the routine work for you, hides nothing it needn't, and lets you reshape everything.",
+      "b": "Graham sums up the essay as a dream language. A new Lisp, freed of Common Lisp's flaws, converging with where other languages were heading, and given a server system to hack, is his way to build it.",
+      "q": "The language offers abstractions only as a way of saving you work, rather than as a way of telling you what to do.",
+      "p": "Section 12",
+      "k": "join",
+      "c": [
+       {
+        "t": "Almost all your code is your own",
+        "l": "Libraries and abstractions handle common work, so nearly every line you write is specific to your application.",
+        "b": "The dream language is clean and terse, starts up fast and lets you work interactively. Syntax is brief to a fault; you barely touch the shift key. A small core comes with powerful libraries that fit together 'like the parts in a fine camera,' with nothing kept just for compatibility. Talking to the operating system is easy, a good profiler shows where to speed up, and the manual is thin because examples teach you in minutes."
+       },
+       {
+        "t": "Nothing hidden that needn't be",
+        "l": "Higher-level features are built openly from lower-level ones, which you can reach whenever you want.",
+        "b": "The language is built in layers. You can always look beneath an abstraction, read the source of every library, or drop down to inline byte code in a bottleneck. This is hackability made into the language's structure."
+       },
+       {
+        "t": "Your code stands equal to the built-ins",
+        "l": "You can change anything, even the syntax, and what you write ranks the same as what the language came with.",
+        "b": "Doing the routine work for you and hiding nothing both lead here. The language treats its user not as someone to be managed but as a fellow designer. Anything you add has, as far as possible, the same standing as what was predefined. This is the bedrock of the whole essay: a language serves hackers best when it hands them its own design.",
+        "k": "join"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

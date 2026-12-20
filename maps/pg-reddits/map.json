@@ -1,0 +1,221 @@
+{
+ "slug": "pg-reddits",
+ "title": "The Reddits",
+ "author": "Paul Graham",
+ "year": "2024",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay (March 2024). It has no page or section numbers, so quotes cite the paragraph number, counted from the top.",
+  "url": "https://paulgraham.com/reddits.html"
+ },
+ "tree": {
+  "t": "Bet on founders, not their first idea",
+  "l": "Reddit shows that the people matter more than the pitch: two brilliant founders with a doomed idea were handed a better one, built a site that mirrors them, and made something almost impossible to kill.",
+  "b": "Paul Graham tells the origin story of Reddit to make one point. The founders, Steve Huffman and Alexis Ohanian, came to Y Combinator with a bad idea. Graham funded them anyway, gave them a new idea, and watched them build a company that fits Steve's personality almost exactly.\n\nThe lesson runs through every part of the story. Judge the people. Find the idea in what users already do. Expect a great company to look like its founder. Ship something small and watch for real repeat users. A truly useful product survives bad management, and the right founder sets how far it can go.",
+  "q": "there's an uncannily close match between the company and the founders.",
+  "p": 9,
+  "c": [
+   {
+    "t": "Reddit's founders helped spark Y Combinator",
+    "l": "Graham met Steve and Alexis at a talk before Y Combinator existed, and meeting people like them was one reason he started it.",
+    "k": "context",
+    "b": "Graham gave a talk on how to start a startup to the Harvard Computer Society, the undergraduate computer club. Most of the audience was local, but Steve and Alexis, seniors at the University of Virginia, came up by train.\n\nBecause they had travelled so far, he met them for coffee. He was so impressed by them and a few others from that talk that he decided to start something to fund them. A few days later he told them about Y Combinator and encouraged them to apply.",
+    "q": "In fact they were one of the reasons we started it.",
+    "p": 1
+   },
+   {
+    "t": "The people outshone their idea",
+    "l": "The founders were obviously impressive, but the startup they proposed could never have worked.",
+    "c": [
+     {
+      "t": "Ordering fast food by phone was doomed",
+      "l": "Their first idea needed deals with phone carriers and food chains before smartphones existed, so it could not get off the ground.",
+      "b": "Without smartphones, the founders would have had to negotiate with mobile networks and fast food companies just to launch. Two students could not do that. Graham notes that the product still did not exist nineteen years later.",
+      "q": "So it was not going to happen. It still doesn't exist, 19 years later.",
+      "p": 3
+     },
+     {
+      "t": "Brains and energy made the impression",
+      "l": "What stood out was how smart and eager the two founders were, not what they wanted to build.",
+      "b": "In the first batch, Y Combinator gave applicants nicknames. These two were the \"Cell food muffins\". Jessica Livingston, Graham's cofounder, uses \"muffin\" for small dogs and toddlers, which tells you how young and earnest they seemed.",
+      "q": "They had the look of slightly ruffled surprise that baby birds have.",
+      "p": 4
+     },
+     {
+      "t": "Rejecting them felt wrong",
+      "l": "Y Combinator turned them down because it then thought it was funding ideas, and that decision immediately felt like a mistake.",
+      "b": "Early on, Graham and his partners believed that what they were really backing was the idea. By that rule, a bad idea meant a rejection. But it felt absurd to turn away the very people who had inspired the program, and Jessica was sad about it.",
+      "q": "since we thought then that we were funding ideas rather than founders, we rejected them.",
+      "p": 5
+     },
+     {
+      "t": "Fund the people and swap the idea",
+      "l": "Graham kept the founders and threw out the idea, an early version of what startups now call a pivot.",
+      "k": "join",
+      "b": "Each sibling feeds this move. The doomed idea gave a reason to drop the plan. The founders' obvious quality gave a reason to keep the people. The bad feeling about rejecting them pushed Graham to find a way to have both.\n\nThe word \"pivot\" in its startup sense probably did not exist yet, but that is what this was: same team, new direction.",
+      "q": "we liked them, just not their idea, so we'd fund them if they'd work on something else.",
+      "p": 7,
+      "c": [
+       {
+        "t": "They turned the train around",
+        "l": "When Graham called, the founders were heading home, so they got off at the next stop and came straight back.",
+        "b": "They were already on the train back to Virginia. Within a day they had committed to the new project, which is now Reddit. The speed shows the kind of energy that had impressed Graham in the first place.",
+        "q": "They got off at the next station and got on the next train north",
+        "p": 7
+       },
+       {
+        "t": "A stopgap name that stuck",
+        "l": "They wanted to call the site Snoo, could not afford the web address, and picked \"Reddit\" as a temporary name that became permanent.",
+        "b": "Snoo was meant as a pun on \"What snoo?\" (what's new). The domain was too expensive, so Snoo became the mascot instead, and the site got a name that was not yet registered.",
+        "e": "The alien mascot people still see on Reddit is named Snoo because of this."
+       },
+       {
+        "t": "Judging people is a fast, cheap bet",
+        "l": "Backing good founders lets a team drop a bad plan in hours instead of starting from scratch.",
+        "k": "join",
+        "b": "The quick about-face on the train and the casual naming both show the same thing. When the founders are good, the idea is the easy part to change. Y Combinator learned that it was really funding people."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "The new idea came from real behaviour",
+    "l": "Graham noticed people already using another site as a makeshift Reddit and saw that someone should build the real thing.",
+    "c": [
+     {
+      "t": "People hijacked a bookmarking page",
+      "l": "On Delicious, a site for saving links, a page listing the most-saved links had quietly become a place to find interesting stuff.",
+      "b": "Delicious let you bookmark links for yourself. Its \"popular\" page showed which links the most people had saved. Users started treating that page as a news feed. Graham knew because much of his own site's traffic came from it.",
+      "q": "people were using this page as a de facto Reddit.",
+      "p": 6
+     },
+     {
+      "t": "Sharing beats saving as a design goal",
+      "l": "The popular page was a side effect of saving links, and a site built from the start for sharing links would do the job much better.",
+      "b": "A byproduct is something you get by accident while doing something else. The Delicious list was useful but accidental. Graham's idea was to make the sharing itself the point.",
+      "q": "designed for sharing links instead of being a byproduct of saving them.",
+      "p": 6
+     },
+     {
+      "t": "Build on purpose what users do by accident",
+      "l": "The best place to find a startup idea is a habit people have already formed with tools not made for it.",
+      "k": "join",
+      "b": "The hijacked page proved demand existed. The gap between sharing and saving showed what was missing. Together they turned an observation into a product idea that the founders could start on the same day.",
+      "e": "If people keep emailing themselves notes, that habit points to a missing notes app."
+     }
+    ]
+   },
+   {
+    "t": "The company mirrors its founder",
+    "l": "Reddit took on Steve's own traits, endless curiosity and distrust of authority, and those traits are what made it work.",
+    "c": [
+     {
+      "t": "Curiosity about everything",
+      "l": "Steve loves ideas for their own sake, which suits a site that lists links to anything interesting.",
+      "b": "Steve first knew of Graham through Lisp, a programming language few people learn except out of curiosity. Graham calls Steve an intellectual, someone interested in ideas just because they are interesting. A link site with no topic limits needs exactly that appetite.",
+      "q": "Steve's kind of vacuum-cleaner curiosity is exactly what you want",
+      "p": 10
+     },
+     {
+      "t": "No editors in charge",
+      "l": "Steve disliked authority, so he liked a site where users, not moderators, decided what went on the front page.",
+      "b": "The leading programmer forum then was Slashdot. It was a lot like Reddit, except human moderators chose the front-page stories. They did a good job, but that single difference mattered a lot.",
+      "q": "that one small difference turned out to be a big difference.",
+      "p": 11
+     },
+     {
+      "t": "User submissions keep it fresh",
+      "l": "Because anyone could post, Reddit's news was newer than Slashdot's, and readers always chase the newest news.",
+      "b": "Editors add a delay. Every story waits for someone to approve it. Letting users submit directly removed that wait, so Reddit got stories first.",
+      "q": "users will always go where the newest news is.",
+      "p": 11
+     },
+     {
+      "t": "Reddit's personality is Steve's",
+      "l": "The site feels curious, skeptical and ready to laugh because its founder is, and that fit is a mark of great startups.",
+      "k": "join",
+      "b": "Curiosity explains why the site covers everything. Distrust of authority explains why it had no editors. Having no editors explains why it was fresher than its rival. Put together, the founder's character became the product's advantage.",
+      "q": "Reddit has a certain personality, curious, skeptical, ready to be amused, and that personality is Steve's.",
+      "p": 9
+     }
+    ]
+   },
+   {
+    "t": "Ship small, then watch for real users",
+    "l": "Reddit launched a tiny first version within weeks and grew slowly until a core of loyal users appeared.",
+    "c": [
+     {
+      "t": "Launch in weeks, not months",
+      "l": "Graham pushed for a fast launch because the first version only needed a few hundred lines of code.",
+      "b": "Reddit went live about three weeks into the first Y Combinator batch. That counted as fast. A simple first version gets real feedback sooner than a polished one.",
+      "q": "A version one didn't need to be more than a couple hundred lines of code.",
+      "p": 12
+     },
+     {
+      "t": "A handful of users is enough to start",
+      "l": "The first users were the founders, Graham and a few friends, and that was enough to fill a page of good links.",
+      "b": "A link site seems to need crowds, but a small group of curious people can find plenty of interesting things. It helped that some of them ran more than one account.",
+      "q": "especially if you have multiple accounts per user.",
+      "p": 12
+     },
+     {
+      "t": "More unusually smart people joined",
+      "l": "Two more people from the same batch, physicist Chris Slowe and young programmer Aaron Swartz, joined the team.",
+      "b": "Chris was finishing a physics PhD at Harvard. Aaron was a college freshman and even more anti-authority than Steve. Graham calls him a martyr for what authority later did to him, a reference to the prosecution that preceded his death.",
+      "q": "It's not exaggerating to describe him as a martyr for what authority later did to him.",
+      "p": 13
+     },
+     {
+      "t": "Returning users are the real signal",
+      "l": "Early numbers looked like noise, but within weeks there was clearly a core of people coming back again and again.",
+      "k": "join",
+      "b": "The fast launch got something live. The small seed group kept it full of links. The strong team kept it running. All of that mattered only because it produced the thing that counts: real users who return on their own. From then on the site never looked back.",
+      "q": "there was a core of real users returning regularly to the site.",
+      "p": 14
+     }
+    ]
+   },
+   {
+    "t": "A useful product plus its founder is nearly unstoppable",
+    "l": "Reddit was so useful that it kept growing even when badly run, and the founder's return showed how much higher it could go.",
+    "k": "join",
+    "b": "This is where every earlier part leads. Good founders were backed. The idea came from real behaviour. The site fit its founder. It found a loyal core. The result was a product people need, which proved hard to kill, and whose ceiling depended on who was running it.",
+    "c": [
+     {
+      "t": "So useful it is almost unkillable",
+      "l": "After Steve left, management ranged from neglect to big blunders, yet traffic kept climbing anyway.",
+      "b": "Graham separates Reddit the company from Reddit the site. The company went through plenty of trouble. The site kept growing because people simply found it too useful to leave.",
+      "q": "such a fundamentally useful thing that it's almost unkillable.",
+      "p": 15
+     },
+     {
+      "t": "Most companies can't survive neglect",
+      "l": "Ordinary companies fall into serious trouble if leaders stop paying attention for even half a year.",
+      "b": "This contrast is what makes Reddit special. Its growth under weak management is evidence of how deep its usefulness runs.",
+      "q": "Most companies you take your eye off the ball for six months and you're in deep trouble.",
+      "p": 15
+     },
+     {
+      "t": "The founder's return raised the ceiling",
+      "l": "When Steve came back in 2015, insiders expected a surprise, and the results showed only the beginning of what he could do.",
+      "b": "Outsiders saw Reddit as a mid-sized Silicon Valley player. Insiders reasoned that if it grew this big under harmless management, it could do far more with Steve in charge. Graham thinks Steve still has ideas left.",
+      "q": "Or at least a lower bound on the answer.",
+      "p": 16
+     },
+     {
+      "t": "Founder fit sets how high a company can go",
+      "l": "Usefulness keeps a product alive, but the right founder decides how big it gets.",
+      "k": "join",
+      "b": "Being unkillable shows the floor: a truly useful product survives mistakes. The contrast with ordinary companies shows how rare that floor is. Steve's return shows the ceiling: the founder whose personality shaped the site is the one who can push it furthest. That closes the loop on the opening lesson, to bet on the people."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

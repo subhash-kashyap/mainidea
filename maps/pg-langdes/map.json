@@ -1,0 +1,279 @@
+{
+ "slug": "pg-langdes",
+ "title": "Five Questions About Language Design",
+ "author": "Paul Graham",
+ "year": "2001",
+ "kind": "essay",
+ "themes": [
+  "Design and products",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Panel notes published on paulgraham.com, May 2001. There are no page numbers, so citations name the numbered note the quote comes from.",
+  "url": "https://paulgraham.com/langdes.html"
+ },
+ "tree": {
+  "t": "Design languages for the people who use them",
+  "l": "A programming language exists to help human minds, so it should be shaped around what the best programmers need and can handle, not around machines or theory.",
+  "b": "Graham's notes come in short numbered points, but one idea runs through all of them. A computer would happily run any unambiguous language. High-level languages exist only because people can't cope with raw machine code.\n\nSo the real design question is human. What will the sharpest programmers love, what helps them work, and what will the coming world of web software ask of them? The other points follow from there: give programmers power, keep things short, learn from real use, and take risks.",
+  "q": "The point of programming languages is to prevent our poor frail human brains from being overwhelmed by a mass of detail.",
+  "p": "Programming Languages Are for People",
+  "c": [
+   {
+    "t": "Notes for an MIT panel in 2001",
+    "l": "These are Graham's speaking notes for a panel on language design held at MIT on May 10, 2001.",
+    "k": "context",
+    "b": "The notes are grouped as short lists: guiding beliefs, open problems, little-known secrets, ideas coming back into fashion, and pitfalls. Graham was a Lisp programmer who had built web software, and he says he wants to write a language suited to server-based applications. That personal aim colours many of the points."
+   },
+   {
+    "t": "Language design is chair design",
+    "l": "Some design problems are clean and abstract, like bridges, but a language is like a chair: it has to fit the body that uses it.",
+    "c": [
+     {
+      "t": "Bridges are abstract, chairs are personal",
+      "l": "A bridge is mostly about spanning a gap with the least material, while a chair is all about the human sitting in it.",
+      "b": "Graham borrows this spectrum from architects. Software has the same range. Routing data through a network is a bridge problem: neat and mathematical. Designing a language is a chair problem, because the whole job is working around how people think and where they slip.",
+      "q": "Chair designers have to spend their time thinking about human butts.",
+      "p": "Programming Languages Are for People"
+     },
+     {
+      "t": "Elegance serves understanding, not itself",
+      "l": "Mathematical beauty is welcome only when it makes programs easier for people to understand.",
+      "b": "Most designers would rather build something mathematically elegant than cater to human weakness. Graham grants that some kinds of elegance really do help a reader follow a program. When elegance stops helping people, though, it has no claim of its own.",
+      "q": "But elegance is not an end in itself.",
+      "p": "Programming Languages Are for People"
+     },
+     {
+      "t": "Even the best programmers have limits",
+      "l": "Designing for human weakness doesn't mean designing for bad programmers, because brilliant people also get lost in detail.",
+      "b": "Graham says to aim at the best programmers. Even they need readable names, sensible structure, and freedom from needless bookkeeping.",
+      "q": "I don't think anyone would like programming in a language where all the variables were the letter x with integer subscripts.",
+      "p": "Programming Languages Are for People",
+      "e": "A spreadsheet where every column is called \"Column\" plus a number is technically complete but miserable for anyone, expert or not."
+     },
+     {
+      "t": "Design around the mind, not the math",
+      "l": "Taken together, a good language is judged by how well it fits real human thinking, including the thinking of experts.",
+      "k": "join",
+      "b": "The chair comparison says what kind of problem this is. The point about elegance says where beauty fits: it is a tool, not the goal. The point about limits says whose mind to fit. Put together, they make human fit the standard every other choice is measured against."
+     }
+    ]
+   },
+   {
+    "t": "Design for the best hackers",
+    "l": "The best languages were made by people for their own use, and that is the audience worth serving.",
+    "c": [
+     {
+      "t": "Languages built for others talk down",
+      "l": "When designers build for people they think are less able than themselves, the result feels patronizing.",
+      "b": "Graham notes that many of the best languages were made for their authors' own use, and many of the worst were made for someone else. Cobol is his extreme case. How low-level a language is has nothing to do with it. C is quite low-level, but its authors built it for themselves, and that is why hackers like it.",
+      "q": "So you get a language that talks down to you.",
+      "p": "Design for Yourself and Your Friends"
+     },
+     {
+      "t": "A few good programmers write most software",
+      "l": "There may be more weak programmers than strong ones, but the strong ones produce an outsized share of the code.",
+      "b": "The usual case for aiming at bad programmers is simple arithmetic: there are more of them. Graham answers that output matters more than headcount.",
+      "q": "But those few good programmers write a disproportionately large percentage of the software.",
+      "p": "Design for Yourself and Your Friends"
+     },
+     {
+      "t": "One designer takes risks a committee won't",
+      "l": "Committees make lumpy designs, but their bigger flaw is that they avoid bold choices.",
+      "b": "Everyone knows committees produce inconsistent results. Graham thinks the deeper danger is caution. A single person in charge can bet on something unusual. He doubts that language design is a field where you should hug the conventional wisdom, since in everything else reward tracks risk.",
+      "q": "When one person is in charge he can take risks that a committee would never agree on.",
+      "p": "Design by Committee"
+     },
+     {
+      "t": "Build what you and your sharpest friends would use",
+      "l": "Together, these points mean that a language made by a bold individual for top programmers like himself is the most likely to be good.",
+      "k": "join",
+      "b": "Talking down shows the cost of designing for an imagined lesser user. The output point shows that strong programmers are the audience that matters most. The committee point shows that the designer must be free to take risks. Graham suspects that \"what will the best hackers like?\" and \"what makes a good language?\" are the same question.",
+      "q": "I'm interested in the question, how do you design a language that the very best hackers will like?",
+      "p": "Design for Yourself and Your Friends"
+     }
+    ]
+   },
+   {
+    "t": "Hand power to the programmer",
+    "l": "A good language trusts the programmer with as much control as possible and gets out of the way.",
+    "c": [
+     {
+      "t": "Treat the programmer as an equal partner",
+      "l": "Instead of acting like a governess that forbids things, the language should let you reshape the language itself.",
+      "b": "Many languages try to stop you doing things they think are bad for you. In Lisp, Graham found that the functions and **macros** he wrote (code that writes code) were just like the ones the language was built from. He could rewrite the language if he wanted, which felt like the openness of open-source software.",
+      "q": "When I first learned Lisp, what I liked most about it was that it considered me an equal partner.",
+      "p": "Give the Programmer as Much Control as Possible"
+     },
+     {
+      "t": "Shortness is a test of good design",
+      "l": "Short programs and a thin manual are signs the language is doing real work for you.",
+      "c": [
+       {
+        "t": "Hackers secretly love brevity",
+        "l": "People scorn terse code, yet skilled hackers speak fondly of doing amazing things in a couple of lines.",
+        "b": "Graham points to APL, a famously compact language, and how hackers remember it. If really smart people really love something, he argues, designers should pay attention.",
+        "q": "I think anything that really smart people really love is worth paying attention to.",
+        "p": "Aim for Brevity"
+       },
+       {
+        "t": "A thin manual forces a cleaner language",
+        "l": "Most manual pages are warnings and special cases, so cutting the manual means fixing what needed explaining.",
+        "q": "If you force yourself to shorten the manual, in the best case you do it by fixing the things in the language that required so much explanation.",
+        "p": "Aim for Brevity",
+        "e": "If a rule needs three paragraphs of exceptions, the better move is usually to change the rule, not to write a fourth paragraph."
+       },
+       {
+        "t": "Make everything shorter that you can",
+        "l": "Both points lead to one rule: rich libraries, implicit defaults, terse syntax and short names wherever possible.",
+        "k": "join",
+        "b": "Hackers' love of brevity shows the goal is wanted. The manual test shows it reaches beyond code into the design itself. Together they turn brevity from a matter of style into a measure of how much a language spares you.",
+        "q": "I think almost anything you can do to make programs shorter is good.",
+        "p": "Aim for Brevity"
+       }
+      ]
+     },
+     {
+      "t": "Offer general tools, not one mold",
+      "l": "Object-oriented programming suits some jobs, but it shouldn't be forced on every program.",
+      "b": "**Object-oriented programming** organizes code into classes and their methods. Graham finds it a fine fit for window systems, simulations and CAD programs, but not a model for everything. He suspects big companies like it partly because it produces lots of code that looks like work.\n\nMuch of its appeal comes from methods acting a bit like **first-class functions**, meaning functions you can pass around like any other value. A language that has real first-class functions doesn't need that detour. So build general foundations, and let people write object systems as libraries.",
+      "q": "Something that might naturally be represented as, say, a list of integers, can now be represented as a class with all kinds of scaffolding and hustle and bustle.",
+      "p": "Object-Oriented Programming"
+     },
+     {
+      "t": "Libraries should be guessable",
+      "l": "If finding a library function takes longer than writing it yourself, the library is just making the manual thicker.",
+      "b": "Graham lists this as an open problem. Libraries keep growing and matter more and more, and the Symbolics manuals showed how bloat can bury useful code. The aim is an organization so predictable that the right call can be guessed.",
+      "q": "The ideal would be to design them so that the programmer could guess what library call would do the right thing.",
+      "p": "How to Organize Big Libraries?"
+     },
+     {
+      "t": "A language you can bend to the task",
+      "l": "Together, these mean the programmer, not the language, decides how a problem is shaped and solved.",
+      "k": "join",
+      "b": "Equal partnership gives the power to change the language. Brevity makes sure that power isn't buried in ceremony. General tools avoid forcing one style on all problems. Guessable libraries put existing code within easy reach. What results is a language that adapts to the job instead of the job adapting to the language."
+     }
+    ]
+   },
+   {
+    "t": "Real use shapes good languages",
+    "l": "Languages get good by being used for actual work, so design choices should follow from what programmers really do.",
+    "c": [
+     {
+      "t": "Grow the language with an application",
+      "l": "The best languages evolved alongside a real program they were being used to write.",
+      "b": "C grew out of systems programming. Lisp was built partly for symbolic differentiation, and McCarthy was already writing such programs in the first Lisp paper in 1960. An application that tackles a new problem is even better, because it pushes the language toward new features.\n\nAt the panel, Guy Steele added a warning: the application shouldn't be the language's own compiler, unless the language is meant for writing compilers.",
+      "q": "the best languages all evolved together with some application they were being used to write.",
+      "p": "You Need an Application to Drive the Design of a Language"
+     },
+     {
+      "t": "Throwaway programs are software's larval stage",
+      "l": "Most serious programs start as quick hacks, so a language must be good for quick hacks.",
+      "q": "it has to be good for writing throwaway programs, because that is the larval stage of most software.",
+      "p": "A Language Has to Be Good for Writing Throwaway Programs",
+      "e": "A script written in an afternoon to tidy some files can, years later, be the core of a company's product."
+     },
+     {
+      "t": "Speed comes from profilers, not compilers",
+      "l": "Programs are slow in a few spots you can't guess, so tools that find those spots matter more than clever compilers.",
+      "b": "Implementors love making compilers produce fast code. But, as Knuth pointed out, speed matters only in a few critical bottlenecks, and you can't predict where they are. A **profiler** measures where a running program spends its time. Graham suggests implementors spend half their optimizing effort building a good one instead.",
+      "q": "Users don't need benchmarks to run fast. What they need is a language that can show them what parts of their own programs need to be rewritten.",
+      "p": "Speed Comes from Profilers"
+     },
+     {
+      "t": "How you say it shapes what you want",
+      "l": "Syntax and meaning may not be separate, since the way code is written changes which features are worth having.",
+      "b": "Robert Morris pointed out to Graham that **operator overloading** (letting + work on new kinds of numbers) matters more in **infix** languages, where + sits between its arguments. In **prefix** languages like Lisp, every call puts the function first, so a new add function already looks exactly like a built-in operator.\n\nGraham also lists an open question here: is Lisp unpopular simply because prefix syntax looks unfamiliar? He has wondered about it for years and doesn't know.",
+      "q": "I think that what you want in your language may be related to how you express it.",
+      "p": "Syntax Is Connected to Semantics"
+     },
+     {
+      "t": "Judge a language by the work it does",
+      "l": "Together, these say good design comes from watching real programs being born, sped up and expressed, not from theory alone.",
+      "k": "join",
+      "b": "A driving application supplies real needs. Throwaway programs show where most software begins. Profilers show where speed actually comes from. The link between syntax and meaning shows that how code looks changes what it needs. Each one replaces an abstract assumption with an observation of practice."
+     }
+    ]
+   },
+   {
+    "t": "Server software reopens language design",
+    "l": "Moving applications onto web servers frees programmers to pick any language and brings new demands with it.",
+    "c": [
+     {
+      "t": "On the server, any language goes",
+      "l": "Desktop software tied programmers to the operating system's language, but web apps running on servers break that tie.",
+      "b": "Ten years earlier, writing applications nearly meant writing C, and a tradition formed that applications must not use unusual languages. Even managers and venture capitalists learned it. When the program runs on your own server and users only see a browser, nobody can tell what it was written in. Graham says a few hackers grasp this, which is why newer languages like Perl and Python are getting noticed.",
+      "q": "With server-based software you can use any language you want.",
+      "p": "You Can Use Whatever Language You Want"
+     },
+     {
+      "t": "Software that changes many times a day",
+      "l": "Web apps ship as a stream of small updates, so languages should make programs easy and safe to change.",
+      "b": "Desktop software comes out in one or two big releases a year. Web apps might have five or ten small releases a day, and everyone always uses the latest one. Programs must be built to be changeable, or at least you must be able to tell a small change from a momentous one.\n\nGraham also guesses that **continuations**, a way of capturing \"the rest of the computation\" to resume later, could help. A web session is stateless, meaning each page request arrives cut off from the last one, and continuations can let it behave like an ordinary sequence of steps.",
+      "q": "server-based software likewise has to be designed to be changeable.",
+      "p": "What Do You Need for Server-Based Software?"
+     },
+     {
+      "t": "Old concerns return on shared servers",
+      "l": "Running everyone's computing on remote machines brings back time-sharing and makes efficiency matter again.",
+      "b": "**Time-sharing**, many users sharing one central computer, is back, an idea Richard Kelsey raised at an earlier panel. It may need support inside the language, such as the process scheduling Kelsey and Jonathan Rees built in Scheme 48.\n\nIt had begun to seem that computers were fast enough. But a server's owner pays for the hardware, so fitting more users per machine saves money. Fast input and output matter most, since web apps do a lot of it. Graham suspects the byte code battle between Sun and Microsoft is about their own position in the market, not real merit, and might end up bypassed entirely.",
+      "q": "the number of users they can support per machine will be the divisor of their capital cost.",
+      "p": "Efficiency"
+     },
+     {
+      "t": "Put the brains on the server",
+      "l": "You can't count on users having your special client software, so assume only basic web pages and keep the logic on the server.",
+      "b": "Graham compares counting on everyone having your client to designing a society on the assumption that everyone will be honest. Phones, palmtops, game consoles and watches might all browse the web, but all you can rely on is simple HTML and forms. Betting on the server means not having to predict which devices will win.",
+      "q": "It's just so much more robust to have all the brains on the server.",
+      "p": "Clients"
+     },
+     {
+      "t": "An open field for new languages",
+      "l": "Together, these shifts mean a better language can find real users again, and language design has an audience.",
+      "k": "join",
+      "b": "Freedom of language choice removes the old barrier. Constant releases, shared servers and thin clients create new needs that existing languages don't meet well. So, as in the 1970s, designing new languages can be worthwhile again, because someone will take a risk on one that looks better. Graham's own aim is a language for writing exactly these server-based apps.",
+      "q": "there is now potentially an actual audience for our work.",
+      "p": "You Can Use Whatever Language You Want"
+     }
+    ]
+   },
+   {
+    "t": "Making great tools is worthy work",
+    "l": "All of this adds up to a stance: hacking is a craft of making, and a language hackers love is a real achievement.",
+    "k": "join",
+    "b": "The chair view sets the goal of fitting human minds. Designing for the best hackers names whose minds. Handing over power and brevity is how to serve them. Learning from real use keeps the design honest. The server shift gives the work an audience. What remains is to value this as serious work, not a lesser cousin of research.",
+    "c": [
+     {
+      "t": "Hacking is like architecture, not physics",
+      "l": "Architects must obey physics, but their goal is great buildings, and hackers likewise aim to make great programs.",
+      "b": "Many people wish programming were mathematics or a natural science. Graham thinks it is closer to architecture: you have to respect the underlying science, but you aren't trying to discover it.",
+      "q": "the actual goal of architects is to make great buildings, not to make discoveries about statics.",
+      "p": "Admit What Hacking Is"
+     },
+     {
+      "t": "A loved language beats a publishable one",
+      "l": "Writing great programs is admirable even when it doesn't turn into research papers.",
+      "b": "Academic credit comes from publishable ideas. Graham argues that a language programmers love is just as intellectually worthwhile as a bad one built to show off a paper-worthy idea.",
+      "q": "Intellectually, it is just as worthwhile to design a language programmers will love as it is to design a horrible one that embodies some idea you can publish a paper about.",
+      "p": "Admit What Hacking Is"
+     },
+     {
+      "t": "Still hunting for a new abstraction",
+      "l": "The biggest prize would be a new idea as important as first-class functions or recursion, though such ideas are rare.",
+      "b": "Graham names first-class functions, recursion and even keyword parameters as abstractions that changed how people program. He admits finding another may be an impossible dream.",
+      "q": "These things don't get discovered that often. But I am always looking.",
+      "p": "What New Abstractions Are Left to Discover?"
+     },
+     {
+      "t": "The reward is a language people love to use",
+      "l": "Seeing hacking as craft makes the true measure of a language whether great programmers delight in building with it.",
+      "k": "join",
+      "b": "The architecture comparison says the goal is making things, not proving things. Valuing loved languages over publishable ones says how to keep score. The hunt for new abstractions shows that the craft still has frontiers. Together they bring the essay back to its start: languages are for people, and success is measured by the people who use them."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

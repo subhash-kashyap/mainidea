@@ -1,0 +1,281 @@
+{
+ "slug": "pg-spam",
+ "title": "A Plan for Spam",
+ "author": "Paul Graham",
+ "year": "2002",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Web essay, paulgraham.com, August 2002. There are no page numbers, so p names the part of the essay: Parts 1 to 6 are the main text between the section breaks, followed by the named appendices and notes.",
+  "url": "https://paulgraham.com/spam.html"
+ },
+ "tree": {
+  "t": "Filter spam by its message, and it stops paying",
+  "l": "Spammers can dodge every barrier except one: they have to say something, so software that learns what spam says can beat them, and if it beats them well enough, spam stops making money.",
+  "b": "Graham argues that spam can actually be stopped, not just reduced. The key is **content-based filtering**, which means judging an email by what is written in it rather than by who sent it or how.\n\nHis method is simple statistics. Learn how often each word shows up in spam compared with real mail, then combine the evidence. Because each user trains the filter on their own mail, it adapts as spam changes. The end goal is economic. If spammers can't get exciting pitches through, spam stops working as advertising and they give up.",
+  "q": "The Achilles heel of the spammers is their message.",
+  "p": "Part 1",
+  "c": [
+   {
+    "t": "Built for a mail reader, after six months of rules",
+    "l": "Graham wrote this while building a spam-proof web mail program to test his new programming language, Arc, after first spending six months on a different approach that stalled.",
+    "k": "context",
+    "b": "The filter was part of a web-based mail reader made to exercise **Arc**, a Lisp dialect Graham and Daniel Giffin were developing. The code in the essay is translated into Common Lisp so more people could read it.\n\nBefore trying statistics, Graham spent about six months writing hand-made rules that hunted for spam features. He later admitted he got hooked on outwitting spammers, like a competitive game. He described an improved version of the algorithm in a later essay, *Better Bayesian Filtering*. This essay also appears in his book *Hackers & Painters*.",
+    "p": "Part 2"
+   },
+   {
+    "t": "Spam means unsolicited automated email",
+    "l": "What makes something spam is not that it sells something or that you didn't ask for it, but that a machine sent it to you without your asking.",
+    "b": "Graham says we need an exact definition if we want to share a common collection of spam, or compare how well different filters work. The definition he proposes is short: **unsolicited automated email**.\n\nThis catches some mail that legal definitions leave out. Those definitions, he suspects because of lobbying, often excuse companies with an \"existing relationship\" with you.",
+    "q": "The defining feature of spam (in fact, its raison d'etre ) is not that it is unsolicited, but that it is automated.",
+    "p": "Appendix: Defining Spam",
+    "c": [
+     {
+      "t": "Automation matters, not commerce",
+      "l": "A neighbor emailing you once to sell you something you wanted is welcome, while mass mail for a political cause is still spam.",
+      "b": "\"Unsolicited commercial email\" is the usual definition, and Graham thinks both halves of it are wrong. Mail can be unsolicited and commercial and still be welcome. Mail can also be noncommercial and still be spam, as long as it is blasted out automatically.",
+      "e": "Someone nearby hears you want an old Raleigh three-speed bike and emails to offer theirs. You'd be delighted, even though the email is both unsolicited and commercial.",
+      "p": "Appendix: Defining Spam"
+     },
+     {
+      "t": "Failing to opt out isn't opting in",
+      "l": "An \"unsubscribe\" link doesn't make mail legitimate. Only a clearly labelled box that you ticked yourself, and that started unticked, counts as asking for it.",
+      "b": "Buying from a store does not mean you asked for a stream of offers from it. Companies that tell you to change your \"account preferences\" to make the mail stop are still sending spam.",
+      "q": "Not opting out is not the same as opting in.",
+      "p": "Appendix: Defining Spam"
+     },
+     {
+      "t": "Some mail is asked for implicitly",
+      "l": "Some business relationships quietly ask for certain mail, like a receipt or a shipping notice, but not for marketing that rides along.",
+      "e": "A warning from your domain registrar that your domain is about to expire is fine. The same company emailing you a FREE guide to building an e-commerce site is spam.",
+      "p": "Appendix: Defining Spam"
+     },
+     {
+      "t": "A definition sharp enough to share",
+      "l": "Defining spam by automation and real consent gives everyone the same target, so people can pool spam collections and compare filters fairly.",
+      "b": "Each part narrows the target. Automation is the core test. The opt-in rule closes the unsubscribe loophole. Implicit solicitation keeps receipts and real notices out of the spam pile. Together they make a definition precise enough to build a shared corpus on, which Graham wants anyway to train and test filters.",
+      "k": "join",
+      "p": "Appendix: Defining Spam"
+     }
+    ]
+   },
+   {
+    "t": "Hand-written spam rules hit a wall",
+    "l": "Writing rules that spot typical spam features works at first, but catching the last few percent gets very hard and starts trapping real mail.",
+    "b": "Most programmers' first instinct is to write code for each obvious spam trait, such as \"Dear Friend\" or a subject line in all capitals ending in exclamation points. Graham did this for six months before switching to statistics.",
+    "p": "Part 2",
+    "c": [
+     {
+      "t": "A few easy rules catch a lot",
+      "l": "Simple checks do take a big early bite. Just looking for the word \"click\" catches about 80% of Graham's spam.",
+      "b": "In his collection, \"click\" alone caught 79.7% of spams and wrongly flagged only 1.2% of real emails. That early success is what draws people into the rules approach.",
+      "p": "Part 2"
+     },
+     {
+      "t": "Stricter rules mean more innocent mail lost",
+      "l": "Each tightening of the rules to catch the remaining spam also catches more legitimate email by mistake.",
+      "b": "A **false positive** is an innocent email the filter wrongly marks as spam. Graham found that the last few percent of spam were very hard to catch, and that pushing harder raised the false positive rate.",
+      "p": "Part 2"
+     },
+     {
+      "t": "False positives are worse than spam",
+      "l": "For most people, losing a real email is about ten times worse than getting a spam, so a filter that eats real mail is dangerous.",
+      "b": "Oddly, the better a filter gets, the more dangerous its mistakes become. People who trust it stop checking the spam folder. And someone who gets a lot of spam is less likely to notice one real email buried among it.",
+      "q": "a filter that yields false positives is like an acne cure that carries a risk of death to the patient.",
+      "p": "Part 2"
+     },
+     {
+      "t": "Chasing spam features degrades you",
+      "l": "To write rules you have to read thousands of spams and think like a spammer, which Graham found demoralizing.",
+      "b": "A statistical filter spares you most of this, because it learns the clues by itself.",
+      "q": "Norbert Wiener said if you compete with slaves you become a slave, and there is something similarly degrading about competing with spammers.",
+      "p": "Part 4"
+     },
+     {
+      "t": "Rules lack a way to combine evidence",
+      "l": "Each rule may be right about a detail, but rule-based filters have no principled way to weigh their clues against each other.",
+      "b": "This is what the failures add up to. The easy rules show that the clues are real. The rising false positives and the problem of how much each clue should count show there's no sound method for adding them up. Filters like SpamAssassin give each mail a point \"score\", but nobody, not even the filter's author, knows what a score means or how many points a word like \"sex\" deserves.\n\nGraham doesn't throw the rules away. Specific spam features can be fed into a statistical filter as \"virtual words\", so they're weighed like everything else.",
+      "q": "Feature-recognizing spam filters are right in many details; what they lack is an overall discipline for combining evidence.",
+      "p": "Appendix: More Ideas",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Let word statistics do the judging",
+    "l": "Count how often each word appears in spam versus real mail, turn that into a probability, and combine the strongest clues using Bayes' Rule.",
+    "b": "**Bayes' Rule** is a basic law of probability that says how to update a belief when new evidence comes in. Here, each word is a piece of evidence about whether an email is spam.\n\nUsing just this, with a few tweaks, Graham's filter missed fewer than 5 spams in 1000 and wrongly flagged no real mail.",
+    "q": "you can filter present-day spam acceptably well using nothing more than a Bayesian combination of the spam probabilities of individual words.",
+    "p": "Part 2",
+    "c": [
+     {
+      "t": "Count every token in two piles of mail",
+      "l": "Start with one pile of spam and one of good mail, chop every message into words, headers and HTML included, and count each word in each pile.",
+      "b": "Graham's piles each held about 4000 messages. A **token** is any run of letters, digits, dashes, apostrophes or dollar signs, so it covers words but also things like color codes and server names. Tokens that are all digits are ignored, and so are HTML comments. Case is ignored too. The result is two tables mapping each token to how often it occurred.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Each word gets a spam probability, tilted toward innocence",
+      "l": "Each word gets the chance that an email containing it is spam, and the math is nudged on purpose so real mail is less likely to be flagged.",
+      "b": "The deliberate biases, all found by trial and error:\n\n- Counts from good mail are doubled, so a word that occasionally shows up in real mail looks safer than one that almost never does.\n- Only words seen more than five times count.\n- A word seen only in spam gets .99, and one seen only in good mail gets .01.\n- The probability divides by the number of emails, not their total length, which adds another slight tilt toward innocence.\n- A word never seen before gets .4, leaning innocent.",
+      "q": "If you've never seen a word before, it is probably fairly innocent; spam words tend to be all too familiar.",
+      "p": "Part 3"
+     },
+     {
+      "t": "Combine the fifteen most telling words",
+      "l": "For each new email, take the fifteen words whose probabilities are furthest from a neutral 50%, and combine them into one overall chance that the email is spam.",
+      "b": "\"Interesting\" means far from .5 in either direction, so strong signs of innocence count as much as strong signs of guilt. Mail above .9 is treated as spam. In practice the exact cutoff hardly matters, because almost every email ends up near 0 or near 1.",
+      "e": "In one unusual spam, \"madam\" and \"promotion\" pointed hard toward spam, while \"shortest\" and \"sorry\" pointed toward innocence. The guilty side was stronger, and the combined result was .9027.",
+      "p": "Part 3"
+     },
+     {
+      "t": "The statistics find clues no human would",
+      "l": "The filter discovers telling words people would never think of, like the HTML code for bright red, which turns out to signal spam as strongly as any dirty word.",
+      "b": "Besides obvious spam words, the counts flagged \"per\", \"FL\" and \"ff0000\" (HTML for bright red). On the innocent side, \"describe\" never appeared in any of Graham's 4000 spams. \"Republic\" points to spam because it turns up in scams involving dubious governments.\n\nThe deeper lesson is that spammers use a narrow slice of the language, and each person's real mail has its own typical vocabulary too. That double narrowness is what makes the approach work.",
+      "q": "When I did try statistical analysis, I found immediately that it was much cleverer than I had been.",
+      "p": "Part 2"
+     },
+     {
+      "t": "A real probability weighs all the evidence",
+      "l": "Unlike a made-up score, a probability has a clear meaning and a clear rule for combining clues, so good words can cancel out bad ones.",
+      "b": "The counting supplies the raw evidence. The innocence bias protects real mail. Picking the fifteen strongest words focuses the decision, and the surprising clues show the evidence is richer than intuition. Bayes' Rule ties it together in a way nobody has to argue about.\n\n\"Sex\" alone gives .97 and \"sexy\" gives .99, and together they give 99.97%. But words that rarely appear in spam, like \"though\" or \"apparently\", pull the number down just as hard. So an otherwise ordinary email that happens to mention sex won't be flagged.",
+      "q": "A probability can of course be mistaken, but there is little ambiguity about what it means, or how evidence should be combined to calculate it.",
+      "p": "Part 4",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Each person's own mail trains the filter",
+    "l": "Every user should have their own word probabilities, learned from the spam and real mail they personally get.",
+    "b": "Graham's own numbers came from filtering his mail with a filter trained on his mail. He says that's fair, because that's exactly the setup he recommends. A user could start from a shared seed filter, but it should then grow into their own.",
+    "p": "Part 4",
+    "c": [
+     {
+      "t": "Your own words act as passwords",
+      "l": "Words common in your real mail but absent from spam become automatic signs of innocence that let mail through.",
+      "b": "Graham once kept a manual list of such words, including \"Lisp\" and his zip code, so that store receipts would get through. The statistical filter learned the same thing on its own, and found many more such words he hadn't thought of.",
+      "q": "So a word like that is effectively a kind of password for sending mail to me.",
+      "p": "Part 4"
+     },
+     {
+      "t": "Two delete buttons build the training piles",
+      "l": "If users can choose between ordinary delete and delete-as-spam, their everyday habits keep sorting mail into the two piles the filter learns from.",
+      "b": "Anything deleted as spam goes into the spam pile, and everything else goes into the good pile. No extra effort is needed, and each person ends up deciding their own exact definition of spam.",
+      "q": "each user should have two delete buttons, ordinary delete and delete-as-spam.",
+      "p": "Part 4"
+     },
+     {
+      "t": "Reading headers gives a built-in sender list",
+      "l": "Because the filter reads the headers too, it learns which senders and mail routes you trust and which servers spam comes from.",
+      "b": "A **whitelist** is a list of senders whose mail skips filtering. Graham likes them mainly to save computing time, not as a filter. He doesn't trust an unknown address as a strong spam sign, because old friends sometimes write from new addresses. The Bayesian filter already gets most of a whitelist's benefit, and a blacklist's too, from server names, mailer versions and routes in the headers.",
+      "p": "Part 4"
+     },
+     {
+      "t": "Personal filters are hard to game",
+      "l": "Since much of each filter's knowledge lives in personal data, a spammer who tunes a message to beat the standard filter still can't be sure it will beat yours.",
+      "b": "Personal password words, the two delete buttons and header learning all make each filter shaped by one person's own mail. Graham lists three payoffs: the filters work better, each user sets their own boundary for spam, and, best of all, spammers can't test their messages against the filters that actually guard each inbox.",
+      "k": "join",
+      "p": "Part 4"
+     }
+    ]
+   },
+   {
+    "t": "A filter that evolves with spam",
+    "l": "Spam keeps changing to dodge defenses, but a filter that learns from new mail changes along with it.",
+    "b": "Catching today's spam means little on its own, because spam adapts. Graham's hope for Bayesian filters rests on the fact that they relearn automatically.",
+    "p": "Part 5",
+    "c": [
+     {
+      "t": "Most defenses just breed resistant spam",
+      "l": "Fixed antispam tricks work like pesticides: they kill off the easy cases and leave a tougher strain of spam behind.",
+      "b": "For example, if filters that compare message fingerprints (checksums) ever became a real obstacle, Graham expects spammers to simply generate each message differently, like a fill-in-the-blanks game.",
+      "q": "most antispam techniques so far have been like pesticides that do nothing more than create a new, resistant strain of bugs.",
+      "p": "Part 5"
+     },
+     {
+      "t": "Disguised words become new evidence",
+      "l": "When spammers misspell words on purpose to slip past simple filters, the learning filter notices that the misspelling itself is a strong spam sign.",
+      "b": "Writing a zero in place of an \"o\" in a crude word fools a filter that only checks a fixed word list. A Bayesian filter just learns the new spelling, and since only spammers use it, it becomes even stronger evidence than the original word. The filter also knows exactly how much stronger.",
+      "p": "Part 5"
+     },
+     {
+      "t": "To win, spam must look like your own mail",
+      "l": "The fair test is how a fully informed spammer would beat the filter, and the answer is that they would have to make spam look like your normal mail.",
+      "b": "Making each email unique or dropping crude words wouldn't be enough. Spam is mostly sales pitches, so unless your real mail is all sales pitches too, spam will read differently. Spammers would also have to rebuild their sending setup, because their headers would still give them away. Graham guesses cleaning up the headers would be even harder than cleaning up the text.",
+      "q": "if the spammers knew exactly what you were doing, how well could they get past you?",
+      "p": "Part 5"
+     },
+     {
+      "t": "There is room to tighten the filters",
+      "l": "If spam gets harder to catch, there are many untried upgrades in reserve.",
+      "b": "Ideas Graham hadn't needed yet:\n\n- Score **word pairs** like \"special offers\" instead of single words, for much sharper estimates.\n- Treat known spam traits as virtual words.\n- Focus on links, since about 95% of spam wants you to visit a site. Split run-together domain names into their words, check them against a shared list of spam sites, or send a crawler to rate the site itself.\n- Add a second, non-Bayesian check aimed only at rescuing innocent mail.\n- Build a large shared collection of spam, scrubbed of personal data and protected from bad submissions, to train and test filters.",
+      "p": "Appendix: More Ideas"
+     },
+     {
+      "t": "Future spam shrinks to a bare link",
+      "l": "Under good filters, the most a spammer can safely send is a bland line and a link, and even the link may give them away.",
+      "b": "Pesticide-style defenses explain why fixed rules fail. Learning disguised words shows the filter keeps up. The fully informed spammer test shows how cornered spammers would be, and the reserve upgrades mean the squeeze can tighten further. Graham's picture of the result is a message saying roughly \"Hey there, thought you should check out the following\" plus a web address. That is about all the sales pitch content filtering leaves room for, and if everything else is neutral, the verdict rests on whether the link itself looks innocent.",
+      "k": "join",
+      "p": "Part 5"
+     }
+    ]
+   },
+   {
+    "t": "Spam stops when it stops paying",
+    "l": "Spammers are businesses, so filters that cut their response rate and blunt their pitches can make spamming unprofitable.",
+    "b": "This is where the technical argument becomes an economic one. Filtering doesn't only hide spam from you. Stopping the spammers depends on squeezing the money out of it.",
+    "p": "Part 5",
+    "k": "join",
+    "c": [
+     {
+      "t": "Spam works because others pay its cost",
+      "l": "Almost nobody responds to spam, but sending it is nearly free for the spammer, while the cost of wasted time lands on everyone who receives it.",
+      "b": "At best about 15 people per million respond to spam, versus about 3000 per million for a catalog mailing. Graham estimates recipients lose about 5 person-weeks of time for every million people who spend a second deleting a spam, and the spammer pays none of that.",
+      "q": "The spammers are businessmen. They send spam because it works.",
+      "p": "Part 5"
+     },
+     {
+      "t": "Filtering multiplies the spammer's cost",
+      "l": "Every spam that gets filtered out raises what it costs a spammer to actually reach a person.",
+      "b": "Sending a million spams cost about $200, or 1/50th of a cent each. But if filters block 95% of spam, reaching the same audience costs 20 times as much. Few spammers have profit margins big enough to absorb that.",
+      "p": "Note 2"
+     },
+     {
+      "t": "Bland pitches don't hook anyone",
+      "l": "Spammers use lurid pitches because those are what get the rare response, so forcing them into dull wording destroys what made spam work.",
+      "b": "The people who answer spam, Graham argues, are either extremely gullible or in denial about their sexual interests, and the excited language is what draws them in. \"Thought you should check out the following\" won't pull anywhere near as hard.",
+      "p": "Part 5"
+     },
+     {
+      "t": "Laws help filters, not spammers' behavior",
+      "l": "Laws that force spammers to add standard legal wording may not cut how much spam is sent, but that wording is easy for filters to spot.",
+      "b": "Graham used to think stricter laws were a naive hope. He changed his mind once he saw that \"legitimate\" spammers, feeling bound by state laws, include boilerplate about unsubscribing, and that boilerplate is exactly the kind of text filters catch.",
+      "q": "while stricter laws may not decrease the amount of spam that spammers send, they can certainly help filters to decrease the amount of spam that recipients actually see.",
+      "p": "Part 5"
+     },
+     {
+      "t": "Many different defenses beat one",
+      "l": "Bayesian filtering is the strongest weapon, but every extra kind of defense squeezes spammers further, and a variety of filters is harder to dodge.",
+      "b": "Any measure that limits what spammers can do makes filtering easier. Within filtering itself, if many different programs are in use at once, spammers can't tune a message to slip past all of them.",
+      "q": "The more different filters there are, the harder it will be for spammers to tune spams to get through them.",
+      "p": "Part 6"
+     },
+     {
+      "t": "Good enough filters make spammers quit",
+      "l": "The real prize isn't a clean inbox but an end to spam itself: once filters are good enough, spam stops working and people stop sending it.",
+      "b": "Each piece pushes the same way. Spam only survives because others bear its cost. Filtering raises the spammer's cost, forced blandness kills response, laws feed the filters, and many different defenses leave no gap to aim at. Push all of these far enough and the business case for spam collapses.\n\nGraham started out just wanting to stop looking at spam. His bigger conclusion is that filtering, done well enough, removes the reason spam exists.",
+      "q": "But if we get good enough at filtering out spam, it will stop working, and the spammers will actually stop sending it.",
+      "p": "Part 5",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

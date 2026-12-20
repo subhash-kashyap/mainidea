@@ -1,0 +1,175 @@
+{
+ "slug": "pg-orth",
+ "title": "Orthodox Privilege",
+ "author": "Paul Graham",
+ "year": "2020",
+ "kind": "essay",
+ "themes": [
+  "Science and thinking",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, July 2020. The text has no page or section markers, so quotes are cited by paragraph number in the body (the Einstein line is cited as the epigraph).",
+  "url": "https://paulgraham.com/orth.html"
+ },
+ "tree": {
+  "t": "Conventional minds can't see forbidden truths",
+  "l": "People who believe whatever is currently acceptable honestly think everyone is free to speak, because nothing they believe ever gets them in trouble.",
+  "b": "Graham names a blind spot he calls **orthodox privilege**. Like other kinds of privilege, it hides from you what life looks like for people unlike you. Here the difference isn't money, race or class. It is how independently you think.\n\nIf your opinions simply track what your time allows, speaking them is always safe. So it looks to you as if speaking is safe for everyone. The essay explains how this blindness works, why history says it must be wrong, why it is so hard to cure, and what to do about it.",
+  "q": "The more conventional-minded someone is, the more it seems to them that it's safe for everyone to express their opinions.",
+  "p": "para 2",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2020, at a time of heavy talk about privilege, and borrowed that idea to point at a kind nobody was naming.",
+    "k": "context",
+    "b": "He grants that the idea of privilege is overused but says it holds something true: your position in life can hide things that are obvious to people in a different one. He then points that lens at conventional thinking itself.\n\nThe essay opens with a line from Einstein saying that few people can calmly voice opinions that go against the prejudices of the people around them.",
+    "q": "Few people are capable of expressing with equanimity opinions which differ from the prejudices of their social environment.",
+    "p": "Epigraph"
+   },
+   {
+    "t": "Safe for me feels like safe for all",
+    "l": "Conventional people never pay a price for their opinions, so they assume no one does.",
+    "c": [
+     {
+      "t": "Their opinions come from what's acceptable",
+      "l": "A conventional person's beliefs are drawn from whatever it is currently fine to believe, so voicing them is never risky.",
+      "b": "Their opinions aren't safe by luck. They are safe by construction, because the filter that chose them is social acceptability. Danger never shows up in their own experience of speaking.",
+      "e": "Someone who picks up all their views from their friend group will never say anything that makes that group turn on them."
+     },
+     {
+      "t": "They can't imagine a punishable truth",
+      "l": "Since they have never held a true belief that was off limits, the very idea of one feels made up.",
+      "q": "They literally can't imagine a true statement that would get you in trouble.",
+      "p": "para 3"
+     },
+     {
+      "t": "Their own safety becomes a rule for everyone",
+      "l": "Putting these together, they treat their own comfort when speaking as proof that speech is free for everyone.",
+      "k": "join",
+      "b": "The first part says why speaking is safe for them: their beliefs are pre-filtered. The second says why they can't picture anything else: they have never held a belief that didn't pass the filter. Together these let them mistake a fact about themselves for a fact about the world."
+     }
+    ]
+   },
+   {
+    "t": "History says forbidden truths always exist",
+    "l": "Every past era had true things you couldn't safely say, so we should assume ours does too.",
+    "c": [
+     {
+      "t": "Every era punished some truths",
+      "l": "At every point in history, saying certain true things could get you in trouble.",
+      "b": "This is the evidence base. Graham treats it as overwhelming and doesn't need to list cases, because the pattern runs through all of recorded history.",
+      "e": "Saying the Earth moves around the Sun once put people before religious courts."
+     },
+     {
+      "t": "Ours being first would be a miracle",
+      "l": "If our time were the first with no forbidden truths, that would be an astonishing coincidence.",
+      "q": "Is ours the first where this isn't so? What an amazing coincidence that would be.",
+      "p": "para 4"
+     },
+     {
+      "t": "Gut feeling beats the evidence",
+      "l": "Even with history this lopsided, most people go with their instinct that today is different.",
+      "b": "From the inside, the present never feels like it has taboos, only obvious truths. So the feeling of 'surely not now' is exactly what you would expect to have even if it were false."
+     },
+     {
+      "t": "Forbidden truths should be the default assumption",
+      "l": "The reasonable starting point is that our time has unsayable truths like every other, even if no example comes to mind.",
+      "k": "join",
+      "b": "The historical record sets the base rate. The coincidence argument shows how unlikely an exception is. The gut reaction explains why people resist anyway. Together they shift the burden of proof onto anyone who claims our era is uniquely free."
+     }
+    ]
+   },
+   {
+    "t": "Denial can turn into accusation",
+    "l": "In extreme cases, people won't just deny there are forbidden truths. They'll call you a heretic for suggesting there are.",
+    "c": [
+     {
+      "t": "Saying it exists counts as heresy",
+      "l": "Just claiming that some truths are unsayable gets treated as proof that you hold a forbidden view.",
+      "b": "This neatly confirms Graham's point while denying it. The reaction to the claim is itself an example of a truth that gets you in trouble."
+     },
+     {
+      "t": "The charge picks a heresy at random",
+      "l": "When several heresies are current, the accuser can't tell which one you hold, only that it must be one of them.",
+      "q": "you must either be an xist or a yist.",
+      "p": "para 6",
+      "b": "Graham calls the accusations 'weirdly non-deterministic'. They aren't based on anything you said, just on a sense that only a heretic would raise the question."
+     },
+     {
+      "t": "They really mean it",
+      "l": "These accusers aren't faking. To them, an idea really can't be both unorthodox and true.",
+      "q": "They're not pretending they think it's impossible for an idea to be both unorthodox and true.",
+      "p": "para 7"
+     },
+     {
+      "t": "Sincere certainty makes denial hostile",
+      "l": "Because they honestly see no room for true heresies, anyone who says there are looks like a heretic in disguise.",
+      "k": "join",
+      "b": "If true-but-forbidden is an empty category, then saying it exists can only be a cover for something bad. That is why the accusation feels justified to them, and why it lands on a vague 'xist or yist'. Seeing that they are in earnest changes the problem from beating a bad actor to reaching someone who can't see."
+     }
+    ]
+   },
+   {
+    "t": "A uniquely stubborn blindness",
+    "l": "Unlike most privilege, this kind can't be fixed by learning more facts, and the people who have it don't know they do.",
+    "c": [
+     {
+      "t": "Learning more doesn't cure it",
+      "l": "Other privileged blind spots shrink when you learn about other people's lives. This one only shrinks if you become a more independent thinker.",
+      "q": "But they can't overcome orthodox privilege just by learning more. They'd have to become more independent-minded.",
+      "p": "para 8",
+      "e": "A rich person can read about poverty and start to see it. A conformist can't read their way into thinking for themselves."
+     },
+     {
+      "t": "Change is slow if it comes at all",
+      "l": "Becoming more independent-minded, if it happens, takes far longer than one conversation.",
+      "b": "So arguing it out in the moment won't work. The thing that needs to change is a habit of mind, not a missing fact."
+     },
+     {
+      "t": "It feels like being right",
+      "l": "Conventional people don't feel conventional. They just feel correct, and often extra sure of it.",
+      "q": "It doesn't seem to conventional-minded people that they're conventional-minded. It just seems to them that they're right.",
+      "p": "para 10",
+      "b": "This is why 'check your privilege' fails here. The phrase works on people who know which group they belong to. Here the group can't be seen from inside."
+     },
+     {
+      "t": "It can't be argued away on the spot",
+      "l": "Since the cure is a change of mind and the sufferer feels only rightness, direct argument won't fix it quickly.",
+      "k": "join",
+      "b": "Facts don't help, because the gap isn't about facts. Time is short, because independence grows slowly. Self-awareness is missing, because orthodoxy feels like truth. Together these mean you need a way to deal with orthodox privilege that doesn't require curing it first."
+     }
+    ]
+   },
+   {
+    "t": "Ask for courtesy, not proof",
+    "l": "Since the blindness can't be argued away, the practical answer is to ask people to take others at their word about truths they can't see.",
+    "k": "join",
+    "b": "This is where the essay's parts lead. The mechanism explains why the conventional can't see forbidden truths. History says those truths exist anyway. The accusations show the cost of denying them. The stubbornness shows that direct persuasion fails. What's left is a route around the blind spot rather than through it.",
+    "c": [
+     {
+      "t": "Some can be convinced indirectly",
+      "l": "A few people might accept that forbidden truths exist on general grounds, the way we accept dark matter without seeing it.",
+      "b": "Astronomers infer dark matter from its effects, not from direct sight. In the same way, someone could accept that our era almost surely has unsayable truths without being able to name one. Graham thinks this works for some people, not most."
+     },
+     {
+      "t": "The high-pitched noise test",
+      "l": "If someone says they hear a sound you can't, it would be rude to demand proof or flatly deny it.",
+      "b": "Hearing varies, so a younger person may hear a whine an older one can't. Demanding evidence they can't produce, or calling them a liar, would strike anyone as rude.",
+      "e": "A teenager hears a buzzing charger across the room. Their parent hears nothing but doesn't call them a liar."
+     },
+     {
+      "t": "Take people at their word on unsayable truths",
+      "l": "If someone says they can think of true things that can't be said, politeness means believing them, even if you can't think of any.",
+      "k": "join",
+      "q": "if someone says they can think of things that are true but that cannot be said, it's only polite to take them at their word",
+      "p": "para 11",
+      "b": "The dark matter route shows belief without direct perception is possible. The noise analogy turns that into a matter of ordinary manners instead of argument. Courtesy asks nothing the conventional person can't give, which is exactly why it might work where 'check your privilege' fails."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

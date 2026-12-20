@@ -1,0 +1,829 @@
+{
+ "slug": "openstax-intro-political-science",
+ "title": "Introduction to Political Science",
+ "author": "Mark Carl Rom, Masaki Hidaka, Rachel Bzostek Walker (OpenStax)",
+ "year": "2022",
+ "kind": "book",
+ "themes": [
+  "Politics and power",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "OpenStax 2022 edition (Rice University). Page numbers are the printed page numbers, which run 12 lower than the PDF page index.",
+  "url": "https://openstax.org/details/books/introduction-political-science",
+  "license": "CC BY 4.0"
+ },
+ "tree": {
+  "t": "Choices under rules decide who gets what",
+  "l": "Politics is how people settle who gets scarce things and whose values win, and its outcomes come from rules, facts on the ground, and choices that can be studied with evidence.",
+  "b": "The book takes Harold Lasswell's broad view that politics is about who gets what, when, and how. It happens in families, schools and governments alike. Every political outcome, from an election in Tanzania to a protest in Hong Kong, comes from three things working together: the rules, the reality, and the choices people make.\n\nThe book builds the subject from the smallest unit up: individuals, then groups, then institutions, then states and the world. Its running message is that politics can't be avoided. Citizens who understand it, and who think about it scientifically, can make it better.",
+  "q": "Politics is everywhere. Whether or not you care about politics, politics has an interest in you.",
+  "p": 10,
+  "c": [
+   {
+    "t": "A free textbook built from people up",
+    "l": "OpenStax, a nonprofit at Rice University, published this free, openly licensed introduction in 2022, written by Mark Carl Rom, Masaki Hidaka and Rachel Bzostek Walker.",
+    "k": "context",
+    "b": "Most courses split political science into separate silos: theory, comparative politics, international relations. This book instead moves through the actors: individuals, groups, institutions, states. The United States is treated as one example among many, next to cases from around the world.\n\nFeatures such as \"Where Can I Engage?\" and \"Meet a Professional\" push students to see themselves as part of politics. Rom, the lead author, worked in Congress, at the Brookings Institution and at the US General Accounting Office before teaching at Georgetown.",
+    "q": "Introduction to Political Science focuses on how and why political realities unfold, from the beliefs and behaviors of individuals to the policies and practices of states.",
+    "p": 2
+   },
+   {
+    "t": "Politics settles conflict without violence",
+    "l": "Because people want scarce things and hold clashing values, conflict never ends, and politics is the peaceful way societies decide between them.",
+    "b": "Violence can settle disputes for a while, with the strong taking what they want. Politics is the alternative. When violence breaks out, that marks a failure of politics.",
+    "q": "Politics is the process for resolving conflicts over scarce resources and differing values without resorting to violence.",
+    "p": 18,
+    "c": [
+     {
+      "t": "Politics happens wherever groups decide",
+      "l": "Any time people must make a joint choice that affects all of them, from a family picking a home to a country setting taxes, that is politics.",
+      "b": "The book adopts Harold Lasswell's definition, \"who gets what, when, how.\" Political science mostly studies these choices when governments are involved, but the same logic runs through schools, churches and businesses.",
+      "q": "Most generally, politics is any interaction among individuals, groups, or institutions that seek to arrive at a decision about how to make a collective choice, or to solve some collective problem.",
+      "p": 11,
+      "e": "When parents decide where the family will live, the family (who) gets a home (what) at the moment of decision (when) through the parents' choice (how)."
+     },
+     {
+      "t": "Rules, reality and choices make outcomes",
+      "l": "To understand any political event, ask what the rules are, what the facts on the ground are, and what choices the players make.",
+      "c": [
+       {
+        "t": "Rules are never neutral",
+        "l": "Rules decide who has power and who gets opportunities, so political actors fight hard over them.",
+        "b": "*De jure* rules are the rules as written. *De facto* rules are the ones actually enforced. If the speed sign says 55 but police only ticket drivers at 65, the real rule is 65.\n\nRules that look fair still hand out chances unevenly. A US Air Force height limit for pilots, meant to make sure pilots fit their seats, shut out over 40 percent of American women until it was changed. A constitution is the most important set of rules, yet it is \"just pieces of paper\": its force depends on whether other actors are willing to uphold it.",
+        "q": "Because rules affect the allocation of power and other scarce resources, political actors spend substantial time and effort fighting over them.",
+        "p": 13
+       },
+       {
+        "t": "Players can change the rules mid-game",
+        "l": "Unlike chess, politics lets players rewrite the rules while they play, using the facts of the moment, such as money or holding office.",
+        "b": "Reality means facts, things backed by compelling evidence. Whether a candidate is the incumbent (already in office) or raised twice the money is a fact that shapes the race. Within these rules and facts, players make strategic choices. Choice is always present: even with one candidate on the ballot, a voter can abstain.",
+        "q": "A key difference between chess and politics is that, in politics, the players themselves can change the rules of the game while they are playing.",
+        "p": 14
+       },
+       {
+        "t": "Outcomes are uncertain but not random",
+        "l": "Because rules, facts and choices interact, no political outcome is certain, yet taking all three into account lets us predict what is likely.",
+        "k": "join",
+        "b": "Rules set the limits and openings. Reality supplies resources and obstacles. Choices made inside both decide the result. That mix makes outcomes contingent, meaning they depend on many things and can't be known in advance. It also gives them enough pattern to be explained after the fact and estimated beforehand.",
+        "p": 15
+       }
+      ]
+     },
+     {
+      "t": "Power rests on belief and legitimacy",
+      "l": "Power is the ability to make people do what they otherwise wouldn't, and government holds the special right to use force when people accept that right.",
+      "c": [
+       {
+        "t": "Power is invisible",
+        "l": "You can't count or photograph power, only its trappings such as salutes and red carpets, and it rises and falls over time.",
+        "q": "Power is, in part, a matter of belief: if you believe someone has power over you, they do, at least to the extent that you do what they want.",
+        "p": 15
+       },
+       {
+        "t": "Only government may lawfully coerce",
+        "l": "Your family can punish you and your church can ask for money, but only government can jail you, tax you, or draft you.",
+        "b": "A state, also called a country, combines territory, population, government and sovereignty. Sovereignty means no higher authority rules over it. In democracies the people, not officials, are sovereign.\n\nA nation is different from a state: it is a people tied by history and culture. The Kurds, for example, are a nation without a state of their own.",
+        "q": "The government is the most important institution in any discussion of politics because it is the only one with legal, legitimate authority to use coercive power to compel behavior within a defined geographic area.",
+        "p": 16
+       },
+       {
+        "t": "Authority is legitimate only within its rules",
+        "l": "Authority is accepted power within set limits, and it counts as legitimate when it is used the way the institution's rules allow.",
+        "b": "Your teacher can assign reading but can't make you do their laundry. People also argue over whether legal means legitimate. One answer says any policy passed by the proper rules is legitimate. Another says some policies, like slavery, are illegitimate even when lawfully passed.",
+        "e": "A police officer stopping you for speeding uses authority legitimately; stopping you for \"driving while black\" does not."
+       },
+       {
+        "t": "Accepted power lets government act without constant force",
+        "l": "When people believe power is rightful, government can make binding decisions; when they don't, it must lean on force or lose its grip.",
+        "k": "join",
+        "b": "Power alone is unseen and shaky. A government's exclusive right to coerce turns that power into something lasting. The limits on authority make the right acceptable. Together they explain why there is a continual struggle over which uses of authority are legitimate, a struggle the book picks up again with governing regimes."
+       }
+      ]
+     },
+     {
+      "t": "Bargaining resolves what it cannot erase",
+      "l": "Most political conflicts are handled by negotiating over the existing state of affairs, called the status quo.",
+      "c": [
+       {
+        "t": "Scarcity and values guarantee conflict",
+        "l": "People always want things they don't have and disagree about what is right, so conflict is permanent.",
+        "b": "Some disputes are about resources, like who gets clean water or housing. Others are about values, like whether abortion should be legal. No single decision can satisfy everyone along those spectrums.",
+        "e": "Even if every family could afford a mansion, they would still compete for the better view or the bigger lot."
+       },
+       {
+        "t": "Bargains end in deadlock, compromise or trade",
+        "l": "Negotiations end with no deal, with a split-the-difference compromise, or with logrolling, where each side gives up what it values less.",
+        "b": "Compromise is likeliest when sides share goals but differ on details. Logrolling works when each side has something the other wants more. Each outcome draws criticism (weakness, selling out, shady deals) but can also leave everyone fairly satisfied.",
+        "e": "If you love apples and I love peaches, I trade you my apple for your peach, and we are both better off."
+       },
+       {
+        "t": "The status quo has a built-in edge",
+        "l": "When talks fail, things stay as they are, so whoever benefits from the current rules has reason to block change.",
+        "q": "you should always assume that there are those who benefit from the current circumstances who will work to thwart change.",
+        "p": 19
+       },
+       {
+        "t": "Politics resolves issues but never ends conflict",
+        "l": "Bargaining settles each dispute for now, but the underlying wants and values remain, and deep polarization makes the next deal harder.",
+        "k": "join",
+        "b": "Scarcity and values keep conflict alive. Bargaining handles it case by case. The status quo bias means that change is always uphill. Polarization, where groups grow more united inside and more distrustful of each other, is therefore a real risk to peaceful politics. The United States today is more polarized than it has been in many years."
+       }
+      ]
+     },
+     {
+      "t": "Politics is a strategic game anyone can study",
+      "l": "Since players with goals make choices under rules and facts, politics works like a game whose moves can be described, explained and partly predicted.",
+      "k": "join",
+      "b": "Politics happens wherever groups decide. Rules, reality and choices shape the outcome. Power and legitimacy decide who can force results. Bargaining is how most conflict gets handled. Put together, politics looks like a game of strategy whose players can even change the rules. That opens the door to studying it systematically."
+     }
+    ]
+   },
+   {
+    "t": "Political science studies politics systematically",
+    "l": "Political scientists use reason and evidence, not lab coats, to ask both what politics should be and how it actually works.",
+    "b": "Some political scientists seek general principles, like physicists. Others, like chemists, apply knowledge to improve institutions. That knowledge can also be misused to manipulate voters, which is one more reason ordinary people benefit from understanding it.",
+    "c": [
+     {
+      "t": "Normative theory asks what ought to be",
+      "l": "Questions like what makes a good citizen can't be settled by evidence, so political philosophers reason about them using consequences, moral rules, or virtue.",
+      "b": "Normative political science, also called political philosophy, seeks the meaning, purposes and goals of politics. It has three main approaches:\n\n- **Consequences**: a good citizen does what benefits society.\n- **Moral rules**: a good citizen follows principles such as the Golden Rule.\n- **Virtue**: a good citizen has admirable traits such as bravery and honesty.",
+      "e": "Is a good citizen the one who always obeys the law, or the one who challenges laws they see as unjust?"
+     },
+     {
+      "t": "Empirical science asks what is",
+      "l": "Empirical political science tests hypotheses against evidence to describe, explain and predict real political behavior.",
+      "b": "A hypothesis is a tentative, testable statement, such as \"a candidate's ethnicity affects their chances of election.\" The scientific method collects data to test it and makes both the hypothesis and the data open for others to check.",
+      "c": [
+       {
+        "t": "Facts exist even when disputed",
+        "l": "A correct vote count exists even when it is hard to find, and people sometimes deny facts because the truth threatens their interests.",
+        "b": "Some disputes are honest, because evidence is hard to gather, as with whether foreign meddling changed an election. Others are self-serving.",
+        "e": "Big Tobacco denied for years that nicotine was addictive and harmful, and claims that massive fraud decided the 2020 US election persisted despite no evidence supporting them."
+       },
+       {
+        "t": "Generalizations fit groups, not people",
+        "l": "Findings like \"younger adults vote less\" describe typical patterns and can't tell you what any one person does.",
+        "b": "Generalizations help describe, explain and predict. Their danger is stereotyping. They are empirical, not normative, so they can't by themselves assign blame or credit.",
+        "q": "In using generalizations, it is important to remember that they are descriptive of groups, not individuals.",
+        "p": 26
+       },
+       {
+        "t": "Findings are always tentative",
+        "l": "A hypothesis is supported or unsupported rather than proven, and behavior can even change once people learn what scientists found.",
+        "k": "join",
+        "b": "Facts can be hard to pin down, and generalizations only fit groups, so conclusions stay open to revision as methods and data improve. Politicians who learn how they are expected to act may change course, which can make specific findings obsolete even when broad principles, like \"politicians act strategically,\" still hold.",
+        "p": 22
+       }
+      ]
+     },
+     {
+      "t": "Political science deals in odds",
+      "l": "Nothing in politics is always true the way Newton's laws are, so political science estimates what is likely to happen under given conditions.",
+      "b": "A deterministic claim says \"if this, then that.\" A probabilistic claim says \"if this, then that is likely.\" The sun rising in the east is deterministic; rain tomorrow is probabilistic, and so is an incumbent's reelection.",
+      "q": "Political science is probabilistic rather than deterministic.",
+      "p": 21,
+      "e": "In 2016 most polls expected Hillary Clinton to win; she won the popular vote but lost the Electoral College."
+     },
+     {
+      "t": "Facts and values work together",
+      "l": "Empirical findings can't say what is right, but research is often driven by moral concerns and can fuel moral arguments for change.",
+      "k": "join",
+      "b": "Normative theory supplies the questions of what ought to be. Empirical work supplies evidence about what is, tentatively and in probabilities. A researcher who finds that some groups are systematically disadvantaged may go on to argue that this is wrong. The two modes are distinct but not opposed, and most political scientists use both.",
+      "p": 27
+     }
+    ]
+   },
+   {
+    "t": "All politics starts with individuals",
+    "l": "Even the biggest wars come down to individual people's choices, so the book begins with what people value and how they decide.",
+    "b": "Tensions over Taiwan in the South China Sea, for example, rest on the decisions of leaders and the citizens who back or oppose them. Those leaders pursue material interests and also their ideas of how the world should be.",
+    "q": "To understand politics, to understand who is doing what, when, and how, it is necessary to understand humans.",
+    "p": 40,
+    "c": [
+     {
+      "t": "Thinkers disagree on politics' highest goals",
+      "l": "Political philosophy asks what rights people have, what justice requires, why government exists and who should rule, and it gives rival answers.",
+      "c": [
+       {
+        "t": "Human rights: real, invented or discovered",
+        "l": "Some see rights as existing like gravity, some as human creations won through politics, and some as real but too often ignored.",
+        "b": "The United Nations holds that human rights exist simply because we are human and are not granted by any state. Others point to billions of people denied these rights and conclude that rights exist only once political action creates them."
+       },
+       {
+        "t": "Justice means different fair shares",
+        "l": "Utilitarians maximize total happiness, libertarians protect liberty, Marxists share by need, and Rawls designs society behind a veil of ignorance.",
+        "b": "Social justice broadly means a fair distribution of opportunities, resources and rights, but the definitions clash:\n\n- **Utilitarianism**: maximize net happiness, the basis of cost-benefit analysis.\n- **Libertarianism**: never violate individual rights, even to raise overall happiness, and view most taxes as theft.\n- **Marxism**: \"from each according to his abilities, to each according to his needs.\"\n- **Rawls**: design society without knowing who you will be in it, which leads to equal liberties and inequalities allowed only if they help the worst off.\n\nThinkers such as Du Bois, Ida Wells and Martin Luther King Jr. focused on how to win justice. African, Islamic and feminist critics argue that these Western, male theories are too individualistic.",
+        "e": "A utilitarian might approve of Robin Hood stealing from one rich person to help many poor ones; a libertarian would not."
+       },
+       {
+        "t": "We trade freedom for order",
+        "l": "In the social contract, people give up some freedom so a government will protect them and provide public goods like streetlights.",
+        "b": "Hobbes thought life without government would be \"solitary, poor, nasty, brutish and short.\" Locke saw government as protecting life, health, liberty and possessions. Hume added that government must provide public goods: things that benefit everyone, can't be withheld from anyone, and so won't be paid for privately.",
+        "q": "This tension between liberty and order … remains one of the most important challenges to designing governments and choosing public policies",
+        "p": 48
+       },
+       {
+        "t": "Who should rule has no settled answer",
+        "l": "Rule by one, by a single party, or by the people each claims a justification, and even democracies must decide who counts and how much power voters hold.",
+        "b": "Pharaohs claimed divinity, and Plato wanted philosopher-kings. China's Communist Party claims it alone represents the people. Democracies still choose who belongs to the \"we\" and whether voters decide directly or through representatives. Churchill called democracy \"the worst form of Government except for all those other forms.\""
+       },
+       {
+        "t": "Ideals bend to self-interest in practice",
+        "l": "Real people with their own interests decide how rights, justice and government's purpose play out, so lofty founding documents don't guarantee lofty results.",
+        "k": "join",
+        "b": "Each debate about rights, justice, the social contract and who rules ends in the same place: actual rulers decide. Governments tend to expand their powers mainly for their own benefit, often while claiming to serve the public interest.",
+        "q": "Political philosophy is not automatically translated into political practice.",
+        "p": 50,
+        "e": "The Confederate states copied the US Constitution's preamble about liberty while defending slavery."
+       }
+      ]
+     },
+     {
+      "t": "People decide fast, slow, and for mixed reasons",
+      "l": "Political behavior blends gut reactions and careful thought, goal-seeking and self-expression, selfishness and concern for others.",
+      "c": [
+       {
+        "t": "Most choices are fast and shortcut-driven",
+        "l": "Thinking slowly is hard, so people lean on gut reactions and shortcuts like voting for their party, which skilled persuaders exploit.",
+        "b": "Daniel Kahneman calls these modes \"thinking fast\" and \"thinking slow.\" In political science, \"rational\" means self-interested and strategic. Most voters use heuristics, simple rules of thumb, instead of studying every candidate. Misinformation spreads quickly partly because believing it requires only switching off critical thinking.",
+        "e": "Ordering the daily special instead of studying the whole menu is a heuristic."
+       },
+       {
+        "t": "We act to get things and to show who we are",
+        "l": "Strategic behavior aims at goals, while expressive behavior signals identity, and voting does both.",
+        "b": "Strategy is hard because goals are unclear, information is imperfect, and opponents are strategizing too, as in chess. Party identification is tied more to expression than to strategy. Sometimes expression is itself strategic, as when Peru's Pedro Castillo always campaigned in a traditional Andean hat.",
+        "q": "Note that acting strategically does not necessarily imply acting morally.",
+        "p": 53
+       },
+       {
+        "t": "Self-interest mixes with public spirit",
+        "l": "People are partly selfish but also care about others, and many fierce political fights are over symbols and what kind of country to be.",
+        "b": "People favor policies that benefit them, materially or in prestige, such as promises to \"Make America Great Again.\" But people who back protecting endangered species or banning flag burning gain little personally. Motives are hard to see, and people often fool themselves about their own.",
+        "e": "Non-Black people who join a Black Lives Matter protest are likely acting for the cause and to show they support it, not for personal gain."
+       },
+       {
+        "t": "Behavior is predictable for groups, not individuals",
+        "l": "Because people respond to rules and context in patterned ways, scientists can predict what groups will likely do, though never one particular person.",
+        "k": "join",
+        "b": "Fast and slow thinking, strategy and expression, selfishness and fairness all show up in the ultimatum game. Player A offers a split of $10 and Player B accepts or rejects it; if B rejects, neither gets anything. A purely selfish world predicts tiny offers that get accepted. In reality, people commonly offer and accept 6 to 4 or 7 to 3, and they reject offers that are badly unfair. The size of the prize, repeat play and face-to-face contact all shift the results.",
+        "q": "One key explanation is that players seek not only to maximize their own selfish interests, but also to ensure basic fairness.",
+        "p": 63
+       }
+      ]
+     },
+     {
+      "t": "Ideologies map how politics should work",
+      "l": "An ideology is a consciously held set of ideas about how political life is and should be structured, and it guides people's judgments.",
+      "c": [
+       {
+        "t": "Liberalism grew from reason and rights",
+        "l": "From Aristotle's mixed rule to Locke's natural rights, Smith's free trade and Mill's harm principle, Western thought built a case for limited government and individual liberty.",
+        "b": "Aristotle hoped a large middle class could rule for the common good. Locke argued that government exists to protect natural rights, including property, and that people may overthrow a government that violates them. Classical liberalism combined natural rights, limited government and capitalism.\n\nAfter the Great Depression, Franklin Roosevelt's New Deal argued that a bigger safety net would save liberalism. Hayek warned that heavy state planning leads to a new \"serfdom.\"",
+        "q": "The only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
+        "p": 116
+       },
+       {
+        "t": "Totalizing ideologies sought to remake society",
+        "l": "Marxist communism, fascism and Nazism each tried to control all of life to reach their vision, at enormous human cost.",
+        "b": "Marx predicted that impoverished workers would revolt and build a classless society. When that revolution didn't come, Gramsci blamed culture controlled by the wealthy, and Lenin called for a small vanguard to seize power. Stalin and Mao built totalitarian states. Today's China blends one-party rule with markets.\n\nFascism fused worship of the state with nationalism and anti-communism; Nazism added racial hatred that produced the Holocaust. Milder authoritarianism, as under Salazar in Portugal or Sisi in Egypt, allows private freedoms but no political challenge."
+       },
+       {
+        "t": "Today's spectrum splits at the center",
+        "l": "Center left and center right share democratic liberalism, while a New Left and a New Right each think their side's center falls short.",
+        "b": "The center right fuses moderate free-market views with moderate social conservatism. The center left keeps capitalism but wants more help for the worst off.\n\nThe New Left includes multiculturalism, environmentalism, newer waves of feminism, critical race and gender theory, and democratic socialism. The New Right warns of \"cultural Marxism\" and \"woke capitalism\" and has turned to conservative populism, as with Trump, Orbán and Bolsonaro. The lines between center and edges keep moving."
+       },
+       {
+        "t": "Even rejecting ideology is an ideology",
+        "l": "Scientific socialism, Burkean tradition and religious extremism all dismiss ideology, yet each offers its own picture of how politics should be.",
+        "k": "join",
+        "b": "Classical liberalism, totalizing movements and the modern spectrum all claim to know how politics should be ordered. Marxists claim hard science instead of ideology. Followers of Burke and Oakeshott distrust abstract reason and prefer slow, tested tradition. Religious extremists rely on revelation alone. Each still guides political action, which shows that no one escapes having some map of politics.",
+        "q": "These movements see ideologies as deeply problematic even as they essentially express an ideology",
+        "p": 99
+       }
+      ]
+     },
+     {
+      "t": "Civil liberties fence in the state",
+      "l": "Every society draws a line between what individuals may do freely and what government may restrict for the common good.",
+      "c": [
+       {
+        "t": "Liberties restrain, rights require action",
+        "l": "Civil liberties are freedoms government may not invade, while civil rights demand that government act to ensure equal treatment.",
+        "b": "A negative-rights constitution, like the US First Amendment's \"Congress shall make no law,\" emphasizes limits on government. A positive-rights constitution, like Germany's Basic Law, says the state shall guarantee freedoms. Most constitutions written after World War II lean positive. Both liberties and rights fall under human rights, whose international declarations are not legally binding."
+       },
+       {
+        "t": "Systems weigh the individual against the community",
+        "l": "Individualist systems put personal freedom first, communitarian systems stress the common good, and COVID mask rules exposed the tension.",
+        "b": "Libertarian individualism restrains government. Liberal individualism has government actively protect rights, which can mean more restrictions, such as German limits on heckling. Authoritarian communitarianism, as in China, enforces the government's idea of a cohesive society. Responsive communitarianism tries to balance the two."
+       },
+       {
+        "t": "Constitutionalism means the rule of law",
+        "l": "Having a constitution isn't enough; a country must hold everyone accountable, keep laws clear and fair, and limit government.",
+        "b": "The rule of law has four principles:\n\n- **Accountability**: no one is above the law.\n- **Just laws**: clear, public, stable and evenly applied.\n- **Open government**: fair, accessible lawmaking and enforcement.\n- **Impartial justice**: timely, independent dispute resolution.\n\nConstitutionalism balances limited government against the worth of each individual."
+       },
+       {
+        "t": "Privacy is the core liberty",
+        "l": "The right to be left alone, in thought, speech, family and body, underlies most other freedoms, though governments interpret it very differently.",
+        "b": "US courts built a privacy right into cases on contraception, schooling and intimate life. China's constitution promises privacy, yet the state monitors almost all communication.\n\nFreedom of expression has limits everywhere, for example threats and libel. Liberal democracies face the paradox of tolerance: Germany guarantees free speech yet bans Holocaust denial.",
+        "q": "Thus, the most fundamental aspect of civil liberty is privacy, and in most constitutions, liberty includes the right to privacy.",
+        "p": 119
+       },
+       {
+        "t": "Liberties shift as societies change",
+        "l": "What counts as private or protected keeps changing, as with interracial and then same-sex marriage, because each society keeps redrawing the line between person and community.",
+        "k": "join",
+        "b": "The liberty-versus-rights distinction, the balance between individual and community, the demands of constitutionalism and the reach of privacy are all interpreted by a living society. The US Supreme Court protected interracial marriage in 1967 and same-sex marriage only in 2015. New issues keep arriving: digital surveillance, freedom of movement, the rights of the accused, and a right to a healthy environment now written into over 100 constitutions."
+       }
+      ]
+     },
+     {
+      "t": "Participation and opinion link people to power",
+      "l": "Individuals influence government by taking part in politics and by holding opinions that officials try to read.",
+      "c": [
+       {
+        "t": "Voting is the key act, unevenly done",
+        "l": "Voting is how people make government represent them, yet older, richer and registered citizens vote far more than others.",
+        "b": "US turnout reached about 66 percent in 2020, its highest in decades, yet the US ranked 30th of 35 rich democracies in 2016. Suffrage, the right to vote, expanded slowly: to Black men in 1870 (with real protection only in 1965), to women in 1920, and to 18-year-olds in 1971.\n\nRegistration hurdles, voter ID laws, closed polling places and gerrymandering (drawing districts to favor a party) keep turnout down, especially for poor and minority voters. Countries with automatic registration or proportional representation tend to see higher turnout."
+       },
+       {
+        "t": "People engage far beyond the ballot",
+        "l": "Calling officials, volunteering, donating, protesting and posting online are all ways to take part in politics.",
+        "b": "Small donors under $200 gave nearly a quarter of US campaign money in the 2020 cycle. Protests swept the globe in 2019, from Hong Kong's Umbrella Movement to the aftermath of the Arab Spring. Young people may vote less, but they organize online, as the Parkland students did after a school shooting."
+       },
+       {
+        "t": "Opinions come from groups and media",
+        "l": "Our views form secondhand, through demographics, family and friends, ideology, opinion leaders and the media.",
+        "b": "Walter Lippmann wrote of \"the world outside and the pictures in our heads.\" Most people hold strong opinions only on issues that matter to them; these are called issue publics. Opinion leaders can be presidents or a well-informed neighbor. Media coverage shapes views most strongly on foreign affairs and issues people don't experience directly."
+       },
+       {
+        "t": "Polls measure opinion, imperfectly",
+        "l": "Random samples can represent millions, but small samples, wording, interviewer effects and people hiding their views all distort results.",
+        "b": "A random sample of 1,500 people has an error margin of about 2.6 percent. The shift away from landlines skews phone samples toward older people. Asking about \"global warming\" versus \"climate change\" changes the answers people give.",
+        "e": "In the \"Bradley effect,\" a Black candidate leading in the polls lost narrowly, possibly because some white voters hid their reluctance to vote for him."
+       },
+       {
+        "t": "Public opinion is how the people are heard",
+        "l": "Opinion tells officials what people want between elections, and research finds governments tend to respond.",
+        "k": "join",
+        "b": "Voting and other participation express people's will. Opinion formation and polling turn that will into information officials can read. Studies find that when public opinion shifts, policy tends to follow. Polls also explain why elections turn out as they do and help countries read each other's publics in diplomacy.",
+        "q": "If the people's will creates the foundation for any representative government, then public opinion polling acts as the instrument by which the people are heard and consent is granted.",
+        "p": 163
+       }
+      ]
+     },
+     {
+      "t": "Individuals become political through groups",
+      "l": "Voters, protesters and poll respondents act as members of parties, movements and identity groups, which is why politics must also be studied as group behavior.",
+      "k": "join",
+      "b": "Philosophical goals, decision habits, ideologies, liberties and participation all belong to individuals. Yet ideology connects people the way shared faith does. Pollsters report answers by group (\"a majority of Republicans believe\"). Participation usually happens through organizations. The step from individual to group is the hinge of the whole book.",
+      "q": "Political participation and public opinion bridge individual and group behavior.",
+      "p": 29
+     }
+    ]
+   },
+   {
+    "t": "Groups magnify power but struggle to cooperate",
+    "l": "Change requires people acting together, but group decisions run into disagreements and incentives that pull members apart.",
+    "b": "Greta Thunberg started alone on a bench outside Sweden's parliament and soon inspired over a million students in 120 countries. Her protest will change policy only if it becomes movements, parties and laws.",
+    "q": "Unless individuals come together with others, their ability to effect or resist change is miniscule.",
+    "p": 172,
+    "c": [
+     {
+      "t": "Families and cultures shape our politics",
+      "l": "Political views form gradually through family, peers, religion, ethnicity and the shared attitudes of a country's elite, mass and minority cultures.",
+      "b": "About 7 in 10 US teenagers share their parents' ideology and party. Political culture is the set of attitudes a group shares. Americans, for example, rank individual freedom above guaranteeing that no one is in need, while most Lithuanians rank it the other way.\n\nMass culture is weakening as media fragments, while minority cultures flourish online and can become political movements, as the gay community did in response to violence and the AIDS epidemic."
+     },
+     {
+      "t": "Group decisions face three dilemmas",
+      "l": "Groups struggle when members simply disagree, when they agree on goals but not details, and when individual incentives undermine the shared good.",
+      "c": [
+       {
+        "t": "Voting rules settle disagreements",
+        "l": "When sides are flatly opposed, the decision rule (majority, supermajority or unanimity) decides who wins, and stricter rules protect the status quo.",
+        "b": "The more lasting or serious a decision, the higher the bar tends to be. Constitutions are usually harder to amend than ordinary laws, partly because their authors want to lock in their preferences. When no side reaches the bar, the status quo prevails.",
+        "e": "Most US criminal juries must agree unanimously to convict, which guards against jailing the innocent."
+       },
+       {
+        "t": "Faster decisions fit fewer people",
+        "l": "Letting one person decide saves time and effort but forces many to accept what they didn't want, while including everyone fits preferences better but moves slowly.",
+        "b": "Transaction costs are the money, time and effort needed to decide. Conformity costs are the gap between what each person wanted and what they got. The two usually move in opposite directions. Defenders of the status quo can win simply by raising transaction costs.",
+        "e": "In 2021, Texas Democrats fled the state capitol to deny the quorum needed to vote on new voting restrictions."
+       },
+       {
+        "t": "Selfish incentives can hurt everyone",
+        "l": "When each person gains by grabbing, slacking or defecting, the group, and eventually each person, ends up worse off.",
+        "b": "There are three classic forms:\n\n- **Tragedy of the commons**: everyone overuses a shared resource, like Atlantic bluefin tuna or the atmosphere.\n- **Free riding**: people enjoy a group benefit without contributing, as in group projects or climate pledges few countries meet.\n- **Prisoner's dilemma**: two parties each betray the other, though both would gain from staying loyal.",
+        "q": "Collective action problems exist when individuals, acting rationally in pursuit of their self-interest, have incentives to make decisions that are harmful to the interests of others as well as, ultimately, the individual themselves.",
+        "p": 189
+       },
+       {
+        "t": "Authority, prices, monitoring and trust fix them",
+        "l": "Governments can control or price a shared resource, communities can set clear rules together, and monitoring, punishment and trust curb free riding and betrayal.",
+        "b": "Permits and catch limits helped save Atlantic bluefin tuna. Carbon taxes put a price on pollution, though they are politically hard to set high enough. Elinor Ostrom showed that communities can manage commons when everyone helps make clear rules. Taxes get paid through audits, penalties, and a sense that paying is a civic duty."
+       },
+       {
+        "t": "Large groups need institutions",
+        "l": "Small groups cooperate through personal ties, but big ones need formal rules, monitoring and enforcement, which institutions supply.",
+        "k": "join",
+        "b": "Voting rules settle disagreements, the cost tradeoff governs coordination, and remedies exist for perverse incentives, but in a group of 40 million no one notices one free rider. Every remedy at scale requires some political solution: an authority, clear rules, monitoring and a third party to enforce cooperation.",
+        "p": 194
+       }
+      ]
+     },
+     {
+      "t": "Civil rights depend on what majorities allow",
+      "l": "Civil rights are equal protection regardless of group membership, but whether a society honors them depends on how its majority treats minorities.",
+      "c": [
+       {
+        "t": "Majorities protect themselves first",
+        "l": "Those in the political majority shape rules to keep their status, which can mean shutting minorities out.",
+        "b": "Political culture decides which rights are defended. Same-sex marriage is legal in some countries and punishable by death in others. In the US, decades of advocacy and changing attitudes moved support for same-sex marriage from under 40 percent in 2004 to over 60 percent by 2019.",
+        "q": "those who have power tend to use the tools at their disposal to keep it, and keeping it may mean suppressing minorities.",
+        "p": 212
+       },
+       {
+        "t": "History shows systematic abuses",
+        "l": "Voter suppression, Japanese American internment, broken treaties with Native nations and modern slavery show governments failing or deliberately targeting minorities.",
+        "b": "Jim Crow laws used literacy tests and poll taxes to block Black voters, and after 2013 many states again tightened voting rules. About 120,000 people of Japanese descent, most of them US citizens, were interned during World War II with Supreme Court approval. The US seized over 1.5 billion acres of Indigenous land. In 2016 an estimated 40 million people worldwide lived in modern slavery."
+       },
+       {
+        "t": "Movements force rights into law",
+        "l": "Civil disobedience, marches and boycotts, from the bus boycotts to Black Lives Matter and Me Too, push governments to change.",
+        "b": "Civil disobedience is public, nonviolent lawbreaking aimed at changing law. The 2020 Black Lives Matter protests drew an estimated 15 to 26 million Americans, possibly the largest movement in US history. Me Too spread through a hashtag and changed workplace rules, though not equally everywhere.",
+        "q": "Because those in power benefit from the status quo, those with less power may be called upon to join together to work for needed change.",
+        "p": 232
+       },
+       {
+        "t": "Rights become real through government action",
+        "l": "Laws, court rulings and executive acts turn rights on paper into practice, as with the Voting Rights Act and redress for interned Japanese Americans.",
+        "k": "join",
+        "b": "Majorities set the default, abuses show what happens without protection, and movements create pressure, but legislatures, courts and executives must finish the job. Institutional racism, meaning racist practices built into institutions, can persist even without racist intent. Intersectionality reminds us that overlapping identities compound discrimination. In 1988 the US formally apologized and paid $20,000 to each surviving internee."
+       }
+      ]
+     },
+     {
+      "t": "Interest groups and parties compete for policy",
+      "l": "Organized groups push governments on issues, while parties try to win control of government itself.",
+      "c": [
+       {
+        "t": "Interest groups lobby, unequally",
+        "l": "Interest groups pool people around shared concerns to influence policy, but well-funded and upper-class interests are heard loudest.",
+        "b": "Groups lobby legislators, agencies and courts directly (inside lobbying) or rally the public (outside lobbying). Political action committees fund candidates. Since 2010, super PACs can raise and spend unlimited sums, including money from undisclosed donors. Pluralists see many competing groups as healthy; critics like E. E. Schattschneider note that the chorus of groups sings with an upper-class accent.",
+        "q": "Groups that represent business or professional interests tend to be better resourced",
+        "p": 244
+       },
+       {
+        "t": "Parties exist to win office",
+        "l": "Parties recruit candidates, register voters and raise money to control government, though candidate-centered campaigns and populism have weakened them.",
+        "b": "Self-funded or celebrity candidates like Ross Perot and Donald Trump rely less on parties. Party membership has fallen across Europe, and class-based voting has flipped, with educated, richer voters now leaning left in many countries."
+       },
+       {
+        "t": "Election rules shape the party system",
+        "l": "Winner-take-all districts tend to produce two parties, while proportional representation lets many parties win seats.",
+        "b": "Duverger's law holds that plurality voting in single-member districts favors two competitive parties, because voters fear wasting their votes on small ones. The US elects presidents through the Electoral College and leaves most election rules to the states. France limits campaign spending and broadcast coverage; Denmark bans political TV ads. Ballot initiatives and referendums let voters decide policies directly."
+       },
+       {
+        "t": "Elections tie groups to government",
+        "l": "Interest groups back parties, parties field candidates, and elections let voters choose, making the three inseparable.",
+        "k": "join",
+        "b": "Lobbying shapes what parties promise, parties organize the choice, and electoral rules decide how votes become seats. Frequent elections let voters hold officials to account, though voters face limited information about what they are choosing (adverse selection) and the risk that winners won't keep promises (moral hazard)."
+       }
+      ]
+     },
+     {
+      "t": "Formalized groups become institutions",
+      "l": "When groups settle into fixed rules and practices, they become institutions, which carry out the cooperation large groups can't manage informally.",
+      "k": "join",
+      "b": "Socialization gives groups shared identities. Collective dilemmas show why big groups need formal structure. Civil rights depend on government acting. Parties and interest groups are already semi-formal organizations. The book's next level, institutions, is groups with written or settled rules that tell members how to relate and act.",
+      "p": 28
+     }
+    ]
+   },
+   {
+    "t": "Institutions make, run and judge the rules",
+    "l": "Legislatures, executives, courts and the media are the formal bodies through which governments make, carry out, interpret and scrutinize laws.",
+    "c": [
+     {
+      "t": "Legislatures make laws, represent and oversee",
+      "l": "A legislature is a body authorized to create laws, but its members also represent constituents and watch over the rest of government.",
+      "c": [
+       {
+        "t": "Laws pass through parties and committees",
+        "l": "Legislators turn ideas into bills, debate them, and pass most by simple majority, while parties and committees organize the work.",
+        "b": "Ideas come from constituents, the press, advocacy groups, the executive and legislators themselves. Some decisions need supermajorities, and the US Senate's filibuster effectively demands 60 votes. When no party wins a majority, parties form coalitions. Committees let members specialize. Some legislatures are full-time and well paid; others, like Texas's, meet part-time."
+       },
+       {
+        "t": "Representatives balance voters and judgment",
+        "l": "A legislator can act as a delegate of voters' wishes, a trustee using their own judgment, a mix of both, or a loyal party member.",
+        "b": "Edmund Burke defended the trustee role and was voted out for it. Descriptive representation, where legislators share voters' gender or ethnicity, improves the odds that a group's interests are heard. Women held 24 percent of seats in legislatures worldwide in 2019, up from 18 percent in 2008.",
+        "e": "Many Americans think foreign aid is a big share of the budget, but it is about 1 percent, so legislators who know better often support it anyway."
+       },
+       {
+        "t": "Structure sets how legislatures act",
+        "l": "In parliamentary systems the legislature picks the executive, in presidential systems the two are separate, and two chambers add checks but slow things down.",
+        "b": "Parliaments question ministers directly, as in the UK's Prime Minister's Questions. Presidents and legislatures check each other with vetoes and overrides. Bicameral legislatures, found in about half of countries, can give voice to regions, like Germany's Bundesrat representing its states, but they risk gridlock."
+       },
+       {
+        "t": "Polarization and executive power erode legislatures",
+        "l": "Legislatures lose influence when executives expand their reach, when legislators defer to them, and when polarized parties can't agree.",
+        "k": "join",
+        "b": "Lawmaking, representation and structure all depend on legislators being able to cooperate. Presidents increasingly govern by executive order when Congress stalls, and Putin used constitutional changes to extend his rule. Polarization makes bipartisan deals rare and swings policy between extremes.",
+        "q": "However, it is dangerous for legislatures when the gap between the parties grows so large that effective legislating grinds to a halt.",
+        "p": 295
+       }
+      ]
+     },
+     {
+      "t": "Executives lead, bureaucracies execute",
+      "l": "Chief executives set agendas and respond to crises, while vast bureaucracies carry out the actual work of government.",
+      "c": [
+       {
+        "t": "Head of state unifies, head of government acts",
+        "l": "One role is ceremonial and symbolic, the other wields real power, and presidents hold both while parliaments usually split them.",
+        "b": "Queens and emperors open Olympic Games and invite winning parties to form governments, lending legitimacy. George W. Bush's first pitch at the 2001 World Series after 9/11 showed the unifying power of the symbol. In the COVID-19 pandemic, voters judged whole governments by their leaders' responses.",
+        "q": "Oftentimes, how people view a single individual, the chief executive, shapes how they view the entire government.",
+        "p": 302
+       },
+       {
+        "t": "Presidents lead by persuasion",
+        "l": "Beyond formal powers, a president's greatest power may be persuading the public and lawmakers from the bully pulpit, which depends on approval ratings.",
+        "b": "Richard Neustadt argued that a president's power is the power to persuade. Bill Clinton's early fight over gays in the military coincided with his approval falling from 58 to 37 percent. Directly elected presidents can also open the door to populism, which appeals to the masses against elites and established institutions."
+       },
+       {
+        "t": "Regime type trades speed for checks",
+        "l": "Parliamentary systems pass laws quickly but can swing policy, presidential systems can gridlock, and semi-presidential systems include many of the least free countries.",
+        "b": "In parliaments a confidence vote can topple a prime minister, and coalitions can be short-lived. Presidential regimes encourage two parties and divided government. Freedom House rates 80 percent of parliamentary democracies free, against about 39 percent of presidential and 38 percent of semi-presidential systems; 15 of 19 \"not free\" countries in the comparison are semi-presidential."
+       },
+       {
+        "t": "Bureaucracies run on rules and merit",
+        "l": "Hierarchical agencies staffed by merit carry out policy, write detailed rules, and make many decisions on the ground.",
+        "b": "Max Weber listed the traits of bureaucracy: hierarchy, specialization, formal rules, records, impersonality and professionalism. After a disappointed office-seeker killed President Garfield, the US replaced the patronage \"spoils system\" with merit exams. Agencies fill in laws through public rulemaking and work closely with Congress and interest groups, sometimes in tight \"iron triangles.\"",
+        "e": "In 2021 an inspector found a nearly severed beam on a Memphis bridge and had it closed at once; the previous inspector, who missed it, was fired."
+       },
+       {
+        "t": "The people in executive roles still matter",
+        "l": "From presidents to street-level inspectors, whoever fills an executive role shapes how laws actually land.",
+        "k": "join",
+        "b": "Symbolic leadership, persuasion, regime design and bureaucratic rules all leave room for individuals. Cabinets vary enormously with each president's style. A police officer effectively sets the real speed limit on a given day. Even the most rule-bound institution depends on the judgment of the people inside it."
+       }
+      ]
+     },
+     {
+      "t": "Courts interpret and apply the law",
+      "l": "The judicial branch resolves disputes and applies law in the government's name, under rules that limit when and how it can act.",
+      "c": [
+       {
+        "t": "Courts act only when asked",
+        "l": "Courts can only decide cases brought by parties with a direct stake, called standing, and they rely on other branches and public respect to enforce their rulings.",
+        "b": "You can't sue over a law you merely dislike; you must be directly harmed by it. Judges are chosen by lifetime appointment, fixed terms, elections or mixes of these. Officials who refuse to obey rulings, a practice called nullification, weaken the rule of law.",
+        "q": "It may truly be said to have neither FORCE nor WILL, but merely judgment",
+        "p": 342,
+        "e": "After Brown v. Board of Education, Eisenhower had to send about 1,000 US Army troops to Little Rock to enforce desegregation."
+       },
+       {
+        "t": "Legal systems differ in their sources",
+        "l": "Common law relies on precedent, civil law on codes, religious law on sacred texts, customary law on tradition, and many countries mix them.",
+        "b": "Common law courts, as in the US and UK, are adversarial and follow past rulings (*stare decisis*). Civil law courts across Europe and South America are inquisitorial, with judges investigating. Saudi Arabia applies sharia. Guernsey still draws on medieval Norman custom. Louisiana mixes common and civil law."
+       },
+       {
+        "t": "Due process protects the accused",
+        "l": "Fair procedures, warnings at arrest, limits on searches, and the right to challenge detention guard people's liberty against the state.",
+        "b": "Criminal law punishes offenses against society and requires proof beyond a reasonable doubt. Civil law settles disputes between parties. Habeas corpus lets a jailed person demand to know why they are held. Over 100 countries require arrest warnings. The number of countries that have abolished the death penalty has more than doubled since 1991, and US death sentences fell by over 80 percent from 1988 to 2018."
+       },
+       {
+        "t": "Judicial review checks other branches",
+        "l": "In some systems courts can strike down unconstitutional acts; in parliamentary-sovereignty systems like the UK, the legislature has the last word.",
+        "b": "US courts presume that laws are constitutional. By 2014 the Supreme Court had struck down only 176 acts of Congress. France reviews bills before they pass. In the UK only voters, not judges, can ultimately check Parliament, which used that power to leave the EU."
+       },
+       {
+        "t": "Rule of law or rule by law",
+        "l": "Independent courts hold everyone to the law, while captured courts become tools for rulers to control people.",
+        "k": "join",
+        "b": "Courts' passivity, their legal traditions, due process and judicial review only protect people when judges are independent. Under rule by law, as in North Korea, or in Turkey's slide as the president gained power to appoint and dismiss judges, courts silence opponents and dress up a regime's legitimacy."
+       }
+      ]
+     },
+     {
+      "t": "The media is a fourth branch",
+      "l": "News media inform citizens and keep the other branches honest, but how they choose, frame and own the news shapes politics too.",
+      "c": [
+       {
+        "t": "A free press watches power",
+        "l": "Journalists expose government wrongdoing, which is why the US Constitution singles out freedom of the press.",
+        "b": "The Pentagon Papers revealed that officials had lied about Vietnam, and Watergate reporting led to Nixon's resignation. Press freedom also tends to reduce corruption. The 2021 World Press Freedom Index ranked the US 44th, behind Botswana and South Korea, citing concentrated ownership and state secrecy.",
+        "q": "The mass media … serve as powerful guardians of political norms because the American people believe that a free press should keep them informed about the wrongdoings of government.",
+        "p": 378
+       },
+       {
+        "t": "Media decide what and how we see",
+        "l": "By choosing which stories to run and how to frame them, journalists shape which issues seem important and how people judge them.",
+        "b": "Agenda-setting theory says media tell us what matters; framing theory says how a story is presented shapes our judgment. Election coverage fixates on horse-race questions of who is ahead. Candidates fight for favorable free coverage and spend heavily on paid ads, an increasing share of them negative.",
+        "e": "Media replayed Howard Dean's 2004 rally scream 633 times, and his campaign never recovered."
+       },
+       {
+        "t": "Ownership and social media reshape news",
+        "l": "A few firms own most US media, while social media lets anyone publish, bringing new voices but also echo chambers and fast-spreading falsehoods.",
+        "b": "Media concentration tends to cut local and foreign coverage. Algorithms tailor each person's feed. Social media helped organize the Arab Spring and Chinese dissent, but one MIT study found falsehoods were 70 percent more likely to be retweeted than the truth, and just 12 people spread 65 percent of online COVID-19 vaccine misinformation."
+       },
+       {
+        "t": "Democracy needs a trusted press",
+        "l": "Falling trust in media, fed by polarization, weakens citizens' ability to make informed choices.",
+        "k": "join",
+        "b": "Watchdog journalism, agenda setting, ownership and social media all matter only if people believe what they read. Trust ranges from 12 percent in Greece to 93 percent in Uzbekistan, and Republican trust in US media has collapsed. Proposed fixes include public corrections, more representative newsrooms, curbs on concentration, and support for local news.",
+        "q": "Every time a newspaper dies, even a bad one, the country moves a little closer to authoritarianism.",
+        "p": 400
+       }
+      ]
+     },
+     {
+      "t": "Separated institutions check each other",
+      "l": "Lawmakers, executives, courts and the press each limit the others, and the system works only while people respect those limits.",
+      "k": "join",
+      "b": "Legislatures make law but can be swamped by executives. Executives act but need laws and funds. Courts judge but can't enforce. The media exposes all of them but needs trust. Each depends on the others, so no single body can dominate, as long as officials and citizens keep honoring the boundaries."
+     }
+    ]
+   },
+   {
+    "t": "States meet in a world without a ruler",
+    "l": "Inside each country a regime organizes power, and between countries there is no world government, so states rely on power, law and cooperation.",
+    "c": [
+     {
+      "t": "Regimes run on authority and legitimacy",
+      "l": "Every government seeks legal authority to rule and the broad belief that its rule is rightful.",
+      "c": [
+       {
+        "t": "Legitimacy comes from tradition, charisma or law",
+        "l": "Following Max Weber, people accept rulers because of custom, a magnetic leader, or clear and even-handed legal rules.",
+        "b": "The United Arab Emirates draws on tribal tradition. Khomeini's personal charisma toppled Iran's shah. Bismarck's efficient bureaucracy unified Germany. Regimes can also manufacture consent through propaganda and media control, as Belarus does. Emergency powers may be legitimate when limited, as in France, but abused, as under Marcos in the Philippines, they can erode a regime."
+       },
+       {
+        "t": "Regimes range from hard autocracy to democracy",
+        "l": "Authoritarian regimes rule without electoral accountability, harshly or softly, while representative regimes can be unitary or federal, parliamentary or presidential.",
+        "b": "North Korea is hard authoritarianism built on a mythology of the ruling family. Morocco's king shares some power with an elected parliament. Iran blends clerical control with limited elections. Federal systems like Canada and Germany split power between national and regional governments; unitary systems keep it national.",
+        "e": "After World War II the Allies insisted West Germany be federal so power could never again concentrate in one center."
+       },
+       {
+        "t": "Fragility and illiberal majorities threaten rights",
+        "l": "Fragile states struggle to keep order at all, and some elected governments, as in Hungary, India and Pakistan, restrict freedoms by popular majority.",
+        "b": "Somalia and Afghanistan show states losing the capacity to govern; the Taliban returned in 2021 after running a shadow government. Hungary's Fidesz curbed media and religious freedom. Indian states passed laws regulating religious conversion. Pakistan expanded its blasphemy laws. Elections alone don't guarantee liberal rights."
+       },
+       {
+        "t": "Regimes survive by being seen as rightful",
+        "l": "Whatever their form, governments last when people accept their right to rule, and lose ground when that belief fades.",
+        "k": "join",
+        "b": "Sources of legitimacy, regime forms and threats from fragility all come back to belief. Mexico's government, which promises many rights in its constitution, has seen its legitimacy decline over violence tied to drug cartels. When legitimacy collapses, people turn to civil disobedience or revolution."
+       }
+      ]
+     },
+     {
+      "t": "International relations among sovereign states",
+      "l": "States interact with one another trying to protect themselves and get their way, in a system with no authority above them.",
+      "c": [
+       {
+        "t": "Power takes military, economic and soft forms",
+        "l": "States get their way through armies, wealth, political influence, and soft power, the attraction of their culture and diplomacy.",
+        "b": "Deterrence means building enough military might that rivals think twice, as North Korea does. Comparative advantage, producing what a country makes most efficiently, builds economic leverage. Soft power spreads through goods like McDonald's and Coca-Cola, which carry values along with them."
+       },
+       {
+        "t": "Sovereign states live in anarchy",
+        "l": "Each state runs its own affairs, and with no world government to enforce rules, the system is anarchic.",
+        "b": "Here anarchy means the absence of an overall authority, not chaos. Sovereignty can shield abuses: the Assad regime in Syria has diverted aid meant for civilians. Sanctions, aid and treaties can pressure states, but nothing guarantees compliance, as the US exit from the Iran nuclear deal showed.",
+        "q": "The tension created in the fight between order and anarchy that exists in all states, no matter how powerful they are, is what underscores and motivates international relations.",
+        "p": 449
+       },
+       {
+        "t": "Conflict can be read at three levels",
+        "l": "Analysts zoom in on individual leaders, on states and their institutions, or on the global system to explain decisions.",
+        "e": "In the 1962 Cuban Missile Crisis, Kennedy weighed his advisers' views (individual), Soviet intentions (state), and quiet UN mediation by U Thant (system)."
+       },
+       {
+        "t": "Worldviews disagree on what drives states",
+        "l": "Realists see self-interested states balancing power, liberals see cooperation through institutions, constructivists see shared norms, and critical theories ask who is left out.",
+        "b": "Realism stresses survival, the balance of power, and the security dilemma, where one state's defense looks like a threat to another. Liberalism stresses alliances like NATO and complex interdependence, as between the US and China. Constructivism says shared ideas and norms hold the system together. Marxist dependency theory sees rich core countries exploiting poorer periphery countries, and feminist theory exposes a male-centered focus on \"hard\" security."
+       },
+       {
+        "t": "Order emerges from interests and norms",
+        "l": "Without a world ruler, whatever order exists comes from how states use power, what they agree to, and which norms they share.",
+        "k": "join",
+        "b": "The forms of power, the fact of anarchy, the levels of analysis and the competing worldviews describe the same puzzle from different angles: how order arises where no one is in charge. Each theory gives a different answer, and policy makers act on whichever worldview they hold."
+       }
+      ]
+     },
+     {
+      "t": "Global governance without world government",
+      "l": "International law, organizations and non-state actors give states rules and forums to tackle shared problems while respecting sovereignty.",
+      "c": [
+       {
+        "t": "International law sets rules without police",
+        "l": "Treaties and long-standing customs govern seas, war and human rights, but enforcement depends on states' will.",
+        "b": "The Law of the Sea, the Geneva Conventions and human rights treaties set expectations. The Responsibility to Protect principle says the world may step in when a state fails to protect its people. The International Court of Justice hears disputes between states; the International Criminal Court tries individuals for genocide and war crimes, though Russia, China and the US resist it. Abuses like Myanmar's treatment of the Rohingya often go unpunished.",
+        "q": "Given the relative lack of enforcement mechanisms, state compliance with international law is surprisingly high.",
+        "p": 477
+       },
+       {
+        "t": "Intergovernmental organizations pool states' efforts",
+        "l": "The UN and bodies like the WTO, World Bank, NATO and EU help states coordinate, though members' sovereignty and money limit them.",
+        "b": "The UN, with 193 members, includes a General Assembly, a Security Council where five permanent members hold vetoes, and agencies working on sustainable development. Peacekeepers deploy only with the consent of the warring parties. NATO's Article 5 treats an attack on one as an attack on all. The EU has grown from a coal-and-steel trade club into a union with a shared currency and values, though Brexit and democratic backsliding strain it."
+       },
+       {
+        "t": "Non-state actors help and threaten",
+        "l": "NGOs deliver aid and shape treaties, corporations move economies, and terrorists and criminal networks exploit weak states.",
+        "b": "Thousands of NGOs, like Amnesty International and Doctors Without Borders, monitor states and help draft treaties. Multinational corporations generate about half of global exports and can lobby against regulation. Religious actors and national identity groups, some seeking secession, cross borders. Organized crime and terrorism thrive where states are weak and require coordinated international responses."
+       },
+       {
+        "t": "Governance fills the gap anarchy leaves",
+        "l": "Law, organizations and non-state actors together give a rough order to a world with no ruler, though powerful states still bend it to their interests.",
+        "k": "join",
+        "b": "Law defines obligations, organizations provide forums and pooled resources, and non-state actors add expertise, pressure and sometimes danger. None can force a sovereign state, but together they raise predictability and help states obtain collective goods, such as peace, stable markets and clean air, that none can secure alone."
+       }
+      ]
+     },
+     {
+      "t": "International political economy picks winners",
+      "l": "International political economy studies how political choices at home and abroad decide who gains and who loses economically.",
+      "c": [
+       {
+        "t": "Wealth went from finite to creatable",
+        "l": "Mercantilists hoarded gold as if wealth were fixed, but Adam Smith argued that free trade along comparative advantage creates wealth for all.",
+        "b": "Under absolutist monarchs, wealth meant gold and silver, so it seemed a zero-sum game, and protectionist trade barriers kept it in. The Enlightenment redefined wealth as whatever the market values, which human creativity can expand without limit. Trade liberalization advanced in the 1800s, retreated in wartime, and returned after 1945.",
+        "q": "Political economy has been around for as long as politicians have been making decisions that favor some groups at the expense of others.",
+        "p": 511
+       },
+       {
+        "t": "Bretton Woods built the postwar economy",
+        "l": "The IMF, World Bank and GATT (later the WTO) were created to keep currencies stable, rebuild economies, fund development and open trade, under strong US influence.",
+        "b": "The 1944 deal pegged currencies to a dollar backed by gold at $35 an ounce, until Nixon ended convertibility in 1971. The IMF later attached conditionalities, required policy changes, to its loans. The World Bank shifted from rebuilding Europe to fighting poverty. GATT trade rounds cut tariffs for nearly 50 years before the WTO took over in 1995 with a dispute-settlement system."
+       },
+       {
+        "t": "Trade creates winners and losers",
+        "l": "Free trade lowers prices for everyone but costs jobs in industries that can't compete, so displaced workers tend to resist it.",
+        "b": "Workers' skills are often industry-specific, so job losses can last. Left-leaning governments usually expand welfare to cushion them. Education and personal stakes shape views on trade. Exchange rate regimes (floating, fixed or within a band) each trade stability for flexibility. In the 2008 crisis, the US could spend its way out in ways IMF rules would deny weaker countries such as Greece."
+       },
+       {
+        "t": "Markets also produce poverty and pollution",
+        "l": "The market system that creates wealth also generates poverty, inequality and environmental damage whose costs aren't in prices.",
+        "b": "Socialists answered with shared ownership of the means of production. Jeffrey Sachs argued that poverty can be ended within capitalism. Extreme poverty fell from about 35 percent of the world's people in 1990 to about 10 percent in 2017, but COVID-19 threatened to reverse those gains. On climate, some call for degrowth, producing and consuming less, while others bet on sustainable development through green technology and regulation.",
+        "q": "Several authors argue that the same mechanism that produces wealth and innovation also creates poverty, inequality, and environmental crises.",
+        "p": 532
+       },
+       {
+        "t": "Every policy redistributes costs and benefits",
+        "l": "Governments choose trade and environmental policies by weighing who gains and who pays, as the COP26 commitment-or-avoidance game showed.",
+        "k": "join",
+        "b": "The shift from mercantilism to free trade, the Bretton Woods order, trade's uneven effects and market side effects all come down to distribution. Environmental rules bring broad but thin benefits and concentrated job losses, so workers and businesses fight them even when the public wants action. Governments commit or avoid depending on what their own voters stand to win or lose."
+       }
+      ]
+     },
+     {
+      "t": "Planetary problems are group dilemmas at scale",
+      "l": "Climate change, trade and security are collective action problems among sovereign states, so the same logic of cooperation and free riding plays out across the globe.",
+      "k": "join",
+      "b": "Regimes decide how each country acts. International relations explains how states size each other up. Global governance offers imperfect tools for cooperation. Political economy shows who wins and who pays. The overfished tuna and the warming atmosphere are the tragedy of the commons with nearly 200 players and no ruler to enforce a deal."
+     }
+    ]
+   },
+   {
+    "t": "Better politics needs engaged, evidence-minded citizens",
+    "l": "Good government doesn't happen by itself; it comes from informed citizens who check facts, take part, and work together.",
+    "k": "join",
+    "b": "Every part of the book points here:\n\n- **Politics** is unavoidable and its rules can be changed.\n- **Political science** supplies the habit of seeking evidence.\n- **Individuals'** choices are the raw material of politics.\n- **Groups** multiply individual power but need organization.\n- **Institutions** work only while watched and respected.\n- **Global problems** demand cooperation.\n\nThe authors say better politicians and policies \"will happen if informed citizens work together to make them happen.\"",
+    "q": "The quality of our politics depends to a large degree on the quality of citizen engagement.",
+    "p": 10,
+    "c": [
+     {
+      "t": "Think like a scientist",
+      "l": "Asking for evidence, and noticing when we believe only what we want to, protects us from misinformation and manipulation.",
+      "b": "Political scientists answer \"the evidence suggests\" or even \"I do not know.\" Motivated reasoning works the other way, and it runs on both sides: large majorities of both US parties see the other side as closed-minded. Knowing how political science works also makes people harder to manipulate.",
+      "q": "Humans often use motivated reasoning, first deciding what is true … and then finding evidence that supports this belief while rejecting data that contradicts it.",
+      "p": 25
+     },
+     {
+      "t": "Unheard voices get ignored",
+      "l": "Those who vote, contact officials and organize get represented, while those who stay out leave decisions to others.",
+      "b": "Rights to vote were won group by group, and denying the vote silences a group's political voice. Voting, writing an official, volunteering on a campaign or working the polls are concrete ways in.",
+      "q": "Public officials cannot consider voices they do not hear.",
+      "p": 206
+     },
+     {
+      "t": "Connected communities take part more",
+      "l": "Networks of trust, from clubs and churches to online groups, make people more likely to take part in politics.",
+      "b": "Robert Putnam's *Bowling Alone* traced a decline in social capital, the benefits of social ties, alongside falling US turnout. Studies in Japan, Latin America and Nigeria link stronger networks, including social media used to seek information, to more civic and political action.",
+      "q": "Social capital produces an important political consequence by encouraging wider participation in democratic processes.",
+      "p": 157
+     },
+     {
+      "t": "Individual actions can change the rules",
+      "l": "Because players can rewrite politics, a single act, like a teenager's school strike or a street vendor's protest, can start movements that change governments.",
+      "k": "join",
+      "b": "Clear thinking, an audible voice and connected communities let one person's action spread. Greta Thunberg's lone strike grew into a global movement. Mohamed Bouazizi's protest in Tunisia set off the Arab Spring. The book closes the loop it opened: politics is everywhere, and citizens who understand it can reshape it.",
+      "q": "remember that the actions of individuals can make a difference.",
+      "p": 221
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "OpenStax",
+ "sub": "Start here"
+}

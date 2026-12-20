@@ -1,0 +1,258 @@
+{
+ "slug": "pg-diff",
+ "title": "What Made Lisp Different",
+ "author": "Paul Graham",
+ "year": "2001",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, December 2001 (rev. May 2002). No page numbers; citations give the numbered idea or the paragraph of the essay.",
+  "url": "https://paulgraham.com/diff.html"
+ },
+ "tree": {
+  "t": "Mainstream languages keep drifting toward Lisp",
+  "l": "Lisp held nine new ideas in 1958, and popular programming languages have spent decades slowly adopting them, though the deepest two are still Lisp's alone.",
+  "b": "Paul Graham lists nine ideas that made John McCarthy's Lisp a radical break from the languages of its day, above all Fortran. Most of them now feel normal. That is the point: the average language has been creeping toward Lisp one feature at a time.\n\nThe ideas fall into a few groups. Some are about how functions and decisions work. Some are about how values live in memory. One is about everything being an expression. The last two, code written as trees of symbols plus the whole language available at every moment, are what make Lisp *macros* possible, and nobody else has fully copied them.",
+  "q": "Over time, the default language, embodied in a succession of popular languages, has gradually evolved toward Lisp.",
+  "p": "Convergence paragraph",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this to answer questions on a mailing list about programming languages, and later folded it into his essay Revenge of the Nerds.",
+    "b": "The LL1 list (Lightweight Languages) was a place where language designers argued about what makes languages good. Graham was working on his own Lisp dialect, Arc, so the question of what Lisp got right was practical for him.\n\nThe history behind it: McCarthy designed Lisp in the late 1950s, when Fortran was the most important language and programming habits were set by the limits of the hardware.",
+    "k": "context"
+   },
+   {
+    "t": "Functions became ordinary values",
+    "l": "Lisp let programs choose between options, treat functions like any other data, and let functions call themselves.",
+    "c": [
+     {
+      "t": "If-then-else was invented for Lisp",
+      "l": "The everyday if-then-else, which picks one of two paths, was created by McCarthy while building Lisp.",
+      "b": "Fortran only had a *conditional goto*: if something is true, jump to another line. That was a thin wrapper over the machine's branch instruction. McCarthy sat on the committee designing Algol, got real conditionals into it, and from Algol they spread to nearly every language.",
+      "q": "Fortran at that time only had a conditional goto, closely based on the branch instruction in the underlying hardware.",
+      "p": "Idea 1",
+      "e": "Writing \"if it's raining, take an umbrella, else take sunglasses\" as one choice, instead of \"if it's raining, jump to line 40\"."
+     },
+     {
+      "t": "Functions are a data type",
+      "l": "In Lisp a function is a value like a number or a word: you can write it down, store it, and hand it to another function.",
+      "b": "Being *first class* means a thing gets every right other data has. It has a way to be written out literally, it can sit in a variable, and it can be passed in as an argument or returned as a result.",
+      "e": "Handing a sort routine the rule \"compare by price\" as a function, so the same sort can later use \"compare by date\"."
+     },
+     {
+      "t": "Recursion entered programming",
+      "l": "Lisp was the first programming language where a function could call itself, an idea mathematics already had.",
+      "b": "*Recursion* means solving a problem by solving a smaller copy of the same problem. Graham notes it almost falls out of the previous idea: once a function is a value it can refer to, calling itself is natural.",
+      "q": "It's arguably implicit in making functions first class objects.",
+      "p": "Idea 3",
+      "e": "Counting the files in a folder by counting the files in each subfolder the same way."
+     },
+     {
+      "t": "Behavior you can pass around and branch on",
+      "l": "Together these let a program treat its own pieces of behavior as things to choose between, pass along, and repeat.",
+      "b": "Conditionals decide which behavior runs. First-class functions make behavior something you can hold and move. Recursion lets behavior reuse itself on smaller parts. The result is a language where logic is built from values, not from jumps between lines.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Values carry types, memory manages itself",
+    "l": "Lisp changed what a variable is, cleaned up unused memory automatically, and added symbols that compare instantly.",
+    "c": [
+     {
+      "t": "Every variable is a pointer",
+      "l": "A Lisp variable is just a label pointing at a value, and the value, not the label, knows what kind of thing it is.",
+      "b": "A *pointer* is an address saying where something lives in memory. Giving a variable a new value means aiming the label somewhere else, not copying the whole thing. So one variable can point at a number now and a list later.",
+      "q": "Values are what have types, not variables, and assigning or binding variables means copying pointers, not what they point to.",
+      "p": "Idea 4",
+      "e": "Two name tags stuck on the same box, instead of two separate boxes with copies of the contents."
+     },
+     {
+      "t": "Garbage collection",
+      "l": "The language finds memory nothing points to anymore and frees it, so programmers don't have to.",
+      "b": "Graham lists this with no comment, as idea 5. It pairs with pointers: once everything is a reference, the system can track which values are still reachable and recycle the rest.",
+      "e": "A cleaner who throws out any box that no name tag points to."
+     },
+     {
+      "t": "Symbols compare by address",
+      "l": "A symbol is a name stored once, so checking if two symbols match is a single pointer comparison instead of reading letter by letter.",
+      "q": "Symbols differ from strings in that you can test equality by comparing a pointer.",
+      "p": "Idea 7",
+      "e": "Checking if two people hold the same membership card number instead of comparing their full names character by character."
+     },
+     {
+      "t": "The programmer thinks in references, not storage",
+      "l": "With pointers, automatic cleanup and symbols, the programmer works with values and names while the system handles where they live.",
+      "b": "Pointer variables make values cheap to share. Garbage collection removes the danger of sharing, since nothing has to be freed by hand. Symbols make names themselves into fast, shareable values. Memory stops being the programmer's daily chore.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Everything is an expression",
+    "l": "A Lisp program is a tree of expressions that each give back a value, with no separate class of statements that give back nothing.",
+    "b": "An *expression* produces a value, like 2 + 3. A *statement* just does something, like a line that sets a variable. Fortran and most languages after it keep these apart. Lisp does not.",
+    "c": [
+     {
+      "t": "Punched cards made statements natural",
+      "l": "Fortran was written one line per card, lines could not nest, so only math needed to return values.",
+      "b": "If no line can sit inside another, nothing is ever waiting for a line's result. Giving non-math lines a value would have been pointless.",
+      "q": "there was no point in making anything else return a value, because there could not be anything waiting for it.",
+      "p": "Idea 6"
+     },
+     {
+      "t": "The split outlived its reason",
+      "l": "Once languages allowed nesting, the expression versus statement split was no longer needed, but it had already spread everywhere.",
+      "b": "Block-structured languages, where code can sit inside other code, removed the cause. The habit stayed anyway, passing from Fortran to Algol and to the descendants of both.",
+      "q": "This limitation went away with the arrival of block-structured languages, but by then it was too late.",
+      "p": "Idea 6"
+     },
+     {
+      "t": "Expressions compose any way you like",
+      "l": "When everything returns a value, any piece of code can sit inside any other piece.",
+      "b": "Graham shows it in Arc. You can write (if foo (= x 1) (= x 2)), putting the assignment inside the choice. Or you can write (= x (if foo 1 2)), putting the choice inside the assignment. Both work because the if itself has a value.",
+      "q": "When a language is made entirely of expressions, you can compose expressions however you want.",
+      "p": "Idea 6",
+      "e": "Writing price = (if member then 8 else 10) in one line, instead of an if block that sets price in two places."
+     },
+     {
+      "t": "A hardware habit froze into design",
+      "l": "The expression versus statement split shows how a constraint of old machines became a permanent rule that Lisp never had.",
+      "b": "Cards forced lines. Lines forced the split. Later languages kept the split after the cards were gone. Lisp, which never had the constraint, never needed the rule, and gets free composition as a result.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Code is data, and the language never closes",
+    "l": "Lisp writes programs as trees of symbols and lets you read, compile and run code at any moment, which together make macros possible.",
+    "c": [
+     {
+      "t": "Code written as trees of symbols",
+      "l": "Lisp programs are written in the same nested-list form as Lisp data, so a program can hold and inspect other programs.",
+      "b": "Each parenthesized group is a branch of a tree, and its leaves are symbols. Because this is also how Lisp stores ordinary data, code can be built, taken apart and rearranged by code. This is idea 8.",
+      "e": "(+ 1 2) is both an instruction to add and a list of three items: the symbol +, then 1, then 2."
+     },
+     {
+      "t": "Read, compile and run at any time",
+      "l": "In Lisp, reading code, compiling it and running it are not separate phases, so each can happen during the others.",
+      "b": "Most languages have strict stages: the text is read, then compiled, then run, and the full language only exists at the last stage. Lisp keeps the whole language available throughout. Graham names four things this unlocks.",
+      "q": "There is no real distinction between read-time, compile-time, and runtime.",
+      "p": "Idea 9",
+      "c": [
+       {
+        "t": "Running while reading reshapes syntax",
+        "l": "Code that runs while the program is being read lets users change how Lisp's own notation is understood."
+       },
+       {
+        "t": "Running while compiling makes macros",
+        "l": "Code that runs during compilation can rewrite other code before it is compiled, which is what a macro is."
+       },
+       {
+        "t": "Compiling while running makes an extension language",
+        "l": "Compiling new code inside a running program lets Lisp serve as the add-on language of programs like the Emacs editor.",
+        "e": "An Emacs user writing a new command and using it at once, without restarting the editor."
+       },
+       {
+        "t": "Reading while running lets programs talk",
+        "l": "Reading code at runtime lets programs send each other data as Lisp expressions, an idea later rebuilt as XML.",
+        "b": "An *s-expression* is Lisp's nested-parentheses format. A program can read one from another program and get structured data immediately.",
+        "q": "reading at runtime enables programs to communicate using s-expressions, an idea recently reinvented as XML.",
+        "p": "Idea 9"
+       },
+       {
+        "t": "No stage is locked away",
+        "l": "Every stage of a program's life can use the full language, so each stage becomes something the programmer can customize.",
+        "b": "Syntax, compilation, extension and communication are four faces of one fact: the language is never closed off.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Macros: programs that write programs",
+      "l": "Code as trees plus a language always available means Lisp can write and transform its own code before running it.",
+      "b": "The tree notation gives code a form other code can handle. The always-available language gives code a moment to do that handling, at compile time. Together they produce macros, which let programmers add new constructs to the language itself.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The mainstream catches up one idea at a time",
+    "l": "Popular languages have absorbed Lisp's ideas roughly in order, with the last ones still missing.",
+    "c": [
+     {
+      "t": "Ideas 1 to 5 are now standard",
+      "l": "Conditionals, function values, recursion, pointer variables and garbage collection are found in most modern languages.",
+      "e": "Python, JavaScript and Java all let you store functions in variables and never ask you to free memory by hand."
+     },
+     {
+      "t": "Expressions and symbols are arriving",
+      "l": "Treating everything as an expression is starting to show up in the mainstream, and Python has a form of symbols without syntax for them."
+     },
+     {
+      "t": "Code as trees stays Lisp's alone",
+      "l": "The tree-of-symbols notation, the key to macros, has not been adopted by any other language.",
+      "c": [
+       {
+        "t": "It needs the parentheses",
+        "l": "Writing code as trees seems to require Lisp's parentheses, or a notation just as unpopular."
+       },
+       {
+        "t": "Adding it turns your language into a Lisp",
+        "l": "Graham jokes that a language gaining this last feature stops being new and becomes just another Lisp dialect.",
+        "q": "if you add that final increment of power, you can no longer claim to have invented a new language, but only to have designed a new dialect of Lisp",
+        "p": "Convergence paragraph"
+       },
+       {
+        "t": "The final step is the defining one",
+        "l": "The one feature others lack is exactly what would make them Lisp, so the gap holds by definition as much as by taste.",
+        "b": "Ugly syntax keeps designers away, and even a designer who accepts it ends up rebuilding Lisp. Either way the last idea stays at home.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Convergence stops just short of macros",
+      "l": "The adoption pattern shows the mainstream taking Lisp's ideas in turn and stalling at the one that makes code into data.",
+      "b": "The early ideas spread widely, the middle ones are arriving, and the deepest pair remains unique. The direction of travel is clear even though the trip is unfinished.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Ideas from math outlast ideas from hardware",
+    "l": "Lisp's features last because they came from trying to describe computation itself, while other languages' choices came from old machines.",
+    "b": "Each part feeds this. Conditionals replaced a hardware jump. Statements were a leftover of punched cards. Function values, pointers and the open language came from thinking about computing in the abstract. Languages that started from hardware keep shedding those choices and moving toward the ones that started from math.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Other languages' quirks were expedients",
+      "l": "Most features Lisp differs from were quick fixes shaped by 1950s hardware, not principled choices.",
+      "b": "Comparing Lisp to them is useful for today's programmers, Graham says, but it describes Lisp backwards.",
+      "q": "it's strange to describe Lisp in terms of its variation from the random expedients other languages adopted.",
+      "p": "Final paragraph"
+     },
+     {
+      "t": "Lisp came from axiomatizing computation",
+      "l": "McCarthy wasn't fixing Fortran, he was trying to write down the basic rules of computation, and Lisp fell out of that.",
+      "b": "To *axiomatize* something is to state the smallest set of basic rules everything else follows from, as geometry does with a few axioms.",
+      "q": "Lisp wasn't designed to fix the mistakes in Fortran; it came about more as the byproduct of an attempt to axiomatize computation.",
+      "p": "Final paragraph"
+     },
+     {
+      "t": "Principles win as constraints fade",
+      "l": "As hardware limits disappear, the choices they forced lose their reason, and the language built from principles is what remains.",
+      "b": "Expedients only make sense while their cause exists. A language derived from the nature of computation has no such expiry date, which is why the mainstream keeps arriving where Lisp started.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

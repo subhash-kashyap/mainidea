@@ -1,0 +1,225 @@
+{
+ "slug": "pg-pgh",
+ "title": "How to Make Pittsburgh a Startup Hub",
+ "author": "Paul Graham",
+ "year": "2016",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Text of a talk given at Opt412, published as an essay on paulgraham.com in April 2016. It has no page numbers, so p names the part of the talk a quote comes from.",
+  "url": "https://paulgraham.com/pgh.html"
+ },
+ "tree": {
+  "t": "Pittsburgh becomes a startup hub by being more itself",
+  "l": "Pittsburgh can grow into a startup hub by doing even more of what already makes it a good place for young people to live.",
+  "b": "Graham's argument runs in a chain. Startups are made of people in their late twenties. Those people go to cities that are cheap, full of character, walkable, tolerant, and near a great university. Pittsburgh already has most of these things.\n\nThe one thing it lacks is investors. Graham thinks that gap matters less than it used to, and that it fills in slowly once startups start to stay.\n\nSo the advice is not to bolt on a tech strategy. It is to double down on the city's own strengths.",
+  "q": "If Pittsburgh's path to becoming a startup hub is to be even more itself, then it has a good chance of succeeding.",
+  "p": "Closing",
+  "c": [
+   {
+    "t": "A hometown that stopped losing its young",
+    "l": "Graham grew up near Pittsburgh while it was declining, and came back to find young people moving in.",
+    "k": "context",
+    "b": "Graham lived in Monroeville from 1968 to 1984. Over those years the city was in free fall: people were leaving for the suburbs, and the steel and nuclear industries were dying. He now lives in Silicon Valley, so he knows both places.\n\nHe expected to give a gloomy talk about what Pittsburgh *could* do. A New York Times food section article, \"Pittsburgh's Youth-Driven Food Boom,\" changed his mind and made the talk optimistic.",
+    "q": "When I was a kid, this was a place young people left. Now it's a place that attracts them.",
+    "p": "Opening"
+   },
+   {
+    "t": "Startups follow people in their twenties",
+    "l": "A city can only become a startup hub if people aged 25 to 29 want to live there.",
+    "c": [
+     {
+      "t": "Startups are made of twenty-somethings",
+      "l": "The typical person working at a startup is between 25 and 29 years old.",
+      "q": "Startups are made of people, and the average age of the people in a typical startup is right in that 25 to 29 bracket.",
+      "p": "Opening"
+     },
+     {
+      "t": "The talent war moved the Valley to the city",
+      "l": "Founders moved from the suburbs into San Francisco because that is where the young programmers wanted to live.",
+      "b": "Google and Facebook sit on the suburban peninsula, but the next generation of big winners is in San Francisco. Graham knows founders who would rather have lived down in the Valley. They moved to the city anyway, because staying put meant losing the fight to hire programmers.",
+      "e": "A founder who loves a quiet suburban house still rents an office downtown, because that is the only way to hire good engineers."
+     },
+     {
+      "t": "Pittsburgh already has a toehold",
+      "l": "Pittsburgh has slightly more 25 to 29 year olds than the national average, and that small lead is a start.",
+      "b": "People aged 25 to 29 now make up 7.6 percent of Pittsburgh, up from 7 percent a decade earlier. The national figure is 6.8 percent. In a city of 306,000 people, that gap means about 2,500 extra young adults, the population of a small town.\n\nTo Graham the trend felt like a startup's growth graph beginning to creep up off the x axis."
+     },
+     {
+      "t": "Being a youth magnet comes first",
+      "l": "Drawing young adults is the precondition for everything else, and Pittsburgh has started to do it.",
+      "k": "join",
+      "b": "Startups need young workers. The talent war shows that founders will follow those workers wherever they choose to live. Pittsburgh's rising share of 25 to 29 year olds means it is already winning a little of that contest. The task is to widen the lead."
+     }
+    ]
+   },
+   {
+    "t": "Be a cheap place people want to live",
+    "l": "Lots of places are cheap, so Pittsburgh's real advantage is being cheap and also worth living in.",
+    "c": [
+     {
+      "t": "Little restaurants give a city a soul",
+      "l": "Independent restaurants and cafes give a city its personality, so the city should help them open.",
+      "b": "Picture a street in Paris: little restaurants and cafes. Picture a dreary exurb: Starbucks, McDonald's, Pizza Hut. As Gertrude Stein said, *there is no there there*. You could be anywhere.\n\nGraham's first concrete advice is to treat the people opening these places as the city's users, ask them what they need, and give them things like a fast permit process.",
+      "q": "These independent restaurants and cafes are not just feeding people. They're making there be a there here.",
+      "p": "On restaurants",
+      "e": "A city that lets a new cafe get its permits in weeks rather than months ends up with more cafes."
+     },
+     {
+      "t": "Once-rich cities have palaces for cheap",
+      "l": "Places that were rich and later became poor offer grand old buildings at low prices, so the city should protect them.",
+      "b": "A place that has always been rich is nice but too expensive. A place that has always been poor is cheap but grim. Pittsburgh got rich about a hundred years ago and built big, solid buildings. Those buildings are part of what draws young people now.\n\nWhen a city starts to recover, developers race to knock the old buildings down. Graham says to stop them. Big real estate projects subtract personality, and in his view a city cannot be too strict about historic preservation.",
+      "q": "But if a place was once rich and then got poor, you can find palaces for cheap.",
+      "p": "On buildings"
+     },
+     {
+      "t": "Bet everything on walking and bikes",
+      "l": "Pittsburgh was built before cars, so it should try to become the most bike and pedestrian friendly city in the country.",
+      "b": "Like San Francisco and New York, Pittsburgh is compact. Young adults would rather walk, cycle or take transit than drive. Graham thinks this is not a fad. They have found a better way to live.\n\nThere is no real downside. Nobody has ever read a headline about a city ruined by becoming too bicycle-friendly. And young people who do leave for jobs elsewhere will leave with regret.",
+      "q": "The beards will go, but not the bikes.",
+      "p": "On density"
+     },
+     {
+      "t": "Character, not cheapness, is the draw",
+      "l": "Cafes, old buildings and walkable streets together make Pittsburgh a cheap place you would actually choose.",
+      "k": "join",
+      "b": "Cheap housing is the prime mover, but cheap alone is not enough. The cafes make the streets lively, the old buildings make the city feel grand, and the density lets you enjoy all of it on foot. Together they turn low rent into a reason to move. With preservation and walkability, Graham thinks a city can hardly go too far.",
+      "q": "What's special about Pittsburgh is not that it's cheap, but that it's a cheap place you'd actually want to live.",
+      "p": "On housing"
+     }
+    ]
+   },
+   {
+    "t": "The university's job is to be the best",
+    "l": "Carnegie Mellon helps most by being the world's best research university and then staying out of founders' way.",
+    "c": [
+     {
+      "t": "A top university is a talent magnet",
+      "l": "If CMU were clearly the best university anywhere, ambitious people from all over the world would move to Pittsburgh.",
+      "b": "Some ambitious people insist on going to the best place, wherever it is. If CMU were that place and everyone knew it, they would all come. Graham pictures kids in Kazakhstan dreaming of one day living in Pittsburgh.\n\nHe says pulling in talent is practically the only contribution a university can make to a startup hub."
+     },
+     {
+      "t": "Innovation programs aim at the wrong target",
+      "l": "Programs with \"innovation\" and \"entrepreneurship\" in their names usually disappoint, because you can't aim straight at those things.",
+      "b": "You get innovation by chasing something concrete. And you learn entrepreneurship by doing it, which you can't do in school. Graham compares this to telling people that the way to lose weight is to eat less: it's true, but administrators don't want to hear it.",
+      "q": "The way to get innovation is not to aim for innovation but to aim for something more specific, like better batteries or better 3D printing.",
+      "p": "On universities"
+     },
+     {
+      "t": "Startups grow from side projects",
+      "l": "Successful startups usually begin as a side project between a couple of founders, so universities should bring people together and then get out of the way.",
+      "b": "Getting out of the way means concrete policies:\n\n- don't claim ownership of the intellectual property students and faculty create\n- be generous about deferred admission and leaves of absence",
+      "e": "A student who builds an app in their dorm can take a semester off to run it without losing their place or the rights to their work."
+     },
+     {
+      "t": "Harvard's Reading Period bred giants",
+      "l": "Microsoft and Facebook were both started during Harvard's free study days before exams.",
+      "b": "Harvard used to hold fall exams after Christmas, with a \"Reading Period\" of about 11 days in January. Students were all on campus but had nothing they were required to do. That is ideal ground for side projects.\n\nHarvard has since moved exams before Christmas and cut Reading Period to 7 days. Weighted by market value, Graham says, the evidence suggests the best thing a university can do for startups is literally nothing.",
+      "q": "Microsoft and Facebook have something in common that few people realize: they were both started during Reading Period.",
+      "p": "On universities"
+     },
+     {
+      "t": "Hipsters plus a great university",
+      "l": "Pittsburgh's cafes combined with CMU give it what Portland lacks: young people who talk about serious technology.",
+      "k": "join",
+      "b": "Cool neighborhoods alone would make Pittsburgh the next Portland. Add a first-rate research university and you are close to San Francisco. Pittsburgh even beats San Francisco on one point: CMU is downtown, while Stanford and Berkeley are out in the suburbs.",
+      "q": "It means you have hipsters drinking lattes while talking about distributed systems.",
+      "p": "On CMU"
+     }
+    ]
+   },
+   {
+    "t": "Tolerate all strangeness",
+    "l": "A startup hub has to be socially liberal, because startups are strange and you can't pick which strangeness to allow.",
+    "c": [
+     {
+      "t": "Startup strangeness can't be filtered",
+      "l": "The odd ideas that become big startups are mixed in with all the other odd ideas, so a city has to accept every kind.",
+      "b": "Nobody can tell in advance which weird projects will turn into big companies. A city that only tolerates the respectable kinds of weirdness will lose the valuable kinds too. Graham says this rules out big chunks of the US.",
+      "q": "A city has to tolerate strangeness to be a home for startups, because startups are so strange.",
+      "p": "On culture"
+     },
+     {
+      "t": "Immigrant roots made people get along",
+      "l": "Pittsburgh was built by people from many countries, so getting along was the only way to live.",
+      "b": "In Graham's childhood, people in Monroeville called themselves Italian, Serbian or Ukrainian rather than American. A century earlier, people were pouring in from twenty different countries at once.",
+      "q": "Tolerance was the only option.",
+      "p": "On culture"
+     },
+     {
+      "t": "Pittsburgh was Silicon Valley once",
+      "l": "Pittsburgh used to be where people built new things, and that same spirit, tolerant and practical, is what startups need.",
+      "b": "Graham describes both old Pittsburgh and Silicon Valley as tolerant and pragmatic. He says that is no coincidence. The things people build have changed, but the mindset needed to build them has not.",
+      "q": "Pittsburgh was the Silicon Valley of its time. This was a city where people built new things.",
+      "p": "On culture"
+     },
+     {
+      "t": "Welcoming oddballs is a return to roots",
+      "l": "Embracing even annoying hipsters is, for Pittsburgh, a conservative choice, because tolerance is how the city began.",
+      "k": "join",
+      "b": "Startups need a city that accepts strangeness. Pittsburgh's immigrant past made tolerance a habit, and its industrial past made it a builders' town. So welcoming latte-swilling hipsters, even to the level of wacko Californians, is not a break with tradition. It brings the city back to it."
+     }
+    ]
+   },
+   {
+    "t": "Investors are missing but matter less",
+    "l": "Pittsburgh has few investors, but new trends mean startups need local money less than before.",
+    "c": [
+     {
+      "t": "Investor communities grow slowly",
+      "l": "Investors gather in a city over decades or because they love money, and cheap housing does nothing to attract them.",
+      "b": "Silicon Valley has many investors because it has had 50 years to grow them. New York has many because it is full of people who like money and quickly spot new ways to make it. Pittsburgh has neither, so any investor community there will grow the way the Valley's did: slowly and organically.",
+      "q": "And the cheap housing that draws other people here has no effect on investors.",
+      "p": "On investors"
+     },
+     {
+      "t": "Three trends shrink the funding gap",
+      "l": "Cheap startups, crowdfunding and programs like Y Combinator let founders get going without local investors.",
+      "b": "- Startups keep getting cheaper to start, so they need less outside money.\n- Sites like Kickstarter let a startup reach revenue sooner, from anywhere.\n- Programs like Y Combinator let a startup from anywhere spend 3 months away, raise funding, and then return home if it wants.",
+      "e": "A Pittsburgh team can raise money for its first product on Kickstarter without ever meeting a local investor."
+     },
+     {
+      "t": "Startups that stay create investors",
+      "l": "If more startups stay and succeed, some founders become investors, which makes still more startups stay.",
+      "k": "join",
+      "b": "Pittsburgh can't import an investor class quickly, but it no longer needs one to get started. Make the city great for startups and more of them will stick. Some will succeed, some of their founders will start investing, and that draws more startups in turn. The missing piece fills itself in over time."
+     }
+    ]
+   },
+   {
+    "t": "A slow path that costs nothing",
+    "l": "The route is long, but every step also makes Pittsburgh better to live in today, so the city has nothing to lose.",
+    "k": "join",
+    "b": "Each part feeds this one. Young people are the fuel. Character and cheapness draw them. CMU adds technical depth. Tolerance lets strange projects survive. Investors arrive last, through the startups that stay. None of it asks Pittsburgh to become something else.",
+    "c": [
+     {
+      "t": "Slow, but at least a path",
+      "l": "Becoming a hub will take a long time, but most cities don't have any realistic route at all.",
+      "q": "This is not a fast path to becoming a startup hub. But it is at least a path, which is something few other cities have.",
+      "p": "Closing"
+     },
+     {
+      "t": "Every step helps residents now",
+      "l": "Each piece of advice is something that already makes Pittsburgh pleasant, so there is no painful sacrifice involved.",
+      "b": "Graham's list:\n\n- encourage local restaurants\n- save old buildings\n- take advantage of density\n- make CMU the best\n- promote tolerance\n\nAll of these improve life for people who live there today, whether or not a single startup appears.",
+      "q": "These are the things that make Pittsburgh good to live in now. All I'm saying is that you should do even more of them.",
+      "p": "Closing"
+     },
+     {
+      "t": "Best odds of any city its size",
+      "l": "Because Pittsburgh only has to become more like itself, it probably has a better chance than any similar city.",
+      "k": "join",
+      "b": "There is a real path, and it requires no sacrifice. Together those make Pittsburgh's odds unusually good. The effort and the wait are real, but the direction is one the city would want to go anyway.",
+      "q": "It will take some effort, and a lot of time, but if any city can do it, Pittsburgh can.",
+      "p": "Closing"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

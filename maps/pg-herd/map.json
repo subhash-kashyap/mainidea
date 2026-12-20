@@ -1,0 +1,253 @@
+{
+ "slug": "pg-herd",
+ "title": "Investor Herd Dynamics",
+ "author": "Paul Graham",
+ "year": "2013",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, August 2013. No page numbers; quotes are cited by paragraph of the main text (para. 1 to 11) or by endnote.",
+  "url": "https://paulgraham.com/herd.html"
+ },
+ "tree": {
+  "t": "Investors follow investors, so interest snowballs",
+  "l": "What investors think of a startup depends mostly on what other investors think, so interest either piles up fast or stays stuck at zero.",
+  "b": "Graham's claim is that fundraising is shaped by a **herd force**. Each investor who says yes makes the next one more likely to say yes. That feedback loop is a recipe for *exponential growth*: one becomes two, two becomes four.\n\nHe is not teaching founders to start a stampede. He wants them to understand the force well enough not to be surprised by it, not to mistake it for proof of quality, and not to be crushed by how slow it is at the start.",
+  "q": "The biggest component in most investors' opinion of you is the opinion of other investors.",
+  "p": "para. 1",
+  "e": "A restaurant with a queue outside gets more customers, partly because people assume the queue means the food is good.",
+  "c": [
+   {
+    "t": "Written to explain, not to teach tricks",
+    "l": "Graham wrote this as head of Y Combinator, a startup funder, to show founders a force he saw at work in nearly every fundraise.",
+    "k": "context",
+    "b": "By 2013 Graham had watched hundreds of Y Combinator startups raise money. He had seen founders hear stories about investor stampedes and decide that causing one was the goal. The essay is his correction: describe the mechanism plainly, so founders understand it rather than chase it."
+   },
+   {
+    "t": "A stampede is not a sign of success",
+    "l": "Startups that investors rush to fund often fail, and many great companies were only mildly popular with investors at first.",
+    "b": "Inexperienced founders hear about hot startups that investors fought over and conclude that being fought over is what success looks like. Graham says the two barely go together.",
+    "q": "But actually the two are not that highly correlated.",
+    "p": "para. 2",
+    "c": [
+     {
+      "t": "Hot startups often flame out",
+      "l": "Many startups that caused investor stampedes later collapsed, some partly because of the stampede itself.",
+      "b": "A rush of money can hurt. It can push the price too high, raise expectations the company can't meet, or let founders believe the hype instead of fixing the product."
+     },
+     {
+      "t": "Great startups often start lukewarm",
+      "l": "Lots of very successful companies were only moderately popular the first time they raised money.",
+      "b": "Early investor enthusiasm measures how the herd moved that week, not how good the company will become. A slow first round says little about the long run."
+     },
+     {
+      "t": "Understand the force so it can't surprise you",
+      "l": "Since popularity and quality are different things, the useful goal is to know how the herd moves, not to make it run.",
+      "k": "join",
+      "b": "Stampedes that fail and quiet starts that succeed together show that investor heat is a separate force from company quality. That force is always present to some degree and can produce strange situations. Knowing it is a defence, not a weapon.",
+      "q": "If you understand them, you can at least avoid being surprised.",
+      "p": "para. 3"
+     }
+    ]
+   },
+   {
+    "t": "Four reasons offers attract more offers",
+    "l": "Graham lists four separate reasons why one investor's yes makes the next yes more likely.",
+    "b": "Some of these reasons are rational and some are not. That mix is what makes the herd force strong: even investors who think for themselves get pulled along by it.",
+    "c": [
+     {
+      "t": "Raised money makes you a safer bet",
+      "l": "Once a startup has money in the bank it really is less likely to die, so it really is a better investment.",
+      "b": "This is the most rational of the four reasons. Money buys time, and time lowers the risk of running out before the product works.",
+      "q": "Raising money decreases the risk of failure.",
+      "p": "para. 4",
+      "c": [
+       {
+        "t": "The company is literally worth more",
+        "l": "After raising a million dollars, a company is worth at least a million more, because it is the same company plus the cash.",
+        "b": "An accountant might object if the money came as *convertible debt* (a loan that later turns into shares). Graham says that in practice such money works almost exactly like money from selling shares outright.",
+        "q": "After you raise the first million dollars, the company is at least a million dollars more valuable",
+        "p": "para. 4"
+       },
+       {
+        "t": "Early investors earned a better price",
+        "l": "Whoever invested when the company had no money took more risk, so they deserve higher returns than those who come later.",
+        "b": "Risk and reward should match. The first investor bet on a company that could easily have run dry. A later investor bets on one with a cushion."
+       },
+       {
+        "t": "Raising your price later is justified",
+        "l": "Because the company is safer and worth more after each check, founders are right to ask later investors for a higher valuation.",
+        "k": "join",
+        "b": "Lower risk plus the fairness owed to early backers adds up to a clear case. The *valuation* (the price per slice of the company) should rise as money comes in. Later investors hate this, but the logic holds."
+       }
+      ]
+     },
+     {
+      "t": "Success shows up in your confidence",
+      "l": "Founders who are raising money well grow more confident, and investors, who are good at reading people, notice at once.",
+      "b": "Investors judge the company largely by judging the founders. Founders are often amazed at how fast word gets around that a round is going well. Graham thinks the main leak is the founders themselves. Most can't keep a poker face, and here that works for them.",
+      "q": "When fundraising is going well, investors are quick to sense it in your increased confidence.",
+      "p": "para. 6"
+     },
+     {
+      "t": "Investors can't judge, so they copy",
+      "l": "Judging startups is so hard that mediocre investors simply assume others must know something they don't.",
+      "b": "Graham calls this the most important reason of the four. It is not about the startup at all. It is about the limits of the people judging it.",
+      "q": "The mediocre ones might as well be flipping coins.",
+      "p": "para. 7",
+      "c": [
+       {
+        "t": "Even the best find judging hard",
+        "l": "Predicting which young company will succeed is hard for top investors and close to guessing for average ones.",
+        "b": "An early startup has little track record, a product that may change, and a market that may not exist yet. There is very little solid ground to judge from."
+       },
+       {
+        "t": "A crowd looks like a reason",
+        "l": "When an unsure investor sees many others wanting in, they take the crowd itself as proof the startup is good.",
+        "b": "Lacking their own way to tell, mediocre investors borrow other people's judgment. The number of interested investors becomes the evidence, standing in for any real look at the company.",
+        "q": "So when mediocre investors see that lots of other people want to invest in you, they assume there must be a reason.",
+        "p": "para. 7"
+       },
+       {
+        "t": "Copying creates the hot deal",
+        "l": "Because each newcomer treats the crowd as evidence, the crowd keeps growing until a startup has more interest than it can handle.",
+        "k": "join",
+        "b": "Weak judgment plus the habit of reading a crowd as proof produces what Silicon Valley calls the **hot deal**. Each investor who joins makes the crowd bigger, which convinces more investors, which makes it bigger still."
+       }
+      ]
+     },
+     {
+      "t": "Good investors feel a deadline",
+      "l": "The best investors ignore the crowd's opinion, but a rival's coming offer still forces them to decide before the deal is gone.",
+      "b": "Good investors don't average their judgment with other people's, because that would water it down. Still, if one firm gets close to an offer, other firms, even good ones, may make up their minds sooner so they don't lose the chance.",
+      "q": "It would only dilute their own judgment to average it together with other people's.",
+      "p": "para. 8"
+     },
+     {
+      "t": "Rational and irrational pulls feed one loop",
+      "l": "Real safety, visible confidence, copying and time pressure all push the same way, so each yes makes the next one easier.",
+      "k": "join",
+      "b": "The four reasons stack:\n\n- Money in the bank makes the company truly safer.\n- That success lifts the founders' confidence, which investors read.\n- Unsure investors copy the crowd.\n- Even careful investors are rushed by rivals.\n\nTogether they explain why interest grows exponentially once it starts, and why it can run far ahead of the company's actual quality."
+     }
+    ]
+   },
+   {
+    "t": "Use the herd force only with honesty",
+    "l": "Founders can let the herd force work for them, but only by telling the truth and keeping other investors' secrets.",
+    "b": "Investors are touchy and alert to manipulation. Graham's advice comes down to taking the advantages that come from plain facts and refusing the ones that need bluffing.",
+    "c": [
+     {
+      "t": "Raising your price can cost investors",
+      "l": "Later investors get so angry when the price goes up that some walk away, even when that hurts them.",
+      "b": "The main emotion Graham has seen in investors is indignation. It is strong enough to make them act against their own interest. So only raise the price on an investor you can afford to lose.",
+      "q": "Only raise the price on an investor you're comfortable with losing, because some will angrily refuse.",
+      "p": "para. 5",
+      "e": "One investor turned down a $5 million valuation cap because a friend had gotten in at $3 million, then later invested at a $15 million cap."
+     },
+     {
+      "t": "Telling the truth about rivals is fair",
+      "l": "If another offer is really getting close, you may tell the investor you prefer, because that is a fact, not a trick.",
+      "b": "Founders are often tempted to invent pressure. Graham says the line is honesty.",
+      "q": "But you're safe so long as you're telling the truth.",
+      "p": "para. 9",
+      "c": [
+       {
+        "t": "Exaggeration gets caught",
+        "l": "Investors are so used to founders inventing urgency that they spot it easily, and they may overreact to it.",
+        "b": "Founders try this constantly, so investors are very sensitive to it, perhaps too sensitive. Unless you are truly expert at negotiation, don't bluff.",
+        "q": "Unless you're a wizard at negotiation (and if you're not sure, you're not)",
+        "p": "para. 9"
+       },
+       {
+        "t": "A real bind is worth sharing",
+        "l": "If you'd rather have investor A but B is close to an offer, you truly can't turn B down while A is undecided.",
+        "b": "Saying so to A involves no manipulation. It describes your actual situation, and it gives A a real reason to decide."
+       },
+       {
+        "t": "Honest urgency is the only safe urgency",
+        "l": "Since bluffs get caught and real binds are legitimate, the safe move is to report true pressure and never invent it.",
+        "k": "join",
+        "b": "Detected exaggeration damages you. Truthful reporting moves things along. Together they turn the deadline effect into something a founder can use without risk."
+       }
+      ]
+     },
+     {
+      "t": "Never name the other firms",
+      "l": "Tell an investor that others are interested if it's true, but don't say who they are.",
+      "q": "VCs will sometimes ask which other VCs you're talking to, but you should never tell them.",
+      "p": "para. 10",
+      "c": [
+       {
+        "t": "Angels share more than VCs",
+        "l": "Angel investors, who invest their own money, cooperate with each other more, so naming other angels is sometimes fine.",
+        "b": "Venture capital firms compete closely and guard their deal flow. Angels often invest together and swap notes, so the same secrecy matters less there."
+       },
+       {
+        "t": "Turn their privacy back on them",
+        "l": "If a VC asks, point out that they wouldn't want you discussing their talks with other firms either.",
+        "b": "This gives a reason the investor can't easily argue with. You are protecting every firm, including theirs. If they still push, say you are new to fundraising and want to be careful.",
+        "q": "point out that you're inexperienced at fundraising, which is always a safe card to play",
+        "p": "para. 10"
+       },
+       {
+        "t": "Pushiness is a warning sign",
+        "l": "An investor who presses hard to learn about your other talks may be someone you don't want backing you.",
+        "q": "is this someone you want as an investor?",
+        "p": "Note 3"
+       },
+       {
+        "t": "Discretion protects you and screens them",
+        "l": "Keeping names private keeps your bargaining position and shows you which investors respect limits.",
+        "k": "join",
+        "b": "Different norms for angels and VCs, a polite way to say no, and a test of character in how investors react combine into one habit. Share the fact of interest, never the identities."
+       }
+      ]
+     },
+     {
+      "t": "Take only the leverage that's true",
+      "l": "Angry pricing reactions, honest deadlines and kept secrets all point to one rule: let real facts do the pushing.",
+      "k": "join",
+      "b": "Investors are emotional about price, alert to bluffs and curious about rivals. Each piece of advice handles one of these traits. Together they let a founder benefit from the herd force without manipulating it and getting burned."
+     }
+    ]
+   },
+   {
+    "t": "Get the first yes, then the herd moves",
+    "l": "Most startups first face the herd's quiet side, where no one commits, and that is the hard part to push through.",
+    "k": "join",
+    "b": "The same force that causes stampedes also keeps investors bunched together at a distance until someone moves. Few startups ever see a stampede, but nearly all start in this standoff. The four reasons explain why the first commitment is the hardest, and the honesty rules explain how to use the momentum once it comes.",
+    "q": "So don't be demoralized by how hard it is to get the first commitment, because much of the difficulty comes from this external force.",
+    "p": "para. 11",
+    "c": [
+     {
+      "t": "Everyone starts in a hole",
+      "l": "With no one else invested yet, a startup has none of the herd force working for it.",
+      "b": "If investors mostly follow other investors, then a company with zero investors has nothing for them to follow. The herd stays clumped together, watching."
+     },
+     {
+      "t": "The difficulty isn't about you",
+      "l": "Much of the early rejection comes from the herd force, not from what's wrong with your startup.",
+      "b": "Founders often read early refusals as a verdict on their idea. Graham says a large part of the resistance is structural. It would be there for almost any company at this stage."
+     },
+     {
+      "t": "The second yes is easier",
+      "l": "Once one investor commits, every herd effect starts working in your favor.",
+      "b": "The first check makes the company safer, lifts the founders' confidence, gives copiers something to copy and puts a clock on careful investors. All four reasons switch on at once.",
+      "q": "The second will be easier.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Persist through the slow start",
+      "l": "Knowing the early wall is an outside force, and that it breaks after one yes, is reason to keep going rather than lose heart.",
+      "k": "join",
+      "b": "A hole everyone starts in, a cause outside yourself and a second step that's easier add up to a practical attitude. Treat the first commitment as the main obstacle, don't take the early silence personally, and expect things to speed up once it's done."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

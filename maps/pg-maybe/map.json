@@ -1,0 +1,254 @@
+{
+ "slug": "pg-maybe",
+ "title": "Can You Buy a Silicon Valley? Maybe.",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Online essay, February 2009. It has no page numbers, so \"Section N\" counts the essay's parts as divided by its ___ breaks (Section 1 is the opening), and \"Note N\" is the numbered endnote.",
+  "url": "https://paulgraham.com/maybe.html"
+ },
+ "tree": {
+  "t": "A city could buy a startup hub",
+  "l": "For about what a football stadium costs, a pleasant city could pay a thousand startups to put down roots there and become a major rival to Silicon Valley.",
+  "b": "Graham asks whether a city can skip the slow, natural route to a Silicon Valley by paying for startups directly. His answer is a qualified yes.\n\nTwo things make it work. The money has to be large enough that startups stay, not just tiny seed checks. And the city has to borrow other people's judgment to choose which startups to fund. The rest of the essay covers the details: how to run a first test, how to structure the money, and which towns have a real chance.",
+  "q": "For the price of a football stadium, any town that was decent to live in could make itself one of the biggest startup hubs in the world.",
+  "p": "Section 2",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this after watching his own startup fund, Y Combinator, do almost nothing for Boston's startup scene.",
+    "k": "context",
+    "b": "Many cities look at Silicon Valley and wonder how to grow one of their own. Graham says the Valley grew the slow way: a first-rate university in a place where rich people want to live.\n\nY Combinator spent half of each year in Boston, yet it had almost no effect on the city. The founders it backed came from all over the world, and afterward they went wherever the next round of money was. That usually meant Silicon Valley. This experience shapes the whole essay."
+   },
+   {
+    "t": "Small seed checks can't hold startups",
+    "l": "Startups at the earliest stage can move anywhere, so a local seed fund doesn't make them stay local.",
+    "b": "Paying for startups in general is one problem. Paying for startups that stay in one particular city is a different and much more expensive problem.",
+    "q": "The seed funding business is not a regional business, because at that stage startups are mobile.",
+    "p": "Section 1",
+    "c": [
+     {
+      "t": "Early startups are just founders with laptops",
+      "l": "A brand new startup has no office, no staff and no ties, so moving costs it almost nothing.",
+      "q": "They're just a couple founders with laptops.",
+      "p": "Section 1",
+      "e": "Two programmers can fly from Ohio to California with everything their company owns in a backpack."
+     },
+     {
+      "t": "Local seed funds draw a national crowd",
+      "l": "People who set up a seed fund for their own region find that applicants come from everywhere, and the local startups apply to other funds as well.",
+      "b": "Founders sort themselves by quality, not by geography. The best startups go to the best funds wherever those funds are, so a regional fund ends up competing in a national market.",
+      "q": "the applicant pool gets partitioned by quality rather than geography.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Rules to stay attract bad startups",
+      "l": "If you require startups to stay put, only the desperate ones will take your money.",
+      "b": "Good startups will happily move to a new city to get funded. What they won't do is promise never to move the next time they need money. So a no-leaving clause works as a filter, and it keeps out exactly the startups you wanted.",
+      "q": "If your terms force startups to do things they don't want to, only the desperate ones will take your money.",
+      "p": "Section 1"
+     },
+     {
+      "t": "Only enough money makes them stay",
+      "l": "The one way to keep good startups in town is to give them so much that they never have to leave to raise more.",
+      "k": "join",
+      "b": "Startups are mobile, so geography alone won't hold them. Local funds draw outsiders and lose locals to rivals, and restrictions scare off the good founders. That leaves one lever, which is money: enough of it that a startup grows past the point where moving would tempt it.",
+      "q": "So the only way to get them to stay is to give them enough that they never need to leave.",
+      "p": "Section 1"
+     }
+    ]
+   },
+   {
+    "t": "A million per startup roots it",
+    "l": "Growing a startup until it no longer needs to move costs about half a million to a million dollars, and that's cheap for a city.",
+    "c": [
+     {
+      "t": "Rooted or too good to need moving",
+      "l": "A startup can turn down Silicon Valley money once it is settled in your town, or so successful that investors will fund it wherever it is.",
+      "b": "Getting a startup to that point takes at least several hundred thousand dollars, and around half a million on average. The form-building company Wufoo put down roots in Tampa on $118,000, but Graham calls that an extreme case.\n\nThat is at least 20 times what Y Combinator gave each startup, which was $15,000 to $20,000. So the idea that small seed checks could grow a local Silicon Valley really is too good to be true."
+     },
+     {
+      "t": "A billion buys a thousand startups",
+      "l": "At a million dollars each, a billion dollars would bring a thousand startups to town, probably enough for second place behind the Valley.",
+      "b": "Graham rounds up to a million per startup to be safe. Even at that price, the total is about what cities already spend on sports stadiums."
+     },
+     {
+      "t": "Hubs feed themselves once started",
+      "l": "Each new startup makes the next one easier to attract, until investors open local offices instead of luring companies away.",
+      "b": "Graham thinks a city could do this in about five years, within one mayor's term. Once a thousand startups are in town, venture capitalists (investors who fund startups with money pooled from others) stop pushing them to move to the Valley. They come to the city instead.",
+      "q": "You'd have started a self-sustaining chain reaction like the one that drives the Valley.",
+      "p": "Section 2"
+     },
+     {
+      "t": "A stadium's price for a lasting hub",
+      "l": "A one-time spend the size of a stadium could start a hub that keeps growing by itself.",
+      "k": "join",
+      "b": "Startups need a lot of money each before they stay. Multiply that by a thousand and the total still fits a city budget. Once the chain reaction starts, the city no longer has to pay for every new arrival. The hub sustains itself."
+     }
+    ]
+   },
+   {
+    "t": "Pick startups by borrowing expert judgment",
+    "l": "Choosing good startups is the hard part, and a city's best move is to copy the choices of top Silicon Valley angel investors.",
+    "c": [
+     {
+      "t": "Picking startups can't be hired",
+      "l": "Very few people can spot good startups, they aren't looking for jobs, and a government can't tell who they are.",
+      "b": "The skill is so hard to measure that if a city tried to hire someone for it, it would almost certainly hire the wrong person.",
+      "q": "Picking startups is a rare and valuable skill, and the handful of people who have it are not readily hireable.",
+      "p": "Section 3"
+     },
+     {
+      "t": "City-funded VC branches attract bad VCs",
+      "l": "If a city pays a venture fund to open a local office, only a fund that is bad at picking will take the deal.",
+      "b": "Every VC looks impressive to the people who give it money. Those backers are called limited partners, or LPs. The good and bad funds only differ in the half of the job outsiders can't see: choosing and advising startups.\n\nBad VCs also choose founders like themselves, people who present well but have no real substance. The LPs don't find out until they look at their returns.",
+      "q": "It's a case of the fake leading the fake.",
+      "p": "Note 2"
+     },
+     {
+      "t": "Local angels need a hub first",
+      "l": "The best pickers are angels who got rich from their own startups, but a city without startups has none, and it can't lure them in.",
+      "b": "An angel investor is a person who invests their own money in startups. This is a chicken and egg problem. Angels are rich by definition, so no incentive will make them move. Graham doubts that even becoming a tax haven would work, because the rich people it attracts aren't the kind who make good angels.",
+      "q": "If your city isn't already a startup hub, there won't be people there who got rich from startups.",
+      "p": "Section 3"
+     },
+     {
+      "t": "Poach the famous angels' portfolios",
+      "l": "List the most respected Silicon Valley angels, list the startups they've backed, and offer those startups a million dollars each to move.",
+      "b": "Many of the earlier stage companies would probably take the offer. Moving away from their original investors would hurt them a little, but the extra million dollars would give them far more runway, meaning more time before the money runs out."
+     },
+     {
+      "t": "Absurd but the best way to pick",
+      "l": "Copying outside experts' bets sounds ridiculous, yet it is probably the most efficient way a city can choose good startups.",
+      "k": "join",
+      "b": "The city can't hire pickers. Paid VC branches pick badly, and local angels don't exist yet. So the city borrows the judgment of angels who already proved themselves elsewhere, letting their bets do the choosing.",
+      "q": "Preposterous as this plan sounds, it's probably the most efficient way a city could select good startups.",
+      "p": "Section 3"
+     }
+    ]
+   },
+   {
+    "t": "Test it with thirty trusted startups",
+    "l": "Start with a cheap experiment: give 30 angel-backed startups a million dollars each to move, then see how they're doing after a year.",
+    "b": "As public spending goes, this is a small test. If the startups seem to be thriving, the city can scale up to importing startups in much larger numbers.",
+    "c": [
+     {
+      "t": "Thirty, not ten",
+      "l": "Startups need other startups around them, so a group that is too small will fail just because it is small.",
+      "b": "Thirty companies is enough to feel like a community. Cutting the test to ten to save money would doom it from the start.",
+      "q": "If you do this on too small a scale you'll just guarantee failure.",
+      "p": "Section 4"
+     },
+     {
+      "t": "No incubator warehouse",
+      "l": "Don't herd the startups into a renovated building, because real startups want their own offices.",
+      "q": "Real startups prefer to work in their own spaces.",
+      "p": "Section 4",
+      "e": "A city that turns an old factory into a shiny \"innovation center\" and requires every funded company to work there."
+     },
+     {
+      "t": "Handshakes beat rules with hackers",
+      "l": "Ask the founders for a simple promise to stay instead of writing legal restrictions, because hackers keep promises and try to beat rules.",
+      "b": "Most startup founders are hackers, meaning programmers who love to take systems apart. A gentlemen's agreement binds them more tightly than any contract does.",
+      "q": "If they shake your hand on a promise, they'll keep it. But show them a lock and their first thought is how to pick it.",
+      "p": "Section 4"
+     },
+     {
+      "t": "A rich individual could run it",
+      "l": "The 30-startup test doesn't need a government, and a successful private version would put real pressure on the city.",
+      "b": "Graham credits his friend Michael Keenan with this point."
+     },
+     {
+      "t": "A small, trusting pilot that can grow",
+      "l": "Run the test at a size that forms a community, on trust instead of restrictions, and scale up if it works.",
+      "k": "join",
+      "b": "Thirty startups gives them a community. Letting them choose their own offices and binding them only by a handshake keeps the good founders willing. A private backer could even go first. The result is a cheap, honest test of whether imported startups survive."
+     }
+    ]
+   },
+   {
+    "t": "Shape the money for politics",
+    "l": "The city shouldn't take ownership shares, but it can't just hand out cash either, so the money should be a special kind of loan.",
+    "c": [
+     {
+      "t": "Taking stock means valuing startups",
+      "l": "To take a share of a startup you must put a price on it, and pricing startups is just as hard as picking them.",
+      "b": "One price for everyone would be too low for some startups, who would say no. For others it would be too high, which could make their next funding round a \"down round\": raising money at a lower price than before, which looks bad.",
+      "q": "And since we're assuming we're doing this without being able to pick startups, we also have to assume we can't value them, since that's practically the same thing.",
+      "p": "Section 5"
+     },
+     {
+      "t": "Startups attract blame",
+      "l": "The press blames new companies for whatever their users do, so a city that owns pieces of startups will share that blame.",
+      "b": "The startups might build things later used for pornography, file-sharing, or unpopular opinions. Big established companies do questionable things too, but they rarely get blamed. Graham's advice is to launch the project together with your political opponents.",
+      "q": "You should probably sponsor this project jointly with your political opponents, so they can't use whatever the startups do as a club to beat you with.",
+      "p": "Section 5",
+      "e": "A murder by someone met on Facebook becomes a story about Facebook. A murder by someone met at a supermarket is just a story about a murder."
+     },
+     {
+      "t": "Debt that converts only in a huge round",
+      "l": "Make the money convertible debt that turns into shares only if the startup later raises a very large round, around $20 million.",
+      "k": "join",
+      "b": "Convertible debt is a loan that can later become ownership shares. This form avoids two problems. The city doesn't have to set prices or own a stake in whatever the startups do, yet it isn't simply giving public money away. Only a big success would make the city a shareholder."
+     }
+    ]
+   },
+   {
+    "t": "The town sets the odds",
+    "l": "The plan works best in cities that already feel like San Francisco, and it is an uphill fight elsewhere.",
+    "c": [
+     {
+      "t": "Portland easy, Detroit hard",
+      "l": "Some towns could become startup hubs easily and others would struggle, so a city must judge itself honestly first.",
+      "q": "So be honest with yourself about the sort of town you have before you try this.",
+      "p": "Section 6"
+     },
+     {
+      "t": "The San Francisco checklist",
+      "l": "Good weather, a lived-in downtown, a hip and tolerant reputation, nearby universities, walkable neighborhoods and a place where nerds feel at home all help.",
+      "b": "Each question asks whether the young technical people who start companies would want to live there. A city that has given up its center for the suburbs, or that sells itself on \"traditional values\", is working against itself."
+     },
+     {
+      "t": "Nicer towns pay less",
+      "l": "A city that fits the checklist might pull off the plan for less than a million dollars per startup.",
+      "k": "join",
+      "b": "Honest self-assessment tells you where you stand, and the checklist explains why. When founders already want to live somewhere, less money is needed to make them stay. Every way the town is attractive lowers the price."
+     }
+    ]
+   },
+   {
+    "t": "Will, not money, is what's missing",
+    "l": "Many cities could afford a real rival to Silicon Valley, so choosing a stadium instead is a choice they should have to explain.",
+    "k": "join",
+    "b": "Each branch of the argument lowers a barrier. Enough money roots startups, and a billion dollars buys a self-sustaining hub. Borrowed judgment solves the picking problem, and a 30-startup pilot tests the idea cheaply. Convertible debt handles the politics, and a livable town lowers the cost. What remains is whether a city wants to do it.",
+    "c": [
+     {
+      "t": "Almost no city will try",
+      "l": "Graham admits the chance that any city has the political will to do this is tiny.",
+      "b": "He says his aim was just to work out what it would take if one did. The plan is a thought experiment about cost, not a forecast."
+     },
+     {
+      "t": "The prize is within reach",
+      "l": "It is striking that so many cities could afford to become a serious startup hub at all.",
+      "b": "The organic route needs a great university and decades of growth. The paid route needs a stadium-sized budget and five years. That puts it within reach of many more places than people assume."
+     },
+     {
+      "t": "Ask them why the stadium",
+      "l": "Even if every city still builds the stadium, people can now ask what it gave up by doing so.",
+      "k": "join",
+      "b": "Few cities have the will, yet many could afford it. That gap turns every stadium decision into a missed chance someone can point to. The essay's final move is to give citizens that question.",
+      "q": "why did you choose to do that instead of becoming a serious rival to Silicon Valley?",
+      "p": "Section 6"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

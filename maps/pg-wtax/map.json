@@ -1,0 +1,134 @@
+{
+ "slug": "pg-wtax",
+ "title": "Modeling a Wealth Tax",
+ "author": "Paul Graham",
+ "year": "2020",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay, August 2020. The text has no page or section markers, so citations name the part of the essay the quote comes from.",
+  "url": "https://paulgraham.com/wtax.html"
+ },
+ "tree": {
+  "t": "A wealth tax compounds into a huge lifetime take",
+  "l": "A wealth tax hits the same assets every year, so even a rate of 1 or 2 percent ends up taking most of a successful founder's stock over a lifetime.",
+  "b": "Graham models what different wealth tax rates would do to a startup founder who gets rich in their twenties and then lives another 60 years.\n\nHis answer is that rates which sound tiny, like 1% or 2% a year, take somewhere between 40% and 70% of the founder's stock over that lifetime. A high starting threshold barely changes this. The cause is compounding: unlike income tax, a wealth tax keeps coming back to the same money.",
+  "q": "A wealth tax compounds.",
+  "p": "closing paragraph",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "In 2020 some politicians proposed adding a wealth tax on top of income and capital gains taxes, and Graham set out to see what that would mean in practice.",
+    "b": "A **wealth tax** is a yearly tax on everything you own, not on what you earn. The proposals were meant to come *in addition to* existing taxes on income and on **capital gains** (profit made when you sell an asset).\n\nGraham picks one concrete case to model: someone who starts a successful startup in their twenties and then lives for 60 more years. He asks how much of their stock the tax would consume over that span.",
+    "k": "context"
+   },
+   {
+    "t": "With no threshold, the math is simple",
+    "l": "If the tax applies to all your assets, you just multiply what you keep each year by itself 60 times.",
+    "b": "Without a threshold the tax hits every dollar from the start, so its effect can be worked out with one line of arithmetic. This is the clean baseline the rest of the essay builds on.",
+    "c": [
+     {
+      "t": "Each year you keep one minus the rate",
+      "l": "A 1% wealth tax leaves you 99% of your stock each year, and after 60 years that compounds down to about 55%.",
+      "b": "The government takes 1% of whatever you hold, every year. So you keep 0.99 of your shares in year one, 0.99 of that in year two, and so on.\n\nAfter 60 years the fraction left is 0.99 multiplied by itself 60 times, which is about 0.547. Over your lifetime the government ends up with roughly 45% of your stock.",
+      "q": "So a straight 1% wealth tax means the government will over the course of your life take 45% of your stock.",
+      "p": "first model",
+      "e": "Start with 1,000 shares. After a year of a 1% tax you have 990, after two years about 980, and by year 60 about 547."
+     },
+     {
+      "t": "Small rates climb to near-total takes",
+      "l": "Over 60 years, a 2% tax takes 70% of your stock and a 5% tax takes 95%.",
+      "b": "Graham's table for the no-threshold case, showing the share of stock the government takes over 60 years:\n\n- 0.1% rate: 6%\n- 0.5% rate: 26%\n- 1% rate: 45%\n- 2% rate: 70%\n- 3% rate: 84%\n- 4% rate: 91%\n- 5% rate: 95%\n\nThe jump from a fraction of a percent to a few percent moves you from losing a small slice to losing almost everything."
+     },
+     {
+      "t": "Fewer shares is not the same as poorer",
+      "l": "Losing shares only makes you poorer in dollars if each share grows in value more slowly than the tax rate.",
+      "b": "The model counts *shares*, not dollars. If your company's stock rises 8% a year and the tax takes 2%, your total wealth in dollars still grows, even though you own a shrinking part of the company.\n\nSo the numbers measure how much of your stake the government ends up with, not whether you go broke.",
+      "q": "Losing shares does not, obviously, mean becoming net poorer unless the value per share is increasing by less than the wealth tax rate.",
+      "p": "first model"
+     },
+     {
+      "t": "A yearly rate, repeated, becomes a large share",
+      "l": "Because the rate is applied again and again over decades, what looks like a small yearly cut turns into a large slice of everything you own.",
+      "b": "The keep-99%-each-year arithmetic shows the mechanism. The table shows how fast it climbs as the rate rises. The caveat about share prices makes clear what is being measured: your ownership stake, not your bank balance.\n\nPut together, they show that the real size of a wealth tax depends on how many years it runs, not just on its headline rate.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A high threshold barely softens it",
+    "l": "Even if the tax only starts above $50 million, a successful founder still loses nearly as much stock.",
+    "b": "Real wealth tax proposals usually exempt wealth below some line. Graham tests whether a high line would protect founders. To do that he has to assume a starting value and a growth path for the stock.",
+    "c": [
+     {
+      "t": "A model of a successful founder's path",
+      "l": "Graham assumes the stock starts at $2 million, grows fast for six years, then grows 8% a year like a typical public company.",
+      "b": "The assumed path:\n\n- Starts at $2 million.\n- Triples each year for 2 years.\n- Doubles each year for 2 years.\n- Grows 50% a year for 2 years.\n- After that, grows 8% a year, a typical public company rate.\n\nThe tax only applies above a **threshold** of $50 million.",
+      "e": "On this path the stock is worth about $18 million after two years and about $72 million after four, so it crosses the $50 million line early and stays above it."
+     },
+     {
+      "t": "The takes drop only a few points",
+      "l": "With a $50 million threshold, a 1% tax still takes 41% of the stock and a 2% tax takes 65%.",
+      "b": "Graham's table for the threshold case, showing the share of stock taken over 60 years:\n\n- 0.1% rate: 5%\n- 0.5% rate: 23%\n- 1% rate: 41%\n- 2% rate: 65%\n- 3% rate: 79%\n- 4% rate: 88%\n- 5% rate: 93%\n\nCompared with no threshold, each figure falls by only a few percentage points.",
+      "q": "A 2% wealth tax with a $50 million threshold takes about two thirds of a successful founder's stock.",
+      "p": "second model"
+     },
+     {
+      "t": "The model is the founder's best case",
+      "l": "Real companies eventually pay some growth out as dividends, which are taxed as income, so actual takes would be even higher.",
+      "b": "The model treats all of the 8% yearly growth as a rise in share value. In practice part of it would eventually come as **dividends**, cash the company pays shareholders, and those are taxed as income when paid.\n\nThat extra tax is left out, so the figures understate what a founder would really give up.",
+      "q": "this model actually represents the most optimistic case for the founder.",
+      "p": "note 1"
+     },
+     {
+      "t": "Startup growth carries founders past any threshold fast",
+      "l": "A threshold only spares the first few years, because a successful startup's value shoots past it and then stays taxed for decades.",
+      "b": "The growth path shows the stock clearing $50 million within about four years. The table shows the result: the protected early years barely matter against more than fifty taxed years that follow. The best-case caveat means reality would be harsher still.\n\nSo for exactly the people a wealth tax targets, a high threshold is close to irrelevant.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The same money is taxed again and again",
+    "l": "Wealth taxes have dramatic effects because they hit the same assets every single year, unlike taxes that hit each dollar once.",
+    "b": "Both models reach the same surprising result, and this is the reason behind it. The difference between a wealth tax and an income tax is not the size of the rate but how many times the rate is applied to the same thing.",
+    "q": "The reason wealth taxes have such dramatic effects is that they're applied over and over to the same money.",
+    "p": "closing paragraphs",
+    "c": [
+     {
+      "t": "Income tax touches each dollar once",
+      "l": "Income tax is paid every year, but each year it only applies to that year's new income.",
+      "b": "A dollar you earn in 2020 is taxed in 2020 and then it is yours. Next year's income tax is about next year's earnings, not about the money you already had.",
+      "e": "If you earn a salary and save it, the savings are not income-taxed again each year just for sitting in the bank."
+     },
+     {
+      "t": "A wealth tax hits the same asset every year",
+      "l": "If you hold a share for 60 years, a wealth tax taxes that same share 60 times.",
+      "b": "A wealth tax looks at everything you own, every year. A share you got at age 25 is taxed at 25, again at 26, and so on for as long as you hold it. That repetition is what produces the steep figures in both tables.",
+      "q": "a wealth tax will tax that same asset 60 times.",
+      "p": "closing paragraph"
+     },
+     {
+      "t": "Small-sounding rates hide big effects",
+      "l": "We read a 2% rate as small because we picture paying it once, not dozens of times on the same money.",
+      "b": "People are used to judging tax rates the way income tax works, as a one-time cut. Seen that way, 1% or 2% sounds trivial. Applied year after year to the same holdings, it is not.",
+      "q": "It may at first seem surprising that such apparently small tax rates produce such dramatic effects.",
+      "p": "closing paragraphs"
+     },
+     {
+      "t": "Judge a wealth tax by its lifetime take",
+      "l": "The honest measure of a wealth tax is how much it takes over a lifetime, not the small yearly rate printed in the proposal.",
+      "b": "Income tax hits each dollar once, so its rate tells you what it costs. A wealth tax hits the same asset every year, so its rate does not. Our habit of reading rates as one-time cuts is what makes the result surprising.\n\nThe fair way to compare it with other taxes is to compound it over the years someone actually holds the asset, which is what Graham's tables do.",
+      "k": "join"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

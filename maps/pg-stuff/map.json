@@ -1,0 +1,240 @@
+{
+ "slug": "pg-stuff",
+ "title": "Stuff",
+ "author": "Paul Graham",
+ "year": "2007",
+ "kind": "essay",
+ "themes": [
+  "Humans and cultures",
+  "Love, desire and persuasion"
+ ],
+ "source": {
+  "label": "Online essay (paulgraham.com, July 2007). No page numbers; quotes are cited by paragraph number, counting from the first paragraph.",
+  "url": "https://paulgraham.com/stuff.html"
+ },
+ "tree": {
+  "t": "Stuff used to be valuable, now it's a burden",
+  "l": "Things have become cheap, but we still treat them as precious, so most of us own far more than is good for us.",
+  "b": "Graham's claim is not moral. He doesn't say owning things is shallow. He says the *economics* changed. Objects used to be scarce, so collecting them made sense. Now they are cheap and plentiful, and the old habit of grabbing them works against us.\n\nThe essay explains why stuff is worth so little, why it actually costs us, why we keep buying it anyway, and how to stop.",
+  "q": "For most people, rich or poor, stuff has become a burden.",
+  "p": "para 21",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this in 2007, looking back on years of piling up junk when he was broke.",
+    "k": "context",
+    "b": "The essay is personal. Graham describes his own habit of picking up free and cheap things in his twenties and thirties, his Cambridge house built in 1876, and a year in Italy that first showed him how little he needed. He says the tricks of sellers worked on him well into his thirties, even though he thinks of himself as skeptical."
+   },
+   {
+    "t": "Stuff got cheap, our instincts didn't",
+    "l": "The price of things fell a lot, but how much we value them stayed stuck in the past.",
+    "q": "Stuff has gotten a lot cheaper, but our attitudes toward it haven't changed correspondingly. We overvalue stuff.",
+    "p": "para 3",
+    "c": [
+     {
+      "t": "Stuff was once rare",
+      "l": "Not long ago, a family's belongings were few enough to fit in a single piece of furniture.",
+      "b": "Graham points to clues in everyday life. His 1876 house has bedrooms with no closets, because there was nothing to put in them. Photos from the 1970s show houses that look strangely empty.",
+      "q": "In those days people's stuff fit in a chest of drawers.",
+      "p": "para 2",
+      "e": "His childhood toy cars covered about a third of his bed. In his nephews' rooms, the bed is the only clear space."
+     },
+     {
+      "t": "Even the poor are flooded with stuff",
+      "l": "Owning lots of things no longer marks you as rich. Poorer people often have the most.",
+      "q": "Hardly anyone is so poor that they can't afford a front yard full of old cars.",
+      "p": "para 1"
+     },
+     {
+      "t": "Food made the same flip earlier",
+      "l": "In rich countries, food went from scarce to so cheap that eating too much became the bigger danger.",
+      "b": "This is Graham's key comparison. In the middle of the twentieth century, in industrialized countries, the risk switched from too little to too much. Stuff has now crossed the same line.",
+      "q": "As food got cheaper (or we got richer; they're indistinguishable), eating too much started to be a bigger danger than eating too little.",
+      "p": "para 21"
+     },
+     {
+      "t": "Scarcity habits misfire in abundance",
+      "l": "An urge to collect that made sense when things were rare now makes us bury ourselves in junk.",
+      "k": "join",
+      "b": "The old scarcity shows where the instinct came from. The flood of stuff, even among the poor, shows the world changed. The food story shows this pattern has happened before: once something gets cheap enough, the habit of grabbing it turns from useful to harmful."
+     }
+    ]
+   },
+   {
+    "t": "Stuff is worth only the use you get",
+    "l": "A thing is valuable to you only if you will actually use it, whatever its price tag says.",
+    "c": [
+     {
+      "t": "A bargain price isn't value",
+      "l": "Getting something cheap doesn't make it worth anything if you don't need it.",
+      "b": "When Graham was poor, he saw items at garage sales for a tenth of their store price and felt he was winning. But the gap between store price and what he paid is not what he gained. The free and nearly free things were worth even less than they cost.",
+      "q": "the value of some new acquisition wasn't the difference between its retail price and what I paid for it. It was the value I derived from it.",
+      "p": "para 6"
+     },
+     {
+      "t": "Stuff is hard to sell",
+      "l": "Most things can't easily be turned back into money, so what they are 'worth' is mostly imaginary.",
+      "b": "*Illiquid* means hard to convert into cash. Unless you actually plan to sell that great find, its market value makes no difference to you. Using it is the only way to get anything out of it.",
+      "q": "Stuff is an extremely illiquid asset.",
+      "p": "para 6"
+     },
+     {
+      "t": "No use now means no use ever",
+      "l": "If you can't think of a use for something today, you almost certainly never will.",
+      "q": "And if you don't have any immediate use for it, you probably never will.",
+      "p": "para 6",
+      "e": "Graham spent a year in Italy with one backpack and left everything else in an attic. He missed only some books, and by the end he couldn't remember what else was up there. Back home, he still didn't throw out a single box."
+     },
+     {
+      "t": "Assume stuff is worthless",
+      "l": "The safest default is to treat an object as worth nothing until it proves useful.",
+      "k": "join",
+      "b": "Bargain prices are an illusion, resale is unlikely, and things without a use now stay unused. Together that means the honest starting value of most stuff is zero. Companies have spent a lot to teach us the opposite.",
+      "q": "it would be closer to the truth to treat stuff as worthless.",
+      "p": "para 7"
+     }
+    ]
+   },
+   {
+    "t": "Stuff costs more than its price",
+    "l": "Owning things takes space, money, attention and energy, so too much stuff is worse than worthless.",
+    "c": [
+     {
+      "t": "Past a point, your stuff owns you",
+      "l": "Enough belongings start to decide where and how you live.",
+      "q": "Their house isn't theirs; it's their stuff's.",
+      "p": "para 8",
+      "e": "Graham knew a couple who couldn't retire to the town they liked, because they couldn't afford a house there big enough for all their things."
+     },
+     {
+      "t": "Clutter drains your mind",
+      "l": "A messy room tires you out, because your brain keeps working to make sense of everything in it.",
+      "b": "Graham's guess: people constantly scan their surroundings to build a mental picture of what's around them. The harder a scene is to read, the less energy is left for thinking. Clutter also leaves less room for people.\n\nThis may explain why kids mind mess less. They notice less detail, so building their picture of a room costs them less.",
+      "q": "A cluttered room is literally exhausting.",
+      "p": "para 9"
+     },
+     {
+      "t": "Fragile things own you most",
+      "l": "Things too good to use mostly just give you something to worry about breaking.",
+      "q": "Nothing owns you like fragile stuff.",
+      "p": "para 17",
+      "e": "The 'good china' many families keep. Its main feature isn't that it's fun to use, but that you have to be careful not to break it."
+     },
+     {
+      "t": "The price is only the start",
+      "l": "Buying something commits you to thinking about it for years, maybe for life.",
+      "b": "Every object needs storing, moving, cleaning, protecting or eventually getting rid of. That ongoing cost of attention usually dwarfs what you paid at the till."
+     },
+     {
+      "t": "Keep only what gives more than it takes",
+      "l": "Every possession drains you a little, so it's worth owning only if it gives back more than that.",
+      "k": "join",
+      "b": "Things that take over your home, tire your mind, demand constant care and stay on your mind for years all draw from the same account: your energy. That gives one test for any object. Does it put back more than it takes?",
+      "q": "Every thing you own takes energy away from you. Some give more than they take. Those are the only things worth having.",
+      "p": "para 18"
+     }
+    ]
+   },
+   {
+    "t": "Sellers beat buyers at this game",
+    "l": "Companies have become so skilled at selling that ordinary people barely stand a chance.",
+    "c": [
+     {
+      "t": "Companies made shopping a pastime",
+      "l": "Sellers make buying so pleasant that people shop for fun, not because they need anything.",
+      "b": "Graham says the average 25-year-old is no match for firms that have spent years studying how to get them to spend.",
+      "q": "They make the experience of buying stuff so pleasant that \"shopping\" becomes a leisure activity.",
+      "p": "para 14"
+     },
+     {
+      "t": "Being skeptical isn't enough",
+      "l": "Even doubting, careful people get caught, sometimes spending money they can't spare.",
+      "b": "Graham calls himself fairly skeptical, yet the tricks worked on him into his thirties. The painful part is not the junk itself but the money that went on it when he badly needed that money.",
+      "q": "I often spent money I desperately needed on stuff that I didn't.",
+      "p": "para 13"
+     },
+     {
+      "t": "Beware the words 'perfectly good'",
+      "l": "If you catch yourself calling something 'perfectly good', you're about to keep something you don't need.",
+      "q": "beware of anything you find yourself describing as \"perfectly good\"",
+      "p": "para 4",
+      "e": "Picking things up off the street on trash night, or refusing to throw out an old rotary phone because 'I might need that one day'."
+     },
+     {
+      "t": "You need a rule, not willpower",
+      "l": "Since sellers are so good and our instincts so weak, the defense has to be a simple habit you apply every time.",
+      "k": "join",
+      "b": "Professional sellers, a gap that even skeptics fall into, and a self-justifying phrase that sneaks free junk past us all point the same way. Resisting case by case loses. A fixed question asked before every purchase has a chance."
+     }
+    ]
+   },
+   {
+    "t": "Ask a hard question before buying",
+    "l": "Before you buy anything, check honestly whether it will really improve your daily life.",
+    "c": [
+     {
+      "t": "Will this make my life noticeably better?",
+      "l": "The basic test is whether the thing will make a real, felt difference.",
+      "q": "is this going to make my life noticeably better?",
+      "p": "para 15"
+     },
+     {
+      "t": "Will I use it all the time?",
+      "l": "Buy only what will become one of the few things you use constantly, not just something nice or cheap.",
+      "q": "will this be something I use constantly? Or is it just something nice? Or worse still, a mere bargain?",
+      "p": "para 16",
+      "e": "A friend of Graham's cured a clothes-buying habit by asking 'Am I going to wear this all the time?' If not, she left it on the rack."
+     },
+     {
+      "t": "Pick services over goods",
+      "l": "When you want a treat, spend on an experience or a service rather than another object.",
+      "b": "A service gives you something and then it's over. It leaves nothing behind to store, guard or think about."
+     },
+     {
+      "t": "Books are the exception",
+      "l": "Books don't weigh on you like other things, so owning thousands is no real trouble.",
+      "b": "Graham still collects books. Thousands of books sit easily on shelves. Thousands of random objects would make you a local oddity.",
+      "q": "Books are more like a fluid than individual objects.",
+      "p": "para 19"
+     },
+     {
+      "t": "Buy only what earns a daily place",
+      "l": "Let something into your life only if you'll use it constantly and it feels lighter than its cost.",
+      "k": "join",
+      "b": "The 'noticeably better' test sets the bar. The 'use it all the time' test makes it concrete. Choosing services avoids objects altogether. The book exception shows the rule is about burden, not about owning less for its own sake."
+     }
+    ]
+   },
+   {
+    "t": "Seeing the change sets you free",
+    "l": "Once you realize stuff has become a burden, dropping it can make your life much lighter than you expected.",
+    "k": "join",
+    "b": "Each part feeds this. The price shift explains why our instincts are wrong. The use test shows most stuff is worth nothing. The hidden costs show it's worse than nothing. The power of sellers explains why we keep buying. The buying questions give a way out. Put together, owning less is not sacrifice but relief.",
+    "c": [
+     {
+      "t": "Not zen, just updated facts",
+      "l": "Avoiding stuff isn't spiritual detachment. It's simply noticing that the world changed.",
+      "b": "Graham insists his view is ordinary. Like noticing that food is now cheap enough to overeat, it's a practical response to new conditions.",
+      "q": "A historical change has taken place, and I've now realized it.",
+      "p": "para 20"
+     },
+     {
+      "t": "A burden you can't feel",
+      "l": "Because the weight of stuff builds slowly, you may be carrying it without noticing.",
+      "q": "if you're carrying a burden without knowing it, your life could be better than you realize.",
+      "p": "para 22"
+     },
+     {
+      "t": "Life lighter than you thought",
+      "l": "Taking off a weight you'd stopped noticing feels like a sudden gift.",
+      "k": "join",
+      "b": "Seeing the change as a plain fact makes it easier to act on. And because the load was invisible, removing it is a pleasant surprise rather than a loss.",
+      "e": "Imagine walking around for years with five-pound ankle weights, then having them taken off."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

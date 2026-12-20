@@ -1,0 +1,177 @@
+{
+ "slug": "pg-hiresfund",
+ "title": "High Resolution Fundraising",
+ "author": "Paul Graham",
+ "year": "2010",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Online essay on paulgraham.com, September 2010. It has no page numbers, so quotes are cited by paragraph, counting from the first paragraph of the essay.",
+  "url": "https://paulgraham.com/hiresfund.html"
+ },
+ "tree": {
+  "t": "Each investor should get their own price",
+  "l": "Startups raise money faster and better when each early investor can get different terms, instead of everyone paying one fixed price.",
+  "b": "Graham explains why young startups switched from old-style angel rounds to **convertible notes**. A convertible note is a loan from an investor that later turns into shares. Notes made it easy to give each investor a different deal.\n\nHis argument: investors are not all worth the same to a startup. Some commit early, some help a lot, some just follow the crowd. Pricing them differently breaks stalemates, lets the round grow or shrink with demand, and changes which investors win.",
+  "q": "Different terms for different investors is clearly the way of the future.",
+  "p": "para 7",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "In 2010 Graham, who ran the startup funder Y Combinator, saw angel rounds shifting quickly from fixed equity deals to convertible notes, and set out to explain why.",
+    "b": "**Angels** are individuals who invest their own money in very young companies. An **equity round** sells actual shares at an agreed company value. Around 2010 many startups Graham worked with started using notes instead, and deals were closing faster. The essay is his account of why that shift happened and where it leads.",
+    "k": "context"
+   },
+   {
+    "t": "Investors mostly copy other investors",
+    "l": "Most investors judge a startup by who else is putting money in, not by looking at it themselves.",
+    "c": [
+     {
+      "t": "The first question is who else is in",
+      "l": "Founders hear \"who else is investing?\" more than any question about their team or product.",
+      "b": "Very few investors decide entirely for themselves. Another investor's commitment counts as evidence that the startup is good, so it carries more weight than the founders' pitch.",
+      "q": "the most common question they hear from investors is not about the founders or the product, but \"who else is investing?\"",
+      "p": "para 2"
+     },
+     {
+      "t": "Fixed rounds turn into a waiting game",
+      "l": "When everyone pays the same price, nobody gains by going first, so each angel waits for the others.",
+      "b": "In an old-style round the price and the total amount are set in advance. Going first means taking the most risk for no extra reward, so the smart move is to hang back. Closing such a round could take weeks.",
+      "q": "like competitors in a bicycle sprint who deliberately ride slowly at the start so they can follow whoever breaks first.",
+      "p": "para 3",
+      "e": "In track cycling sprints, riders sometimes nearly stop at the start, each hoping the other will lead so they can draft behind."
+     },
+     {
+      "t": "Herding plus equal prices means deadlock",
+      "l": "Because investors follow each other and nobody is paid for leading, the whole round can freeze until someone breaks first.",
+      "b": "The habit of copying others and the flat price feed each other. Copying makes everyone want a leader, and the flat price means nobody wants to be the leader. The cure has to reward whoever moves first.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Notes let price vary investor by investor",
+    "l": "Convertible notes make it cheap to give every investor their own terms, so a startup can reward the ones who matter most.",
+    "c": [
+     {
+      "t": "Early movers deserve a lower price",
+      "l": "Whoever invests first takes more risk, so they should get the company more cheaply than later followers.",
+      "b": "A lower **effective valuation** means the investor's money buys a bigger slice of the company. Once a famous investor has committed, the startup looks safer, so people who arrive afterward should pay more.",
+      "q": "It's much safer to invest in a startup Ron Conway has already invested in; someone who comes after him should pay a higher price.",
+      "p": "para 4"
+     },
+     {
+      "t": "A cap isn't a real valuation",
+      "l": "A note's valuation cap is only a ceiling on the conversion price, so it can differ from note to note without any official repricing of the company.",
+      "b": "A **valuation cap** is the highest company value at which the note will turn into shares. It is not a formal statement of what the company is worth, so giving different investors different caps doesn't create a conflict. Notes are also short, standard documents, so writing a separate one for each investor costs little.",
+      "q": "valuation caps aren't actual valuations, and notes are cheap and easy to do.",
+      "p": "para 5"
+     },
+     {
+      "t": "Helpful investors can get better deals too",
+      "l": "Price doesn't only have to rise over time. A startup can also give a better deal to an investor who will help it more.",
+      "b": "Investors differ in how much they are worth to a startup: some bring advice, contacts or credibility, others only cash. Graham's point is that terms should match that value, whatever the source of it.",
+      "e": "A founder might give a lower cap to an angel who has built a company in the same industry and will make introductions."
+     },
+     {
+      "t": "High-resolution fundraising",
+      "l": "Together, cheap notes, flexible caps and rewards for speed or help let a startup price each investor individually.",
+      "b": "\"High resolution\" means pricing in fine detail instead of in one coarse block. Rewarding early movers breaks the deadlock. Flexible caps make separate prices possible on paper. Rewarding help lets the price track real value. The result is one round in which every investor has their own terms.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The amount shouldn't be fixed either",
+    "l": "Startups shouldn't decide in advance exactly how much to raise, because the right amount depends on how investors react.",
+    "c": [
+     {
+      "t": "Investor reactions can't be predicted",
+      "l": "Nobody can know beforehand how keen investors will be, so nobody can choose the ideal round size in advance.",
+      "q": "It's just not reasonable to expect startups to pick an optimal round size in advance, because that depends on the reactions of investors, and those are impossible to predict.",
+      "p": "para 9"
+     },
+     {
+      "t": "Raise more when it's easy, less when it's hard",
+      "l": "If investors are eager, take more money now. If they are doubtful, take a little and use it to become more convincing.",
+      "b": "A small amount can carry the company to a point, such as a working product or real users, where the next raise is easier. Taking more when money comes easily gives the company a longer runway.",
+      "e": "A startup that meets only lukewarm interest might raise enough for six months, launch, and then raise again with growth numbers to show."
+     },
+     {
+      "t": "The round should grow with demand",
+      "l": "Since demand is unknown, a good round is one that can expand or shrink as investors show their hand.",
+      "b": "This is the second failing of the fixed-size equity round. Unpredictable reactions make a preset number a guess, and the raise-more-or-less rule shows what to do instead. Notes signed one at a time let the total settle wherever demand ends up.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Fixed angel rounds were copied from VCs",
+    "l": "Angels used fixed-size rounds out of habit, borrowed from venture capital deals where that format actually made sense.",
+    "c": [
+     {
+      "t": "Series A has one clear lead",
+      "l": "In a big venture capital round there is usually one main investor, so a single fixed price already fits that investor.",
+      "b": "A **series A** is the first large round from professional venture capital firms. It usually has a **lead**, one firm that sets the terms and puts in most of the money. With essentially one investor, one price already is individual pricing.",
+      "p": "para 10"
+     },
+     {
+      "t": "Imitation, not collusion",
+      "l": "Graham thinks angels and their lawyers copied the series A format without thinking, rather than deliberately ganging up on founders.",
+      "b": "He raises the darker possibility, that investors like a flat price because it stops them bidding against each other, but finds the plain explanation more likely.",
+      "q": "angels (and their lawyers) organized rounds this way in unthinking imitation of VC series A rounds.",
+      "p": "para 10"
+     },
+     {
+      "t": "More investors, less sense in one price",
+      "l": "One price works for a round with one big investor but makes less and less sense as the number of investors grows.",
+      "b": "An angel round may have ten or twenty people who differ in speed, help and risk. A format built for a single lead, applied to a crowd, flattens all those differences. That is why it suited series A and fails for angels.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Bold investors win, followers fall behind",
+    "l": "Once each investor gets their own price, investors who commit early get cheaper deals and better access, and crowd-followers lose out.",
+    "b": "This is where the parts meet. Deadlock showed why speed should be paid for, notes made individual prices possible, flexible size let rounds follow demand, and the series A story showed the old way was never designed for angels. Together they shift power in the investor world.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Markets drift toward finer pricing",
+      "l": "Markets tend to move toward pricing each deal more precisely, so different terms for different investors will spread.",
+      "b": "Graham says the tool matters less than the outcome. Light, standard equity paperwork could do the same job as notes, if investors and lawyers changed their expectations. Startups would be happy with either as long as the price can change easily.",
+      "q": "Markets always evolve toward higher resolution.",
+      "p": "para 7"
+     },
+     {
+      "t": "Bold investors pay less",
+      "l": "Investors willing to commit without waiting for others are now rewarded with lower prices.",
+      "p": "para 11"
+     },
+     {
+      "t": "Access matters more than price",
+      "l": "Startup investing depends on a few huge winners, so getting into the right deal matters more than getting it cheaply.",
+      "b": "In a **hits-driven** business, nearly all the returns come from a handful of companies. Missing one great company costs far more than overpaying a little for it. Investors who move fast earn a place in those deals.",
+      "e": "An investor who got into an early Google round at a higher price still did far better than one who stayed out to save money."
+     },
+     {
+      "t": "Followers may miss the best deals",
+      "l": "Investors who always ask who else is in will pay more, and may be shut out of the best startups altogether.",
+      "q": "may not be able to get into the best deals at all.",
+      "p": "para 11"
+     },
+     {
+      "t": "Conviction now beats herding",
+      "l": "High-resolution fundraising turns the old incentive around: deciding for yourself pays, and waiting for the crowd costs you.",
+      "b": "Finer pricing drives the shift, lower prices reward bold investors, the hit-driven nature of startups makes access the real prize, and followers lose both price and access. The flat round once made it sensible to wait. Individual pricing makes it sensible to judge a startup on its own and move first.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

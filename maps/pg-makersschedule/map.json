@@ -1,0 +1,239 @@
+{
+ "slug": "pg-makersschedule",
+ "title": "Maker's Schedule, Manager's Schedule",
+ "author": "Paul Graham",
+ "year": "2009",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, July 2009. The text has no page or section markers, so citations give paragraph numbers counted from the first paragraph after the date (\"para 1\" onward); the Dickens epigraph is cited as \"epigraph\".",
+  "url": "https://paulgraham.com/makersschedule.html"
+ },
+ "tree": {
+  "t": "Meetings cost makers far more than managers",
+  "l": "People who make things need long unbroken stretches of time, so a single meeting costs them much more than it costs a boss who lives in hour-long slots.",
+  "b": "Graham's claim is that there are two different ways of using time. A meeting looks the same on both calendars, but it costs very different amounts on each.\n\nThe essay explains why programmers and writers hate meetings, why the conflict gets worse when powerful people ignore it, and how makers can protect themselves. It ends by asking only that people on the other schedule understand the cost.",
+  "q": "One reason programmers dislike meetings so much is that they're on a different type of schedule from other people. Meetings cost them more.",
+  "p": "para 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham ran Y Combinator, an investment firm that worked on the maker's schedule, while everyone expected it to work like other investors.",
+    "k": "context",
+    "b": "Nearly all investors, venture capitalists included, live in hour slots. Graham, his partners Robert Morris (rtm) and Trevor Blackwell, and mostly Jessica Livingston kept makers' habits instead.\n\nSo people kept introducing them to others and proposing coffee. They felt stuck between losing work and offending people, and this essay was Graham's attempt to explain the conflict.",
+    "q": "Nearly all investors, including all VCs I know, operate on the manager's schedule. But Y Combinator runs on the maker's schedule.",
+    "p": "para 9"
+   },
+   {
+    "t": "There are two ways to use time",
+    "l": "Bosses divide the day into hour slots, while people who make things need half days or more.",
+    "c": [
+     {
+      "t": "Managers live in one-hour slots",
+      "l": "On the manager's schedule the day is a grid of hours, and you switch tasks every hour by default.",
+      "b": "This is the traditional appointment book. You can block off several hours if you need them, but the normal rhythm is one thing per hour.\n\nWith time cut up like that, a meeting is simple: find an open slot, book it, done.",
+      "q": "When you use time that way, it's merely a practical problem to meet with someone.",
+      "p": "para 3",
+      "e": "A department head whose calendar runs budget review at 10, hiring call at 11, lunch with a client at 12."
+     },
+     {
+      "t": "Makers need half-day blocks",
+      "l": "Programmers and writers work in units of at least half a day, because hard work takes a long time just to get going.",
+      "b": "An hour is about the time it takes to load a hard problem into your head. If that is all you have, you stop just as the real work could begin.",
+      "q": "You can't write or program well in units of an hour. That's barely enough time to get started.",
+      "p": "para 4",
+      "e": "A novelist who needs a whole morning before the scene finally starts to flow."
+     },
+     {
+      "t": "The manager's schedule is the schedule of command",
+      "l": "Most powerful people use the manager's schedule, so it tends to be the one everyone else gets measured against.",
+      "b": "Because bosses run on hour slots, the manager's way of using time looks like the normal way. The maker's way looks fussy by comparison, even though it is just a different tool for a different job.",
+      "q": "Most powerful people are on the manager's schedule. It's the schedule of command.",
+      "p": "para 4"
+     },
+     {
+      "t": "Each schedule works, until they collide",
+      "l": "Neither way of using time is wrong; the trouble only starts when someone on one schedule books someone on the other.",
+      "k": "join",
+      "b": "Hour slots suit managers and long blocks suit makers. Because the powerful are usually on the manager's schedule, the collision usually lands on the maker. That is why the cost of a meeting is the next thing to understand.",
+      "q": "Each type of schedule works fine by itself. Problems arise when they meet.",
+      "p": "para 8"
+     }
+    ]
+   },
+   {
+    "t": "A meeting wrecks far more than its hour",
+    "l": "For a maker, one meeting can destroy half a day or even a whole day of real work.",
+    "c": [
+     {
+      "t": "It splits time into useless pieces",
+      "l": "A meeting in the middle of the afternoon leaves two chunks, each too short for anything hard.",
+      "b": "The meeting itself may last an hour. But what's left before and after it is too short to start serious work, so the whole afternoon is gone.",
+      "q": "A single meeting can blow a whole afternoon, by breaking it into two pieces each too small to do anything hard in.",
+      "p": "para 5",
+      "e": "A 2 pm call leaves you 12:30 to 2 and 3 to 5.30, and you spend both half-heartedly answering email."
+     },
+     {
+      "t": "It changes the mode you work in",
+      "l": "A meeting doesn't just swap one task for another; it pulls a maker out of deep work into a different way of operating.",
+      "b": "Graham borrows a programming idea. An *exception* is when a program hits an unusual event and abandons its normal flow to handle it. A meeting does that to a maker.\n\nA manager always has something in the next hour, so remembering one more meeting costs nothing. A maker has to keep the meeting in mind the whole time.",
+      "q": "For someone on the maker's schedule, having a meeting is like throwing an exception.",
+      "p": "para 6"
+     },
+     {
+      "t": "The damage cascades through the day",
+      "l": "Just knowing a meeting is coming can spoil the hours before it, through a quiet drop in morale.",
+      "c": [
+       {
+        "t": "Anticipation deters ambition",
+        "l": "If the afternoon will be broken up, you are less likely to start something big in the morning.",
+        "b": "The meeting reaches backward in time. The morning is technically free, but it no longer feels like a long clear run, so you pick smaller tasks.",
+        "q": "...the mere consciousness of an engagement will sometimes worry a whole day.",
+        "p": "epigraph (Dickens)"
+       },
+       {
+        "t": "A free day lifts spirits, so a booked one lowers them",
+        "l": "Makers feel a rise in mood at an empty calendar, which means a booked calendar pulls their mood down by the same amount.",
+        "b": "Graham admits this may sound oversensitive, then asks makers to check their own experience. If an empty day feels good, a cluttered one must feel correspondingly worse.",
+        "e": "The small lift you feel on a Saturday with nothing planned, and its absence on a day with one dentist appointment."
+       },
+       {
+        "t": "Ambitious work dies first",
+        "l": "Big projects sit at the edge of what you can do, so even a small dip in morale is enough to stop them.",
+        "k": "join",
+        "b": "The anticipation lowers your spirits, and the lower spirits fall hardest on ambitious work. Easy tasks survive a bad mood; hard ones need everything you have. So the real cost of a meeting is not lost hours but the hardest projects quietly never getting started.",
+        "q": "And ambitious projects are by definition close to the limits of your capacity. A small decrease in morale is enough to kill them off.",
+        "p": "para 7"
+       }
+      ]
+     },
+     {
+      "t": "The cost is the hard work that never happens",
+      "l": "Fragmented time, a broken mode and lowered morale together mean a meeting mostly costs a maker their most ambitious work.",
+      "k": "join",
+      "b": "The split afternoon removes the time, the mode switch removes the focus, and the cascade removes the will to begin. A calendar shows one hour used; the real loss is invisible.",
+      "q": "A meeting commonly blows at least half a day, by breaking up a morning or afternoon.",
+      "p": "para 7"
+     }
+    ]
+   },
+   {
+    "t": "Casual meetings are free for one side, costly for the other",
+    "l": "Meeting someone just to get acquainted makes sense on a manager's calendar and is a heavy price on a maker's.",
+    "c": [
+     {
+      "t": "Managers can afford speculative meetings",
+      "l": "With an empty hour, why not meet someone just in case you can help each other?",
+      "b": "A *speculative meeting* has no set purpose; it is a bet that something useful might come of it. On hour slots it costs almost nothing, so business people everywhere do it constantly, and there are stock phrases for proposing it.",
+      "q": "They're so common that there's distinctive language for proposing them: saying that you want to \"grab coffee,\" for example.",
+      "p": "para 14",
+      "e": "An email saying \"we should grab coffee sometime\" from someone you have never worked with."
+     },
+     {
+      "t": "Makers face a bad choice",
+      "l": "When a coffee invitation arrives, a maker either loses half a day of work or turns it down and risks offending.",
+      "b": "Everyone assumed Y Combinator ran on investor time, so introductions and coffee requests kept coming. Neither answer was good.",
+      "q": "we can meet with them, and lose half a day's work; or we can try to avoid meeting them, and probably offend them.",
+      "p": "para 15"
+     },
+     {
+      "t": "The same invitation means different things",
+      "l": "A friendly, nearly free request from a manager can be an expensive demand when it lands on a maker.",
+      "k": "join",
+      "b": "Speculative meetings show the gap at its sharpest. The person asking feels generous and the person asked feels cornered, and neither is wrong about their own calendar. That mismatch is why makers need ways to defend their time.",
+      "q": "Speculative meetings are terribly costly if you're on the maker's schedule, though.",
+      "p": "para 15"
+     }
+    ]
+   },
+   {
+    "t": "Makers can fence off their time",
+    "l": "By deliberately placing meetings where they can't break up long work blocks, a maker can run a little manager's schedule inside their own.",
+    "c": [
+     {
+      "t": "Office hours at the end of the day",
+      "l": "Graham clusters all his meetings with founders at the end of his working day, so they never cut into it.",
+      "b": "Office hours are the classic way to simulate the manager's schedule inside the maker's. Graham even wrote a signup program that pushes every appointment to the end of the session.\n\nOn busy days the meetings run long and shorten the day, but they never split it in two.",
+      "q": "During busy periods, office hours sometimes get long enough that they compress the day, but they never interrupt it.",
+      "p": "para 11",
+      "e": "A professor who sees students only from 4 to 6, leaving mornings for research."
+     },
+     {
+      "t": "Two workdays in one",
+      "l": "In the 1990s Graham programmed from dinner to about 3 am and did business tasks from late morning to dinner.",
+      "b": "Night was the one time no one could interrupt, so that is where the coding went. The daytime became a manager's day for what he called \"business stuff\". Without naming it, he was running both schedules, one after the other.",
+      "q": "in effect I had two workdays each day, one on the manager's schedule and one on the maker's.",
+      "p": "para 12"
+     },
+     {
+      "t": "Push meetings to the edges",
+      "l": "The common trick is to keep the long blocks whole and let meetings only shorten the day, never split it.",
+      "k": "join",
+      "b": "Office hours and the split day both keep maker time and manager time apart instead of mixing them. This works when the maker controls the calendar. When someone more powerful controls it, a different question arises.",
+      "q": "Because they come at the end of my day these meetings are never an interruption.",
+      "p": "para 11"
+     }
+    ]
+   },
+   {
+    "t": "Power decides whose schedule wins",
+    "l": "Bosses can force everyone onto hour slots, so protecting makers depends on bosses choosing not to.",
+    "c": [
+     {
+      "t": "The powerful set the rhythm",
+      "l": "Since most powerful people run on the manager's schedule, they can make everyone around them work the same way.",
+      "b": "Graham's image is of a frequency everyone vibrates at. The wise bosses hold back once they realize some of their people need long chunks of time.",
+      "q": "they're in a position to make everyone resonate at their frequency if they want to. But the smarter ones restrain themselves",
+      "p": "para 8"
+     },
+     {
+      "t": "Founders may stay makers longer",
+      "l": "Graham expects more founders to resist turning into managers, the way earlier founders stopped switching from jeans to suits.",
+      "b": "Growing a company used to mean becoming a manager, along with the clothes and calendar. Graham suspects founders can increasingly delay that change, and that more companies may run on makers' time like Y Combinator.",
+      "q": "I suspect founders may increasingly be able to resist, or at least postpone, turning into managers",
+      "p": "para 10"
+     },
+     {
+      "t": "Leaders can choose the maker's rhythm",
+      "l": "Because power sets the schedule, a leader who understands makers can protect their time or even adopt it.",
+      "k": "join",
+      "b": "The same power that lets bosses impose hour slots lets them restrain themselves or run a whole firm on makers' time. What tips the choice is understanding, which leads to Graham's final point."
+     }
+    ]
+   },
+   {
+    "t": "Naming the cost makes compromise possible",
+    "l": "Once both sides understand the two schedules, makers can accept some meetings and managers can stop treating them as free.",
+    "k": "join",
+    "b": "The two schedules explain the conflict, the cost of meetings explains why it hurts, coffee invitations show where it bites, office hours show what makers can do alone, and power shows why others must help. Together they point to a modest fix: shared understanding.",
+    "c": [
+     {
+      "t": "Explaining is the third option",
+      "l": "Instead of losing work or offending people, Graham chose to write down why the two schedules clash.",
+      "b": "For a long time Graham's team assumed they had to either wreck their schedules or upset people. Seeing the real cause suggested another way: describe the problem so others recognize it.",
+      "q": "Maybe eventually, if the conflict between the manager's schedule and the maker's schedule starts to be more widely understood, it will become less of a problem.",
+      "p": "para 16"
+     },
+     {
+      "t": "Makers accept some meetings",
+      "l": "Graham doesn't ask for zero meetings; makers know some are necessary.",
+      "b": "The essay is not a refusal to cooperate. It is an offer: makers will give some time, as long as it is spent knowingly."
+     },
+     {
+      "t": "All that's asked is understanding",
+      "l": "The fix is simply that people on the manager's schedule know what a meeting costs a maker before they ask for one.",
+      "k": "join",
+      "b": "Explanation plus the makers' willingness to give some time adds up to a small, fair request. Nobody has to change how they work, only notice what their invitation costs the other side.",
+      "q": "All we ask from those on the manager's schedule is that they understand the cost.",
+      "p": "para 17",
+      "e": "A manager who asks \"would 4 pm or tomorrow at 5 break up your day less?\" instead of dropping a 1 pm meeting in."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

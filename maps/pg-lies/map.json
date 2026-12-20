@@ -1,0 +1,292 @@
+{
+ "slug": "pg-lies",
+ "title": "Lies We Tell Kids",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Humans and cultures",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, May 2008. No page numbers; citations give the essay's section heading (Intro, Protection, Detox, etc.) or its endnote number.",
+  "url": "https://paulgraham.com/lies.html"
+ },
+ "tree": {
+  "t": "Childhood leaves us full of lies to clear",
+  "l": "Adults mislead kids all the time, often for decent reasons, so it's worth asking which lies we tell and why, partly to clear out the ones still stuck in our own heads.",
+  "b": "Graham doesn't argue that adults should stop lying to kids. He argues that we should **notice** when we do it, because the lies have costs we rarely count.\n\nThere's a second payoff. Every adult was once on the receiving end. By studying how adults lie to kids now, you can work out which lies were told to you, and remove them.",
+  "q": "We were all lied to as kids, and some of the lies we were told still affect us.",
+  "p": "Intro",
+  "c": [
+   {
+    "t": "Lying to kids is a total conspiracy",
+    "l": "Nearly all adults agree on what to hide from children, so kids see almost no cracks in the picture they're given.",
+    "c": [
+     {
+      "t": "Lie means every way we mislead",
+      "l": "Graham counts not just false statements but every quiet way adults steer kids away from the truth.",
+      "b": "He picked the blunt word on purpose. People a century ago lied to children shockingly often, and they also meant well. So people a century from now will probably be shocked by some of our lies too. Since he can't tell which ones, he refuses to give the currently fashionable ones softer names.\n\nHe leaves out one kind: lies told as games, like make-believe, which comes with a wink.",
+      "q": "So instead of using special euphemisms for lies that seem excusable according to present fashions, I'm just going to call all our lies lies.",
+      "p": "Note 1"
+     },
+     {
+      "t": "\"Ask your parents\" marks the lie zones",
+      "l": "Every adult knows which questions to dodge, and schools stay just as careful, so the whole adult world tells one story.",
+      "b": "Ask a stranger who won the 1982 World Series and you get an answer. Ask whether there is a God, or what a prostitute is, and you get \"Ask your parents.\" That reflex shows how well adults know which topics are off-limits.\n\nThe biggest disagreements are between parents and schools, and even those are small. Schools avoid controversy, and parents who object either push the school into silence or move their kids.",
+      "q": "All adults know what their culture lies to kids about",
+      "p": "Intro"
+     },
+     {
+      "t": "Kids find out through contradictions",
+      "l": "Because adults agree, most kids only see through the story when its own pieces don't fit together, and that can be crushing.",
+      "b": "Einstein read popular science books, realized much of what the Bible said couldn't be true, and concluded he'd been deliberately deceived. Graham felt the same: by 15 he thought the world was corrupt from end to end.",
+      "q": "youth is intentionally being deceived by the state through lies: it was a crushing impression.",
+      "p": "Intro (Einstein)"
+     },
+     {
+      "t": "Every kid grows up in a fake world",
+      "k": "join",
+      "l": "Shared definitions and adult agreement add up to a staged world, and there's no single villain to blame or pill to escape it.",
+      "b": "Because lying covers so much, because every adult joins in, and because kids only notice through contradictions, childhood is a kind of Matrix. That's why the film resonates. The difference is that there are no evil machines to fight, so there's no clean break.",
+      "q": "Every kid grows up in a fake world.",
+      "p": "Intro"
+     }
+    ]
+   },
+   {
+    "t": "Protection lies build a cocoon",
+    "l": "The most common excuse is protecting kids, and that's fair for babies, but a protected world misleads kids more the longer they stay in it.",
+    "c": [
+     {
+      "t": "The cocoon sours if kept too long",
+      "l": "A quiet, warm, safe world is right for a newborn, but keeping someone in it until 18 would be abuse, and suburbia does a mild version of that.",
+      "b": "Suburbia exists to protect children, and at 10 it fits perfectly. Graham's world was a few friends' houses and some woods, \"midway between crib and globe.\" By his teens the same streets felt suffocatingly fake.\n\nLife is often good at 10 and at 20 but frustrating at 15, partly for this reason.",
+      "q": "one reason life sucks at 15 is that kids are trapped in a world designed for 10 year olds.",
+      "p": "Protection"
+     },
+     {
+      "t": "Hiding frightening things misleads as a side effect",
+      "l": "Adults mostly hide things like drunkenness, madness and raging anger because they'd scare a small child, not to deny they exist.",
+      "b": "A friend left Manhattan because her 3 year old \"saw too much.\" Graham says it's the street anger that would worry him most. He found some of it startling at 29.\n\nThe intent is to spare fear, not to deceive. The deception still happens.",
+      "q": "Misleading the child is just a byproduct.",
+      "p": "Protection"
+     },
+     {
+      "t": "Death gets edited and turned aside",
+      "l": "Adults soften or dodge death because it frightens small kids, and kids, wanting to feel safe, go along with it.",
+      "b": "Graham's parents built an ever more elaborate story about the family cat dying at the vet. In his twenties he learned his toddler sister had stepped on it. His grandmother described a long heart attack as quietly falling asleep.\n\nThrough gentle changes of subject, he didn't really grasp he would die until about 19. Kids meet adults halfway here, and time passes so slowly for a small child that 80 years can feel endless.",
+      "e": "A parent asked \"Will you die?\" answers \"Not for a very, very long time\" and quickly asks about lunch.",
+      "q": "Kids often want to be lied to.",
+      "p": "Death"
+     },
+     {
+      "t": "Protected childhood is a recent luxury",
+      "l": "Before industrial times, teenagers worked alongside adults and could see their own limits, and only the children of kings grew up sheltered.",
+      "b": "A teen in a village could tell he wasn't as strong or skilled as the smith. Older societies lied to kids about some things more than we do, but the cocoon is new. The rich got it first, and suburbia spread it widely.",
+      "q": "Suburbia means half the population can live like kings in that respect.",
+      "p": "Protection"
+     },
+     {
+      "t": "Nobody explains the cocoon",
+      "k": "join",
+      "l": "Because protection lies are indirect, parents never account for them, and kids leave home confident but out of touch.",
+      "b": "Sheltering, hiding scary sights and dodging death each build a picture of a safer world than the real one. The cocoon is also a new invention, so there's no tradition of undoing it. Parents eventually explain sex, but almost none sit kids down to explain how the real world differs from where they grew up.\n\nAdd the confidence modern parents try to instill, and you get teenagers who are sure of themselves and misinformed.",
+      "q": "every year you get a new crop of 18 year olds who think they know how to run the world.",
+      "p": "Protection"
+     }
+    ]
+   },
+   {
+    "t": "Adults guard what is reserved for adults",
+    "l": "Much hiding is about keeping kids in the role of children: away from sex and drugs, away from swearing, and innocent.",
+    "c": [
+     {
+      "t": "Sex and drugs hide unspoken reasons",
+      "l": "Parents give practical reasons for keeping teens from sex and drugs, but the real reasons are deeper and mostly unsaid.",
+      "c": [
+       {
+        "t": "The real reason is a child-sex taboo",
+        "l": "Parents would object to teen sex even with zero risk, because they still see teens as children, even though biologically they aren't.",
+        "b": "Pregnancy and disease are real dangers, but adults face them too and still have sex, and kids can sense the gap. The dislike feels inborn, yet many societies accept teen sex, even 14 year old mothers.\n\nWhat does seem universal is a taboo against sex with prepubescent children. Industrialized societies stretch that taboo over teens.",
+        "q": "They still think of them as children, even though biologically they're not, so the taboo against child sex still has force.",
+        "p": "Sex (and Drugs)"
+       },
+       {
+        "t": "The hidden truth is pleasure",
+        "l": "What adults conceal about both sex and drugs is that they can feel very good, which is exactly why they're dangerous.",
+        "b": "Strong desire clouds judgement. That's scary when the judgement being clouded already belongs to a teenager.",
+        "q": "One thing adults conceal about sex they also conceal about drugs: that it can cause great pleasure.",
+        "p": "Sex (and Drugs)"
+       },
+       {
+        "t": "Confident kids need a second lie",
+        "k": "join",
+        "l": "Having told kids their judgement is good, adults then have to lie about every danger that judgement could lead them into.",
+        "b": "The taboo means parents see teens as children who can't handle adult things. The hidden pleasure means those things really do overwhelm judgement. Together they point to one honest message: avoid these things because your judgement is bad, and people with twice your experience still get burned.\n\nOlder societies said that bluntly. Modern parents want confident kids instead, which may be wiser overall, but it forces this chain of lies. The truth might not even work, because bad judgement can't see itself. You can tell when something is too heavy to lift. You can't tell when you're deciding rashly.",
+        "q": "one of the symptoms of bad judgement is believing you have good judgement.",
+        "p": "Sex (and Drugs)"
+       }
+      ]
+     },
+     {
+      "t": "Innocence is a model kids must fit",
+      "l": "Adults expect different behavior from kids than from other adults, and some of that expectation is about more than safety.",
+      "c": [
+       {
+        "t": "Swearwords mark the speaker as adult",
+        "l": "\"Shit\" and \"poopoo\" mean the same thing, so the only reason one is banned for kids is that it's defined as adult speech.",
+        "b": "Every parent Graham knows forbids swearing, and no two give the same reason. That suggests they start with the rule and invent the justification later. Less educated parents who just say \"it's inappropriate\" are closer to the truth than the elaborate rationalizations.",
+        "q": "the function of swearwords is to mark the speaker as an adult.",
+        "p": "Innocence"
+       },
+       {
+        "t": "Cuteness is helplessness",
+        "l": "We're built to love helpless creatures, and that's part of why a jaded, swearing 10 year old feels so wrong.",
+        "b": "Human children are helpless for a long time, so an inborn urge to love and protect helplessness makes sense. Some mothers deliberately leave their toddlers' mispronunciations uncorrected because they're cute. Cute toys and cartoons always have clueless faces and stubby limbs.",
+        "q": "cuteness is helplessness.",
+        "p": "Innocence"
+       },
+       {
+        "t": "Innocence keeps kids open to learning",
+        "k": "join",
+        "l": "The deeper reason to protect innocence is that a kid who thinks they already know how the world works stops learning.",
+        "b": "Adult words and cuteness explain part of our discomfort with a cynical 10 year old. The bigger problem is that he's cut off his growth early. Being jaded means holding a theory of the world, and a 10 year old's theory will be narrow.\n\nSome knowledge blocks other knowledge. Graham thinks very smart adults often seem innocent because they've deliberately avoided learning certain things, and he does this himself.",
+        "q": "If you're going to learn that the world is a brutal place full of people trying to take advantage of one another, you're better off learning it last.",
+        "p": "Innocence"
+       }
+      ]
+     },
+     {
+      "t": "The child-adult line is guarded, not natural",
+      "k": "join",
+      "l": "Both the sex taboo and the swearing rule show adults enforcing a boundary around childhood that biology and meaning don't draw.",
+      "b": "Teens are biologically adult but treated as children for sex. Swearwords are banned for kids by definition alone. In both cases adults are protecting a category. Sometimes that's worth doing, because innocence keeps minds open, but it rests on lies kids will later need to sort out."
+     }
+    ]
+   },
+   {
+    "t": "Some lies bend kids toward group and power",
+    "l": "Other lies are less about protecting kids and more about making them belong to a group, respect adults and absorb an official story.",
+    "c": [
+     {
+      "t": "Telling a kid they're an X sticks",
+      "l": "A religious or ethnic identity, plus the odd beliefs that mark the group, is almost impossible to shake later.",
+      "b": "It takes two lies: that the child **is** an X, and whatever false things Xes believe to set themselves apart. Truth is common property, so a group can only distinguish itself through the arbitrary. A child who lives by odd customs and gets called an X by outsiders feels huge pressure to agree.\n\nThis can carry a useful **payload**: tell kids Xes are honest and hardworking, and that becomes part of who they are. Graham thinks this explains why religious doctrines mix the useful with the bizarre. The payload can also be bad, as when a group defines itself against habits common to every urban culture.",
+      "e": "Parents of two faiths agree the kids will be \"raised as Xes,\" and the kids grow up sure they are Xes.",
+      "q": "If you want to set yourself apart from other people, you have to do things that are arbitrary, and believe things that are false.",
+      "p": "Identity"
+     },
+     {
+      "t": "Lies that keep adults in charge",
+      "l": "Adults hide their own flaws and ignorance from kids, partly to keep their power and the kids' respect.",
+      "q": "One of the least excusable reasons adults lie to kids is to maintain power over them.",
+      "p": "Authority",
+      "c": [
+       {
+        "t": "Adults hide their flaws",
+        "l": "From a father concealing an affair to children's books on divorce, adults protect their image in kids' eyes.",
+        "b": "These lies range from sinister, like an abuser telling a victim they'll get in trouble, to mild. A father hiding an affair wants to spare worry and avoid the topic of sex, but also, more than he'd admit, to keep from tarnishing himself.\n\nGraham says books teaching kids about \"issues\" are a good catalogue of these lies. Peter Mayle's divorce book says divorce is never only one person's fault. Is it really the wife's fault when the husband runs off with his secretary?",
+        "q": "Maybe it's more important for kids to respect their parents than to know the truth about them.",
+        "p": "Authority"
+       },
+       {
+        "t": "Teachers rarely say \"I don't know\"",
+        "l": "Less confident adults fake answers to avoid looking bad, so kids come to think teachers know everything.",
+        "b": "Graham rarely heard a teacher admit ignorance before college. In sixth grade his father dismissed a teacher as \"just an elementary school teacher,\" which sounded almost ungrammatical to him. In fact US school teachers often don't understand their subjects well.",
+        "p": "Authority"
+       },
+       {
+        "t": "Kids measure themselves against faked perfection",
+        "k": "join",
+        "l": "Because adults hide their flaws while demanding good behavior, kids feel hopelessly bad by comparison.",
+        "b": "Hidden moral flaws and hidden ignorance work the same way. A kid feels evil for one swearword while the adults around them do much worse, or feels stupid because grown-ups always seem to have answers.",
+        "q": "a lot of kids grow up feeling they fall hopelessly short.",
+        "p": "Authority"
+       }
+      ]
+     },
+     {
+      "t": "School slips propaganda in as simplification",
+      "l": "Simplifying for learners is fair, but textbooks also carry compromises among powerful groups, and the softer the subject, the more spin.",
+      "b": "Lies in school are mostly omissions and lopsided emphasis. History became a hagiography, a list of saints with a representative from each powerful group. Graham was puzzled for years why George Washington Carver, who \"did stuff with peanuts,\" ranked with Einstein. That misled kids about science and about the obstacles Black people actually faced.\n\nRecent politics was close to pure propaganda: Kennedy and King taught as saints. Since recent history is mostly spin, Graham suggests teaching that fact itself.\n\nThe biggest school lie is that success comes from following the rules.",
+      "q": "In fact most such rules are just hacks to manage large groups efficiently.",
+      "p": "School"
+     },
+     {
+      "t": "Belonging and deference are installed early",
+      "k": "join",
+      "l": "Identity, authority and school lies together teach kids who they are, whom to trust and what story to believe, before they can judge for themselves.",
+      "b": "The identity lie fixes a group membership. The authority lies make adults look flawless and all-knowing. School adds an official history and a rule-following theory of success. Each would be easy to question alone. Taken together and delivered early, they become part of how a person sees the world."
+     }
+    ]
+   },
+   {
+    "t": "Most lies just keep the peace",
+    "l": "The strongest reason we lie to kids is ordinary: they'd react violently to the truth.",
+    "c": [
+     {
+      "t": "Kids explode, so they get calmed",
+      "l": "Children lack self-control, so adults improvise soothing stories, and protection lies are usually peace lies too.",
+      "b": "A friend's sharp 5 year old asked at Thanksgiving whether the turkey had wanted to die. The parents instantly said yes, it had lived its whole life hoping to be their dinner. Crisis over.",
+      "e": "The Thanksgiving turkey that \"wanted\" to be eaten.",
+      "q": "Whenever we lie to kids to protect them, we're usually also lying to keep the peace.",
+      "p": "Peace"
+     },
+     {
+      "t": "Kids lie to adults for the same reason",
+      "l": "Teenagers hide what really happened that night for the same reason parents hide the truth about the turkey: the other side would freak out.",
+      "q": "If you freak out when people tell you alarming things, they won't tell you them.",
+      "p": "Note 9"
+     },
+     {
+      "t": "Calming lies keep horrors normal",
+      "k": "join",
+      "l": "Being soothed out of every fear trains us to treat bad things as normal, which is one reason they persist.",
+      "b": "Calming kids and being calmed by them both run on the same habit: don't face the alarming thing. At about 10, Graham panicked after a documentary on pollution. His mother made him feel better and he stopped worrying. That was probably right for a frightened child, but the price is adults who feel no urgency about problems they were trained not to worry about.",
+      "q": "This sort of lie is one of the main reasons bad things persist: we're all trained to ignore them.",
+      "p": "Peace"
+     }
+    ]
+   },
+   {
+    "t": "Clear the lies out yourself",
+    "k": "join",
+    "l": "All these motives add up to adults full of childhood lies, and since nobody will undo them for you, you have to do it deliberately.",
+    "b": "The conspiracy hides the lies. Protection, innocence, identity, authority and peace each add more. The result is a debt every adult carries. The essay ends on how to pay it down.",
+    "c": [
+     {
+      "t": "We reach adulthood in truth debt",
+      "l": "Like a sprinter who runs on emergency energy and must pant afterward, we got through childhood on lies and now owe the truth.",
+      "b": "A sprinter enters \"oxygen debt\": a faster energy source that leaves waste needing extra oxygen to clear. Some childhood lies may have been necessary, some not, but everyone ends up with a head full of them.",
+      "q": "We arrive at adulthood with a kind of truth debt.",
+      "p": "Detox"
+     },
+     {
+      "t": "No one hands you the list",
+      "l": "Adults never explain all the lies they told, because they've forgotten most of them, so most people never clear theirs.",
+      "b": "You probably can't fully undo childhood lies, but it's worth trying. Graham finds that each lie he undoes makes many other things fall into place.",
+      "q": "Most people go through life with bits of packing material adhering to their minds and never know it.",
+      "p": "Detox"
+     },
+     {
+      "t": "You are now one of the liars",
+      "l": "As an adult you get to watch from behind the scenes as the next generation is told the story, which shows you what you were told.",
+      "q": "You're now one of the liars.",
+      "p": "Detox"
+     },
+     {
+      "t": "Erase the slate, don't assume it's blank",
+      "k": "join",
+      "l": "The first step is admitting you're far from neutral: thinking yourself a skeptic isn't enough, you have to actively dig the old lies out.",
+      "b": "The truth debt is real, no one will itemize it, and your new view as a liar gives you a way to find it. Put together, those lead to one discipline: assume your head is full of debris and go looking.\n\nLeaving high school, Graham thought he was a complete skeptic, ready to question everything. What he didn't see was how much was already lodged in his head.",
+      "q": "It's not enough to consider your mind a blank slate. You have to consciously erase it.",
+      "p": "Detox"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,357 @@
+{
+ "slug": "pg-nerds",
+ "title": "Why Nerds Are Unpopular",
+ "author": "Paul Graham",
+ "year": "2003",
+ "kind": "essay",
+ "themes": [
+  "Humans and cultures",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Online essay at paulgraham.com, February 2003. It has no page numbers, so 'para. N' counts the essay's paragraphs from the first one.",
+  "url": "https://paulgraham.com/nerds.html"
+ },
+ "tree": {
+  "t": "Purposeless schools make nerds, and teens, miserable",
+  "l": "Smart kids suffer in American secondary school not because something is wrong with them, but because school is a holding pen with no real purpose, where kids are left to rank each other by popularity.",
+  "b": "Graham starts from a familiar fact: in a typical American middle or high school, being smart tends to make you unpopular, and being unpopular means being picked on. He notes this isn't true in elementary school, in adult life, or as much in other countries, so it needs explaining.\n\nHis answer has layers. Nerds care more about being smart than about being popular, and popularity is a full-time job. Unpopularity invites persecution because bullying is how groups bond. And all of this happens because teenagers have been cut off from useful adult work and parked in schools that have no real goal, so they build a crude ranking system out of nothing.\n\nThe upshot is hopeful: the misery is a product of a fixable setup, not of teenage nature.",
+  "q": "It's because the adults, who no longer have any economic use for you, have abandoned you to spend years cooped up together with nothing real to do.",
+  "p": "para. 92",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham was a nerd himself, sitting at a low-status lunch table before his standing rose in high school.",
+    "k": "context",
+    "b": "In junior high, he and a friend mapped the lunch tables by popularity from A to E, and put themselves honestly at D, as low as you could go without looking physically different. Later, puberty, soccer and an underground newspaper lifted him, so he saw much of the popularity landscape.\n\nHe also draws on the many former nerds he knows, who all tell the same story.",
+    "q": "Everyone in the school knew exactly how popular everyone else was, including us.",
+    "p": "para. 2",
+    "e": "Kids sorting themselves into lunch tables so precisely that an outsider could rank the whole school just by watching who sits where."
+   },
+   {
+    "t": "Nerds pick smartness over popularity",
+    "l": "Smart kids could probably learn to be popular, but they don't want it enough to give up what they really care about.",
+    "b": "Graham rephrases the puzzle: if smart kids beat standardized tests, why don't they figure out popularity and beat that too? His answer is that they aren't fully trying, because something else matters more to them.",
+    "c": [
+     {
+      "t": "Intelligence itself barely counts",
+      "l": "Other kids don't envy or hate smartness; they mostly ignore it next to looks, charisma and sports.",
+      "b": "One common theory says smart kids are disliked out of envy. Graham rejects it. If smartness were truly enviable, girls would have been drawn to smart boys, because the qualities boys envy in other boys are the ones girls like. Kids would rather be a bit smarter than average, but it ranks far below appearance or athletic skill.",
+      "q": "The guys that guys envy, girls like.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Nerds want to be smart more",
+      "l": "Offered popularity at the price of average intelligence, most nerds would refuse, while most other kids would grab the deal.",
+      "b": "Unpopularity makes nerds miserable, so saying they don't want popularity sounds absurd. But Graham wanted something more: to make great things, like rockets, good writing or programs. A thought experiment shows the ranking of wants. Trade your intelligence for being the most popular kid? Nerds would say no. Half of all kids would find it a step up.\n\nSo nerds serve two masters, and popularity loses.",
+      "q": "The answer, I think, is that they don't really want to be popular.",
+      "p": "para. 9",
+      "e": "A kid who spends Saturday building a model rocket instead of going to the mall where everyone else is hanging out."
+     },
+     {
+      "t": "Popularity is a full-time job",
+      "l": "Teenagers work at being popular every waking hour, mostly without noticing, and nerds don't realize how much effort it takes.",
+      "b": "Graham quotes Alberti, the Renaissance thinker, saying any art takes total dedication to excel at. Teenagers are constantly on duty as **conformists**, people who match what the group does. They dress to look good, but good means good to other kids, and that standard spreads to everything down to how they walk.\n\nLike the ability to draw, which looks inborn but comes from hours of practice, popularity isn't something you simply are. You make it.",
+      "q": "teenagers are always on duty as conformists.",
+      "p": "para. 16",
+      "e": "Someone who seems naturally cool has actually spent years tuning their clothes, slang and music taste to the group."
+     },
+     {
+      "t": "Popular kids were trained to please",
+      "l": "Just as nerds learned from their parents to want right answers, popular kids learned from theirs to want approval.",
+      "b": "Even if a nerd cared as much about popularity, it would cost them more effort, because they started behind. Both kinds of kids were shaped at home toward different goals.",
+      "q": "While the nerds were being trained to get the right answers, the popular kids were being trained to please.",
+      "p": "para. 20"
+     },
+     {
+      "t": "Distracted players lose a demanding game",
+      "l": "With their minds on books and ideas, smart kids can't spare the attention popularity demands, so in a fiercely competitive school they end up as nerds.",
+      "k": "join",
+      "b": "Put together: smartness doesn't hurt you directly, but caring about it more than popularity (the second idea) in a contest that rewards constant effort (the third) against kids raised to please (the fourth) leaves smart kids behind.\n\nGraham adds that **nerd** just means not socially skilled *enough*, and in American schools the bar is so high and so specific that you don't need to be very awkward to look awkward. Unless a smart kid is also good-looking, athletic or has popular siblings, they tend to become a nerd.",
+      "q": "They're like someone trying to play soccer while balancing a glass of water on his head.",
+      "p": "para. 19"
+     }
+    ]
+   },
+   {
+    "t": "Unpopular means hunted, not just ignored",
+    "l": "In school, being at the bottom doesn't get you left alone; it gets you actively picked on.",
+    "b": "Adults don't usually persecute nerds, so why do teenagers? Graham gives several reasons, building to the one he thinks matters most: persecution is part of how popularity works.",
+    "q": "to be unpopular in school is to be actively persecuted.",
+    "p": "para. 26",
+    "c": [
+     {
+      "t": "Cruelty and insecurity push others down",
+      "l": "Some kids are cruel because they're still half children, and others pick on those below them to feel more secure in their own rank.",
+      "b": "Before a conscience develops, tormenting someone can just be fun, the way some kids pull legs off spiders. Beyond that, in any social ranking, people unsure of their place try to confirm it by mistreating those below them. Graham compares this to treading water: you lift yourself by pushing down.",
+      "q": "When you tread water, you lift yourself up by pushing water down.",
+      "p": "para. 29"
+     },
+     {
+      "t": "A common enemy bonds the group",
+      "l": "Popularity is mostly about alliances, and nothing brings people closer than ganging up on an outsider.",
+      "b": "Like a politician inventing an enemy to distract voters, a group of kids can single out a nerd to bond with each other. That's why the worst bullying comes from groups, not single bullies. Graham tells nerds it's nothing personal: it's like a group going hunting. They don't hate you; they just need something to chase.",
+      "q": "Attacking an outsider makes them all insiders.",
+      "p": "para. 31",
+      "e": "Three kids who barely know each other become friends by mocking the same classmate in the hallway."
+     },
+     {
+      "t": "The hierarchy is shaped like a pear",
+      "l": "The bottom group is tiny and the anxious middle is large, so there are far more would-be tormentors than nerds.",
+      "b": "The most popular kids rarely bother persecuting nerds; they don't need to. Most of it comes from the nervous middle ranks. Because the popularity distribution narrows at the bottom rather than widening like a pyramid, nerds become a safe target for the whole school.",
+      "q": "The distribution of popularity is not a pyramid, but tapers at the bottom like a pear.",
+      "p": "para. 34"
+     },
+     {
+      "t": "Unpopularity is contagious",
+      "l": "Being seen with a nerd costs you status, so even kind kids avoid them to protect themselves.",
+      "b": "You gain points by distancing yourself from low-ranked kids and lose points by being near them. A woman Graham knew liked nerds in high school but was afraid to be seen talking to them.",
+      "q": "Unpopularity is a communicable disease; kids too nice to pick on nerds will still ostracize them in self-defense.",
+      "p": "para. 35"
+     },
+     {
+      "t": "A nightmare with no one to blame",
+      "l": "Nerds get targeted by the whole school without anyone intending harm, simply because of how the ranking game is built.",
+      "k": "join",
+      "b": "Each sibling adds a force: cruelty and insecurity create the urge to push down, group bonding gives it a reason, the pear shape supplies many attackers and few targets, and contagion keeps even sympathetic kids away. Because popularity works roughly like a **zero-sum game**, where one person's gain is another's loss, distracted nerds become everyone's target.\n\nThe worst stretch is usually ages eleven to fourteen, when kid culture is new and harsh and the sorting that later separates smart kids hasn't begun.",
+      "q": "this nightmare scenario happens without any conscious malice, merely because of the shape of the situation.",
+      "p": "para. 36"
+     }
+    ]
+   },
+   {
+    "t": "School is a prison run by inmates",
+    "l": "Schools mainly exist to hold teenagers in one place while adults work, and inside them the kids are left to build their own society.",
+    "b": "Graham doesn't object to keeping kids somewhere safe; in a specialized industrial society, kids running loose would be a disaster. What bothers him is that nobody admits this is the real job, and that the adults hand the social world over to the kids.",
+    "q": "What bothers me is not that the kids are kept in prisons, but that (a) they aren't told about it, and (b) the prisons are run mostly by the inmates.",
+    "p": "para. 54",
+    "c": [
+     {
+      "t": "Specialization made teenagers useless",
+      "l": "Modern jobs need such long training that teenagers have no real role in adult work anymore.",
+      "b": "Graham calls this a hard problem, because its cause is the same as many modern problems: **specialization**, meaning jobs that need narrow, deep expertise.",
+      "q": "The cause of this problem is the same as the cause of so many present ills: specialization.",
+      "p": "para. 68",
+      "c": [
+       {
+        "t": "Teens used to be apprentices",
+        "l": "Before industry, teenagers worked as junior members of adult society in shops, on farms or on ships.",
+        "b": "Apprentices learned from adults who were the visible experts in skills they wanted, so they respected them. And adults had a use for them: after a couple of years an apprentice was real help, and even a beginner could carry messages or sweep. Today most kids don't know what their parents do at the office and see almost no link between schoolwork and adult work.",
+        "q": "They weren't left to create their own societies. They were junior members of adult societies.",
+        "p": "para. 64"
+       },
+       {
+        "t": "Longer training leaves teens a net loss",
+        "l": "Kids once started work by fourteen; now many don't until twenty-two or even thirty, so in most jobs a teenager would just be in the way.",
+        "b": "The only exception is cheap labor in industries like fast food, which grew up to use exactly this situation. Yet teenagers are too young to be left unsupervised, and the cheapest way to watch them is to gather them in one place.",
+        "q": "Teenagers now are useless, except as cheap labor in industries like fast food, which evolved to exploit precisely this fact.",
+        "p": "para. 69"
+       },
+       {
+        "t": "Dropped off like dogs at a kennel",
+        "l": "With no use for teenagers and no way to leave them alone, adults store them in schools while they go to work.",
+        "k": "join",
+        "b": "The lost apprenticeship removed both the purpose and the mutual respect, and the long training made teens dead weight. Combined with the need to supervise them, this produces school as storage. If you stop there, it's literally a part-time prison, and many schools practically do stop there.",
+        "q": "So they drop them off at school on their way to work, much as they might drop the dog off at a kennel if they were going away for the weekend.",
+        "p": "para. 67"
+       }
+      ]
+     },
+     {
+      "t": "The suburb is a giant nursery",
+      "l": "Suburbs are built to raise children safely by shutting out the real world, which also makes them feel empty and fake.",
+      "b": "People move to suburbs to have kids, so the whole town is designed around keeping danger out. That's why Graham's childhood felt like there was nowhere to go and nothing to do. His advice to his thirteen-year-old self would be to look up and see how artificial it all was.",
+      "q": "the whole world we lived in was as fake as a Twinkie.",
+      "p": "para. 51"
+     },
+     {
+      "t": "Teaching is mostly pretense",
+      "l": "Nothing outside pushes schools to teach well, so students and teachers often just go through the motions.",
+      "b": "In Graham's French class, nobody could actually read *Les Misérables*, so everyone read the Cliff's Notes study guide. The test questions turned out to come from the same Cliff's Notes. Great teachers exist, like his fourth grade teacher Mr. Mihalko, but they swim upstream and can't fix the system.",
+      "q": "We were all just pretending.",
+      "p": "para. 71"
+     },
+     {
+      "t": "Around eleven, kids build their own world",
+      "l": "Kids start treating family as a day job and care only about their standing among peers, in a world that starts out crude and savage.",
+      "b": "Before eleven, parents dominate kids' lives. After, the peer world is what counts, and getting in trouble at home can even win points there. Graham says what you get from eleven-year-olds left to themselves is *Lord of the Flies*, the novel about stranded boys turning violent, and he wishes adults had just told them plainly that their world was stupid.",
+      "q": "Around the age of eleven, though, kids seem to start treating their family as a day job.",
+      "p": "para. 24"
+     },
+     {
+      "t": "Teachers act like prison wardens",
+      "l": "Staff keep kids on the premises, fed and from open violence, then leave them alone, and don't see the cruelty happening.",
+      "b": "When one teacher overheard girls at a bus stop, she was so shocked she spent a whole class pleading for kindness. It changed nothing, and what struck Graham was that she was surprised. Adults know in the abstract that kids are cruel, the way we know torture happens far away, but they don't look for specifics.",
+      "q": "the adults don't know what the kids are doing to one another.",
+      "p": "para. 40"
+     },
+     {
+      "t": "A sterile cage with a savage inside",
+      "l": "Kids with no real role, in a safe but empty setting, left alone by uninterested adults, create a barbaric society of their own.",
+      "k": "join",
+      "b": "Specialization explains why teens are stored, the suburb makes the storage bland and closed off, pretend teaching gives them nothing to take seriously, their new peer world becomes everything, and absent wardens let it run wild. Prisons and some wealthy social circles show the same pattern, so it isn't about age.",
+      "q": "And, like prisoners, the culture we created was barbaric.",
+      "p": "para. 42"
+     }
+    ]
+   },
+   {
+    "t": "Without a purpose, rank becomes a popularity contest",
+    "l": "Every group forms a hierarchy, and when there's no real task to rank people by, they rank each other by social maneuvering.",
+    "b": "Adult groups usually form for a shared goal, and leaders end up being those best at it. Schools have no real goal, but the kids still need a ranking, so they invent one from nothing. That is what we mean when we say something has turned into a popularity contest.",
+    "q": "The problem with most schools is, they have no purpose. But hierarchy there must be.",
+    "p": "para. 73",
+    "c": [
+     {
+      "t": "Real tests make the bottom bearable",
+      "l": "When status comes from beating outside opponents, newcomers admire the best and the best help them.",
+      "b": "A rookie on a football team doesn't resent the veteran; he wants to become like him and is glad to learn. The veteran may feel **noblesse oblige**, the sense that high rank brings a duty to be generous. Status depends on performance against rivals, not on pushing teammates down.",
+      "q": "A rookie on a football team doesn't resent the skill of the veteran; he hopes to be like him one day and is happy to have the chance to learn from him.",
+      "p": "para. 75"
+     },
+     {
+      "t": "Court hierarchies debase everyone",
+      "l": "Where rank depends only on the skill of raising your rank, like the court of Louis XIV, the only opponents are each other.",
+      "b": "With no outside test, rank depends mostly on your ability to increase your rank. There's no admiration at the bottom and no generosity at the top. Graham says this kind of society degrades anyone who enters it.",
+      "q": "It's kill or be killed.",
+      "p": "para. 76",
+      "e": "Courtiers at Versailles spent their days scheming for the king's favor rather than doing anything useful."
+     },
+     {
+      "t": "Having nothing real to do hurts too",
+      "l": "Besides bullying, kids suffer because all their work feels pointless, a list of hoops built for testing.",
+      "b": "Humans like work, and in most of the world your work is your identity. School work was at best practice for some unknown future job, and more often memorizing things to be tested on, like listing the three causes of the Civil War. There was no opting out: the adults had agreed this was the road to college. Graham says suicide was a constant topic among smart kids, partly as drama, partly from real misery.",
+      "q": "Another problem, and possibly an even worse one, was that we never had anything real to work on.",
+      "p": "para. 61"
+     },
+     {
+      "t": "Cruelty and boredom share one cause",
+      "l": "The two horrors of school life both come from the same thing: schools have no real purpose beyond holding kids for hours each day.",
+      "k": "join",
+      "b": "Without an outside test, the decent kind of hierarchy can't form (the rookie and veteran), so the court kind takes over and breeds cruelty. The same lack of purpose makes the work feel empty and breeds boredom. Graham says this connection is the thing he only realized recently.",
+      "q": "the twin horrors of school life, the cruelty and the boredom, both have the same cause.",
+      "p": "para. 77"
+     }
+    ]
+   },
+   {
+    "t": "Adults blame the wrong things",
+    "l": "Instead of seeing that school is broken, adults blame hormones and drugs, which lets the real problem go untouched.",
+    "b": "Adults can see teenagers are unhappy, but they explain it in ways that need no change to the system. Even kids absorb these explanations, which makes them less likely to question their situation.",
+    "q": "Someone who thinks his feet naturally hurt is not going to stop to consider the possibility that he is wearing the wrong size shoes.",
+    "p": "para. 57",
+    "c": [
+     {
+      "t": "The hormone story is a myth",
+      "l": "If teenage misery came from body chemistry it would be universal, but history shows cheerful teenagers before suburbia.",
+      "b": "Graham asks whether Mongol nomads are all gloomy at thirteen. In his reading of history, he found no mention of the hormone-crazed teen before the twentieth century. Renaissance apprentices fought and played tricks (Michelangelo had his nose broken by a bully) but weren't crazy. The idea arose alongside suburbia, and he thinks teens are driven crazy by the idle life they're given.",
+      "q": "Teenage apprentices in the Renaissance were working dogs. Teenagers now are neurotic lapdogs.",
+      "p": "para. 59"
+     },
+     {
+      "t": "Drug use is mostly rebellion",
+      "l": "Many kids who start drugs do it to join a rebel tribe that rejects the popularity game, not to escape their problems.",
+      "b": "Besides distracted nerds, some kids opt out on purpose because they're disgusted with the whole thing. Teenagers hate being alone, so they rebel as a group. At Graham's schools these were the \"freaks\", often smart and allied with nerds. Shared illegal activity was a badge of belonging. He grants drugs later gain their own momentum and some kids use them to escape trouble at home, but authorities treat drugs as the cause when bad rule is.",
+      "q": "Misrule breeds rebellion; this is not a new idea.",
+      "p": "para. 86"
+     },
+     {
+      "t": "Good words got spoiled",
+      "l": "Bad schooling taught kids to distrust words like character, integrity and tact, because adults used them to mean obedience.",
+      "b": "For years after school Graham couldn't read the books he'd been assigned. The kids praised for character seemed either dull or smooth-talking. He thought **tact** meant staying quiet, from the same root as *tacit*, and vowed never to be tactful. Only in college did he learn it shares a root with *tactile* and means a deft touch, the opposite of clumsy.",
+      "q": "As used by adults, it seemed to mean keeping your mouth shut.",
+      "p": "para. 80"
+     },
+     {
+      "t": "The symptoms point back to emptiness",
+      "l": "Hormones, drugs and cynicism are signs of an empty school life, and nothing will improve until adults see that.",
+      "k": "join",
+      "b": "The hormone myth hides the cause, rebellion is a reaction to misrule, and spoiled words show how bad schooling pushes kids away from the very things it's meant to teach. All three trace back to the same emptiness.",
+      "q": "The real problem is the emptiness of school life.",
+      "p": "para. 87"
+     }
+    ]
+   },
+   {
+    "t": "The real world rewards nerds",
+    "l": "Adult life is kinder to nerds not because adults are nicer, but because adult life is large and actions have real effects.",
+    "b": "Adults pick on each other too: in prisons, and among some wealthy social circles that sound like high school continued. What school, prison and those circles share is that they are small bubbles where nothing anyone does matters outside. Such societies sink into savagery.",
+    "q": "They have no function for their form to follow.",
+    "p": "para. 44",
+    "c": [
+     {
+      "t": "Real stakes make right answers matter",
+      "l": "Once your actions have consequences, being pleasing isn't enough, and getting things right starts to count.",
+      "b": "This is where nerds shine. Graham points to Bill Gates, famously awkward but good at getting right answers, at least as measured in revenue.",
+      "q": "When the things you do have real effects, it's no longer enough just to be pleasing.",
+      "p": "para. 45"
+     },
+     {
+      "t": "A big world lets nerds cluster",
+      "l": "In a large enough population, nerds can gather and build their own communities where intelligence is what counts.",
+      "b": "Sometimes the current even reverses. In university math and science departments, people may exaggerate their awkwardness to seem smarter. John Nash admired Norbert Wiener so much he copied his habit of touching the wall while walking down a corridor.",
+      "q": "In a large enough pool, even the smallest minorities can achieve a critical mass if they clump together.",
+      "p": "para. 46"
+     },
+     {
+      "t": "Nerds were a step ahead",
+      "l": "Nerds didn't fit in partly because they were already thinking about things that matter in adult life.",
+      "b": "Graham thought something was wrong with him because he didn't fit the only world he knew. In fact nerds resembled an adult dropped back into middle school, ignorant of the right clothes and slang. The difference was confidence. Sometimes nerds don't fit in because everyone else is behaving strangely, like cheerleaders throwing an effigy of a rival player to be torn apart at a pep rally.",
+      "q": "The thing is, he'd know enough not to care what they thought.",
+      "p": "para. 49"
+     },
+     {
+      "t": "Nerds play a different, truer game",
+      "l": "Nerds aren't losers; they're playing a game much closer to the one adults play, which is why so many successful adults say they were nerds.",
+      "k": "join",
+      "b": "Real stakes reward their skills, a large world gives them company, and their interests were already aimed at adult life. Together these mean the low rank nerds get in school measures the wrong game, not their worth.",
+      "q": "Nerds aren't losers. They're just playing a different game, and a game much closer to the one played in the real world.",
+      "p": "para. 90"
+     }
+    ]
+   },
+   {
+    "t": "Teen misery is fixable, not fate",
+    "l": "Because the misery comes from how school is set up rather than from teenage nature, it can be changed.",
+    "k": "join",
+    "b": "Every part feeds this. Nerds' choices, the logic of persecution, schools as holding pens, purposeless ranking, the misplaced blame, and the contrast with real life all point to a setup, not a law of nature. That turns a harsh essay into an optimistic one.",
+    "q": "Teenage kids are not inherently unhappy monsters.",
+    "p": "para. 93",
+    "c": [
+     {
+      "t": "The system arose by default",
+      "l": "Nobody designed today's schools to be cruel; they drifted into this shape, so adults could reshape them.",
+      "b": "Graham thinks former nerds, now parents, may be first to act, since they won't want their kids as unhappy in eighth grade as they were. But adults are busy, and showing up at a school play is far easier than taking on the education bureaucracy.",
+      "q": "There is nothing inevitable about the current system. It has come about mostly by default.",
+      "p": "para. 87"
+     },
+     {
+      "t": "Nerds must help themselves now",
+      "l": "Rescue by adults won't come soon, so relief for nerds in school has to start with nerds understanding their situation.",
+      "b": "Graham jokes that a heavily armed force of adults might arrive in helicopters someday, just not this month. Simply knowing why they're unpopular, and that the game is the odd one, should make it hurt less.",
+      "q": "Any immediate improvement in nerds' lives is probably going to have to come from the nerds themselves.",
+      "p": "para. 89"
+     },
+     {
+      "t": "School is not life",
+      "l": "School feels like the whole world but is a strange, temporary, artificial place, and you can look beyond it while still inside.",
+      "b": "It surrounds you completely, like life, which is what makes it feel permanent. It isn't the real thing, and it ends.",
+      "q": "School is a strange, artificial thing, half sterile and half feral.",
+      "p": "para. 91",
+      "e": "A thirteen-year-old who finds an online community of people building robots discovers a world where her interests make her popular."
+     },
+     {
+      "t": "Seeing it is the first fix",
+      "l": "For adults and kids alike, the hardest step is realizing the situation can be changed at all.",
+      "k": "join",
+      "b": "Adults can change a system that drifted into place, and nerds can ease their pain by seeing school as small and temporary. Both depend on the same shift: dropping the belief that teenage misery is natural. Once that goes, action becomes possible.",
+      "q": "I suspect the hardest part is realizing that you can.",
+      "p": "para. 88"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

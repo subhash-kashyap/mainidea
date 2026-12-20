@@ -1,0 +1,307 @@
+{
+ "slug": "pg-softwarepatents",
+ "title": "Are Software Patents Evil?",
+ "author": "Paul Graham",
+ "year": "2006",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, March 2006, based on a talk at Google. It has no page or section numbers, so quotes are cited by the part of the essay they come from, or by endnote number.",
+  "url": "https://paulgraham.com/softwarepatents.html"
+ },
+ "tree": {
+  "t": "Patents barely matter in software, so build",
+  "l": "Software patents are no worse than any other patents, and in practice they hardly help or hurt software innovation, so startups should mostly ignore them and focus on making something great.",
+  "b": "Graham takes on the popular claim that software patents are evil. His answer has several layers. Software patents are just patents. The real trouble is a patent office that can't keep up, and a few bad actors who abuse the system.\n\nOnce you look at how the software business actually works, the striking thing is how *little* patents matter. Nobody sues startups, big companies would rather buy than sue, and good software is too subtle to copy from a patent anyway.",
+  "q": "they don't affect innovation much, one way or the other.",
+  "p": "Closing section",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham wrote this after being surprised to learn he had been granted four patents, from work at his startup Viaweb, which Yahoo had bought.",
+    "b": "The essay grew out of a talk he gave at Google. He had applied for only three patents, and they now belonged to Yahoo. As someone who funds startups, he had also spent years advising founders about patents, often without being sure his advice was right.",
+    "k": "context"
+   },
+   {
+    "t": "Software patents are just patents",
+    "l": "There's no real line between patenting a machine and patenting software, so attacking one means attacking both.",
+    "q": "if you're against software patents, you're against patents in general.",
+    "p": "Opening section",
+    "c": [
+     {
+      "t": "Machines are turning into software",
+      "l": "Jobs once done by gears and levers are now done by code, and the idea being protected is the same either way.",
+      "b": "Graham's point is that a mechanical control system and a program that does the same job embody the same underlying method. Many old patents on mechanical objects were really patents on the *algorithm* (the step-by-step method) built into them. People in 1800 just couldn't see that as easily.",
+      "e": "A thermostat once used a bending metal strip to switch the heat on. Now a chip runs a few lines of code that do the same thing."
+     },
+     {
+      "t": "The law pretends algorithms aren't patented",
+      "l": "Patent law says you can't patent an algorithm, so lawyers disguise algorithms as \"a system and method\" that a computer carries out.",
+      "b": "The ban on patenting algorithms dates from when an algorithm meant something like an ancient math procedure. To get around it, an application describes a computer system running the algorithm, which makes it count as a machine. The result is a legal fiction everyone plays along with.",
+      "q": "The default euphemism for algorithm is \"system and method.\"",
+      "p": "Opening section"
+     },
+     {
+      "t": "\"Software patents are evil\" means \"patents are evil\"",
+      "l": "Since the two kinds are the same thing, the complaint has to be about patents as a whole, or about something else entirely.",
+      "b": "The machine part shows software and hardware patents protect the same kind of idea. The legal part shows the line between them is already a pretence. Together they push the real complaint somewhere else, which is what the rest of the essay looks for.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The patent office is the real problem",
+    "l": "The trouble isn't the idea of software patents but a government office that grants bad ones because it doesn't understand software.",
+    "c": [
+     {
+      "t": "Obvious ideas get patented",
+      "l": "To deserve a patent an invention must be new and also non-obvious, and the office keeps letting obvious things through.",
+      "b": "Amazon's one-click ordering patent is the classic case. Any store that saved shipping addresses would have done it. Amazon got there first only because it was big enough to make customers log in. The tech news site Slashdot used one icon for all patent stories, a knife and fork marked \"patent pending\", because readers assumed every patent story was about a silly one.",
+      "q": "The problem with Amazon's notorious one-click patent, for example, is not that it's a software patent, but that it's obvious.",
+      "p": "On the one-click patent"
+     },
+     {
+      "t": "The office always lags new technology",
+      "l": "Examiners understand older fields like steel or lenses, but every new kind of invention takes them years to grasp, and new kinds keep arriving faster.",
+      "b": "Graham warns that this won't simply fix itself. In thirty years the office may understand today's software, but by then there will be even newer inventions it understands even less.",
+      "q": "the patent office takes a while to understand new technology.",
+      "p": "On the patent office"
+     },
+     {
+      "t": "Applying is a negotiation",
+      "l": "Applicants always ask for more than they expect, and it's the examiner's job to cut the claims down to something narrow and real.",
+      "b": "So Graham doesn't blame Amazon for asking for a broad patent. That's how the game works. The mistake was the office's, for granting it as asked instead of insisting on something with real technical content.",
+      "q": "the USPTO in effect slept with Amazon on the first date.",
+      "p": "On the one-click patent"
+     },
+     {
+      "t": "Slow judges of a fast field grant bad patents",
+      "l": "A negotiation process run by examiners who can't spot what's obvious in software produces over-broad patents, and it will keep doing so as technology speeds up.",
+      "b": "The bar for being obvious is where things fail. The lag explains why it fails. The negotiation shows that the office, not the applicant, is the one who should stop it.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Holding patents is fine, attacking isn't",
+    "l": "Owning patents is just playing by the current rules, but using them to strike first at a rival is where a company goes wrong.",
+    "c": [
+     {
+      "t": "Two separate questions",
+      "l": "\"Is it bad to apply for patents under today's rules?\" is a different question from \"Is it bad that the rules allow patents?\"",
+      "b": "Graham compares this to medieval Europe, where there were no police and you had to defend yourself. We'd say it was wrong that people *had* to take justice into their own hands, but not wrong that they did. People arguing about patents often mix up the two questions.",
+      "q": "is it bad, given the current legal system, to apply for patents?",
+      "p": "On whether patents are evil"
+     },
+     {
+      "t": "Business is a game with checking",
+      "l": "Business grew out of warfare and has its own rules, and refusing to file patents is like a hockey team refusing to body-check.",
+      "b": "Graham says refusing patents isn't like refusing to lie. It's more like refusing to use the internet's standard protocols. If the rules allow it, opting out just means losing.",
+      "q": "Hockey allows checking. It's part of the game. If your team refuses to do it, you simply lose.",
+      "p": "On business as ritualized warfare"
+     },
+     {
+      "t": "Patent portfolios are nuclear deterrents",
+      "l": "Big companies hold piles of patents mainly to threaten a counter-suit if anyone sues them, so suing first breaks the truce.",
+      "b": "Microsoft holds many absurdly broad patents but keeps them for defense. Amazon's suit against Barnes & Noble was different. Barnes & Noble was a weak site Amazon would have crushed anyway, and the attack left a lasting stain on Amazon's reputation among programmers.",
+      "q": "Amazon's suit against Barnes & Noble was thus the equivalent of a nuclear first strike.",
+      "p": "On the one-click patent"
+     },
+     {
+      "t": "Play by the rules, but never strike first",
+      "l": "Since patents are part of today's game, holding them isn't hypocrisy, but using them as a weapon against rivals is both wrong and usually stupid.",
+      "b": "Separating the two questions lets you file without endorsing the system. The hockey rule says you must file. The deterrence picture says what the patents are for, and why firing them off is the real sin.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Startups: ignore patents, but file some",
+    "l": "Graham tells young companies not to worry about infringing anyone's patents, yet to apply for their own.",
+    "c": [
+     {
+      "t": "Nobody sues you until you're rich",
+      "l": "Startups are too poor to sue for money, other startups' patents haven't been granted yet, and big companies would rather buy you than sue you.",
+      "b": "Big software firms like Microsoft and Oracle win by locking rivals out of sales channels, not through uncertain lawsuits. Only once a startup grows big, for example by going public, do the lawsuits arrive, and then they come whether or not they have merit.",
+      "q": "no one will sue you for patent infringement till you have money, and once you have money, people will sue you whether they have grounds to or not.",
+      "p": "Advice to startups"
+     },
+     {
+      "t": "Suing is a sign you've lost",
+      "l": "A company that threatens patent suits is usually a big company in decline, like a beaten defender begging the referee.",
+      "b": "Unisys trying to enforce its patent on a compression method is Graham's example. When he was at Viaweb, a bigger company called to offer a license on its patent for online ordering. He said the patent was bogus. The VP replied, \"Ok. So, are you guys hiring?\"",
+      "q": "When a company starts fighting over IP, it's a sign they've lost the real battle, for users.",
+      "p": "Advice to startups"
+     },
+     {
+      "t": "Patents help you get bought",
+      "l": "Most successful startups are acquired, and a solid patent application helps convince a big company to buy you rather than build its own version.",
+      "b": "Acquirers decide between building and buying. Two things tip them toward buying: a large, fast-growing user base, and a strong patent application on key parts of your software. A patent also gives the buyer's engineers, who tend to overrate their own abilities, a face-saving excuse to admit they couldn't copy you. A startup aiming to grow big instead needs patents for the armed truce with other big companies.",
+      "q": "patents are part of the mating dance with acquirers.",
+      "p": "Advice to startups"
+     },
+     {
+      "t": "Fatalism now, patents as insurance later",
+      "l": "Don't waste time fearing infringement, since being worth suing means you're winning, and treat your own patents as a bargaining chip, not a weapon.",
+      "b": "Nobody sues startups, and the ones who sue are losing, so worrying about infringement is pointless. Filing still pays off in the one place patents count for a startup, which is the sale or the truce.",
+      "q": "You're probably violating a patent every time you tie your shoelaces.",
+      "p": "Advice to startups",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Why patents matter so little in software",
+    "l": "Unlike many industries, software firms rarely sue each other over patents, and Graham sees three reasons why.",
+    "b": "In other fields, patent fights are routine. When the startup Reveal built airport baggage scanners a third the size of the two established makers', it was sued before it had even released a product. In software the only case Graham found was Yahoo suing a small gaming startup in 2005, which he guesses was a mistake.",
+    "c": [
+     {
+      "t": "Good software is more than its patents",
+      "l": "Software depends so much on design that knowing the patented idea doesn't let you copy the product.",
+      "c": [
+       {
+        "t": "Experts can implement but not design",
+        "l": "In many fields a team of qualified experts can reproduce a described technique, but in software they'll lose to a few inspired nineteen-year-olds.",
+        "b": "If someone invents a better way to smelt ore, competent experts told the method can get the same result. Software is too subtle for that. Expertise in carrying out a plan is measurable. Skill at deciding what to build mostly isn't, even by designers themselves.",
+        "q": "Experts can implement, but they can't design.",
+        "p": "First reason"
+       },
+       {
+        "t": "Design is a real skill with wide scope",
+        "l": "Design ability is as concrete as knowledge of electricity, and software gives it more room than physical things do.",
+        "b": "Things seem vague only when you don't understand them, the way electricity seemed vague in 1800. Building physical things is costly, dangerous and regulated, which narrows the choices. A few friends making a web app face none of that, so design decisions dominate.",
+        "e": "Hiring designers with good degrees doesn't let any company make products as good as Apple's."
+       },
+       {
+        "t": "A thousand little things protect the small",
+        "l": "What stops a big company from copying a startup isn't mainly patents but all the small design choices it would get wrong.",
+        "b": "Because experts can't reproduce design, and software leaves so much room for it, a successful product is far more than any list of patented ideas.",
+        "q": "a successful application tends to be way more than the sum of its patents.",
+        "p": "First reason",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Startups go around, not through",
+      "l": "Software startups beat big companies by jumping to a new kind of product, not by attacking the old one head-on.",
+      "b": "Nobody builds a desktop word processor to fight Microsoft Word. They build a web-based one like Writely. Big companies are good at denial: suing would mean admitting the threat. IBM sued its mainframe rivals but ignored the threat from small personal computers. Microsoft likewise doesn't want to imagine a world where Windows doesn't matter.",
+      "q": "In the software business, startups beat established companies by transcending them.",
+      "p": "Second reason"
+     },
+     {
+      "t": "Hacker opinion keeps companies in line",
+      "l": "Programmers care about principles and can easily change jobs, so a company that sues badly risks boycotts and losing its best people.",
+      "b": "If Microsoft attacked Linux over patents, Graham expects a huge boycott and a revolt among its own staff. He doubts hackers are simply more moral. Their skills move easily between employers. Google's \"don't be evil\" policy works partly because it helps attract the best people.",
+      "q": "mobility gives hackers the luxury of being principled.",
+      "p": "Third reason"
+     },
+     {
+      "t": "A custom of not suing",
+      "l": "Big companies don't sue small ones and startups are too busy and poor to sue each other, so huge numbers of patents produce little litigation.",
+      "b": "Copying from patents doesn't work, startups slip into blind spots instead of picking fights, and programmers punish bullies. Together these create a working norm of restraint. The one group outside it is the patent trolls.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Patent trolls are the real evil",
+    "l": "Companies that make nothing and exist only to collect patents and sue producers are plainly bad, something even fierce opponents agree on.",
+    "c": [
+     {
+      "t": "Trolls are an obsolete business model",
+      "l": "Trolls get rich by taxing other people's work, like courtiers before the industrial revolution who bought royal rights to squeeze merchants.",
+      "b": "The CEO of the troll firm Forgent called what it does \"the American way\". Graham disagrees: the American way is to make money by creating wealth. Trolls resemble the mafia, which is bad partly because it is a leftover from an older, extractive economy.",
+      "e": "A courtier who won the right to tax imported silk got rich without making or trading any silk."
+     },
+     {
+      "t": "Making nothing makes trolls hard to fight",
+      "l": "Big companies deter each other with counter-suits, but a troll makes no products, so there's nothing to sue it back for.",
+      "b": "Trolls have taken hundreds of millions of dollars from big companies. Graham predicts the loophole will close fairly fast, since the victims are powerful. In a note he suggests big tech firms could starve trolls by refusing to hire any law firm that employs anyone who has worked for one.",
+      "q": "Patent trolls are hard to fight precisely because they create nothing.",
+      "p": "On patent trolls"
+     },
+     {
+      "t": "Evil, but they arrive too late to stop invention",
+      "l": "Trolls only sue companies that already made money, so the innovation has already happened, and no startup avoids a problem because of them.",
+      "b": "Trolls are bad because they take without creating, and they dodge the usual deterrent. But that same hunger for money means they show up after success, which limits the harm to innovation.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Patents trade openness for protection",
+    "l": "On the big question of whether patents help innovation at all, Graham notes their purpose: get inventors to publish instead of hiding ideas.",
+    "b": "He admits the general question is very hard. Even after years studying the history of technology, he'd need weeks of research to say whether patents have been a net win. Most people with strong opinions, he says, hold them out of something like religious conviction.",
+    "c": [
+     {
+      "t": "Patents were meant to buy publication",
+      "l": "In exchange for exclusive rights, an inventor must make the idea public, and openness was the main reason patents were created.",
+      "b": "Before patents, the only way to protect an idea was to keep it secret. Patents arose about when governments took over from private armies in keeping order, so patents are to secrecy roughly what police are to gangs.",
+      "q": "In return for the exclusive right to use an idea, you have to publish it",
+      "p": "On whether patents help innovation"
+     },
+     {
+      "t": "The real choice is patents or secrecy",
+      "l": "Getting rid of patents wouldn't bring freedom, it would bring secrecy, just as getting rid of police wouldn't bring freedom but gangs.",
+      "b": "Both patents and police are involved in many abuses, but in both cases the alternative is worse. Framing it as \"patents or freedom\" hides the real trade-off.",
+      "q": "The actual questions are respectively \"patents or secrecy?\" and \"police or gangs?\"",
+      "p": "On whether patents help innovation"
+     },
+     {
+      "t": "Secrecy turns ugly",
+      "l": "Medieval crafts were jealously guarded secrets, and some places went to extremes to protect them.",
+      "b": "In Shakespeare's time \"mystery\" meant the same as \"craft\". Venice forbade its glassblowers to leave the city and sent assassins after those who did. Today the movie industry has pushed for prison terms just for sharing films online, which hints at how far protection by force could go.",
+      "e": "The Freemasons' secrecy is a pointless leftover from the medieval guilds."
+     },
+     {
+      "t": "Need-to-know wastes ideas",
+      "l": "Splitting knowledge into sealed compartments is badly inefficient, because no one can predict which idea will spark a discovery elsewhere.",
+      "b": "Without patents, companies would have to keep secrets even inside their own walls, which would make worse what is already big companies' worst habit.",
+      "q": "The flaw in the \"need to know\" principle is that you don't know who needs to know something.",
+      "p": "On whether patents help innovation"
+     },
+     {
+      "t": "We can't drop patents for free",
+      "l": "Without patents, businesses would get more secretive to compensate, so even a broken patent system can't just be scrapped at no cost.",
+      "b": "Patents were designed to trade protection for openness. Removing them leaves secrecy, which history shows can be violent and modern experience shows is wasteful. Graham isn't defending the current system, which is clearly broken in many ways. He adds that the breakage hits software less than most fields.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Great products beat patents either way",
+    "l": "In software, patents neither block nor drive much innovation, and what really decides a startup's fate is building something people love.",
+    "b": "This is where every branch lands. Software patents are ordinary patents with a struggling examiner. Holding them is fair play, suing is a loser's move, the industry rarely sues anyway, and trolls only hit after success. So the policy fight matters less than people think, and the answer is the kind policy debaters least like to hear.",
+    "c": [
+     {
+      "t": "Little effect on innovation either way",
+      "l": "From his own funding experience, Graham sees patents neither stopping nor sparking much innovation in software.",
+      "b": "Most software innovation happens in startups, and startups should simply ignore other companies' patents. Graham's firm bets real money on that advice.",
+      "q": "they don't affect innovation much, one way or the other.",
+      "p": "Closing section"
+     },
+     {
+      "t": "A small indirect boost through acquisitions",
+      "l": "Patents give startups a bit more bargaining power when being bought, and since startups innovate most per person, that slightly helps innovation.",
+      "b": "This is the one channel where patents nudge things in software. It works only through the startup's position in the acquisition deal, not through blocking rivals."
+     },
+     {
+      "t": "Make something great and get users",
+      "l": "Even in the one place patents help, they come second to a great product with lots of users.",
+      "b": "The small effect on innovation means patents can't save or sink you. The acquisition boost is real but minor. What's left is the advice running through the whole essay: build well and win users.",
+      "q": "It matters more to make something great and get a lot of users.",
+      "p": "Closing section",
+      "k": "join"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

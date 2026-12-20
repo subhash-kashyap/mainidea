@@ -1,0 +1,205 @@
+{
+ "slug": "pg-usa",
+ "title": "Made in USA",
+ "author": "Paul Graham",
+ "year": "2004",
+ "kind": "essay",
+ "themes": [
+  "Design and products",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Online essay (November 2004, written for the Japanese edition of Hackers & Painters). No page numbers; quotes are cited by paragraph number in the essay text.",
+  "url": "https://paulgraham.com/usa.html"
+ },
+ "tree": {
+  "t": "Impatience makes America both good and bad",
+  "l": "Americans make software and movies well and cars and cities badly for the same reason: they are impatient and just do things.",
+  "b": "Graham notices a puzzle. The richest country in the world looks ugly, yet it leads in software and film. His answer is that one national habit explains both.\n\nThat habit is impatience. If Americans want to do something, they don't worry that it might come out badly, upset social balances, or look like getting above themselves. They just do it. This pays off in some kinds of work and ruins others, and the essay asks whether a country could keep the good side without the bad.",
+  "q": "And I think we may be good at what we're good at for the same reason we're bad at what we're bad at. We're impatient.",
+  "p": "para. 4",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "An Italian friend stepped off a train from Boston to Providence and said America was so ugly, and Graham wrote this for Japanese readers to explain why.",
+    "k": "context",
+    "b": "The essay was new material for the Japanese edition of his book *Hackers & Painters*. It starts from a visitor's shock: travel books show the Grand Canyon and carefully cropped seaside towns, not the man-made squalor between them. Writing for a Japanese audience also explains why Japan keeps showing up as the contrast case."
+   },
+   {
+    "t": "Just-do-it wins in malleable work",
+    "l": "In software and movies, working fast and boldly produces better results than careful planning.",
+    "c": [
+     {
+      "t": "Good software craft means working fast",
+      "l": "Good programmers plunge in and keep changing their minds, so slow care only perfects a wrong first idea.",
+      "b": "Graham compares code to a charcoal sketch, not a pyramid. Working slowly and meticulously is what programmers call *premature optimization*: polishing something before you know if it's the right thing. Better to build a rough prototype quickly and see what new ideas it gives you.",
+      "q": "If you work slowly and meticulously, you merely end up with a very fine implementation of your initial, mistaken idea.",
+      "p": "para. 6",
+      "e": "Building a rough app in a weekend shows you which features people actually use, so you don't spend a year perfecting the wrong one."
+     },
+     {
+      "t": "Every movie is a Frankenstein",
+      "l": "Films end up patched together and different from the plan, but interesting and finished fairly quickly.",
+      "q": "Every movie is a Frankenstein, full of imperfections and usually quite different from what was originally envisioned.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Malleable mediums forgive mistakes",
+      "l": "In code and film you can always hack together a fix that hides a part that doesn't fit.",
+      "b": "Because the material bends, a last-minute mismatch isn't fatal. You can patch it, cut around it, or conceal it. So taking risks costs little and boldness pays."
+     },
+     {
+      "t": "The makers are in charge",
+      "l": "Successful software companies are run by programmers, and directors control most of what appears on screen.",
+      "b": "Graham notes the people doing the design work in these fields aren't usually called designers, but they hold the power. That matters as much as the medium being flexible: whoever decides what ships actually cares how it's made."
+     },
+     {
+      "t": "Boldness pays where mistakes are cheap and makers rule",
+      "l": "Speed wins when the material lets you fix errors later and the people deciding are the people building.",
+      "k": "join",
+      "b": "Fast work in software shows you better ideas. The Frankenstein movie shows that imperfect but quick still works. The forgiving medium makes risk cheap. Makers being in charge means the speed serves quality, not just deadlines. Together they explain why impatience is a strength here."
+     }
+    ]
+   },
+   {
+    "t": "Just-do-it fails with physical things",
+    "l": "Cars, houses and cities punish impatience, because you can't hack your way out of bad physical design.",
+    "c": [
+     {
+      "t": "Physical products win by taste and detail",
+      "l": "With real objects there are too many constraints for dramatic leaps, so you win by refinement.",
+      "b": "If cars worked like software, you'd beat rivals with a car that weighed fifty pounds or folded up like a motorcycle. Physics doesn't allow that. What's left is getting many small things right.",
+      "q": "You don't win by dramatic innovations so much as by good taste and attention to detail.",
+      "p": "para. 10"
+     },
+     {
+      "t": "Americans distrust the word taste",
+      "l": "To Americans, caring about taste sounds pretentious, frivolous or unmanly, so designers work against the current.",
+      "q": "Blue staters think it's \"subjective,\" and red staters think it's for sissies.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Marketers, not workers, ruin American cars",
+      "l": "American cars are bad because marketing people design them, not because of the people on the assembly line.",
+      "b": "People used to blame American auto workers. That excuse died once Japanese companies built good cars in American factories with American workers. Graham points to the AMC Matador: its extra sheet metal wasn't added by workers. Executives still believe a car is mainly about the image it projects, so they ask focus groups what to build.",
+      "q": "The problem with this car, as with American cars today, is that it was designed by marketing people instead of designers.",
+      "p": "para. 13"
+     },
+     {
+      "t": "Either crude or encrusted",
+      "l": "Americans either stop at something rough but usable, or 'improve' it by piling on fashionable ornament.",
+      "b": "The aim is just to get the job done. After that there are two paths:\n\n- stop, and have something crude but serviceable, like a Vise-grip\n- 'improve' it with gratuitous decoration, like tail fins, longer bodies or smaller windows, whatever is in fashion\n\nHouses follow the same pattern. You get a flimsy box of two by fours and drywall, or a McMansion, which is the same flimsy box but bigger and showier.",
+      "q": "Rich people don't get better design or craftsmanship; they just get a larger, more conspicuous version of the standard house.",
+      "p": "para. 17"
+     },
+     {
+      "t": "Exurbs are the worst failure",
+      "l": "Developers build only a few streets or office buildings at a time, so no one is forced to make the whole town good.",
+      "b": "If developers built entire towns, market pressure would make them build towns that didn't suck. Building in small pieces means no one owns the overall result. Americans end up treating a couple of weeks of ordinary European life as a great treat.\n\nIn a note, Graham adds that Japanese cities are ugly too, for different reasons: earthquakes made buildings seem temporary, there was no Roman tradition of city planning, and government and construction firms are notoriously cozy."
+     },
+     {
+      "t": "Speed without care for design breeds ugliness",
+      "l": "When the medium is unforgiving and nobody values taste, rushing gives you either crude or gaudy things.",
+      "k": "join",
+      "b": "Physical limits remove the bold shortcut. Distrust of taste means few people push for refinement. Marketers fill the gap with image. The crude-or-encrusted habit is the result in objects, and piecemeal development is the result at the scale of cities. Each piece shows the same impatience meeting a material that won't bend."
+     }
+    ]
+   },
+   {
+    "t": "Good design wins in the long run",
+    "l": "Making things well beats chasing what customers say they want, because buyers follow those who care about quality.",
+    "c": [
+     {
+      "t": "Japan prizes making things well",
+      "l": "For centuries Japanese culture has cared about craftsmanship, and that shows in their cars as it did in their swords and joinery.",
+      "b": "Some say Japanese cars are better because Japanese culture encourages cooperation. Graham thinks the bigger reason is that the culture values design and craft. Their cars fit together precisely for the same reason their woodwork always has. Japanese executives, he guesses, would be horrified at the idea of making a bad car.",
+      "q": "When you look at swords they made in 1200, you just can't believe the date on the label is right.",
+      "p": "para. 15"
+     },
+     {
+      "t": "Focus groups only win short term",
+      "l": "Customers ask for the flashy feature of the moment, but what they want more is to copy sophisticated buyers who care about design.",
+      "b": "Henry Ford used his own internal design compass. Modern American carmakers instead build what marketing thinks consumers want, and keep losing market share. The catch is that people imitate a small, discerning minority. Graham's example: eventually the pimps and drug dealers notice the doctors and lawyers have switched from Cadillac to Lexus, and they switch too.",
+      "q": "the customer doesn't want what he thinks he wants.",
+      "p": "para. 21"
+     },
+     {
+      "t": "Great design meets hidden expectations",
+      "l": "The iPod felt surprisingly nice, which means it met wishes Graham didn't know he had, something no survey can find.",
+      "b": "Apple beat Sony at MP3 players, even though Sony makes the nice CD players, because Apple's CEO is obsessed with good design. Surprise is the giveaway: you can't ask a focus group about needs it can't put into words. Only a designer with taste can anticipate them.",
+      "q": "For it to surprise me, it must be satisfying expectations I didn't know I had. No focus group is going to discover those.",
+      "p": "para. 24",
+      "e": "You don't ask for a scroll wheel until you hold one and realize how good it feels."
+     },
+     {
+      "t": "The people in charge must care about design",
+      "l": "Things come out well when whoever decides cares about design, whether because designers run the show or because the whole culture values it.",
+      "k": "join",
+      "b": "Japanese craft shows a culture where the deciders care. The failure of focus groups shows what happens when they don't. The iPod shows that a single design-obsessed leader can do it inside an American company. Put together, this links American software and movies with Japanese cars: in all of them, those in charge care about design.",
+      "q": "the people in charge care about design, the former because the designers are in charge, and the latter because the whole culture cares about design.",
+      "p": "para. 19"
+     }
+    ]
+   },
+   {
+    "t": "Speed is why just-do-it creates wealth",
+    "l": "Despite the ugliness, the impatient model is the clear winner for new technology and wealth, because being first requires speed.",
+    "c": [
+     {
+      "t": "Value lies in new things",
+      "l": "It's hard to get rich making commodities, so the money is in making something new, and getting there first takes speed.",
+      "b": "Graham treats wealth creation and technical innovation as practically the same thing. A *commodity* is a product anyone can make, so its price gets driven down. New things carry the real value.",
+      "q": "The real value is in things that are new, and if you want to be the first to make something, it helps to work fast.",
+      "p": "para. 26"
+     },
+     {
+      "t": "The same speed cuts both ways",
+      "l": "The impatience that let Dan Bricklin prototype VisiCalc in a weekend also lets a developer throw up shoddy condos in a month.",
+      "b": "VisiCalc was the first spreadsheet program for personal computers. Graham pairs it with cheap condos on purpose: it's one habit, and it doesn't choose its targets."
+     },
+     {
+      "t": "Graham would still pick just-do-it",
+      "l": "If forced to choose between the fast model and the careful one, Graham would take fast, because it drives innovation.",
+      "k": "join",
+      "b": "New things hold the value, and speed gets you there first. That same speed also produces junk, but on balance its payoff in wealth and invention outweighs the cost. The real question then becomes whether the choice is forced at all."
+     }
+    ]
+   },
+   {
+    "t": "Work styles will replace national styles",
+    "l": "Countries don't have to choose: they can do each kind of work the way that suits it, regardless of national character.",
+    "k": "join",
+    "b": "Each part of the argument feeds this conclusion:\n\n- Malleable work shows where impatience is the right style.\n- Physical work shows where it is the wrong style.\n- The case for good design shows what the careful style buys you, and that the deciders must care.\n- The wealth argument shows why no country should give up speed entirely.\n\nPut together, the answer is not to pick one national temperament but to match the temperament to the job.",
+    "c": [
+     {
+      "t": "Apple shows you can have both",
+      "l": "Apple kept the impatient hacker spirit needed for software yet makes laptops so perfect they don't seem American.",
+      "b": "A new Apple laptop feels like it must come from a Swedish or Japanese company. That proves an American company can keep its fast, individualistic culture where it helps and still insist on taste where it matters."
+     },
+     {
+      "t": "Design can get higher resolution",
+      "l": "Like technology improving in version 2, national habits can be replaced by finer-grained habits that fit each job.",
+      "b": "Graham predicts *occupational characters* will supersede *national characters*. Hackers in Japan will be allowed a willfulness that now seems unJapanese, and American products will be designed with an insistence on taste that now seems unAmerican. Instead of one setting for a whole country, each kind of work gets its own.",
+      "q": "In many technologies, version 2 has higher resolution. Why not in design generally?",
+      "p": "para. 29"
+     },
+     {
+      "t": "Each country must borrow the other's strength",
+      "l": "Americans need nicer places without losing their impatience, and others need more individualism in labs without it spreading into strip malls.",
+      "b": "The challenge runs both ways. Graham is optimistic for the US, less sure about other countries. The risk he names is that individualism, imported to help technology, could *metastasize*, spreading like a tumor, into the ugly sprawl America suffers from."
+     },
+     {
+      "t": "Do each kind of work the way that works best",
+      "l": "The most successful countries will be those willing to ignore their national habits and match their approach to the task.",
+      "k": "join",
+      "b": "Apple proves both styles can live in one place. The version 2 idea gives a way to think about it: match the style to the job, not to the flag. The two-way challenge shows every country has something to borrow. Graham ends with a friendly dare to his Japanese readers: race you.",
+      "q": "Perhaps the most successful countries, in the future, will be those most willing to ignore what are now considered national characters, and do each kind of work in the way that works best.",
+      "p": "para. 29"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

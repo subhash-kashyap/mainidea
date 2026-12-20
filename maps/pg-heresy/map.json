@@ -1,0 +1,243 @@
+{
+ "slug": "pg-heresy",
+ "title": "Heresy",
+ "author": "Paul Graham",
+ "year": "2022",
+ "kind": "essay",
+ "themes": [
+  "Politics and power",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Online essay, paulgraham.com, April 2022. No page numbers: quotes are cited as the main text or by the essay's numbered endnote.",
+  "url": "https://paulgraham.com/heresy.html"
+ },
+ "tree": {
+  "t": "Heresy has returned, in secular form",
+  "l": "The old idea of opinions so forbidden that saying them gets you punished has come back, and we should work to disable it again.",
+  "b": "Graham argues that many modern firings over opinions have the same structure as religious heresy trials, even though nobody uses the word.\n\nHe explains what makes an opinion a heresy, why waves of this intolerance break out, how to recognize them, and why he thinks pushing back will work.",
+  "q": "One of the most surprising things I've witnessed in my lifetime is the rebirth of the concept of heresy.",
+  "p": "Main text",
+  "c": [
+   {
+    "t": "Newton's three unforgivable sins",
+    "l": "Graham started thinking about this when a line about Newton's college job, which once sounded medieval, began to sound like a modern job description.",
+    "k": "context",
+    "b": "In Richard Westfall's biography, Newton keeps his comfortable fellowship at Trinity College as long as he avoids three things. Graham first read this in the 1990s and found it funny. Reading it again twenty years later, it no longer seemed strange.",
+    "q": "To remain on, he had only to avoid the three unforgivable sins: crime, heresy, and marriage.",
+    "p": "Main text"
+   },
+   {
+    "t": "Heresy has two structural marks",
+    "l": "What makes an opinion a heresy is that it skips the question of truth and outweighs everything else about the person who said it.",
+    "b": "Graham does not define heresy by its content. He defines it by how people react to it. Any opinion can become a heresy if it gets treated in these two ways.",
+    "c": [
+     {
+      "t": "Heresy outranks the question of truth",
+      "l": "Calling a statement a heresy ends the conversation before anyone asks whether it is true.",
+      "b": "Labels like \"x-ist\", where x stands for any such accusation, work like a stop signal. Once the label is applied, nobody goes on to check the claim. That is part of why people use them.",
+      "q": "Using such labels is the conversational equivalent of signalling an exception.",
+      "p": "Main text",
+      "c": [
+       {
+        "t": "Ask if x-ist can also be true",
+        "l": "A simple question exposes the problem: can a statement be x-ist and still be true?",
+        "b": "If the answer is yes, the person admits to banning true statements. If the answer is no, they claim the label tracks falsehood, and that is easy to disprove from how the label actually gets used.",
+        "e": "Asking a colleague who calls everything \"problematic\" whether a problematic statement could ever be accurate."
+       },
+       {
+        "t": "The verdict depends on who speaks",
+        "l": "The same sentence gets the label from one speaker and not from another, which truth would never allow.",
+        "q": "The same statement can't be true when one person says it, but x-ist, and therefore false, when another person does.",
+        "p": "Main text"
+       },
+       {
+        "t": "Accusations are never hedged",
+        "l": "Real claims about truth come with \"probably\" or \"almost certainly\", but accusations of x-ism never do.",
+        "b": "When people judge an argument they say things like \"probably fallacious\" all the time. The total absence of hedging around these labels suggests they are not estimates of truth at all.",
+        "q": "You never hear anyone say that a statement is \"probably x-ist\" or \"almost certainly y-ist.\"",
+        "p": "Note 2"
+       },
+       {
+        "t": "The label is a verdict, not a finding",
+        "l": "Put together, these tests show that heresy labels judge the speaker's standing, not the claim's accuracy.",
+        "k": "join",
+        "b": "The yes-or-no question traps the labeler. Speaker-dependence shows the label ignores truth. The missing hedges show nobody is even estimating truth. So the label is a ruling about who may say what."
+       }
+      ]
+     },
+     {
+      "t": "Heresy outweighs a whole life",
+      "l": "One heretical remark cancels out everything good the speaker has ever done.",
+      "b": "On ordinary topics, like history or music, people judge you by the average of your opinions. A heresy does not get averaged in. It overwhelms the rest.",
+      "q": "It's like dropping a chunk of uranium onto the scale.",
+      "p": "Main text",
+      "c": [
+       {
+        "t": "Once you burned, now you're fired",
+        "l": "The punishment has shrunk from death to losing your job, but the logic of total condemnation is the same.",
+        "e": "Someone who spent ten years saving children's lives can still be fired at once for one forbidden opinion."
+       },
+       {
+        "t": "Punished harder than real crimes",
+        "l": "People who want felons given a second chance often want certain heretics never to work again.",
+        "b": "With a crime, a blameless past can soften the sentence even if it doesn't change guilt. With heresy, there is often no softening and no way back. Graham, who supports reintegrating felons himself, points out the mismatch.",
+        "q": "A heresy is an opinion whose expression is treated like a crime, one that makes some people feel not merely that you're mistaken, but that you should be punished.",
+        "p": "Main text"
+       },
+       {
+        "t": "No past virtue can buy you out",
+        "l": "Because heresy is treated as worse than crime, nothing you have done before counts in your defense.",
+        "k": "join",
+        "b": "The shift from burning to firing shows the form survives even when the penalty softens. The comparison with felons shows the condemnation can be even more absolute than for actual crimes."
+       }
+      ]
+     },
+     {
+      "t": "An opinion punished like a crime",
+      "l": "A heresy is any opinion that is judged without regard to truth and punished without regard to the person's record.",
+      "k": "join",
+      "b": "The first mark removes the defense that you might be right. The second removes the defense that you are a good person. With both gone, saying the opinion works exactly like committing an offense. There have always been a few such opinions, but Graham says there are clearly many more now than a few decades ago."
+     }
+    ]
+   },
+   {
+    "t": "Intolerance needs enforcers plus an ideology",
+    "l": "Waves of heresy-hunting happen when people who love enforcing rules find an ideology that tells them what to enforce.",
+    "b": "Graham asks why an old religious idea came back in secular form, and why now. His answer has two ingredients, one always present and one that arrives suddenly.",
+    "c": [
+     {
+      "t": "Enforcers of orthodoxy are always around",
+      "l": "Every large society contains people who are both conventional-minded and aggressive about making others conform.",
+      "b": "Graham sorts people on two scales: how independent or conventional their thinking is, and how aggressive they are about it. The aggressive conventional-minded are usually just the local scold, first to complain when someone breaks the current rules of propriety.",
+      "q": "The aggressively conventional-minded are the enforcers of orthodoxy.",
+      "p": "Main text"
+     },
+     {
+      "t": "An ideology aligns them into a mob",
+      "l": "When many enforcers unite behind one ideology at once, each one's enthusiasm feeds the others'.",
+      "b": "Graham compares this to a vector field whose arrows suddenly point the same way. Scattered scolds become a movement. That explains why waves of intolerance can appear so fast: the people were already there, waiting for a trigger.",
+      "e": "In Mao's Cultural Revolution, Mao started it to weaken rivals, but ordinary people carried it out once told that heretics were among them.",
+      "q": "They went at it with the delight of dogs chasing squirrels.",
+      "p": "Main text"
+     },
+     {
+      "t": "The ideology must work like a religion",
+      "l": "To unite enforcers, an ideology needs strict, arbitrary rules and a belief that following them makes you morally superior.",
+      "b": "Obeying the rules lets adherents show their purity. Believing that obeyers are better than everyone else turns that purity into a license to condemn.",
+      "c": [
+       {
+        "t": "The best rules are strict but cheap",
+        "l": "The most effective rules govern surface matters like exact wording, so they are easy to follow yet complicated enough to test loyalty.",
+        "b": "Rules about doctrinal fine print or approved vocabulary can grow very elaborate without asking real sacrifice. So they don't scare off new recruits.",
+        "e": "Having to use the latest approved term for a group, which costs nothing but marks you as in or out."
+       },
+       {
+        "t": "Orthodoxy attracts bad people",
+        "l": "Since following surface rules counts as goodness, a cruel person can feel morally superior just by being orthodox.",
+        "q": "The superficial demands of orthodoxy make it an inexpensive substitute for virtue.",
+        "p": "Note 3"
+       },
+       {
+        "t": "Purity on the cheap",
+        "l": "Easy, arbitrary rules plus a claim of moral superiority give people a low-cost way to feel righteous and to punish others.",
+        "k": "join",
+        "b": "Cheap rules bring in many recruits. The link between rule-following and virtue draws in the worst of them and gives everyone a reason to hunt those who don't follow."
+       }
+      ]
+     },
+     {
+      "t": "The current wave began late 1980s",
+      "l": "A new purity ideology arose in US universities in the late 1980s, and enforcers grabbed it eagerly.",
+      "b": "Graham notes that decades of relaxed social norms had left enforcers with less and less to forbid, so a fresh set of rules was welcome. He sees two waves: one that faded by about 2000 and a second in the 2010s, probably driven by social media. He calls it eerily similar in form to the Cultural Revolution, though much smaller."
+     },
+     {
+      "t": "Ready mobs waiting for a cause",
+      "l": "Because enforcers never go away, intolerance flares whenever a religion-like ideology gives them something new to forbid.",
+      "k": "join",
+      "b": "The permanent supply of enforcers explains why it always can happen. The aligning ideology explains why it happens all at once. The religious features explain what kind of ideology works. The late-1980s campus ideology shows all three meeting in our own time."
+     }
+    ]
+   },
+   {
+    "t": "How to read a heresy wave",
+    "l": "There are reliable signs of a witch hunt, and the right thing to watch is the direction of change, not just the current level.",
+    "c": [
+     {
+      "t": "Hunters call their critics heretics",
+      "l": "A sure sign of a witch hunt is that anyone objecting to how ideas are being suppressed gets accused of the heresy too.",
+      "b": "That is one reason Graham names no specific heresies: doing so would invite this exact move. The other reason is that he wants the essay to keep working when the current heresies are replaced by new ones.",
+      "q": "Indeed, this tactic is so consistent that you could use it as a way of detecting witch hunts in any era.",
+      "p": "Main text"
+     },
+     {
+      "t": "The next wave could come from the right",
+      "l": "Enforcers exist on both left and right, and this wave comes from the left only because its ideology happened to.",
+      "b": "Graham treats heresy-hunting as a human pattern, not a feature of one side. He asks the reader to imagine the next unifying ideology arriving from the right."
+     },
+     {
+      "t": "The problem is the derivative",
+      "l": "Speech is still far freer than centuries ago, but the window of allowed opinions has started shrinking after growing for a long time.",
+      "b": "\"Derivative\" is the math word for rate of change. Until about 1985 the window kept widening, and anyone would have predicted it would keep doing so. Instead it narrowed.\n\nGraham compares this to measles in the US: case numbers are still low, but they started rising again because of people refusing vaccines, when everyone expected them to keep falling.",
+      "q": "The problem is the derivative.",
+      "p": "Main text"
+     },
+     {
+      "t": "Excuses for banning are a good sign",
+      "l": "Today's censors still feel they must claim ideas cause \"harm\", which shows they still respect the rule against banning ideas outright.",
+      "b": "Calling speech, or even silence, a form of violence is a way to dress up a ban as something legitimate. Graham says the real danger would come if people dropped the pretense and openly listed banned ideas, as the medieval church did.",
+      "q": "We'll know we're really in trouble when they stop bothering to invent pretenses for banning ideas",
+      "p": "Note 5"
+     },
+     {
+      "t": "Only freedom makes this game affordable",
+      "l": "People can play at banning ideas only because they live in a free world the Enlightenment built, just as anti-vaxxers rely on vaccines having worked.",
+      "q": "It's only because they live in a world created by the Enlightenment that kids from the suburbs can play at banning ideas.",
+      "p": "Note 6"
+     },
+     {
+      "t": "Serious, but not yet a disaster",
+      "l": "The signs show a real backward trend that still runs inside Enlightenment norms, so it is worth fighting and possible to win.",
+      "k": "join",
+      "b": "The witch-hunt test and the left-right point let you spot a wave whatever its content. The derivative says the trend matters more than the level. The \"harm\" pretenses and the Enlightenment backdrop show the foundations are still standing."
+     }
+    ]
+   },
+   {
+    "t": "Build antibodies against heresy itself",
+    "l": "The goal is not just to beat this wave, but to make society resistant to the whole idea of punishing opinions.",
+    "b": "Graham hopes the essay helps people recognize the pattern in any form, so the next wave meets resistance sooner.",
+    "q": "My hope is that this essay will help form social antibodies not just against current efforts to suppress ideas, but against the concept of heresy in general. That's the real prize.",
+    "p": "Main text",
+    "k": "join",
+    "c": [
+     {
+      "t": "Worry when it spills into everyone's life",
+      "l": "A few extremists are tolerable, but it's time to act when their efforts start affecting ordinary people, and that is now happening.",
+      "e": "A handful of students shouting down a campus speaker is minor. Ordinary employees fearing for their jobs over a remark is not."
+     },
+     {
+      "t": "Disable the concept, not one heresy",
+      "l": "Since the Enlightenment, Western societies have found ways to neutralize heresy as such, and there are surely more to discover.",
+      "b": "Because the enforcers will always be around and the current ideology probably won't be the last, defending one particular opinion is not enough. What lasts is making the very category of punishable opinion lose its force."
+     },
+     {
+      "t": "The wave is already peaking",
+      "l": "Independent thinkers seem more confident, some leaders of the movement wonder if it went too far, and youth culture has moved on.",
+      "b": "Graham balances the bad recent trend against a long-term trend toward more freedom of expression, and reads these signs as a turning point.",
+      "q": "All we have to do is keep pushing back, and the wave collapses.",
+      "p": "Main text"
+     },
+     {
+      "t": "Push back and end up ahead",
+      "l": "Resisting this wave both ends it and teaches tactics that make the next one easier to stop.",
+      "k": "join",
+      "b": "The spillover into ordinary lives is the reason to act now. Aiming at the concept, not a single heresy, makes the effort last. The signs of peaking show it can succeed. Together they mean society comes out of this wave stronger than it went in: net ahead, with better defenses for next time."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

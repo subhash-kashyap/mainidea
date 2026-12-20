@@ -1,0 +1,214 @@
+{
+ "slug": "pg-trolls",
+ "title": "Trolls",
+ "author": "Paul Graham",
+ "year": "2008",
+ "kind": "essay",
+ "themes": [
+  "Technology and society",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, February 2008. There are no page numbers, so quotes are cited by paragraph, counting the opening line as para. 1.",
+  "url": "https://paulgraham.com/trolls.html"
+ },
+ "tree": {
+  "t": "Forum nastiness has causes, and can be resisted",
+  "l": "People turn nasty online for a handful of understandable reasons, and a forum that acts on those reasons early can stay civil instead of being taken over.",
+  "b": "Graham treats trolling as an engineering and social problem, not a mystery of human evil. If you know why people behave badly in forums, you can design the place so they behave better.\n\nThe urgency comes from a tipping point. Once nastiness is common, the thoughtful people leave, and the nastiness becomes the culture. Hacker News is his live experiment in stopping that slide.",
+  "q": "It's an old one, as old as forums, but we're still just learning what the causes are and how to address them.",
+  "p": "para. 3",
+  "c": [
+   {
+    "t": "A Hacker News comment prompted it",
+    "l": "A user asked why hacker culture is so nasty, and Graham, who runs the site, answered with what he had learned.",
+    "k": "context",
+    "b": "In early 2008 Hacker News (then called News.YC) was small and new. Graham had watched other tech forums like Slashdot, Digg and Reddit sour, and had been thinking about the problem for a couple of years.\n\nA commenter wrote that the nastiness of hacker culture never sat well with them and that they didn't understand why people troll. This essay is his reply.",
+    "q": "I just don't understand why people troll like they do.",
+    "p": "para. 2"
+   },
+   {
+    "t": "Troll now means anyone acting like a jerk",
+    "l": "The word started out meaning a deliberate prankster, but now covers anyone who behaves badly in a forum, on purpose or not.",
+    "c": [
+     {
+      "t": "The original troll was a prankster",
+      "l": "At first a troll was usually an outsider who said provocative things on purpose to start fights and then watched.",
+      "b": "The classic case: someone who doesn't use a programming language goes to that language's forum, insults it, and enjoys the uproar. It was a practical joke more than real hostility.\n\nThe first forums weren't even websites. They were Usenet newsgroups, and Graham uses *forum* to mean any place where people exchange views.",
+      "q": "This sort of trolling was in the nature of a practical joke, like letting a bat loose in a room full of people.",
+      "p": "para. 4"
+     },
+     {
+      "t": "The broader sense covers ordinary rudeness",
+      "l": "Today people call someone a troll whenever they behave like a jerk in a forum, even without any plan to provoke.",
+      "b": "Graham admits this is historically inaccurate. It is still the sense he cares about, because the everyday rude commenter does far more damage than the occasional prankster."
+     },
+     {
+      "t": "Even jerks don't know if they mean it",
+      "l": "The wider meaning fits better, because a rude person usually can't tell how much of their own rudeness is deliberate.",
+      "k": "join",
+      "b": "Putting the two senses side by side shows why the line between them blurs. The prankster knows what he is doing. The ordinary jerk half knows. Graham suggests this murky intent is close to the definition of being a jerk.\n\nSo it makes little sense to sort trolls by motive. It makes more sense to look at the conditions that produce the behavior, which is where the essay goes next.",
+      "q": "when someone is being an asshole it's usually uncertain even in their own mind how much is deliberate.",
+      "p": "para. 5"
+     }
+    ]
+   },
+   {
+    "t": "Four things cause trolling",
+    "l": "Graham names four causes: distance from the other person, the kind of people present, lack of skill at arguing, and what the forum tolerates.",
+    "c": [
+     {
+      "t": "Distance makes people bolder and meaner",
+      "l": "People say things to strangers online that they would never say to someone's face. This is the biggest cause.",
+      "b": "Being anonymous and not seeing the other person removes the ordinary brakes on rudeness. Graham compares it to driving: inside a car people tailgate, honk and cut others off in ways they never would on foot.",
+      "e": "Someone who would politely step aside in a crowded hallway will lean on the horn at a driver who hesitates at a green light.",
+      "q": "People will say things in anonymous forums that they'd never dare say to someone's face",
+      "p": "para. 6"
+     },
+     {
+      "t": "Tech forums attract people-awkward people",
+      "l": "Computer forums are especially bad because many hackers are more at ease with ideas than with people, and are blunt even in person.",
+      "b": "Graham counts himself among them. Put blunt people behind the distance of an anonymous forum and the two causes add up.",
+      "q": "Most of them (myself included) are more comfortable dealing with abstract ideas than with people.",
+      "p": "para. 7"
+     },
+     {
+      "t": "Insults are easier than arguments",
+      "l": "Saying \"you suck\" takes no skill and can't be refuted, while explaining exactly what you disagree with is hard.",
+      "b": "Graham calls this incompetence. An insult is a safe move, because there is nothing in it to argue against.\n\nHe compares it to everyday graffiti tags. People want to leave a mark on the world but have no real way to do it, so they literally leave a mark. He notes that some graffiti is genuine art, but the typical tag is just visual spam.",
+      "e": "Instead of writing three sentences on why a new phone's battery design is a bad tradeoff, a commenter just posts \"lol this company is garbage.\"",
+      "q": "Graffiti happens at the intersection of ambition and incompetence",
+      "p": "para. 8"
+     },
+     {
+      "t": "People match what the forum tolerates",
+      "l": "Like children, trolls can behave well or badly depending on what they think they can get away with.",
+      "b": "Many trolls are in fact children. Most people have a wide range of possible behavior, and they look around to see where the line is. Where rudeness is not tolerated, most of them manage to be polite. Where it is, they don't.",
+      "q": "In a place where rudeness isn't tolerated, most can be polite. But vice versa as well.",
+      "p": "para. 9"
+     },
+     {
+      "t": "Trolling is situational, so it is fixable",
+      "l": "Because most of these causes are about the setting rather than fixed character, a forum can change the setting and get better behavior.",
+      "k": "join",
+      "b": "Distance can be shortened by asking people to talk as if face to face. Incompetence can be made more costly than effort. Culture can be set by what gets tolerated. Only the kind of people who show up is hard to change, and even they adjust to the norms around them.\n\nThat turns trolling from a sad fact about human nature into a design problem."
+     }
+    ]
+   },
+   {
+    "t": "Trolls drive out thoughtful people",
+    "l": "Trolls don't mind sharing a forum with thoughtful people, but thoughtful people leave forums full of trolls, so trolling tends to win.",
+    "c": [
+     {
+      "t": "The tolerance runs one way",
+      "l": "Thoughtful people find trolls unbearable, while trolls are happy anywhere, so every troll who arrives pushes good members toward the exit.",
+      "b": "Graham borrows the name of Gresham's Law, the economic rule that bad money drives good money out of circulation. Here bad commenters drive good ones out of the conversation.",
+      "q": "trolls are willing to use a forum with a lot of thoughtful people in it, but thoughtful people aren't willing to use a forum with a lot of trolls in it.",
+      "p": "para. 10"
+     },
+     {
+      "t": "Once trolling takes hold, it dominates",
+      "l": "As thoughtful people leave, the share of trolls rises, which drives out more thoughtful people, until trolling is simply the culture.",
+      "b": "This is a feedback loop. Each departure makes the place worse for those who remain, so the decline speeds up instead of settling."
+     },
+     {
+      "t": "Slashdot, Digg and Reddit all went this way",
+      "l": "Graham saw this pattern finished at Slashdot and Digg, and watched it happen in real time at Reddit.",
+      "b": "By the time he paid attention to their comment threads, Slashdot and Digg had already tipped. Reddit he saw go from good conversations to troll-dominated ones."
+     },
+     {
+      "t": "You must defend a forum before it tips",
+      "l": "Since the slide feeds itself, a forum has to keep trolling from becoming normal, because winning it back later is much harder.",
+      "k": "join",
+      "b": "The one-way tolerance plus the feedback loop means timing is everything. The examples show that waiting is how forums are lost. This is why Hacker News acts quickly and visibly against rudeness from the start."
+     }
+    ]
+   },
+   {
+    "t": "Hacker News fights back on several fronts",
+    "l": "Graham's site combines rules, peer pressure, bans and a reputation score to keep trolling from becoming normal.",
+    "c": [
+     {
+      "t": "Say only what you'd say face to face",
+      "l": "The site's guidelines ask people not to post anything they wouldn't say to someone in person.",
+      "b": "This rule aims straight at the biggest cause, distance. It asks each user to imagine the other person is in the room."
+     },
+     {
+      "t": "Users tell rude people to stop",
+      "l": "When someone starts being rude, other members step in and call it out.",
+      "b": "This sets the forum's culture from below. It shows newcomers, who are reading the room to see what is tolerated, that rudeness isn't."
+     },
+     {
+      "t": "Deliberate trolls get banned ruthlessly",
+      "l": "People who seem to be trolling on purpose are removed without hesitation.",
+      "b": "This handles the original, prankster kind of troll, whom norms and gentle pressure won't reach."
+     },
+     {
+      "t": "Votes on comments affect your reputation",
+      "l": "On Hacker News, votes on your comments change your karma score, so a nasty remark visibly costs you standing with your peers.",
+      "b": "Karma is a public reputation number. On Reddit at the time, comment votes did not affect it. Graham made them count.",
+      "c": [
+       {
+        "t": "Watching your standing drop changes behavior",
+        "l": "Seeing your reputation fall after a rude comment often makes people rethink it and delete it.",
+        "q": "it does seem to influence people when they can see their reputation in the eyes of their peers drain away after making an asshole remark.",
+        "p": "para. 12"
+       },
+       {
+        "t": "Real opinions survive downvotes",
+        "l": "The worry that this silences controversial ideas doesn't hold up: people who said something substantial keep it posted even when it's voted down.",
+        "b": "Graham calls this empirical. What people actually delete are wisecracks, because they cared little about them in the first place.",
+        "q": "What people delete are wisecracks, because they have less invested in them.",
+        "p": "para. 13"
+       },
+       {
+        "t": "The cost lands on cheap remarks",
+        "l": "A reputation penalty filters out low-effort jabs while leaving real arguments alone, because only the jabs aren't worth defending.",
+        "k": "join",
+        "b": "Put together, the pressure and the stubbornness of sincere posters sort comments by how much thought went into them. That targets the incompetence cause directly: the easy insult stops being free."
+       }
+      ]
+     },
+     {
+      "t": "Each defense targets a different cause",
+      "l": "The rules answer distance, peer pressure sets the culture, bans stop pranksters, and karma prices out lazy insults.",
+      "k": "join",
+      "b": "No single trick does the job. The defenses work as a set, each aimed at one of the causes named earlier. Most of them depend on members who care enough to enforce norms, which is where the essay ends up."
+     }
+    ]
+   },
+   {
+    "t": "A community that remembers trolls defends itself",
+    "l": "The best protection is a core of users who have already lost other forums to trolls and are determined not to lose this one.",
+    "k": "join",
+    "b": "The causes show trolling can be prevented. Gresham's Law shows it must be stopped early. The defenses show how. But tricks alone didn't save Reddit, so Graham pins his hope on the people.",
+    "c": [
+     {
+      "t": "It works so far, but scale is the test",
+      "l": "Hacker News conversation is as good as any forum Graham has seen, but it only has about 8,000 visitors a day, and Reddit was good at that size too.",
+      "b": "Small forums are easy to keep civil. The real question is whether the quality survives growth.",
+      "q": "The conversations on Reddit were good when it was that small. The challenge is whether we can keep things this way.",
+      "p": "para. 14"
+     },
+     {
+      "t": "Core users are refugees from overrun sites",
+      "l": "Many early members fled forums that trolls took over, and they guard against trolling the way refugees guard against the regimes they escaped.",
+      "b": "Graham compares them to people who fled Cuba or Eastern Europe and feel strongly about dictatorships. Having seen the collapse once, they are motivated to prevent it again.",
+      "q": "They feel about trolls roughly the way refugees from Cuba or Eastern Europe feel about dictatorships.",
+      "p": "para. 15"
+     },
+     {
+      "t": "Committed people outlast technical tricks",
+      "l": "Graham is optimistic because many people are actively working to keep the forum civil, not just because of clever features.",
+      "k": "join",
+      "b": "Growth is the danger, and the refugees are the answer to it. A forum's culture is held up by the people who enforce it, and people who have watched a forum fall work hardest to keep the next one standing. Features help, but they only buy time for that culture to hold.",
+      "q": "We're not depending just on technical tricks.",
+      "p": "para. 15"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

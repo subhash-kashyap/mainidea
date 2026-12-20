@@ -1,0 +1,162 @@
+{
+ "slug": "pg-selfindulgence",
+ "title": "How to Lose Time and Money",
+ "author": "Paul Graham",
+ "year": "2010",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, July 2010. It has no page numbers, so citations give the paragraph number (para 1 is the first paragraph).",
+  "url": "https://paulgraham.com/selfindulgence.html"
+ },
+ "tree": {
+  "t": "The worst losses look like virtue",
+  "l": "We lose the most money and time on things that feel responsible, because those slip past the inner alarms that warn us about self-indulgence.",
+  "b": "Graham notices the same pattern in two places. Money is lost less through spending than through bad investments. Time is lost less through fun than through busywork that only looks like work.\n\nIn both cases we have strong built-in guards against pleasure, and no guards against things that dress up as duty. So the real danger now comes from habits that imitate virtue.",
+  "q": "the most dangerous traps now are new behaviors that bypass our alarms about self-indulgence by mimicking more virtuous types.",
+  "p": "para 8",
+  "c": [
+   {
+    "t": "Sudden wealth forced a new question",
+    "l": "After selling his startup in 1998, Graham had to learn how fortunes are lost, a subject he knew almost nothing about.",
+    "k": "context",
+    "b": "He had spent years studying how people go from poor to rich, which is the subject of much of his writing on startups. Getting rich turned the question around: now he had to find the paths from rich to poor so he could avoid them. Watching how other people lost fortunes led to the money half of this essay. The time half came later, as a sudden realization."
+   },
+   {
+    "t": "Fortunes die from investing, not spending",
+    "l": "Most rich people who become poor lose their money through bad investments, not lavish living.",
+    "q": "the way most fortunes are lost is not through excessive expenditure, but through bad investments.",
+    "p": "para 2",
+    "c": [
+     {
+      "t": "Stories show the colorful way",
+      "l": "Books and movies show the rich going broke by spending, because that makes a better story.",
+      "b": "As a kid, Graham would have said rich people become poor by spending all their money. That picture comes from fiction, which picks the dramatic version. The dull, common version, quiet losses on bad bets, rarely gets shown."
+     },
+     {
+      "t": "Spending is hard to do unnoticed",
+      "l": "A person with normal tastes notices fast when they spend a lot, but investments can drain a fortune in an instant.",
+      "b": "Someone with ordinary tastes would struggle to spend more than a few tens of thousands of dollars without thinking they were overdoing it. Each purchase is a small, visible act. A financial bet has no such brake. A *derivative* is a contract whose value depends on some other asset, and trading derivatives can lose any amount almost at once.",
+      "q": "if you start trading derivatives, you can lose a million dollars (as much as you want, really) in the blink of an eye.",
+      "p": "para 3"
+     },
+     {
+      "t": "Investing feels like not spending",
+      "l": "Buying a luxury sets off guilt, but an investment feels like simply moving money around, so no alarm sounds.",
+      "b": "Unless you inherited the money or won it, life has trained you to see self-indulgence as trouble. Investing dodges that training because it doesn't look like indulgence at all. Salespeople know this, which is why they pitch expensive things as \"an investment\".",
+      "q": "You're not spending the money; you're just moving it from one asset to another.",
+      "p": "para 4",
+      "e": "A salesperson calling a pricey watch or car \"an investment\" so the buyer's guilt switches off."
+     },
+     {
+      "t": "Danger hides in what feels responsible",
+      "l": "Fiction points us at the wrong threat, spending trips our alarms, and investing slips past them, so the money risk sits where we feel safe.",
+      "k": "join",
+      "b": "Each part feeds this:\n\n- Stories teach us to fear the wrong thing, extravagance.\n- Spending is visible and slow, so our guards catch it.\n- Investing looks prudent, so our guards wave it through.\n\nTogether they put the real risk exactly where we feel most careful."
+     }
+    ]
+   },
+   {
+    "t": "Time dies from fake work, not fun",
+    "l": "Most wasted days aren't spent relaxing. They're spent on busywork that feels like work but gets nothing done.",
+    "q": "The most dangerous way to lose time is not to spend it having fun, but to spend it doing fake work.",
+    "p": "para 6",
+    "c": [
+     {
+      "t": "Fun trips the alarm quickly",
+      "l": "A day of watching TV on the sofa makes you feel something is badly wrong within a couple of hours.",
+      "b": "Graham says even imagining a whole day of TV makes him wince, and two hours of it already feels uncomfortable. Pleasure is easy to spot as indulgence, so the guilt arrives fast and pushes you to stop.",
+      "q": "If I spent a whole day watching TV I'd feel like I was descending into perdition.",
+      "p": "para 7"
+     },
+     {
+      "t": "Empty days barely sting",
+      "l": "Days when you get nothing done feel bad, but much less bad than a day of TV, even though the result is the same.",
+      "b": "Graham admits he has had many days where, asked what he got done, the honest answer was basically nothing. Those days might as well have been spent on the sofa. Yet the guilt is weak, so nothing pushes him to change course."
+     },
+     {
+      "t": "Busywork wears work's costume",
+      "l": "Tasks like email look like real work because you do them at a desk and they aren't enjoyable.",
+      "b": "The mind uses rough signs to judge whether something counts as work: are you at a desk, and is it unpleasant? Email passes both tests while producing little. Graham calls this *fake work*, activity that resembles real work on the surface.",
+      "q": "You do it sitting at a desk. It's not fun. So it must be work.",
+      "p": "para 7",
+      "e": "Spending a morning clearing your inbox and feeling busy, then realizing at lunch that nothing important moved."
+     },
+     {
+      "t": "Unpleasant gets mistaken for productive",
+      "l": "Because fun sets off guilt and dull tasks don't, we treat 'not enjoyable' as proof of 'useful' and lose whole days that way.",
+      "k": "join",
+      "b": "Each part feeds this:\n\n- Fun is caught fast by guilt.\n- Empty days escape that guilt.\n- Busywork escapes it by looking like duty.\n\nSo the same mechanism behind bad investments works on time: the trap looks virtuous, and the alarm stays quiet."
+     }
+    ]
+   },
+   {
+    "t": "Our alarms were built for a simpler world",
+    "l": "Our guards against wasting things evolved and were taught for a world where waste mostly meant pleasure.",
+    "c": [
+     {
+      "t": "Anti-indulgence alarms run deep",
+      "l": "The urge to avoid self-indulgence is so basic it may be partly in our genes, and upbringing adds to it.",
+      "b": "Graham suggests nature and nurture combine here. Some of the alarm may be inborn, and the rest comes from being raised to see indulgence as leading to trouble. Either way it fires automatically, without thought."
+     },
+     {
+      "t": "Avoiding pleasure once was enough",
+      "l": "For hunter-gatherers, and maybe all pre-industrial people, avoiding indulgence probably protected them from most waste.",
+      "b": "In a simple world, the main ways to squander food, effort or time were pleasurable ones. Nobody could lose everything through a derivatives trade or lose a day to an inbox. So a guard aimed at pleasure covered nearly every risk.",
+      "q": "It probably was enough to protect hunter-gatherers, and perhaps all pre-industrial societies.",
+      "p": "para 8"
+     },
+     {
+      "t": "Modern life invents disguised traps",
+      "l": "The world has grown complicated enough to produce new behaviors that imitate virtuous ones and so dodge our alarms.",
+      "b": "Financial products and office work are recent inventions. They give us ways to waste that look nothing like pleasure, so the ancient guards don't recognize them."
+     },
+     {
+      "t": "Avoiding pleasure no longer protects",
+      "l": "Because our alarms only target indulgence, and modern traps look like virtue, steering clear of fun can't keep us safe anymore.",
+      "k": "join",
+      "b": "Each part feeds this:\n\n- The alarms are deep and automatic, but narrow.\n- That narrowness was fine when waste meant pleasure.\n- Modern traps exploit the gap by looking dutiful.\n\nThe result: a person can be disciplined about pleasure and still lose fortunes and years."
+     }
+    ]
+   },
+   {
+    "t": "Build new alarms for disguised waste",
+    "l": "Since our old guards miss traps that look virtuous, we have to deliberately learn new warning signs for them.",
+    "k": "join",
+    "b": "This is where the money half, the time half and the history meet. Bad investments and fake work both pose as virtue, and our inherited alarms only catch pleasure. So the fix isn't more self-denial. It's a new, learned set of alarms aimed at activities that feel responsible.",
+    "c": [
+     {
+      "t": "New alarms must be learned",
+      "l": "Unlike the instinct against overspending, the sense for bad investments has to be taught, and it often runs against intuition.",
+      "b": "Graham calls this a tricky business. You can't count on feeling the danger, because the whole problem is that it doesn't feel dangerous. The rules have to be acquired on purpose, and some will seem wrong at first.",
+      "q": "the ones that prevent you from making bad investments have to be learned, and are sometimes fairly counterintuitive.",
+      "p": "para 5"
+     },
+     {
+      "t": "Ask what actually got done",
+      "l": "The question 'what did I get done today?' exposes fake work that felt busy while it was happening.",
+      "b": "Graham spots his wasted days by asking this question at the end of them. It works because it checks results instead of feelings. The busywork felt like work, but the answer of 'basically nothing' shows what it was.",
+      "e": "Writing down at night the one or two things you finished, and noticing which days the list is empty."
+     },
+     {
+      "t": "These traps aren't even fun",
+      "l": "Unlike indulgence, disguised waste costs you just as much and gives you no pleasure in return.",
+      "b": "Watching TV all day at least has some enjoyment in it. A day of email or a lost investment has none. That makes the disguised traps doubly bad: the full loss, with nothing gained, and no guilt to stop you.",
+      "q": "And the worst thing is, they're not even fun.",
+      "p": "para 8"
+     },
+     {
+      "t": "Judge by results, not by virtue",
+      "l": "Whether something is worth your money or time depends on what it produces, not on how serious or responsible it feels.",
+      "k": "join",
+      "b": "Each part feeds this:\n\n- Learned alarms are needed because feelings can't be trusted here.\n- Checking what got done is one such alarm, because it measures output.\n- Knowing the traps give no pleasure removes any excuse for them.\n\nTogether they replace the old test, 'is this indulgent?', with a better one: 'is this actually producing anything?'"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

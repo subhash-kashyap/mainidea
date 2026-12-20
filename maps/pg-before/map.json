@@ -1,0 +1,263 @@
+{
+ "slug": "pg-before",
+ "title": "Before the Startup",
+ "author": "Paul Graham",
+ "year": "2014",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Online essay, October 2014. No page numbers; citations name the essay's section headings (Intro, Counterintuitive, Expertise, Game, All-Consuming, Try, Ideas) or its numbered notes.",
+  "url": "https://paulgraham.com/before.html"
+ },
+ "tree": {
+  "t": "Before a startup, just learn",
+  "l": "The best way for a young person to get ready to start a company is not to study startups or start one early, but to learn powerful things out of real curiosity.",
+  "b": "Graham gives students a list of six things about startups that go against instinct. Each one points the same way. Startup know-how matters less than you think. Gaming the system stops working. Starting one in college wrecks the years best spent exploring. Good ideas can't be forced.\n\nWhat's left is plain: become deeply good at something that matters, follow interesting problems, work with people you like, and let the startup come later.",
+  "q": "So here is the ultimate advice for young would-be startup founders, boiled down to two words: just learn.",
+  "p": "Ideas",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay began as a 2014 guest lecture in Sam Altman's Stanford startup class, given by the cofounder of Y Combinator.",
+    "k": "context",
+    "b": "Graham had spent nine years running Y Combinator (YC), a program that funds very early startups in batches and coaches their founders. He framed the talk as the advice he would give his own kids if they were in college. It is aimed at students but meant for would-be founders of any age."
+   },
+   {
+    "t": "Startups defy your instincts",
+    "l": "Starting a company is so unusual that your gut will often steer you wrong, so you need advice that feels wrong at first.",
+    "q": "starting a startup is a task where you can't always trust your instincts.",
+    "p": "Intro",
+    "c": [
+     {
+      "t": "Startups are like skiing",
+      "l": "On skis, leaning back to slow down makes you go faster, and startups are full of reflexes like that which you must learn to override.",
+      "b": "At first you go down the hill with a mental checklist, consciously fighting your impulses. Over time the new habits become automatic. Graham's essay is the first part of that checklist for startups: what to remember while you are still preparing.",
+      "e": "A beginner skier who leans back in panic and shoots down the slope out of control."
+     },
+     {
+      "t": "Useful advice is the advice you'd ignore",
+      "l": "Counterintuitive advice feels wrong, so founders ignore it, which is exactly why they need someone to give it.",
+      "b": "Graham joked that YC's job was to tell founders things they would ignore. Batch after batch, founders brushed off warnings and came back a year later wishing they had listened. If instinct already gave the right answers, no one would need advisers. In a note he adds that founders who do listen tend to succeed more, as the Airbnb founders did.",
+      "q": "You only need other people to give you advice that surprises you.",
+      "p": "Counterintuitive",
+      "e": "There are plenty of ski instructors and hardly any running instructors, because running already comes naturally."
+     },
+     {
+      "t": "Trust your gut about people",
+      "l": "The one place instinct is reliable is people, and young founders often ignore their misgivings about someone who seems impressive.",
+      "b": "Whether it's a cofounder, employee, investor or buyer, if someone seems slippery, fake or a jerk, take that seriously. Graham calls this a case where it pays to be self-indulgent.",
+      "q": "Work with people you genuinely like, and you've known long enough to be sure.",
+      "p": "Counterintuitive",
+      "e": "A founder who later says, \"I knew there was something off about him, but he seemed so impressive.\""
+     },
+     {
+      "t": "Pause on instinct, except about people",
+      "l": "Knowing that startups are weird lets you stop before a natural mistake, while still trusting your read on the people you work with.",
+      "k": "join",
+      "b": "The skiing picture says your reflexes are wrong here. The ignored-advice point says why outside help matters: it surprises you. The people exception marks the one instinct worth keeping. Together they set up the rest of the essay: a list of surprises worth believing before you feel they're true."
+     }
+    ]
+   },
+   {
+    "t": "Startups reward real work, not gaming",
+    "l": "Unlike school or many big companies, a startup only succeeds if it actually makes something people want, so tricks and appearances don't save you.",
+    "c": [
+     {
+      "t": "Know your users, not startup mechanics",
+      "l": "Success comes from understanding your users and their problem, not from knowing how startups are financed or structured.",
+      "b": "Mark Zuckerberg was a complete beginner at startups but understood his users very well. Things like how to raise an angel round (an early investment from wealthy individuals) can be learned when needed and forgotten afterward.",
+      "q": "The way to succeed in a startup is not to be an expert on startups, but to be an expert on your users and the problem you're solving for them.",
+      "p": "Expertise"
+     },
+     {
+      "t": "Playing house is a trap",
+      "l": "Founders who copy what startups look like from outside, such as raising money, renting a cool office and hiring, without a product people want are doomed.",
+      "b": "YC saw this so often it named it \"playing house.\" Graham says a student who knew all about convertible notes and special stock classes would set off alarms, not impress him, because that kind of knowledge often comes with going through the motions.",
+      "q": "while imitating all the outward forms of a startup they have neglected the one thing that's actually essential: making something people want.",
+      "p": "Expertise"
+     },
+     {
+      "t": "School trained us to game tests",
+      "l": "Years of measured, somewhat artificial schoolwork teach people to hunt for the trick that wins the test, and founders bring that habit along.",
+      "b": "Graham isn't blaming schools: whenever you measure performance in practice work, people learn to exploit the gap between the measure and the real skill. He admits he did it himself, studying by guessing the 20 or 30 likely exam questions and preparing answers. So founders ask \"How do we convince investors?\" and YC answers \"Just\" grow fast, and to grow fast, \"just\" make something people want.",
+      "e": "Walking into a final mostly curious about which of your prepared questions will appear."
+     },
+     {
+      "t": "Only users judge you",
+      "l": "In a startup there's no boss to impress, just users who care only whether the product works for them.",
+      "b": "At a big company you can sometimes get ahead by pleasing the right people and looking busy. Graham notes that this internal waste is part of why startups can exist at all. Faking does work on investors for a round or two of funding, but the company is still doomed, and you just waste years riding it down.",
+      "q": "There is no boss to trick, only users, and all users care about is whether your product does what they want.",
+      "p": "Game"
+     },
+     {
+      "t": "Tricks matter ten times less",
+      "l": "Startups do have tricks, but they're an order of magnitude less important than solving the real problem.",
+      "b": "A founder who knows nothing about fundraising but has users who love the product will raise money more easily than one who knows every trick but has a flat usage graph. That founder is also the one who succeeds after the money arrives."
+     },
+     {
+      "t": "A place where good work wins",
+      "l": "Because gaming fails, startups are one of the rare parts of the world where you win simply by doing good work, and that's exciting.",
+      "k": "join",
+      "b": "Knowing your users is the real skill. Playing house shows what happens without it. Schooling explains why founders keep reaching for tricks anyway. Users as the only judge shows why the tricks fail, and the order-of-magnitude point gives tricks their proper small place. Put together, the startup becomes a domain as honest as physics. Graham urges students to ask of any career: how do you win in it, and what would you like to win by doing?",
+      "q": "It's exciting that there even exist parts of the world where you win by doing good work.",
+      "p": "Game"
+     }
+    ]
+   },
+   {
+    "t": "Don't start one in college",
+    "l": "A startup takes over your life, so starting one at 20 costs you the exploring years and doesn't even raise your odds.",
+    "c": [
+     {
+      "t": "A startup takes over your life",
+      "l": "A successful startup consumes you for years, maybe decades, and the worry never shrinks as it grows.",
+      "b": "Larry Page started running at 25 and has never caught his breath: every day brings problems only the CEO can handle, and a week off means a week of backlog. Founders can't show weakness, and billionaires get no sympathy, so this hardship stays hidden from everyone who hasn't done it. Graham compares it to having kids: a button that changes your life for good, which most people sensibly delay.",
+      "q": "But the total volume of worry never decreases; if anything it increases.",
+      "p": "All-Consuming",
+      "e": "Worrying about construction delays at your London office instead of the broken air conditioner in your studio apartment."
+     },
+     {
+      "t": "You can't be a student and a founder",
+      "l": "Universities can teach about startups, but what you really need to learn is your own users, and that only happens once you start, which ends your student life.",
+      "b": "Colleges feel pressure to offer entrepreneurship programs because applicants want them. But what matters can only be learned by doing, and a real startup swallows your time. In a note Graham adds that once you have significant numbers of users, you've started the company whether you realize it or not.",
+      "q": "You can't start a startup for real as a student, because if you start a startup for real you're not a student anymore.",
+      "p": "All-Consuming"
+     },
+     {
+      "t": "Your twenties are for wide exploring",
+      "l": "Early adulthood is the best time to dive into projects on a whim and travel cheaply, and that exploring helps you choose your life's work.",
+      "b": "A startup is a narrow, all-out bet on one path, like a computer search that dives deep down one branch before looking at others. At 20 you should still be looking widely. Zuckerberg can charter jets but will never bum around a foreign country; success took the chance encounters out of his life.",
+      "q": "Starting a startup is like a brutally fast depth-first search. Most people should still be searching breadth-first at 20.",
+      "p": "All-Consuming",
+      "e": "Darwin was 22 and idle enough to worry his family when he was invited onto the Beagle. Without that free time, we probably wouldn't know his name."
+     },
+     {
+      "t": "Waiting costs nothing",
+      "l": "Delaying is no sacrifice, because you're more likely to succeed if you start later.",
+      "b": "If a side project takes off on its own like Facebook did, running with it may be reasonable. But usually founders have to push a startup into taking off, and doing that at 20 is, in Graham's word, gratuitously stupid."
+     },
+     {
+      "t": "A startup is one part of a good life",
+      "l": "How to start a startup is a smaller piece of a bigger question, how to live well, and for that question 20 is the wrong age to start one.",
+      "k": "join",
+      "b": "The all-consuming nature of startups makes them costly. The student problem means you can't half-do one. The value of exploration shows what you'd give up, and the no-tradeoff point shows you'd gain nothing by rushing. So the answer to \"should I start one in college?\" is no: spend those years doing what only those years allow."
+     }
+    ]
+   },
+   {
+    "t": "No one can tell if you're up to it",
+    "l": "You can't know in advance whether you'll make a good founder, and even experts can't predict it.",
+    "c": [
+     {
+      "t": "Starting one changes you",
+      "l": "Nothing in a normal life resembles founding a company, and the work reshapes you, so you'd have to predict who you'll become.",
+      "q": "So what you're trying to estimate is not just what you are, but what you could grow into, and who can do that?",
+      "p": "Try"
+     },
+     {
+      "t": "Even experts can't predict it",
+      "l": "After nine years of judging founders, Graham could see who was smart but not who would grow tough and ambitious enough.",
+      "b": "He learned to keep a completely open mind about which startups in a batch would be stars. Founders who arrived sure they'd ace YC did no better than those afraid they'd been admitted by mistake. Graham notes the same is reported in the military: swaggering recruits aren't tougher than quiet ones, because the real test is unlike anything they've faced before."
+     },
+     {
+      "t": "Unsure means try, later",
+      "l": "If you're terrified, don't do it; if you're only unsure, the only way to find out is to try, just not yet.",
+      "k": "join",
+      "b": "Because the job changes you and no one, including experts, can forecast the result, self-doubt tells you little. Only real terror is a clear signal. Everyone else learns by trying, which links back to waiting until after college.",
+      "q": "But if you're merely unsure whether you're up to it, the only way to find out is to try. Just not now.",
+      "p": "Try"
+     }
+    ]
+   },
+   {
+    "t": "Good ideas can't be forced",
+    "l": "The way to get startup ideas is not to try to think of them, but to become the kind of mind they grow in naturally.",
+    "q": "the way to get startup ideas is not to try to think of startup ideas.",
+    "p": "Ideas",
+    "c": [
+     {
+      "t": "Forced ideas are bad but plausible",
+      "l": "Ideas you deliberately brainstorm tend to be bad in a way that sounds good, so you waste a lot of time before noticing.",
+      "b": "Graham covers this at length in a separate essay on startup ideas. The danger isn't just that forced ideas are weak; it's that they're convincing enough to chase."
+     },
+     {
+      "t": "Great startups start as side projects",
+      "l": "Apple, Yahoo, Google and Facebook all began as side projects, not as plans for companies.",
+      "q": "The best startups almost have to start as side projects, because great ideas tend to be such outliers that your conscious mind would reject them as ideas for companies.",
+      "p": "Ideas"
+     },
+     {
+      "t": "Learn, chase interest, with good people",
+      "l": "To grow ideas without trying, learn a lot about things that matter, work on problems that interest you, and do it with people you like and respect.",
+      "c": [
+       {
+        "t": "Problems that stretch you",
+        "l": "The field doesn't have to be technology, as long as the problems are demanding enough to stretch you.",
+        "b": "Graham first wrote \"become good at some technology,\" then widened it. Airbnb's founders weren't tech experts. They were good at design and, perhaps more importantly, at organizing groups and making projects happen."
+       },
+       {
+        "t": "Trust your taste for interesting",
+        "l": "Real problems are interesting, so a taste for interesting things, followed with energy, is the best preparation and maybe the best way to live.",
+        "b": "Graham always worked on what interested him, even if no one else cared, and it kept turning out useful later. Y Combinator itself started that way. He admits the advice is circular, since you have to already have the taste. In a note he offers one test: do you find well-known boring ideas unbearable? Could you endure middle management at a large company?",
+        "e": "Parents who think the only important problems are the ones leading to medical school."
+       },
+       {
+        "t": "Live in the future",
+        "l": "Get to the leading edge of some technology, and ideas that look prescient to others will look obvious to you.",
+        "b": "Graham pictures technology spreading like a fractal stain, where every point on the moving edge is an interesting problem. The phrase \"live in the future\" is Paul Buchheit's. At the edge you may not see your ideas as startups, but you'll know they ought to exist.",
+        "e": "In the mid 90s a Harvard grad student who knew networks wrote his own internet phone software just to call his girlfriend in Taiwan without long distance charges. He never made it a company, but that's how the best startups begin."
+       },
+       {
+        "t": "A mind where ideas form unnoticed",
+        "l": "Depth, curiosity and good company together make startup ideas show up so naturally you don't realize at first that they're startup ideas.",
+        "k": "join",
+        "b": "Stretching problems build real skill. Taste points that skill at problems worth solving. The leading edge guarantees a supply of fresh problems. Done with people you respect, the same habit hands you cofounders along with the idea."
+       }
+      ]
+     },
+     {
+      "t": "Ideas and cofounders come together",
+      "l": "The only two things you need at first, an idea and cofounders, come from the same habit of working on interesting things with people you like.",
+      "k": "join",
+      "b": "Forced ideas fail, and great ones look too strange to plan, so they arrive as side projects. Side projects come from the learning-and-interest recipe. Because that recipe includes working alongside people you like and respect, it produces the team at the same time as the idea."
+     }
+    ]
+   },
+   {
+    "t": "Curiosity now, the motive later",
+    "l": "Every point leads to the same advice: be genuinely curious and learn powerful things, and only bring in the goal of a startup near the end.",
+    "k": "join",
+    "b": "Distrusting instinct sends you toward surprising advice. The failure of gaming means only real ability counts. The cost of starting young means college is for something else. The impossibility of predicting your own fitness means you shouldn't build your youth around it. The way ideas form means deep learning is the only reliable source. All of it points to learning for its own sake.",
+    "c": [
+     {
+      "t": "Classic college beats startup school",
+      "l": "The best college for a future founder isn't a vocational entrepreneurship program but old-fashioned education for its own sake.",
+      "b": "Graham even says future founders can be purer about liberal education than earlier students were. They needn't pick courses to impress employers or avoid hard classes to protect their grades, because users and investors don't care. YC never asks what classes you took.",
+      "q": "Good news: users don't care what your GPA was.",
+      "p": "Note 10"
+     },
+     {
+      "t": "Domain expertise is what counts",
+      "l": "The part of entrepreneurship that really matters is deep knowledge of a field, gained through genuine curiosity rather than a hidden goal.",
+      "q": "The way to become Larry Page was to become an expert on search.",
+      "p": "Ideas",
+      "e": "Page became an expert on search because he was curious about it, not because he planned to found Google."
+     },
+     {
+      "t": "A startup as a use for curiosity",
+      "l": "At its best a startup is just an ulterior motive attached to curiosity, and it works best when attached late.",
+      "k": "join",
+      "b": "Classic education supplies the freedom to follow curiosity, and curiosity produces the domain expertise that actually decides success. The startup is what you do with that expertise once you have it. Add the business goal too early and it bends the learning toward tricks; add it late and it rides on real knowledge. Hence the two-word summary: just learn.",
+      "q": "At its best, starting a startup is merely an ulterior motive for curiosity.",
+      "p": "Ideas"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

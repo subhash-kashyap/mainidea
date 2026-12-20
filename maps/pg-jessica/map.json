@@ -1,0 +1,244 @@
+{
+ "slug": "pg-jessica",
+ "title": "Jessica Livingston",
+ "author": "Paul Graham",
+ "year": "2015",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Paul Graham's essay as published on paulgraham.com, November 2015. There are no page numbers, so citations say 'essay' for the main text or name the numbered note.",
+  "url": "https://paulgraham.com/jessica.html"
+ },
+ "tree": {
+  "t": "Jessica, not PG alone, made YC",
+  "l": "Y Combinator's most unusual strengths come from Jessica Livingston, and you can't understand YC without understanding her.",
+  "b": "Paul Graham writes to correct a common story: that Y Combinator (YC), the startup investment program he co-founded, was his one-man show.\n\nHis case is that YC's culture, its skill at picking founders, and its trusted alumni network all trace mainly to Jessica. The same traits that let her build those things also keep her out of the spotlight.",
+  "q": "Much of what's most novel about YC is due to Jessica Livingston. If you don't understand her, you don't understand YC.",
+  "p": "essay",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A magazine article called early YC a 'one-man show', and Graham wrote this to set the record straight.",
+    "k": "context",
+    "b": "YC had four founders. Jessica and Graham decided one night to start it, and the next day recruited Robert Morris and Trevor Blackwell. Jessica and Graham ran it day to day. Robert and Trevor read applications and joined the interviews.\n\nGraham says calling it a one-man show is not only unfair to her. It is misleading about how YC actually works."
+   },
+   {
+    "t": "YC's culture was its product",
+    "l": "Jessica shaped a warm, honest, family-like culture, and at YC that culture was the thing being offered.",
+    "c": [
+     {
+      "t": "Early YC felt like a family",
+      "l": "Because the two people running it were a couple, YC felt like a home rather than an investor's office.",
+      "b": "At first Jessica and Graham tried to hide that they were dating, which he now calls ridiculous. They dropped the act.\n\nThe founders were mostly young. Everyone ate dinner together once a week, cooked by Graham for the first couple of years, in a building that had been a private home. It was nothing like a venture capital office on Sand Hill Road, the street in Silicon Valley where the big investment firms sit.",
+      "q": "Early YC was a family, and Jessica was its mom.",
+      "p": "essay",
+      "e": "Picture a first meeting with your investors happening around a shared dinner table instead of across a glass conference table."
+     },
+     {
+      "t": "Authenticity is what YC wanted to spread",
+      "l": "The honest feel of the place earned trust and was exactly the quality YC wanted its startups to have.",
+      "b": "Visitors could sense the place was genuine. That made people trust YC, but it also modeled something for the startups.\n\nGraham says authenticity is one of the main things YC looks for in founders. Fakers are annoying, but more importantly, being genuine is one of the main things that separates the most successful startups from the rest.",
+      "q": "authenticity is one of the main things that separates the most successful startups from the rest.",
+      "p": "essay"
+     },
+     {
+      "t": "She had the last word",
+      "l": "Every major decision at YC went through Jessica first.",
+      "b": "She was the 'mom' in a second sense too. Who to fund, what to say publicly, how to deal with other companies, who to hire: all of it passed through her.\n\nFor years YC was basically their whole life, with no line between work time and private time. They enjoyed that, because the problems were genuinely interesting and hard, such as how you recognize a good founder.",
+      "q": "Everything we did as an organization went through her first, who to fund, what to say to the public, how to deal with other companies, who to hire, everything.",
+      "p": "essay"
+     },
+     {
+      "t": "The culture was what YC offered",
+      "l": "Since YC didn't build a product, the family atmosphere, the honesty and her final say together were what startups actually got.",
+      "k": "join",
+      "b": "In most companies, culture is how people behave while they make the product. YC made no product, so its culture was what it offered. The family feel set the tone, authenticity was the value passed on to founders, and Jessica's last word kept everything consistent with that tone.",
+      "q": "At YC, the culture was the product.",
+      "p": "essay"
+     }
+    ]
+   },
+   {
+    "t": "The Social Radar picked the founders",
+    "l": "Jessica's rare ability to read people's character was YC's real edge in choosing whom to fund.",
+    "c": [
+     {
+      "t": "Early investing means judging people",
+      "l": "When a startup has no product and no numbers yet, the only thing left to judge is the founders.",
+      "b": "Later investors can try the product and look at how fast it is growing. At the stage where YC invests, often neither exists. So the investor is really betting on the people.",
+      "q": "The earlier you pick startups, the more you're picking the founders.",
+      "p": "essay"
+     },
+     {
+      "t": "YC knew it couldn't predict the future",
+      "l": "YC had no special insight about where technology was going. It bet on people instead of ideas.",
+      "b": "Outsiders assumed YC could see the future of technology. Graham says their only insight was the one Socrates claimed: they at least knew they knew nothing.",
+      "q": "We thought Airbnb was a bad idea. We funded it because we liked the founders.",
+      "p": "essay",
+      "e": "Airbnb, letting strangers sleep in your home, sounded bad to them, yet it became one of YC's biggest successes because the founders were strong."
+     },
+     {
+      "t": "She watched while others questioned",
+      "l": "In interviews the men fired off technical questions while Jessica quietly observed, then gave the verdict that counted.",
+      "b": "Many applicants took her for a secretary, since she fetched each group and rarely spoke. She was fine with that, because people are easier to watch when they don't notice you. Afterwards the others would turn to her and ask what the Social Radar said, her nickname inside YC.\n\nA former partner, Harj Taggar, adds that her few questions tended to be the important ones.",
+      "q": "disarmingly asking the right question, which usually revealed more than the founders realized.",
+      "p": "Note 1"
+     },
+     {
+      "t": "Picking founders was YC's real edge",
+      "l": "Since early bets are bets on people and YC couldn't forecast ideas, Jessica's reading of character was the skill YC depended on most.",
+      "k": "join",
+      "b": "Each part points the same way. Early stage investing comes down to people, YC admitted it couldn't judge ideas, and Jessica was the one who could see through fakers almost at once. Together these made her judgment the center of YC's success.",
+      "q": "What made YC successful was being able to pick good founders.",
+      "p": "essay"
+     }
+    ]
+   },
+   {
+    "t": "Good people became the alumni network",
+    "l": "By refusing to fund founders of doubtful character, YC ended up with a huge network of people who trust and help each other.",
+    "c": [
+     {
+      "t": "They rejected bad characters out of taste",
+      "l": "At first they turned down shady founders simply because being around them was unbearable, even if they might succeed.",
+      "b": "Graham asks you to imagine having x-ray vision for character: spending time with bad people would be intolerable. So they declined people they doubted, at first as a kind of self-indulgence, not a strategy.\n\nThey didn't realize yet that everyone they picked would join the alumni network, more or less for life.",
+      "q": "So we'd refuse to fund founders whose characters we had doubts about even if we thought they'd be successful.",
+      "p": "essay"
+     },
+     {
+      "t": "Goodness and success go together",
+      "l": "Rejecting dishonest founders cost YC little, because the most successful founders turn out to be mostly good people.",
+      "b": "Graham says how good founders are and how well they do are not 'orthogonal', meaning not independent of each other. Bad founders who succeed tend to sell their companies early rather than build something huge.",
+      "q": "If bad founders succeed at all, they tend to sell early. The most successful founders are almost all good.",
+      "p": "essay"
+     },
+     {
+      "t": "The network's trust traces to her",
+      "l": "Filtering for character, at almost no cost to success, produced an unusually trusting network, and Jessica's radar did the filtering.",
+      "k": "join",
+      "b": "The refusal to fund bad characters set the bar, and the link between goodness and success meant that bar didn't hurt returns. The result is an alumni network that some now call YC's most valuable feature, with a level of trust and helpfulness rare for a group that size.",
+      "q": "The level of trust and helpfulness is remarkable for a group of such size. And Jessica is the main reason why.",
+      "p": "essay"
+     }
+    ]
+   },
+   {
+    "t": "Why she is written out of history",
+    "l": "Jessica gets little credit because of how fame works and because of her own temperament.",
+    "c": [
+     {
+      "t": "The writer gets the attention",
+      "l": "Graham was a known essayist, so YC's brand started as his brand.",
+      "b": "Early applicants were people who had read his essays. Writers naturally attract more attention than they deserve relative to their partners.",
+      "q": "Partly because I'm a writer, and writers always get disproportionate attention.",
+      "p": "essay"
+     },
+     {
+      "t": "Being watched blinds the radar",
+      "l": "She dislikes attention partly because people can't be read properly while everyone is looking at you.",
+      "b": "She is shy: reporters make her nervous, the thought of giving a talk paralyzes her, and she was uncomfortable even as the bride at her own wedding.\n\nGraham clarifies that she does like credit for what she has done. What she dislikes is being watched in real time. Sadly, for most people, how much credit you get depends on how much you are watched. In public she hides it well, because she is polite and smiles more when she is nervous.",
+      "q": "You can't watch people when everyone is watching you.",
+      "p": "essay"
+     },
+     {
+      "t": "A horror of showing off",
+      "l": "She fears seeming boastful so much that it is almost a phobia.",
+      "b": "In anything public she does, her biggest fear after it being bad is that it will look ostentatious. She says excessive modesty is a common problem for women, but in her case it goes further than that.",
+      "q": "She has a horror of ostentation so visceral it's almost a phobia.",
+      "p": "essay"
+     },
+     {
+      "t": "She can't stand fighting",
+      "l": "Public conflict makes her shut down, and fighting dishonest people disgusts her.",
+      "b": "Being the public face of an organization involves a lot of fighting. She can't do it. Her sensitivity to character makes it worse: arguing with trolls or clickbait journalists would feel to her not only scary but gross.",
+      "q": "She's so sensitive to character that it repels her even to fight with dishonest people.",
+      "p": "essay"
+     },
+     {
+      "t": "Her strengths are what hide her",
+      "l": "The same quiet watching, modesty and dislike of conflict that let her build YC also keep her out of its story.",
+      "k": "join",
+      "b": "Graham's brand filled the space she left empty. Her need to observe unseen, her dread of boasting and her refusal to fight are exactly the traits behind the Social Radar and the family culture. They also guarantee she rarely shows up in the press, so everyone, even YC's critics, accepts that PG started YC and his wife just helped.",
+      "q": "the very qualities that enabled her to do it mean she tends to get written out of YC's history.",
+      "p": "essay"
+     }
+    ]
+   },
+   {
+    "t": "The female founders debate silenced her",
+    "l": "When YC was attacked over gender, the person best placed to answer was the one least able to join the fight.",
+    "c": [
+     {
+      "t": "Three essays she never published",
+      "l": "Accused of sexism, Jessica was furious, but she kept her answer private.",
+      "b": "Critics attacked YC for not funding more female founders than actually applied, and treated YC as if it were simply PG. Acknowledging that a woman was central to YC would have spoiled their story.\n\nGraham had never seen her angrier. In private there was plenty of swearing, and she wrote three essays on female founders. Having seen how vicious the debate was, she held back.",
+      "q": "But she could never bring herself to publish any of them.",
+      "p": "essay"
+     },
+     {
+      "t": "The interview that went wrong",
+      "l": "When she finally did press to encourage women founders, a reporter ignored her expertise and wrote a sensational story instead.",
+      "b": "Knowing her example could inspire women to start companies, she did something YC had never done and hired a PR firm to set up interviews. In one of the first, the reporter skipped her insights about startups and wrote about a man who tried to chat her up outside the bar where they met.\n\nShe was mortified. The man had done nothing wrong, and the story treated her as a victim who mattered only for being a woman, not as one of the most knowledgeable investors in Silicon Valley. She told the PR firm to stop.",
+      "q": "the story treated her as a victim significant only for being a woman",
+      "p": "essay"
+     },
+     {
+      "t": "Incivility drives out thoughtful voices",
+      "l": "Once a conversation becomes nasty enough, the more thoughtful people stop taking part.",
+      "b": "Gresham's Law is an old economic rule that 'bad money drives out good': people spend debased coins and hoard the good ones, so only bad coins circulate. Graham applies the same idea to public debates. Hostility pushes careful people out, so only the loudest voices remain.",
+      "q": "There's a sort of Gresham's Law of conversations.",
+      "p": "Note 3",
+      "e": "A forum turns toxic, the experts quietly stop posting, and what is left are the people who enjoy arguing."
+     },
+     {
+      "t": "Fighting silences people who won't fight",
+      "l": "If public talk about women is mostly combat, women like Jessica, who know the most but won't brawl, never get heard.",
+      "k": "join",
+      "b": "Her unpublished essays, the botched interview and the Gresham effect add up to one lesson. Graham says the media and feminists alike need to recognize that some successful women don't like to fight. No one understands female founders better than Jessica, yet after one bad experience she decided 'never again.'",
+      "q": "There are successful women who don't like to fight. Which means if the public conversation about women consists of fighting, their voices will be silenced.",
+      "p": "Note 3"
+     }
+    ]
+   },
+   {
+    "t": "She knows the key to economic growth",
+    "l": "Jessica built YC's people and knows more than anyone about the thing that matters most for growth in rich economies, so she deserves to be known.",
+    "k": "join",
+    "b": "This is where the parts meet. The culture, the founder picking, the alumni network and her hidden role all lead to one conclusion: Jessica literally made YC, and her knowledge matters far beyond it.",
+    "c": [
+     {
+      "t": "YC is a nexus of people",
+      "l": "YC makes no product. It is defined by its people, and Jessica, more than anyone, chose and cared for them.",
+      "b": "Like a university, YC is mainly a collection of people. Since she curated and nurtured that collection, Graham says that in a real sense she built YC itself.",
+      "q": "Y Combinator is fundamentally a nexus of people, like a university.",
+      "p": "essay"
+     },
+     {
+      "t": "Founders predict startup success",
+      "l": "The qualities of the founders are the best predictor of how a startup will do, and she knows those qualities better than anyone.",
+      "b": "Graham calls her a 'perfect storm': a huge data set from years of interviewing founders, combined with her x-ray vision for character.",
+      "q": "The qualities of the founders are the best predictor of how a startup will do.",
+      "p": "essay"
+     },
+     {
+      "t": "Startups drive mature economies",
+      "l": "In developed economies, startups are the most important source of growth.",
+      "b": "This is the last link in Graham's chain. Founders determine startups, and startups determine growth, so understanding founders means understanding what makes rich economies grow."
+     },
+     {
+      "t": "She deserves to be far better known",
+      "l": "The person who knows the most about the biggest driver of economic growth is Jessica, and almost nobody realizes it.",
+      "k": "join",
+      "b": "Chain the parts together. She built YC's community of people, she knows founders better than anyone, founders decide which startups succeed, and startups drive growth. The press won't tell this story, so Graham does.",
+      "q": "Doesn't that sound like someone who should be better known?",
+      "p": "essay"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,173 @@
+{
+ "slug": "pg-donate",
+ "title": "Donate Unrestricted",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Online essay at paulgraham.com (March 2021). The text has no page numbers, so quotes are cited by paragraph number, counting from the first paragraph of the essay, plus the essay's single note.",
+  "url": "https://paulgraham.com/donate.html"
+ },
+ "tree": {
+  "t": "Donate unrestricted, your gift does more good",
+  "l": "When you give money to a nonprofit, letting it decide how to spend the money usually does more good than telling it what to spend it on.",
+  "b": "A **restricted donation** comes with strings: the donor says what the money may be used for. An **unrestricted donation** lets the nonprofit spend it wherever it judges best.\n\nGraham argues that, apart from a couple of narrow cases, the restricted kind is always the worse choice. He then explains why donors make it anyway, and why nonprofits never tell them to stop.",
+  "q": "But unless you're a domain expert yourself or donating to an umbrella organization, your donation would do more good if it were unrestricted.",
+  "p": "para. 5",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham writes as an outsider repeating a complaint that people inside nonprofits share but rarely say out loud.",
+    "b": "Most people who have never worked at a nonprofit have never heard the phrase \"restricted donation\". People who have worked at one tend to wince at it, because they know how much it limits them.\n\nGraham thanks several readers for checking drafts, people close to the nonprofit world. The essay is his attempt to voice their frustration for them.",
+    "q": "The secret curse of the nonprofit world is restricted donations.",
+    "p": "para. 1",
+    "k": "context"
+   },
+   {
+    "t": "Restricted gifts are inherently second best",
+    "l": "A restricted donation goes either to a nonprofit that doesn't deserve it or to things it wouldn't have chosen.",
+    "c": [
+     {
+      "t": "Restriction only bites when you disagree",
+      "l": "If the nonprofit already wanted to spend the money your way, restricting it would change nothing, so a restriction matters only when it overrides them.",
+      "b": "This is the hidden logic of any restriction. A condition that matches what the charity would have done anyway is harmless and pointless. A condition that has an effect is, by definition, one that pushes the money somewhere the charity would not have put it.",
+      "q": "Usually the way the donor wants the money spent is not the way the nonprofit would have chosen.",
+      "p": "para. 2",
+      "e": "A donor pays for a new building while the charity most needed salaries to keep its existing staff."
+     },
+     {
+      "t": "A good nonprofit knows better than you",
+      "l": "The nonprofit works on the problem every day, so it should understand where money is needed better than an outside donor does.",
+      "b": "If it doesn't understand this better than you, it is badly run, and that is a reason to give somewhere else, not a reason to micromanage it.",
+      "q": "If a nonprofit doesn't understand better than its donors where money needs to be spent, then it's incompetent and you shouldn't be donating to it at all.",
+      "p": "para. 3"
+     },
+     {
+      "t": "Either a bad nonprofit or the wrong things",
+      "l": "Combine the two points and every restriction lands in one of two bad cases.",
+      "b": "- If the nonprofit is competent, your restriction steers money away from where it knows the need is (from the first point).\n- If it isn't competent, you shouldn't be funding it at all (from the second point).\n\nThere is no case where restricting a gift to an ordinary nonprofit is the best move.",
+      "q": "It's either a donation to a bad nonprofit, or a donation for the wrong things.",
+      "p": "para. 4",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Two honest exceptions",
+    "l": "Restricting money makes sense in just two situations, and neither applies to most donors.",
+    "c": [
+     {
+      "t": "Umbrella organizations",
+      "l": "Some nonprofits are really many organizations under one name, so choosing which part gets your money is like choosing which charity to support.",
+      "b": "A university is the main example. Its departments, research labs and scholarship funds are close to separate nonprofits that happen to share a name. Earmarking a gift for one of them is less like overriding a charity's judgment and more like picking which charity to back.",
+      "e": "Giving a university money only for its medical research rather than its sports teams."
+     },
+     {
+      "t": "Donors who truly are experts",
+      "l": "If you really do know as much as the nonprofit about where money is needed, your restriction can be well judged.",
+      "b": "Graham's example is the Gates Foundation. It has specific goals and its own expertise, and it often gives restricted money to individual nonprofits to get particular jobs done. The restriction works because the donor's knowledge matches or beats the recipient's.",
+      "e": "A health foundation paying a clinic network specifically to run a vaccine campaign it designed."
+     },
+     {
+      "t": "The test is knowledge, not wealth",
+      "l": "Both exceptions come down to one thing: restriction is only justified when the donor's judgment about spending is as good as the nonprofit's.",
+      "b": "With an umbrella organization, the donor is really choosing among separate charities. The expert donor knows as much as the nonprofit about the work itself. A big cheque alone qualifies you for neither, so for an ordinary donor, however rich, the rule stands.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Why donors restrict anyway",
+    "l": "Donors restrict gifts because doing good is not their only goal, and many have never thought about it.",
+    "c": [
+     {
+      "t": "Wanting to make a mark",
+      "l": "Some donors want something specific and visible to point to as theirs.",
+      "b": "Paying for a named thing feels more like leaving a legacy than adding to a general fund, even if the general fund would have helped more."
+     },
+     {
+      "t": "Restricted gifts make better headlines",
+      "l": "A gift for a specific project makes a more interesting story and puts more of the spotlight on the donor.",
+      "b": "Graham notes this is unfortunate but true. Saying that X built a school sounds vivid. Saying that X gave money for Y to spend as it chooses sounds dull, and it shifts attention toward Y.",
+      "q": "Unfortunately restricted donations tend to generate more publicity than unrestricted ones.",
+      "p": "Note 1",
+      "e": "\"X donates money to build a school in Africa\" versus \"X donates money to Y nonprofit to spend as Y chooses\"."
+     },
+     {
+      "t": "Rules and corporate policy",
+      "l": "Some donors restrict gifts because regulations or company policies require them to.",
+      "b": "In these cases the restriction is the donor's own paperwork limiting them, not a judgment about what the charity needs."
+     },
+     {
+      "t": "Never seeing the choice",
+      "l": "Many donors simply assume that giving money for a specific purpose is just how donating works.",
+      "b": "They have never noticed that there is a choice between restricted and unrestricted gifts, so they never weigh which is better."
+     },
+     {
+      "t": "Restriction serves the giver, not the cause",
+      "l": "Taken together, the reasons for restricting are mostly about the donor's image, convenience or habit, not about doing the most good.",
+      "b": "Making a mark and getting publicity benefit the donor. Rules and policies protect the donor. Not knowing the choice exists is a gap in the donor's understanding. None of these is an argument that the restricted gift helps the cause more.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Why nonprofits stay silent",
+    "l": "The people who know restrictions are harmful can't say so to the donors who make them.",
+    "c": [
+     {
+      "t": "Always anxious about money",
+      "l": "People running nonprofits nearly always worry about funding, so they can't risk upsetting a big donor.",
+      "b": "Turning down a restricted gift, or even arguing with it, could mean losing the money entirely. So nonprofits go along with donors' assumptions instead of correcting them."
+     },
+     {
+      "t": "Power gaps kill honesty",
+      "l": "When one side holds the money and the other needs it, the side that needs it can't speak frankly.",
+      "q": "You can't expect candor in a relationship so asymmetric.",
+      "p": "para. 7",
+      "e": "An employee rarely tells the boss who signs their paycheck that a pet project is a waste."
+     },
+     {
+      "t": "An outsider has to say it",
+      "l": "Since the nonprofit can't tell donors the truth, someone without a funding stake has to say it for them.",
+      "b": "Money pressure plus the power gap means the message will never come from the people who know it best. That is why Graham, who isn't asking these donors for anything, says it in their place.",
+      "q": "So I'll tell you what nonprofits wish they could tell you.",
+      "p": "para. 7",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Trust in the cause means trust in its choices",
+    "l": "Giving to a nonprofit already means trusting it, so the consistent move is to let it decide how to use your money.",
+    "b": "This is where the whole argument lands. Restrictions are second best. The exceptions are narrow. The motives for restricting are mostly about the donor. The nonprofits can't speak up. So the donor has to choose to give freely.",
+    "c": [
+     {
+      "t": "Judge the charity, not the line items",
+      "l": "Your judgment belongs in picking which nonprofit to support, not in steering how it spends.",
+      "b": "Deciding whether an organization is competent is something a donor can reasonably do. Deciding which of its needs matters most is something the organization can do better. So put your effort into the first choice and hand over the second."
+     },
+     {
+      "t": "Free money goes where need is greatest",
+      "l": "Unrestricted money can flow to whatever the nonprofit, knowing the work, sees as most urgent.",
+      "e": "A food bank using an unrestricted gift to fix a broken freezer that no donor would ever choose to fund."
+     },
+     {
+      "t": "If you trust them to spend, trust them to decide",
+      "l": "Trust can't sensibly stop halfway: if a nonprofit is good enough to get your money, it is good enough to choose how to use it.",
+      "q": "If you want to donate to a nonprofit, donate unrestricted. If you trust them to spend your money, trust them to decide how.",
+      "p": "para. 7",
+      "k": "join"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

@@ -1,0 +1,196 @@
+{
+ "slug": "pg-progbot",
+ "title": "Programming Bottom-Up",
+ "author": "Paul Graham",
+ "year": "1993",
+ "kind": "essay",
+ "themes": [
+  "Design and products",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Paul Graham's online essay, taken from the introduction to On Lisp (1993). It has no page numbers, so quotes are cited by paragraph number in the essay.",
+  "url": "https://paulgraham.com/progbot.html"
+ },
+ "tree": {
+  "t": "Build the language up toward your problem",
+  "l": "Good programmers don't only break a program into pieces; they also extend the programming language until the program becomes short and natural to write in it.",
+  "b": "The usual advice is to split a big program into smaller and smaller parts. Graham argues that experienced Lisp programmers also work from the other end: they add new operators to the language itself, so the language rises to meet the problem.\n\nThe result is not the same program written in a different order. It is a different program: a richer language with a small program on top.",
+  "q": "In Lisp, you don't just write your program down toward the language, you also build the language up toward your program.",
+  "p": "para. 3",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay is the introduction to Graham's 1993 book On Lisp, which teaches how to extend Lisp with your own utilities and macros.",
+    "k": "context",
+    "b": "On Lisp is a book about advanced Lisp technique, especially macros, which let a programmer add new kinds of expressions to the language. This essay sets out the philosophy behind the whole book: the point of those techniques is to reshape the language around the problem. The book was later made free to download."
+   },
+   {
+    "t": "Big parts hide bugs, so programs get divided",
+    "l": "Any piece of a program too big to understand at once becomes a hiding place for errors, so large programs have to be cut up.",
+    "c": [
+     {
+      "t": "Oversized components conceal errors",
+      "l": "Once a part of a program grows past what you can hold in your head, it becomes hard to read, test and debug.",
+      "q": "it becomes a mass of complexity which conceals errors as easily as a big city conceals fugitives.",
+      "p": "para. 1"
+     },
+     {
+      "t": "Top-down design splits by purpose",
+      "l": "The traditional method says what the program must do, gives each job its own subroutine, and keeps splitting until each piece is easy to grasp.",
+      "b": "If the program does seven things, you write seven major subroutines. If the first of those does four things, it gets four subroutines of its own, and so on. You stop when every piece is big enough to do something real but small enough to understand as one unit.",
+      "e": "Planning a wedding by listing venue, food, guests and music, then breaking 'food' into menu, caterer and cake."
+     },
+     {
+      "t": "Top-down cuts the program but leaves the language fixed",
+      "l": "Dividing from the top makes pieces manageable, but it treats the language as a fixed floor you must always reach down to.",
+      "k": "join",
+      "b": "The first part explains why division is needed at all. The second shows the standard way to do it. Together they set up the gap Graham fills: top-down design only ever moves downward toward the language, and never asks whether the language could move up."
+     }
+    ]
+   },
+   {
+    "t": "Bottom-up design changes the language to fit",
+    "l": "Instead of accepting the language as given, you keep adding the operators your problem needs until the language fits it.",
+    "c": [
+     {
+      "t": "Wish for an operator, then write it",
+      "l": "When you catch yourself thinking 'I wish the language had this', you add it, and then find it simplifies other parts too.",
+      "b": "An **operator** here means a basic building block of the language, like a command or function you can use anywhere. In Lisp, adding one feels the same as using a built-in one, so the new piece becomes part of the language rather than just part of one program."
+     },
+     {
+      "t": "The language-program border keeps moving",
+      "l": "As you write, the line between what counts as language and what counts as program is redrawn until it follows the natural shape of the problem.",
+      "q": "the boundary between language and program is drawn and redrawn, until eventually it comes to rest along the mountains and rivers, the natural frontiers of your problem.",
+      "p": "para. 3"
+     },
+     {
+      "t": "A different program, not a different order",
+      "l": "Working bottom-up yields a larger language with more general operators and a smaller program on top, rather than one big solid block.",
+      "q": "Instead of a lintel, you'll get an arch.",
+      "p": "para. 4",
+      "b": "A **lintel** is a single heavy beam laid across an opening. An **arch** is built from many smaller stones that hold each other up. Graham's point is that the structure itself changes, not just the order you build it in."
+     },
+     {
+      "t": "The language ends up looking made for the program",
+      "l": "When language and program have grown together, the program reads as if the language had been designed just for it.",
+      "k": "join",
+      "b": "Writing the operators you wish for is the move. The shifting border is what happens as you keep making that move. The arch is the shape that results. Together they produce a language and program that fit each other closely."
+     }
+    ]
+   },
+   {
+    "t": "The payoffs of working bottom-up",
+    "l": "Building the language up makes programs smaller, more reusable, easier to read and better designed.",
+    "c": [
+     {
+      "t": "Fewer parts, fewer places to break",
+      "l": "A shorter program needs fewer components, so there are fewer connections between them where errors can creep in.",
+      "b": "Graham compares this to industrial designers who try to cut down the number of moving parts in a machine. Each part you remove is one less thing to read, change or get wrong, and each connection you remove is one less seam for bugs.",
+      "e": "A bike with a single-speed hub has fewer things to adjust and fewer ways to fail than one with a derailleur."
+     },
+     {
+      "t": "Utilities carry over to the next program",
+      "l": "Operators written for one program often help the next, so over time you build a base that makes new programs much quicker to write.",
+      "q": "Once you've acquired a large substrate of utilities, writing a new program can take only a fraction of the effort it would require if you had to start with raw Lisp.",
+      "p": "para. 7"
+     },
+     {
+      "t": "General operators are easier to read than special subroutines",
+      "l": "A reader has to learn a general-purpose tool once, while a special-purpose subroutine only makes sense in its one spot.",
+      "b": "Graham contrasts two kinds of abstraction. Ordinary **functional abstraction** wraps up one specific job in a subroutine. Bottom-up abstraction creates a general operator that works in many places. The second asks the reader to understand something widely useful rather than something one-off.\n\nHe expects the objection that nobody can read your code without first learning all your new utilities, and says such claims are usually mistaken, pointing to a later section of the book."
+     },
+     {
+      "t": "Hunting for patterns sharpens the design",
+      "l": "Because you are always looking for repeated shapes in your code, you notice when distant parts are alike and can redesign more simply.",
+      "e": "Noticing that two reports both filter, sort and total a list, and replacing both with one general tool."
+     },
+     {
+      "t": "Less to understand, more to build on",
+      "l": "Each payoff comes from the same move: putting recurring work into the language so the program itself carries less weight.",
+      "k": "join",
+      "b": "Smaller programs mean fewer parts to get wrong. Reuse means the effort spent on one program pays off in the next. Readability comes from general tools in place of one-off ones. Pattern-hunting keeps improving the design. All four push weight out of the program and into a shared, growing language."
+     }
+    ]
+   },
+   {
+    "t": "Lisp turns this into a whole way of programming",
+    "l": "Other languages allow some bottom-up design, but Lisp gives so much power to extend itself that the style becomes central.",
+    "c": [
+     {
+      "t": "Libraries are bottom-up design in miniature",
+      "l": "Any time a language offers library functions, someone has built the language up a little toward common problems.",
+      "p": "para. 11"
+     },
+     {
+      "t": "Lisp lets you reshape the language far more",
+      "l": "Lisp gives programmers much broader powers to add to the language, so extending it plays a far bigger role in how Lisp code is written.",
+      "b": "In most languages you can add functions but not new kinds of syntax or control. Lisp's macros let you add constructs that look and behave like built-in parts of the language, so the boundary between language and program is genuinely yours to move."
+     },
+     {
+      "t": "Not just a different language",
+      "l": "Because extending the language is so central, Lisp changes how you think about building programs, not just how you write them.",
+      "k": "join",
+      "q": "Lisp is not just a different language, but a whole different way of programming.",
+      "p": "para. 11",
+      "b": "Libraries show that bottom-up design exists everywhere in small doses. Lisp's extra power turns that dose into the main method. The difference in degree becomes a difference in kind."
+     }
+    ]
+   },
+   {
+    "t": "Small groups can win outright",
+    "l": "This style suits small teams, and it also raises how much a small team can do.",
+    "c": [
+     {
+      "t": "Brooks: adding people cuts each person's output",
+      "l": "Fred Brooks argued in The Mythical Man-Month that as a programming team grows, each programmer becomes less productive.",
+      "b": "The cause is coordination: more people means more communication and more chances for misunderstanding, so total output does not grow in step with headcount."
+     },
+     {
+      "t": "Flip the law: smaller means more productive",
+      "l": "Read the other way round, the same law says each programmer gets more done as the group shrinks.",
+      "q": "as the size of the group decreases, the productivity of individual programmers goes up.",
+      "p": "para. 12"
+     },
+     {
+      "t": "Small size plus Lisp beats big teams",
+      "l": "A small team already gains just from being small, and with bottom-up Lisp techniques it can beat larger teams outright.",
+      "k": "join",
+      "b": "Brooks's law explains why big teams lose efficiency. Flipping it shows that small teams gain it. Bottom-up design, by shrinking the program, lets a small team take on work that would otherwise need many people, so the small team wins not just relatively but absolutely."
+     }
+    ]
+   },
+   {
+    "t": "A taller language means a shorter climb",
+    "l": "The higher you build the language, the shorter the program on top, and that is where the code becomes clear, small and efficient.",
+    "k": "join",
+    "b": "Division explains why programs must be broken up. Bottom-up design breaks them up from below by growing the language. The payoffs show what that buys. Lisp makes it practical, and small teams are the ones who gain most. All of it rests on one picture: raise the floor, and the distance from the top down shrinks.",
+    "q": "the higher you build up the language, the less distance you will have to travel from the top down to it.",
+    "p": "para. 5",
+    "c": [
+     {
+      "t": "Strip out the bookkeeping",
+      "l": "Most code contains routine housekeeping, and once that moves into the language, what remains is much shorter.",
+      "b": "**Bookkeeping** means the repetitive steps every program needs, like looping over lists, tracking counters or checking for empty values, which have nothing to do with the actual problem. Pull those into general operators and the program shows only its real logic.",
+      "e": "Writing 'total the prices' instead of a loop that sets a counter to zero, walks the list and adds each price."
+     },
+     {
+      "t": "Top-down and bottom-up meet in the middle",
+      "l": "Bottom-up does not replace top-down; it shortens how far top-down division has to reach.",
+      "b": "Experienced programmers use both. They still split the program by purpose from above, but because the language has risen from below, there are fewer levels of splitting before the two meet."
+     },
+     {
+      "t": "Code that is clear, small and efficient",
+      "l": "When language and program fit well, the code says what it means, stays short and runs well.",
+      "k": "join",
+      "q": "And when language and program fit one another well, you end up with code which is clear, small, and efficient.",
+      "p": "para. 3",
+      "b": "Removing bookkeeping makes the program short. Meeting top-down design halfway keeps its structure simple. With little left between the problem and the language, the program reads almost like a statement of the problem itself."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

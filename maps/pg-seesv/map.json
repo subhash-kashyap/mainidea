@@ -1,0 +1,191 @@
+{
+ "slug": "pg-seesv",
+ "title": "Where to See Silicon Valley",
+ "author": "Paul Graham",
+ "year": "2010",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Paul Graham's essay as published on paulgraham.com, October 2010. It has no page numbers, so citations name the essay's numbered stops (or its intro and notes).",
+  "url": "https://paulgraham.com/seesv.html"
+ },
+ "tree": {
+  "t": "The Valley shows itself in subtle signs",
+  "l": "Silicon Valley has no grand monuments, but if you know where to look, ordinary places reveal how it was born and how it works.",
+  "b": "At first sight Silicon Valley is just suburban sprawl: low buildings, highways, parking lots. Graham's guide is a list of nine stops, but each stop is really a lesson.\n\nThe weather and hills explain why the Valley grew where it did. The cafes and offices show where the work actually happens. The investors' buildings and the rich neighborhoods show where the money goes. Read together, the stops turn a bland landscape into a map of how startups are born, funded and cashed out.",
+  "q": "But if you look, there are subtle signs you're in a place that's different from other places.",
+  "p": "Intro",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham, cofounder of the startup funder Y Combinator, wrote this short tourist's guide in 2010 after years of meetings around the Valley.",
+    "b": "By 2010 Graham had spent years taking founders to meet investors in Palo Alto and Menlo Park, so he knew the area as a working insider rather than a visitor. The essay reads like a walk with a local who points out what tourists would drive past. Friends from the startup world, including Sam Altman, Paul Buchheit, Patrick Collison and Jessica Livingston, read drafts.",
+    "k": "context"
+   },
+   {
+    "t": "A pleasant place bred the Valley",
+    "l": "The Valley grew where it did largely because the land around Stanford is a lovely place to live.",
+    "c": [
+     {
+      "t": "Stanford's mix of weather, hills and city",
+      "l": "Stanford has near-perfect weather, mountains to the west and San Francisco forty minutes away, and that combination drew the Valley to it.",
+      "b": "Graham calls Stanford a strange university. It is to a normal campus what suburbia is to a city: hugely spread out and often oddly empty.\n\nWhat it has is setting. The climate is almost always pleasant, the mountains are beautiful, and a cosmopolitan city sits just up the road. That bundle of advantages explains a lot of why the tech industry clustered here and not around some other good university.",
+      "q": "That combination is much of the reason Silicon Valley grew up around this university and not some other one.",
+      "p": "Stop 1, Stanford University",
+      "e": "A researcher offered jobs at two equal universities will often pick the one where she can hike on weekends and reach a big city for dinner."
+     },
+     {
+      "t": "The mountains frame the Valley",
+      "l": "Skyline Drive along the ridge shows the Valley on one side and a cold, foggy sea on the other that barely touches local life.",
+      "b": "Skyline Drive runs along the crest of the Santa Cruz mountains. The Pacific is close, but because it is cold, foggy and short on harbors, it plays surprisingly little part in Valley life.\n\nThe trees tell you about the weather: where you see huge redwoods, coastal fog rolls in at night, because redwoods pull water out of the fog. Elsewhere live oaks dominate. A regional open-space district runs many walking trails off the ridge."
+     },
+     {
+      "t": "280 runs along a fault line",
+      "l": "Highway 280 is one of the world's beautiful roads, and it follows the San Andreas Fault past rich hillside towns and famous science sites.",
+      "b": "The Valley has two highways running its length: 101, which is ugly, and 280, which Graham always takes when he can. The long narrow lake to the west of 280 is the San Andreas Fault itself, which runs along the base of the hills.\n\nAlong the road you pass SLAC, Stanford's particle accelerator, which goes right under the highway, and then the Dish, a big radio antenna Graham calls the Valley's version of the \"Welcome to Las Vegas\" sign."
+     },
+     {
+      "t": "A place people want to be pulls talent",
+      "l": "Good climate, natural beauty and a nearby city make the Valley somewhere talented people choose to live, and the industry follows them.",
+      "b": "Stanford supplies the people and ideas, but the setting is what makes them stay. The mountains and ridge give the Valley a backdrop of wild land minutes from the offices, and the scenic highway shows that even commuting can be pleasant. Together they explain why the cluster formed here: builders could live anywhere, so they settled where life was best.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Startups thrive where people linger",
+    "l": "The real work of the Valley happens in walkable downtowns with cafes and restaurants, not in corporate office parks.",
+    "c": [
+     {
+      "t": "The lucky office downtown",
+      "l": "One small office on University Ave housed Google, then PayPal, then Wepay, because a lively street keeps people working late.",
+      "b": "The office at 165 University Ave in Palo Alto was Google's first, then PayPal's, then Wepay's. Graham thinks the location is the point.\n\nIn an office park, people flee as soon as the workday ends. On a street with restaurants and people walking around, they want to stay. They have dinner together, talk about ideas, and go back to the office to build them.",
+      "q": "They go out for dinner together, talk about ideas, and then come back and implement them.",
+      "p": "Stop 3, The Lucky Office",
+      "e": "A team that grabs dinner around the corner and returns at 9pm with a new plan, instead of everyone driving home at 6."
+     },
+     {
+      "t": "Office parks are where companies end up",
+      "l": "Big tech firms move to office parks only when they run out of room, not because that's where good startups begin.",
+      "b": "Google's later campus in an office park is not where it started, just where it was forced to go once it needed more space. Facebook was until recently across the street from the lucky office and moved for the same reason. Visitors who see only the big campuses get the wrong idea about where companies are born."
+     },
+     {
+      "t": "Cafes are where deals get made",
+      "l": "On weekdays, the cafes on University Ave are full of founders pitching investors.",
+      "b": "A surprising amount of the Valley's business is done in coffee shops just off University Ave. Visit between 10 and 5 on a weekday and you will often see a pitch in progress. Graham gives a way to tell the two sides apart.",
+      "q": "the founders are the ones leaning forward eagerly, and the investors are the ones sitting back with slightly pained expressions.",
+      "p": "Stop 2, University Ave"
+     },
+     {
+      "t": "Walkable downtowns are the real workplaces",
+      "l": "Cheap, busy streets with places to eat and meet are where startups are born, funded and kept going.",
+      "b": "The lucky office shows that a lively street keeps a team together after hours. The moves to office parks show that big campuses are a symptom of success, not its cause. The cafes show that even fundraising happens in public, informal places. Put together: the Valley's engine runs on walkable downtowns where people bump into each other.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Money leaves quiet traces",
+    "l": "The Valley's wealth shows up in bland investor offices and leafy, expensive neighborhoods rather than flashy displays.",
+    "c": [
+     {
+      "t": "Sand Hill Road mirrors venture capital",
+      "l": "The investors' offices on Sand Hill Road are uniform, expressionless and mazelike, which accurately reflects the venture business.",
+      "b": "Venture capitalists (VCs) are the investors who fund startups in exchange for a share. Their offices on the north side of Sand Hill Road all look roughly the same, show almost nothing from outside, and are laid out in a confusing maze. Graham still gets lost after years of visits.\n\nHe says this is no coincidence. The place is quiet and orderly, the opposite of a scrappy startup street.",
+      "q": "Visiting Sand Hill Road reminds you that the opposite of \"down and dirty\" would be \"up and clean.\"",
+      "p": "Stop 5, Sand Hill Road"
+     },
+     {
+      "t": "Old Palo Alto is post-exit money",
+      "l": "The old, tree-lined part of Palo Alto, with very expensive houses, is where people live after their startups pay off.",
+      "b": "Palo Alto began as a college town in the countryside and stayed that way for about a hundred years, until a wave of suburbia swept down the peninsula in the mid 1950s. North of Oregon Expressway it still feels different: old buildings, tall trees, one of the nicest areas in the Valley.\n\nHouses there cost around $1000 per square foot, and old homes are increasingly torn down for generic oversized ones. An *exit* is when founders cash out, by selling the company or going public. This neighborhood is what that money buys."
+     },
+     {
+      "t": "Rich towns line the foothills",
+      "l": "West of highway 280, a string of wealthy neighborhoods sits along the hills, from Woodside down to Los Gatos.",
+      "b": "Woodside, Portola Valley, Los Altos Hills, Saratoga and Los Gatos run along the foothills beside the scenic highway. They put the Valley's money in the prettiest land, close to the trails and away from the busy flats."
+     },
+     {
+      "t": "Wealth settles into calm, pretty places",
+      "l": "Startup money is made on busy streets, but it ends up in quiet offices and leafy neighborhoods away from the action.",
+      "b": "Sand Hill Road is where the money comes from, tidy and hidden. Old Palo Alto and the foothill towns are where it lands once founders win. Neither looks like the scrappy downtowns where the work is done, and that contrast is itself one of the Valley's subtle signs.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The center keeps moving",
+    "l": "As places get rich and pricey, the heart of startup life shifts to cheaper towns nearby.",
+    "c": [
+     {
+      "t": "From University Ave to Castro Street",
+      "l": "Ten years earlier University Ave in Palo Alto was the Valley's heart, but now Castro Street in Mountain View rivals it.",
+      "b": "Graham calls it a tossup which street is the heart of the Valley in 2010. Palo Alto has grown expensive, so more startups locate in Mountain View, whose Castro Street has one cafe that clearly dominates: Red Rock. Palo Alto has become the place founders visit to meet investors rather than where they set up shop."
+     },
+     {
+      "t": "Big companies spread through ordinary buildings",
+      "l": "Google grew building by building across Mountain View, so its campus feels distinctive and a little utopian rather than sterile.",
+      "b": "Because Google took over neighboring buildings put up at different times by different people, its campus lacks the walled-off feel of most corporate headquarters. You still sense something is going on: the mood is vaguely utopian, with lots of Priuses and people who look like they drive them.\n\nYou can only get inside Google, or Facebook at the end of California Ave, if you know someone there. Graham thinks it is well worth it if you can."
+     },
+     {
+      "t": "Success pushes startups outward",
+      "l": "Each startup hub gets so successful and expensive that the next wave of founders moves somewhere cheaper.",
+      "b": "Palo Alto's rise priced out the young companies that made it, sending them to Mountain View. Meanwhile the winners, like Google, grow into whole districts of their own. The map of the Valley is not fixed: its center drifts as money rises in one place and pushes new startups to the next.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "See the living place, not its relics",
+    "l": "Graham's list points to where the Valley actually lives and works, not to museums or official labels.",
+    "c": [
+     {
+      "t": "Skip the museum",
+      "l": "The Computer History Museum is left out on purpose, because it shows objects from the Valley, not the Valley itself.",
+      "p": "Notes"
+     },
+     {
+      "t": "San Jose is a dotted line",
+      "l": "San Jose calls itself the capital of Silicon Valley, but locals mean San Francisco when they say \"the city\".",
+      "b": "Graham skips San Jose too. Its official claim to be the capital doesn't match how people in the Valley actually think: their cultural pull runs north to San Francisco. He dismisses San Jose as a dotted line on a map."
+     },
+     {
+      "t": "Habits define the Valley, not labels",
+      "l": "What makes the Valley is where its people actually go and work, which may not match museums or city slogans.",
+      "b": "The museum is about the past and San Jose's title is about branding. Both miss the living behavior Graham cares about: who meets in which cafe, where teams eat dinner, which city people mean by \"the city\".",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The landscape records the startup life cycle",
+    "l": "Read the Valley's places in order and you see the whole story of a startup: drawn by the setting, built downtown, funded quietly, cashed out in leafy hills.",
+    "b": "Each part of the guide covers one stage. The pleasant setting draws talented people. Lively, affordable downtowns let them build. Sand Hill Road funds them in quiet, uniform offices. Their winnings settle in old Palo Alto and the foothills. Rising prices then push the next founders outward to new streets.\n\nSo the suburban sprawl that looks like nothing is really an economy laid out on the ground, if you learn to read it.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Watch how people use places",
+      "l": "Who stays after hours, who leans forward at a cafe table, and who has to move for space tell you how the Valley runs.",
+      "b": "Graham's clues are often about behavior rather than buildings: teams that stay for dinner, founders and investors at a cafe table, companies leaving their first offices. Behavior reveals the real roles and stages of the startup world."
+     },
+     {
+      "t": "Watch what buildings express",
+      "l": "Buildings and neighborhoods mirror the people in them, from blank investor offices to a patchwork tech campus to old leafy streets.",
+      "b": "Architecture is a second set of clues. The Valley's buildings are honest in a quiet way: the blank investor offices, the patchwork campus that grew piece by piece, and the tall trees of the neighborhoods where the winners live each reflect the kind of life lived inside."
+     },
+     {
+      "t": "Ordinary sprawl becomes readable",
+      "l": "Once you notice behavior and buildings together, a dull-looking suburb turns into a clear picture of how startups work.",
+      "b": "Behavior shows the roles, buildings show the stages, and the two together make the invisible industry visible. That is the essay's real gift: a way of seeing that turns a place with no monuments into one full of meaning.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

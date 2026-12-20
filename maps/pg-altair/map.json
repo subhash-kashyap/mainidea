@@ -1,0 +1,175 @@
+{
+ "slug": "pg-altair",
+ "title": "What Microsoft Is This the Altair Basic Of?",
+ "author": "Paul Graham",
+ "year": "2015",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, February 2015. It has no page numbers, so quotes are cited by paragraph (para 1 to 6).",
+  "url": "https://paulgraham.com/altair.html"
+ },
+ "tree": {
+  "t": "Lame-looking ideas can hide future giants",
+  "l": "Almost every great startup looked silly at first, so when an idea sounds lame, the smart move is to ask what giant company it could grow into.",
+  "b": "Paul Graham's short essay makes one move. It notices that the biggest companies nearly all began as ideas people laughed at. Then it turns that fact into a habit of mind.\n\nInstead of mocking a strange new startup, you treat it as a puzzle. What huge thing could this small, odd thing be the first step toward? The answer often exists, even when the founders can't see it yet.",
+  "q": "One of the most valuable exercises you can try if you want to understand startups is to look at the most successful companies and explain why they were not as lame as they seemed",
+  "p": "para 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Microsoft's first product was a programming tool for a hobbyist computer kit, the Altair, which hardly looked like the start of a giant.",
+    "k": "context",
+    "b": "The Altair was a do-it-yourself computer kit for hobbyists. Microsoft began by writing a version of the BASIC programming language that ran on it. Nobody looking at that product would have predicted one of the largest companies in the world.\n\nGraham wrote the essay as someone who spends his days hearing startup founders pitch their ideas. The question in the title is the one he asks himself when an idea sounds unpromising."
+   },
+   {
+    "t": "The winners all started out looking lame",
+    "l": "Nearly every hugely successful company began with an idea that seemed not just small but laughable.",
+    "c": [
+     {
+      "t": "Not small, but wrong",
+      "l": "These ideas didn't look like modest beginnings. They looked like mistakes, the kind people would openly ridicule.",
+      "b": "There is a difference between an idea that seems too small and one that seems wrong. A small idea gets ignored. A wrong-seeming idea gets mocked. Graham says the great ones were the second kind.",
+      "q": "These ideas didn't just seem small. They seemed wrong.",
+      "p": "para 2"
+     },
+     {
+      "t": "The famous examples",
+      "l": "Airbeds in strangers' flats, a student stalking site, a hobby computer using a TV, and yet another search engine all sounded absurd.",
+      "b": "Graham lists early pitches without naming the companies, and they are easy to recognize:\n\n- a Basic interpreter for the Altair (Microsoft)\n- people sleeping on airbeds in strangers' apartments (Airbnb)\n- a site for college students to stalk one another (Facebook)\n- a wimpy single-board computer for hobbyists that used a TV as a monitor (Apple)\n- a new search engine when there were already about ten, all moving away from search (Google)",
+      "e": "In 2008, telling a friend you'd rent your couch to a stranger online would have earned you a funny look."
+     },
+     {
+      "t": "A swamp, not a mountain",
+      "l": "The first step didn't look like the start of a climb. It looked like a step in the wrong direction.",
+      "b": "People can accept a humble start if it clearly leads somewhere: the first step up a big mountain. These companies' first steps looked more like wading into a swamp, with no visible path to anything big."
+     },
+     {
+      "t": "Looking lame tells you little",
+      "l": "Because nearly all the winners once looked ridiculous, looking ridiculous is weak evidence that an idea is bad.",
+      "k": "join",
+      "b": "The ridicule-worthy first impression, the famous examples, and the swamp-like first step all point the same way. Lameness at launch is what success usually looks like at the start, so it can't be used to sort good ideas from bad ones."
+     }
+    ]
+   },
+   {
+    "t": "Founders feel it before they can explain it",
+    "l": "The people behind these ideas were often pulled by instinct and couldn't say why their idea would become big.",
+    "c": [
+     {
+      "t": "Living in the future",
+      "l": "Founders often already live a bit ahead of everyone else, so they notice something missing that others don't yet feel.",
+      "b": "If you're among the first to use a new technology or live a new way, gaps show up for you first. The founders sensed one of those gaps. That sense came before any argument.",
+      "q": "They were attracted to these ideas by instinct, because they were living in the future and they sensed that something was missing.",
+      "p": "para 3"
+     },
+     {
+      "t": "Ugly ducklings without a plan",
+      "l": "Even the founders couldn't put into words how their odd little idea would grow into something huge.",
+      "b": "Graham uses the fairy tale of the ugly duckling that turns out to be a swan. The founders backed the duckling without being able to describe the swan."
+     },
+     {
+      "t": "The explanation can come later",
+      "l": "A good idea doesn't need a clear case behind it at the start. Someone can work out the reasoning afterward.",
+      "k": "join",
+      "b": "Living in the future gives founders the instinct. Not being able to explain it leaves a gap. That gap is a job for whoever is judging the idea, not proof the idea is empty."
+     }
+    ]
+   },
+   {
+    "t": "Mockery is the reflex to resist",
+    "l": "Most people's gut reaction to a lame-sounding startup is to make fun of it, and that reaction is the trap.",
+    "c": [
+     {
+      "t": "The first impulse is to laugh",
+      "l": "Hearing a strange new idea, people's first move is usually a joke, not a question.",
+      "q": "Most people's first impulse when they hear about a lame-sounding new startup idea is to make fun of it.",
+      "p": "para 4"
+     },
+     {
+      "t": "Experts do it too",
+      "l": "Even people who should know better, like investors and tech insiders, fall into this reflex.",
+      "b": "Knowing a lot about startups doesn't protect you. Experience can even make you quicker to dismiss things that don't match the patterns you already know."
+     },
+     {
+      "t": "Laughing ends the thinking too early",
+      "l": "Ridicule feels like a judgment, but it really just stops you from looking closer at ideas that often deserve it.",
+      "k": "join",
+      "b": "If laughter is everyone's first reaction, and even experts share it, then laughter can't separate the duds from the future giants. It only ends the inquiry before it begins."
+     }
+    ]
+   },
+   {
+    "t": "Turn the idea into a puzzle",
+    "l": "Instead of mocking, ask what giant company this strange small thing could be the first step toward.",
+    "q": "What Microsoft is this the Altair Basic of?",
+    "p": "para 5",
+    "c": [
+     {
+      "t": "The burden moves to the skeptic",
+      "l": "The question makes it your job to find the path to greatness, rather than the founders' job to prove it.",
+      "b": "Mockery quietly assumes the idea is bad until shown otherwise. The question flips that. Now the listener has to try to imagine how the idea could win.",
+      "q": "Now it's a puzzle, and the burden is on me to solve it.",
+      "p": "para 5"
+     },
+     {
+      "t": "Sometimes there is no answer",
+      "l": "The puzzle doesn't always have a solution, especially when the idea was invented rather than felt.",
+      "b": "Graham notes that he often can't find an answer for a *made-up* idea. These are ideas someone thought up just to have a startup idea, rather than ones that grew from a real gap the founders sensed. Without that real instinct underneath, there is often no swan to find."
+     },
+     {
+      "t": "Surprisingly often there is one",
+      "l": "It is remarkable how often a real path to a giant company turns up, sometimes one the founders missed.",
+      "q": "Often it's one the founders themselves hadn't seen yet.",
+      "p": "para 5"
+     },
+     {
+      "t": "The question finds what instinct sensed",
+      "l": "Asking the question puts into words the hidden future that founders' instincts were already pointing at.",
+      "k": "join",
+      "b": "Shifting the burden makes you search. The made-up ideas fail the search because no real instinct lies under them. The genuine ones pass, often revealing more than the founders knew. The question is a way of reading the instinct out loud."
+     }
+    ]
+   },
+   {
+    "t": "Find the Microsoft, then follow the excitement",
+    "l": "Once you see the giant an idea could become, let the founders' instinct choose which path to take.",
+    "k": "join",
+    "b": "The pieces fit together. Winners look lame at first, so looks can't judge them. Founders sense the future before they can explain it. Mockery wastes that signal. The puzzle question recovers it.\n\nWhat's left is acting on the answer, and the answer isn't always single.",
+    "c": [
+     {
+      "t": "One idea, several Microsofts",
+      "l": "A single startup can have more than one possible giant inside it.",
+      "b": "Graham describes a startup he had just talked to that could grow into three different big companies. The puzzle can have multiple solutions, and they can differ in size by huge amounts.",
+      "e": "A tool built for one niche might later become a platform, a marketplace, or a new kind of service, each a different company."
+     },
+     {
+      "t": "Size can't be forecast",
+      "l": "No one can predict how big any of those possible futures will turn out to be.",
+      "b": "Even if one path looks bigger on paper, those guesses are unreliable. Choosing the path that seems largest is not a safe rule.",
+      "q": "But you can never predict how big a Microsoft is going to be",
+      "p": "para 6"
+     },
+     {
+      "t": "Pick the path that excites now",
+      "l": "With size unknowable, founders should follow whichever direction is most exciting to them right now.",
+      "b": "Excitement is a usable signal when forecasts aren't. It keeps founders working hard, and it tends to point where their sense of the future is strongest."
+     },
+     {
+      "t": "Instinct earned the next choice",
+      "l": "The same instinct that drew founders to a lame-looking winner deserves to steer what comes next.",
+      "k": "join",
+      "b": "Several possible giants means a choice is needed. Unpredictable size means analysis can't make it. Present excitement can. All of this rests on the essay's core point: founders' instincts were right before anyone could explain them, so there's no reason to drop them now.",
+      "q": "Their instincts got them this far. Why stop now?",
+      "p": "para 6"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}

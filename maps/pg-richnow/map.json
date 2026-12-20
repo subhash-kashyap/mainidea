@@ -1,0 +1,237 @@
+{
+ "slug": "pg-richnow",
+ "title": "How People Get Rich Now",
+ "author": "Paul Graham",
+ "year": "2021",
+ "kind": "essay",
+ "themes": [
+  "Work and building companies",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Essay on paulgraham.com, April 2021. It has no page numbers, so citations say 'Essay' for the main text or 'Note N' for the author's endnotes.",
+  "url": "https://paulgraham.com/richnow.html"
+ },
+ "tree": {
+  "t": "New fortunes now come from building companies",
+  "l": "Most of today's richest people got rich by starting companies, mostly tech ones, and this is a return to the historical norm that will keep growing.",
+  "b": "Paul Graham compares who was rich in America in 1982 with who was rich in 2020. Inheritance, oil and real estate gave way to founders of companies that win with better technology.\n\nHe argues that the mid 20th century, when almost nobody got rich this way, was the odd period. Starting a company keeps getting cheaper, faster and better rewarded, so rising inequality is what you would expect to see.",
+  "q": "It's easier now to start and grow a company than it has ever been.",
+  "p": "Essay",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham, who cofounded the startup funder Y Combinator, read the Forbes rich lists for 1982 and 2020 side by side to see how fortunes are made.",
+    "b": "Forbes has ranked the richest Americans every year since 1982. Graham takes the top 100 from the first list and the top 100 from 2020 and sorts each fortune by its source.\n\nHe adds older evidence too: an 1892 newspaper count of American millionaires, the economic historian Hugh Rockoff on Gilded Age fortunes, and Michael Lind's history of the American economy.",
+    "k": "context"
+   },
+   {
+    "t": "Heirs gave way to makers",
+    "l": "Between 1982 and 2020 the top fortunes shifted from inherited money and oil and land deals to newly built companies.",
+    "c": [
+     {
+      "t": "Inheritance halved, and not because of taxes",
+      "l": "Heirs made up 60 of the 100 richest Americans in 1982 but only 27 in 2020, even though inheritance taxes fell over that time.",
+      "b": "The 1982 list had 10 du Pont heirs alone. Lower inheritance taxes should have helped heirs stay on the list, so taxes can't explain why they dropped off it.",
+      "e": "If a race has fewer slow runners in the top ten, it may be because faster runners joined, not because the slow ones got slower."
+     },
+     {
+      "t": "Three quarters founders, one quarter fund managers",
+      "l": "Of the 73 new fortunes in 2020, 56 came from owning stock in companies people started and 17 from running investment funds.",
+      "b": "The 56 are 52 founders, 2 early employees and 2 wives of founders. No fund managers were on the 1982 list at all.\n\nFund managers rose because they found new ways to earn high returns and investors trusted them with more money. A 1978 Labor Department rule that let pension funds invest in such firms helped, but its effects hadn't reached the top 100 by 1982."
+     },
+     {
+      "t": "Oil and real estate gave way to tech",
+      "l": "At least 24 of the 40 new fortunes in 1982 came from oil or real estate, but only 6 of 73 did in 2020, while about 30 came from tech.",
+      "b": "Tech dominates the very top. In 2020, 8 of the 10 biggest fortunes were new fortunes built on tech companies."
+     },
+     {
+      "t": "More people are making fortunes, not fewer inheriting",
+      "l": "The share of heirs dropped because a flood of new fortunes pushed them down the list, mainly from starting companies.",
+      "q": "The reason the percentage of heirs has decreased is not that fewer people are inheriting great fortunes, but that more people are making them.",
+      "p": "Essay",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Tech wins by better technology, not deal-making",
+    "l": "The new fortunes come from companies that beat rivals with better technology, while the old ones came from being driven and good at deals.",
+    "c": [
+     {
+      "t": "Tech is a real category",
+      "l": "Amazon looks like a shop and Tesla like a car maker, but something real sets them apart from ordinary shops and car makers.",
+      "b": "Graham admits that in 50 years, once this kind of technology is taken for granted, grouping these companies together may look odd. For now the difference is obvious.",
+      "e": "No ordinary retailer starts a cloud computing business like AWS, and no ordinary car maker is run by someone who also has a rocket company."
+     },
+     {
+      "t": "These are companies investors back",
+      "l": "The tech companies behind the top fortunes are the kind venture capitalists readily fund, and the reason is that they win on technology.",
+      "b": "A venture capitalist puts money into young companies hoping a few grow huge. They look for companies whose edge comes from a better product or technology, something a rival can't easily copy by out-hustling them.",
+      "q": "these are mostly companies that win by having better technology, rather than just a CEO who's really driven and good at making deals.",
+      "p": "Essay"
+     },
+     {
+      "t": "The old route is as old as courtiers",
+      "l": "Getting rich by drive and dealmaking is so old it predates the Industrial Revolution.",
+      "b": "The courtiers who got rich serving European royal houses in the 16th and 17th centuries were, as a rule, driven dealmakers too. The oil and real estate magnates of 1982 fit the same pattern.\n\nGraham notes one exception: George Mitchell, a driven dealmaker who was also the first to work out how to use fracking to get natural gas out of shale."
+     },
+     {
+      "t": "How people got rich matters, not just how much",
+      "l": "Looking only at how unequal wealth is hides that the old rich mostly got rich by inheriting, extracting resources or doing land deals.",
+      "b": "The Gini coefficient is a single number for how unequal incomes or wealth are. By that measure 1982 looks better, because the rich were less rich.\n\nGraham asks whether a world of heirs and dealmakers is really better than one where the richest people built new technology.",
+      "q": "In 1982, 84% of the richest 100 people got rich by inheritance, extracting natural resources, or doing real estate deals.",
+      "p": "Essay",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "1982 was the anomaly, not 2020",
+    "l": "In earlier eras people also got rich by starting companies, so the mid 20th century was the strange exception.",
+    "c": [
+     {
+      "t": "1892 looks like today",
+      "l": "Of 4047 American millionaires counted in 1892, only about 20% had inherited, and many got their start from new technology.",
+      "b": "That share of heirs is lower than today's. The historian Hugh Rockoff found that many of the richest people of that era gained their first edge from the new technology of mass production."
+     },
+     {
+      "t": "Consolidation built giant oligopolies",
+      "l": "From the late 1800s, financiers like J. P. Morgan merged thousands of small companies into a few hundred giants that controlled their markets.",
+      "b": "An oligopoly is a market controlled by a handful of big companies. A cartel is a group of companies that agree not to really compete. Economies of scale means getting cheaper per unit by being huge.",
+      "q": "the major sectors of the economy were either organized as government-backed cartels or dominated by a few oligopolistic corporations.",
+      "p": "Essay (quoting Michael Lind)"
+     },
+     {
+      "t": "In 1960 you climbed the corporate ladder",
+      "l": "With markets locked up by giants, ambitious people worked their way up inside big companies instead of starting their own.",
+      "b": "Most people who start startups today would have gone to work for a big company in 1960. Making nearly everyone a corporate employee cut inequality and every other kind of variation.\n\nThis is also why the mid-century rich so often came from oil exploration and real estate: those were the two big parts of the economy that couldn't be consolidated.",
+      "q": "You couldn't break through the oligopolies to get at the markets.",
+      "p": "Essay"
+     },
+     {
+      "t": "High taxes and oligopoly went together",
+      "l": "High mid-century tax rates discouraged risky new companies, but low taxes were also a result of who held power, not only a cause.",
+      "b": "When risk isn't rewarded, people choose safety. Yet the oil and real estate rich lobbied for huge tax loopholes and paid far less in practice. If more people had been building big tech companies then, they would probably have won loopholes of their own.",
+      "q": "Lower taxes are not just a cause of entrepreneurship, but an effect as well",
+      "p": "Note 5"
+     },
+     {
+      "t": "Morgan's economy broke up",
+      "l": "From the 1970s the old corporate order cracked, through decay from inside and new technology from outside.",
+      "c": [
+       {
+        "t": "Decay and deregulation from within",
+        "l": "By 1970 the once-efficient giants had grown slack and bloated, and government began removing the rules that protected them.",
+        "b": "The rigid economy was full of cosy nests where groups shielded themselves from competition. Under President Carter the government started what it called deregulation, rolling back policies that propped up the oligopolies."
+       },
+       {
+        "t": "New technology pressed from outside",
+        "l": "Microelectronics gave newcomers a way to build things the old giants couldn't block.",
+        "b": "Graham pictures a pond covered in ice. At first the only way up from the bottom is around the edges. As the ice weakens, you can punch through the middle."
+       },
+       {
+        "t": "Startups now punch through the middle",
+        "l": "Startups first rose only at the edges in pure electronics and software, and now they displace retailers, TV networks and car makers.",
+        "b": "In 1990 'startup' meant an electronics or software company, once called 'high technology.' Now that startups break into every industry, a separate name for the edges isn't needed, and 'high-tech' sounds retro.",
+        "q": "But as the ice crust weakens, you start to be able to punch right through the middle.",
+        "p": "Essay",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Startups are the default, so expect more",
+      "l": "The breakup made a new world technologically but restored the old social norm, where people get rich by starting companies.",
+      "b": "If you look back only to the mid 20th century, founders getting rich seems new. Look further back and it is the usual state of things, so the future should bring more of it.",
+      "q": "if you look back further, you realize it's actually the default.",
+      "p": "Essay",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Easier starts make founders richer",
+    "l": "Starting a company keeps getting easier, and that makes founders richer in three separate ways.",
+    "c": [
+     {
+      "t": "More people start companies",
+      "l": "Starting up has become socially normal and much cheaper, so more people try it.",
+      "c": [
+       {
+        "t": "Society is relearning the idea",
+        "l": "Parents no longer panic when a child starts a company, and know-how about doing it has spread widely."
+       },
+       {
+        "t": "Technology made starting cheap",
+        "l": "The main reason it's easier is that technology has cut the cost of both building products and finding customers.",
+        "e": "A company that once needed a factory can now begin with a few laptops and rented cloud servers."
+       },
+       {
+        "t": "Startup means growth companies, not shoe stores",
+        "l": "The total number of new businesses has fallen, but that counts small shops, while companies built to grow big have increased.",
+        "b": "'Startup' has two senses: (1) founding any company, and (2) a company designed to grow big fast. Graphs showing fewer startups use sense 1. Graham's claim is about sense 2.",
+        "q": "people are starting fewer shoe stores and barber shops.",
+        "p": "Note 3"
+       },
+       {
+        "t": "Cheap starts let young people try",
+        "l": "Because starting costs so little and is socially accepted, many more people, including young ones, can take the shot.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Founders now hold the power",
+      "l": "Since founders need less money, investors compete for them, which drives up valuations and lets founders keep more.",
+      "b": "When starting meant building a factory, you needed investors' permission. Now investors need founders more than the reverse, and the growing pool of venture money pushes valuations up.\n\nA higher valuation means selling less of your company for the same money, or getting more money for the same share. Both should leave founders richer, though in practice a lot slips away.\n\nHuge funding rounds don't show that starting is expensive. The startups raising the most do it by choice, to grow faster, not to survive.",
+      "q": "There's nothing like not needing money to make people offer it to you.",
+      "p": "Note 8"
+     },
+     {
+      "t": "Companies grow faster, so they're worth more",
+      "l": "New companies reach big revenue much sooner than in the past, and fast growth also raises what each dollar of revenue is worth.",
+      "b": "Time to reach a billion dollars of revenue in 2020 money: IBM, founded 1896, took 45 years. Hewlett-Packard, founded 1939, took 25. Microsoft, founded 1975, took 13. Fast-growing companies now take 7 or 8.\n\nA company's value depends on both its revenue and its growth rate. Growing faster gets you to a billion sooner, and also makes the company worth more when you get there.",
+      "q": "Fast growth has a double effect on the value of founders' stock.",
+      "p": "Essay"
+     },
+     {
+      "t": "Founders get very rich, very young",
+      "l": "Low starting costs let people begin young, and fast growth means success can make them startlingly rich within a few years.",
+      "b": "More founders, better terms from investors and more valuable companies all add up. Together they explain why so many of today's biggest fortunes belong to people who started companies recently.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Of course inequality is rising",
+    "l": "Once you see that startups were held back for most of the 20th century and are now easier than ever, rising inequality needs no mysterious explanation.",
+    "q": "Of course the Gini coefficient is increasing. With more people starting more valuable companies, how could it not be?",
+    "p": "Essay",
+    "k": "join",
+    "c": [
+     {
+      "t": "No need for a Reagan story",
+      "l": "You don't have to blame some vague political right turn under Reagan, because the mechanics of company building explain the trend.",
+      "b": "Graham's point is that the cause is economic and technological: cheaper starts, founder bargaining power and faster growth. These are what make some people very rich."
+     },
+     {
+      "t": "Labor has finally beaten capital",
+      "l": "Founders who do the work now hold more power than the investors who supply money, which ironically is what the left long wanted.",
+      "b": "For almost two centuries the far left sided with labor against capital. Graham notes that labor has now won, in the form of founders out-bargaining investors, yet the left isn't pleased.",
+      "q": "You can almost hear them saying \"No, no, not that way.\"",
+      "p": "Note 8"
+     },
+     {
+      "t": "Rising inequality is a sign of rising creation",
+      "l": "The wealth gap is growing mainly because more people are building more valuable new companies, and that trend should continue.",
+      "b": "The spread of wealth reflects a return to an economy where anyone can start a company and grow it fast. Since starting keeps getting cheaper and growth keeps speeding up, both the number of founders and their wealth should keep rising.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "paulgraham.com",
+ "sub": "Paul Graham"
+}
