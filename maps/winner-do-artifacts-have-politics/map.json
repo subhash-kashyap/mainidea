@@ -1,0 +1,137 @@
+{
+ "slug": "winner-do-artifacts-have-politics",
+ "title": "Do Artifacts Have Politics?",
+ "author": "Langdon Winner",
+ "year": "1980",
+ "kind": "article",
+ "themes": [
+  "Politics and power",
+  "Technology and society"
+ ],
+ "sub": "Why everything is political",
+ "source": {
+  "label": "Langdon Winner, Do Artifacts Have Politics?, Daedalus 109(1), 1980. Free to read at the American Academy of Arts and Sciences. The copy has no printed page numbers, so citations give the essay by name.",
+  "url": "https://www.amacad.org/publication/daedalus/artifacts-politics"
+ },
+ "tree": {
+  "t": "Technical things carry politics, so artifacts can be political",
+  "l": "Langdon Winner argues that some machines and structures are political, either because of how they were built or because of the kind of society they require.",
+  "b": "The essay was published in Daedalus in 1980, in a moment when people were arguing about whether technology was neutral. Winner's answer is that the question is badly put.\n\nHe gives two senses of the phrase. In the first, a design serves a particular arrangement of power. In the second, a technology is compatible with only some kinds of society. Both make the neutrality claim false.",
+  "c": [
+   {
+    "t": "The essay and its argument",
+    "l": "A 1980 essay in Daedalus, written against the common view that tools are neutral and only their use is political.",
+    "b": "Winner taught at MIT and wrote about technology as a political subject rather than an engineering one. The essay is short and it is still the standard starting point.\n\nIts target is a comfortable idea: technology is just a means, and people decide how to use it. If that were true, engineers could stay out of politics.",
+    "k": "context"
+   },
+   {
+    "t": "The usual view says technology is neutral",
+    "l": "The common claim is that a tool has no politics of its own, and that only its use by people can be judged.",
+    "b": "This view is generous and it is hard to argue with at first. A hammer can build a house or break a window.\n\nWinner's reply is that this picture leaves out design. The hammer was made by someone, for something, and that something is part of the tool.",
+    "c": [
+     {
+      "t": "The neutrality claim",
+      "l": "On this view the important question is always who uses a technology and for what, never what the technology itself is.",
+      "b": "This is the view Winner calls the standard one, and he sums it up as the belief that what matters is not technology itself but the social or economic system it sits in.\n\nHe thinks that belief has obvious wisdom and is incomplete.",
+      "q": "but the social or economic system in which it is embedded",
+      "p": "Do Artifacts Have Politics?"
+     },
+     {
+      "t": "Neutrality leaves no language to judge design",
+      "l": "If our only vocabulary is tools and uses, we cannot say anything about whether a design is just.",
+      "b": "This is the practical cost of the neutral view. It is not that it makes people wicked. It is that it makes them silent.\n\nWhen a bridge is built low, or a platform is built to be addictive, the neutral view has nothing to say, because it only asks how the thing is used.",
+      "q": "blinded to much that is intellectually and practically crucial",
+      "p": "Do Artifacts Have Politics?"
+     },
+     {
+      "t": "Neutrality sounds fair and leaves us blind",
+      "l": "Treating every tool as neutral feels even-handed, and it hides the choices that were made in the design.",
+      "b": "The neutral view is attractive because it refuses to blame objects. But objects are not found in nature. They are built, and building is choosing.\n\nSo the choice is not between politics and no politics. It is between politics you can see and politics you cannot.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "First sense: designs that serve a particular arrangement",
+    "l": "Some technologies were built to fit an arrangement of power, and the design quietly enforces it.",
+    "b": "This is the easier of Winner's two senses, and his examples are the ones people remember.",
+    "c": [
+     {
+      "t": "The low bridges on Long Island",
+      "l": "Winner's most famous example: parkway overpasses built low enough to keep buses off the road to the beach.",
+      "b": "Robert Moses, the builder of New York's parks and roads, is said to have kept the clearances low so that buses could not pass. Buses carried poor people and black people.\n\nThe effect was to keep the beach for car owners without ever writing a rule that said so. Winner's point is about the design, not the intention. Historians have disputed the details of the story, and the argument does not depend on them.",
+      "q": "deliberately designed to achieve a particular social effect",
+      "p": "Do Artifacts Have Politics?"
+     },
+     {
+      "t": "The tomato harvester fit big farms",
+      "l": "A machine designed for large growers made small farms uncompetitive and displaced the workers who picked by hand.",
+      "b": "The harvester was developed with public money at a university, and it worked best on large fields with uniform fruit.\n\nSmall farms could not use it, and hand-picking could not compete. The design chose a side in an economic fight without anyone voting on it."
+     },
+     {
+      "t": "Designs can decide who is included",
+      "l": "A physical arrangement can exclude people more completely than a law, because there is nothing to appeal against.",
+      "b": "This is why the first sense matters. A rule that says poor people cannot use a beach can be challenged. A bridge that is nine feet high cannot.\n\nThe politics is in the concrete, and it is very hard to undo.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Second sense: technologies that are political in themselves",
+    "l": "Some technologies cannot be separated from the kind of society they need, so choosing the tool chooses the politics.",
+    "b": "The second sense is stronger and stranger. Here the technology is not serving an arrangement. It demands one.",
+    "c": [
+     {
+      "t": "The atom bomb demands a chain of command",
+      "l": "A weapon that can end a city requires a rigid, secret, centralized organization to hold it.",
+      "b": "Winner's example is the bomb. Its lethal properties mean it cannot be left to local discretion, so it forces a hierarchy into existence.\n\nThe politics is not in who fires it. It is in the structure that has to exist for it to be usable at all.",
+      "q": "that appear to require, or to be strongly compatible with, particular kinds of political relationships",
+      "p": "Do Artifacts Have Politics?"
+     },
+     {
+      "t": "Nuclear power needs central control; solar does not",
+      "l": "Large centralized energy systems concentrate authority, and dispersed ones spread it.",
+      "b": "This is the argument environmentalists made in the 1970s, and Winner takes it seriously. A grid built on large plants needs a large organization to run it.\n\nA grid of rooftop panels needs many small decisions instead. The technology shapes the politics, not the other way round.",
+      "q": "more compatible than centralized technologies with social equity, freedom and cultural pluralism",
+      "p": "Do Artifacts Have Politics?"
+     },
+     {
+      "t": "Some tools come with a kind of society attached",
+      "l": "If a technology only works inside a particular social order, then adopting it is adopting that order.",
+      "b": "This is the sentence to keep. It turns procurement, standards and infrastructure into political decisions.\n\nIt also explains why technology arguments get so heated. People are not arguing about machines. They are arguing about which society the machine will require.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "How to argue about technology",
+    "l": "If artifacts can be political, then arguments about design are arguments about power, and they need better questions.",
+    "b": "Winner ends by changing the question. Instead of asking whether a technology is good or bad, ask what it builds.",
+    "c": [
+     {
+      "t": "Ask what world a design builds",
+      "l": "The useful question is not whether a tool works, but what kind of arrangements it makes easy and which it makes impossible.",
+      "b": "This is a question anyone can ask about anything. A door, a form, a feed, a road. What does this make simple, and what does it make hard?\n\nIt is also a question that produces better arguments, because it can be answered with evidence."
+     },
+     {
+      "t": "Judge arrangements, not intentions",
+      "l": "What matters is the order a technology creates, not whether the people who built it meant well.",
+      "b": "Winner's examples are chosen so that intention is beside the point. The bridge excludes whether or not Moses was a snob. The harvester displaces whether or not the engineers cared.\n\nThis is what makes the essay usable. You do not need to read minds. You need to read designs."
+     },
+     {
+      "t": "Politics sits in the shape of things",
+      "l": "Once design is political, politics is not only what happens in parliaments. It is also what happens in workshops.",
+      "b": "This is the conclusion that connects Winner to the rest of political thought. Politics is about power, and power is built into things as well as written into laws.\n\nThat is why a conversation about technology can be a conversation about who gets to live how.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Technology is political because building order is what politics is",
+    "l": "Winner's two senses of political technology are one claim: artifacts arrange power, and arranging power is politics.",
+    "b": "The essay works because it does not need technology to be evil or engineers to be villains. It only needs designs to have consequences that outlast intentions.\n\nThat is enough to make the neutrality claim false. If a bridge can exclude people, then the people who build bridges are making political choices, whether they know it or not.\n\nAnd that is the answer to why technology gets called political. Not because engineers vote, but because their work decides how people live together.",
+    "k": "join"
+   }
+  ]
+ }
+}

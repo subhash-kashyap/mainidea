@@ -1,0 +1,189 @@
+{
+ "slug": "weber-politics-as-a-vocation",
+ "title": "Politics as a Vocation",
+ "author": "Max Weber",
+ "year": "1919",
+ "kind": "article",
+ "themes": [
+  "Politics and power",
+  "Work and building companies"
+ ],
+ "sub": "Start here",
+ "source": {
+  "label": "Max Weber, Politics as a Vocation, lecture delivered in Munich in 1919, Gerth and Mills translation. The text has no printed page numbers in this copy, so citations give the lecture by name.",
+  "url": "https://philosophyandlaw.org/Class%20Readings/Weber/PoliticsAsAVocation.pdf"
+ },
+ "tree": {
+  "t": "Politics is the struggle for power, and the state claims the right to force",
+  "l": "Weber defines politics by power, defines the state by its claim to legitimate violence, and asks what kind of person that work makes.",
+  "b": "This is a lecture, not a treatise, and it reads like one. Weber is telling students in a defeated country what they would be getting into if they chose politics as a life.\n\nHe gives a definition of the state that is still the standard one, three reasons people obey, and a hard argument about ethics. The lecture is famous because it refuses comfort at every turn.",
+  "c": [
+   {
+    "t": "The lecture and its moment",
+    "l": "Delivered in Munich in 1919, to students, weeks after Germany's defeat and during a revolution.",
+    "b": "Weber was a professor and a political writer, and the lecture belongs to a series on vocation. The other one is on science.\n\nGermany had lost a war, the old order had collapsed, and students were being asked to become politicians in a state that barely existed. That is the room this is spoken into.",
+    "k": "context"
+   },
+   {
+    "t": "What politics means",
+    "l": "Politics is the attempt to share power or influence how power is distributed, inside a state or between states.",
+    "b": "Weber starts by widening the word and then narrowing it. Politics is not only statecraft. It is any leadership that shapes how power is shared.\n\nThen he narrows to the state, because that is where the hardest case sits.",
+    "c": [
+     {
+      "t": "Politics is sharing or influencing power",
+      "l": "The definition is about distribution: who gets power, and who decides how it is handed out.",
+      "b": "This is a deliberately cold definition. It does not mention the common good, and it does not assume that politicians are trying to help anyone.\n\nIt also makes politics everywhere. Any group that distributes power is doing something political.",
+      "q": "politics for us means striving to share power or striving to influence the distribution of power, either among states or among groups within a state",
+      "p": "Politics as a Vocation"
+     },
+     {
+      "t": "The state is defined by its means, not its ends",
+      "l": "You cannot define the state by what it does, because it does everything. You can define it by what only it is allowed to do.",
+      "b": "This is the move that made the definition last. States build roads, run schools, heal people, and so does everyone else.\n\nWhat is distinctive is the claim to be the only body allowed to use physical force legitimately within a territory.",
+      "q": "a state is a human community that (successfully) claims the monopoly of the legitimate use of physical force within a given territory",
+      "p": "Politics as a Vocation"
+     },
+     {
+      "t": "The state is a relation of domination",
+      "l": "Strip away the ceremony and the state is some people ruling others, with force behind the arrangement.",
+      "b": "Weber does not soften this. The state is not a partnership or a family. It is a relationship in which the ruled are expected to obey.\n\nThe question that follows is why they do.",
+      "q": "the state is a relation of men dominating men, a relation supported by means of legitimate (i.e. considered to be legitimate) violence",
+      "p": "Politics as a Vocation"
+     },
+     {
+      "t": "Politics is about power, and the state is the organization that claims the right to force",
+      "l": "Put the two definitions together and politics becomes the management of a monopoly on force.",
+      "b": "That combination is uncomfortable and it is the point. Anyone who wants to do politics has to work with the institution that can, in the end, make people comply.\n\nEverything else in the lecture follows from taking that seriously.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Why people obey: three kinds of legitimate rule",
+    "l": "Domination holds when people believe it is legitimate, and there are three classic grounds for that belief.",
+    "b": "Weber's question is not why force works but why it is rarely needed. Most of the time, people obey without being made to.",
+    "c": [
+     {
+      "t": "Traditional rule rests on habit",
+      "l": "People obey because this is how it has always been done, and the ruler is the person who was always going to rule.",
+      "b": "The authority of the patriarch and the prince. Its strength is that it needs no justification beyond age.\n\nIts weakness is that it cannot answer a demand for reasons.",
+      "q": "This is 'traditional' domination exercised by the patriarch and the patrimonial prince of yore",
+      "p": "Politics as a Vocation"
+     },
+     {
+      "t": "Charismatic rule rests on a person",
+      "l": "Authority here comes from a gift attributed to one person, and it lasts as long as the gift is believed in.",
+      "b": "The prophet, the war leader, the great demagogue. This is the least stable form, because it is attached to a body.\n\nIt is also the most powerful while it lasts, which is why it keeps returning in modern politics.",
+      "q": "This is 'charismatic' domination, as exercised by the prophet or in the field of politics by the elected war lord, the plebiscitarian ruler, the great demagogue",
+      "p": "Politics as a Vocation"
+     },
+     {
+      "t": "Legal rule rests on rules and office",
+      "l": "Obedience goes to the rule and the position rather than to the person holding it.",
+      "b": "This is the modern state's form. Officials are obeyed because they occupy an office defined by rules, and the rules outlast them.\n\nIts strength is predictability. Its weakness is that it can be captured by whoever writes the rules.",
+      "q": "there is domination by virtue of 'legality,' by virtue of the belief in the validity of legal statute",
+      "p": "Politics as a Vocation"
+     },
+     {
+      "t": "Every order needs a claim to legitimacy, and each claim has a weak point",
+      "l": "Domination holds through belief, so the study of politics is partly the study of what people are willing to believe.",
+      "b": "The three types are not a menu of regimes. They are three ways of answering the question, why should I obey you?\n\nWeber's point is that every state has to keep answering it. When the answer stops working, force becomes the only thing left, and that is expensive.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Living for politics and living off politics",
+    "l": "Some politicians are paid by politics and some are fed by a cause, and the difference shapes what they do.",
+    "b": "This is the most practical distinction in the lecture, and it is easy to misread as an accusation.",
+    "c": [
+     {
+      "t": "Living for politics: the cause is the reward",
+      "l": "The person who lives for politics would work on it anyway, and money is only a means.",
+      "b": "Weber is careful to say this is not the same as being wealthy. A poor man can live for politics, but only if someone else pays his bills.\n\nThat is why the question of money is never far away.",
+      "q": "he who lives 'for' politics makes politics his life",
+      "p": "Politics as a Vocation"
+     },
+     {
+      "t": "Living off politics: the salary is the point",
+      "l": "The person who lives off politics depends on it for income, which changes the incentives.",
+      "b": "This is not automatically corruption. A paid official is a normal feature of a modern state.\n\nBut Weber insists the difference matters, because someone whose income depends on the office will protect the office.",
+      "q": "Either one lives 'for' politics or one lives 'off' politics",
+      "p": "Politics as a Vocation"
+     },
+     {
+      "t": "Money in politics is not corruption by itself, but it changes what politics is for",
+      "l": "A salaried politician is normal, and still answers to a different master than one who is free of the salary.",
+      "b": "The distinction lets Weber talk about the machinery of parties and offices without moralising.\n\nIt also gives a reader a question to ask about any politician: what happens to this person if they lose?",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Two ethics that pull apart",
+    "l": "You can judge an action by its intention or by its consequences, and politics forces a choice between them.",
+    "b": "This is the argument the lecture is remembered for, and it is not a simple moral lesson.",
+    "c": [
+     {
+      "t": "The ethic of ultimate ends judges by intention",
+      "l": "What matters is the purity of the cause, and the results are left to fate.",
+      "b": "Weber's example is religious. The Christian does what is right and leaves the outcome to God.\n\nThe appeal is obvious. It keeps your hands clean and your principles intact.",
+      "q": "conduct can be oriented to an 'ethic of ultimate ends' or to an 'ethic of responsibility.'",
+      "p": "Politics as a Vocation"
+     },
+     {
+      "t": "The ethic of responsibility answers for outcomes",
+      "l": "What matters is what your action does in the world, and you are answerable for what you could foresee.",
+      "b": "This ethic accepts that good intentions produce bad results, and it puts the burden on the person who acted.\n\nIt is a harder position to hold, because it makes you responsible for consequences you did not want."
+     },
+     {
+      "t": "A politician needs both, and they do not fit together",
+      "l": "Pure conviction produces disasters, and pure responsibility produces a person with nothing to serve.",
+      "b": "Weber does not resolve the tension, and that is deliberate. He says the two ethics are irreconcilably opposed.\n\nWhat he asks for is a person who can hold both, which he admits is rare and close to tragic.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The politician's temperament and the price",
+    "l": "Politics asks for passion, responsibility and proportion, and it pays in a currency that stains.",
+    "b": "The closing part of the lecture is about character, and it is the part students remembered.",
+    "c": [
+     {
+      "t": "Passion, responsibility and proportion",
+      "l": "Devotion to a cause, answerability for what you do, and the distance to see your own actions clearly.",
+      "b": "Passion here is not excitement. It is sustained commitment to a cause. Responsibility is the ethic above.\n\nProportion is the rarest of the three, and Weber treats it as the mark of a real politician.",
+      "q": "It takes both passion and perspective",
+      "p": "Politics as a Vocation"
+     },
+     {
+      "t": "Politics is a slow boring of hard boards",
+      "l": "The work is patient, unglamorous, and mostly unsuccessful, which is why so few people can sustain it.",
+      "b": "This line is quoted whenever someone wants to explain why politics disappoints. Weber's point is that the disappointment is the job.\n\nAnyone who needs quick results will either quit or start believing their own propaganda.",
+      "q": "Politics is a strong and slow boring of hard boards",
+      "p": "Politics as a Vocation"
+     },
+     {
+      "t": "The decisive means is violence",
+      "l": "Because force is the state's instrument, politics puts good people in charge of bad means.",
+      "b": "This is the hardest sentence in the lecture. It is not a recommendation. It is a description of the toolkit.\n\nWeber's conclusion is that politics cannot make anyone holy, and that pretending otherwise is dangerous.",
+      "q": "The decisive means for politics is violence",
+      "p": "Politics as a Vocation"
+     },
+     {
+      "t": "Politics is a vocation with dirty hands, and that is the point",
+      "l": "The lecture defines politics by force, which is why it needs an ethics of its own rather than borrowed morality.",
+      "b": "Taken together, the temperament and the means explain why Weber refuses to make politics inspiring. He is describing a job that requires decent people to do things they would not do privately.\n\nThat is also his answer to idealism. A politician who will not touch the means has chosen private life, which is a fine choice, but it is not politics.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Politics is a vocation because its means are force and its results are never clean",
+    "l": "Weber's definition of the state and his ethics of responsibility are one argument: the work is defined by its instrument.",
+    "b": "Start with the definition. The state is the body that claims the right to force. Then politics is the struggle to control that body. Then anyone in politics is responsible for what force does.\n\nThat chain is the whole lecture. It explains why the three types of legitimacy matter, why money matters, and why the ethics cannot be resolved.\n\nIt is also the best short answer to a beginner's question about what politics is. Not opinions, and not elections. The management of power, and the price of holding it.",
+    "k": "join"
+   }
+  ]
+ }
+}

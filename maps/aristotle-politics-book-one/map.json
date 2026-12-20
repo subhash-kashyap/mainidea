@@ -1,0 +1,243 @@
+{
+ "slug": "aristotle-politics-book-one",
+ "title": "Politics, Book One",
+ "author": "Aristotle, translated by Benjamin Jowett",
+ "year": "c. 350 BCE",
+ "kind": "book",
+ "themes": [
+  "Politics and power",
+  "Humans and cultures"
+ ],
+ "sub": "Start here",
+ "source": {
+  "label": "Politics, Book One, translated by Benjamin Jowett. Internet Classics Archive, public domain. Citations give the Part of Book One.",
+  "url": "https://classics.mit.edu/Aristotle/politics.1.one.html"
+ },
+ "tree": {
+  "t": "The state exists by nature, and politics is the rule of free people",
+  "l": "Aristotle's Book One builds the city out of households and villages, calls humans political animals, and asks what makes rule right.",
+  "b": "Book One asks two questions that every later argument about politics borrows. What is a state made of, and where does it come from? Aristotle answers from the ground up: two pairings make a household, households make a village, villages make a city.\n\nHe then asks what kind of rule politics is. Not the rule of a master over a slave, and not the rule of a householder over his house. Rule over free people, who take turns ruling and being ruled.\n\nThe book also carries its worst error. The same move that makes the city natural is used to make slavery natural, and Aristotle himself records the objection to it.",
+  "c": [
+   {
+    "t": "Where Book One sits",
+    "l": "The opening book of the Politics, written in Athens in the fourth century BCE, sets out the parts of the city before the argument about constitutions begins.",
+    "b": "Aristotle taught at the Lyceum in Athens. The Politics comes after the Ethics, and it takes up the question the Ethics leaves open: how do people live well together, not just as individuals?\n\nHis students collected descriptions of 158 constitutions. Book One is the foundation chapter: what a city is made of, and why it is a natural thing rather than a contract or an invention.\n\nThis translation is Benjamin Jowett's, from the Internet Classics Archive. It is public domain and free to read.",
+    "k": "context"
+   },
+   {
+    "t": "Every community aims at some good, and the city aims highest",
+    "l": "A household, a village and a city all exist for a good. The city is the highest because it contains all the others.",
+    "b": "Aristotle starts with an observation rather than a definition. Every group of people forms for a reason, and the reason is always some good they think they will get.\n\nThe city is the widest of these groups. It holds households, villages, trades and temples inside it, so it aims at a good that covers all the smaller ones.",
+    "q": "Every state is a community of some kind, and every community is established with a view to some good",
+    "p": "Book One, Part I",
+    "c": [
+     {
+      "t": "The city is the highest community because it contains the rest",
+      "l": "The political community is the most authoritative because every other association sits inside it.",
+      "b": "A village can aim at safety. A household can aim at daily needs. The city aims at living well, and it can only do that because it holds the smaller communities together.",
+      "q": "the state or political community, which is the highest of all, and which embraces all the rest",
+      "p": "Book One, Part I"
+     },
+     {
+      "t": "Ruling is not one skill but several",
+      "l": "Aristotle rejects the idea that a king, a statesman, a householder and a master differ only in how many people they rule.",
+      "b": "The common view, he says, is that rule is rule, and only the number of subjects changes. A master rules a few, a householder more, a statesman more still.\n\nHe disagrees. These are different kinds of rule, over different kinds of people, and they need different knowledge. The book is an argument for that difference.",
+      "q": "the qualifications of a statesman, king, householder, and master are the same, and that they differ, not in kind, but only in the number of their subjects",
+      "p": "Book One, Part I"
+     },
+     {
+      "t": "Politics is a distinct kind of rule",
+      "l": "If rule has kinds, then politics is one of them, and it cannot be learned by running a household well.",
+      "b": "This is the first political idea in the book, and it is easy to miss. Politics is not management at a larger scale.\n\nIt has its own object, free people, and its own skill, which the rest of Book One works out."
+     },
+     {
+      "t": "Ruling well is a knowledge of its own",
+      "l": "Because the city aims at the highest good, the skill of ruling it is a separate kind of knowledge.",
+      "b": "The first part of Book One does two things at once. It ranks the city above the household, and it denies that ruling is one skill repeated at different sizes.\n\nPut together, they say politics is a distinct art with its own subject. Everything after this is an attempt to say what that subject is.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The city grows out of the household and the village",
+    "l": "Two pairings make a household. Households make a village. Villages make a city, and the city is the end they were all reaching for.",
+    "b": "Aristotle is answering a question about origins, and he answers it as a biologist would. Nothing is invented. Things grow, and what they grow into is what they were for.\n\nThe household is the seed. The village is the household spread out. The city is the finished form.",
+    "c": [
+     {
+      "t": "Two pairings come first",
+      "l": "Male and female pair to continue the species, and master and slave pair for survival, in Aristotle's account.",
+      "b": "The first pairing is the one that keeps humans existing. The second is the one that keeps a household running day to day.\n\nHe treats both as forced by need rather than chosen. That framing does a lot of work later in the book, and not all of it holds.",
+      "q": "there must be a union of those who cannot exist without each other; namely, of male and female, that the race may continue",
+      "p": "Book One, Part II"
+     },
+     {
+      "t": "The village is a colony of households",
+      "l": "Several households together, sharing daily needs, make the village, and the village grows into the city.",
+      "b": "The village is the household written larger. Children and grandchildren stay near, and the group that begins as a family becomes a settlement.\n\nAristotle notes that this is why early cities were ruled by kings. A city of villages kept the shape of the family that started it.",
+      "q": "the most natural form of the village appears to be that of a colony from the family",
+      "p": "Book One, Part II"
+     },
+     {
+      "t": "The city exists for life and continues for the good life",
+      "l": "The city begins because people need to survive together. It stays because people want to live well together.",
+      "b": "This is the sentence that makes the whole book work. Origins and purpose are different things. The city starts from bare need and ends at a good life.\n\nSo the city is natural in the way a grown thing is natural. It is what the earlier forms were for.",
+      "q": "originating in the bare needs of life, and continuing in existence for the sake of a good life",
+      "p": "Book One, Part II"
+     },
+     {
+      "t": "The city is natural because it grows, not because someone invented it",
+      "l": "Aristotle's test for natural is that a thing has an end it is developing toward, and the city passes it.",
+      "b": "A contract view would say the city is an agreement. Aristotle's view is that the city is the completion of a pattern already in households and villages.\n\nThat claim is doing more work than it looks. If the city is natural, then politics is not optional, and the good life is not a private matter."
+     },
+     {
+      "t": "The city is natural because it grows toward an end",
+      "l": "Aristotle's proof is developmental: households and villages exist for the city, so the city is what they were for.",
+      "b": "This is the load-bearing argument of the book. A thing is natural, for Aristotle, when it has an end it develops toward.\n\nThe city passes the test because the earlier communities only make sense as steps toward it. That conclusion then carries every later claim in Book One.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Man is a political animal, and the city is prior to the individual",
+    "l": "Speech lets humans say what is just and unjust. That capacity makes the city prior to the person, the way a whole is prior to its parts.",
+    "b": "This is the most quoted part of Book One, and also the most misread. Aristotle is not saying people are sociable. He is saying the city is a condition of being fully human.",
+    "c": [
+     {
+      "t": "Speech, not voice, makes politics possible",
+      "l": "Animals have voice for pleasure and pain. Humans have speech, which can say what is good, just and unjust.",
+      "b": "A voice can signal that something hurts. Speech can argue about whether the pain is fair, who caused it, and what should be done.\n\nThat gap is where politics lives. Without the capacity to say what is just, there would be no reason to deliberate together.",
+      "q": "Nature, as we often say, makes nothing in vain, and man is the only animal whom she has endowed with the gift of speech",
+      "p": "Book One, Part II"
+     },
+     {
+      "t": "The whole comes before the part",
+      "l": "A hand cut off is no longer really a hand. In the same way, a person outside a city is not fully a person.",
+      "b": "Aristotle uses a body as his example. A hand separated from the body still looks like a hand but cannot do what a hand does.\n\nHis claim is that a person outside a political community loses the function that makes a human life complete. It is a strong claim, and it is the one later thinkers argue with most.",
+      "q": "the state is by nature clearly prior to the family and to the individual, since the whole is of necessity prior to the part",
+      "p": "Book One, Part II"
+     },
+     {
+      "t": "Outside a city, a human is a beast or a god",
+      "l": "Anyone who needs no city is either below human life or above it. Neither is a normal human condition.",
+      "b": "This follows from the priority of the whole. If the city is what makes a human life complete, then someone who needs no city is either less than human or more.\n\nAristotle adds that the founder of a city was the greatest benefactor, which tells you how high he ranks the political life.",
+      "q": "he who is unable to live in society, or who has no need because he is sufficient for himself, must be either a beast or a god",
+      "p": "Book One, Part II"
+     },
+     {
+      "t": "Politics is how humans live well, not an extra they can skip",
+      "l": "If the city is prior to the person, then political life is part of a good human life rather than an optional hobby.",
+      "b": "The modern instinct is that politics is a burden and private life is the real thing. Aristotle's Book One says the reverse.\n\nLiving well requires other people, and the arrangement of those people is politics. That is why the book treats the question of constitutions as a question about how to live."
+     },
+     {
+      "t": "Political life is part of a human life, not an extra",
+      "l": "If the city is prior to the person, then a good human life includes political life rather than merely tolerating it.",
+      "b": "This is where Book One turns from description into a claim about how to live. Politics is not a service industry that handles the unpleasant parts of life.\n\nIt is the activity through which a community of free people works out what living well means. That is why Aristotle treats constitutions as a serious subject rather than an administrative one.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The household's tools include slaves, and the argument strains",
+    "l": "Aristotle treats the slave as a living tool of the household, then records the objection that this rule is against nature.",
+    "b": "This is the part of Book One that has aged worst, and it is worth reading closely rather than skipping. The same logic that made the city natural is used to make slavery natural.",
+    "c": [
+     {
+      "t": "A slave is a living tool",
+      "l": "In Aristotle's account a slave is property that acts, an instrument for maintaining life rather than making things.",
+      "b": "He sorts tools by what they do. A loom is lifeless. A look-out on a ship is alive and still an instrument.\n\nThe slave sits in that second category, which is what makes the argument uncomfortable. A person is being classified as equipment.",
+      "q": "a slave is a living possession",
+      "p": "Book One, Part IV"
+     },
+     {
+      "t": "The natural slave argument",
+      "l": "Some people, Aristotle claims, lack the reasoning to direct themselves and are better off ruled, and he says some are slaves everywhere.",
+      "b": "His case is that rule is justified when the ruled cannot reason for themselves. A soul rules a body, a master rules a slave, and the rule is supposed to be for the good of both.\n\nHe also claims the distinction shows up in nature, which is the step that fails.",
+      "q": "it must be admitted that some are slaves everywhere, others nowhere",
+      "p": "Book One, Part VI"
+     },
+     {
+      "t": "The crack in the argument",
+      "l": "Aristotle reports the objection himself: rule over slaves is against nature, and the difference is only law and force.",
+      "b": "He does not hide the counterargument. Others say that the distinction between slave and free exists by law only, and that being an interference with nature it is therefore unjust.\n\nHe tries to answer it by saying rule is just when it is natural. That answer only works if you already accept the premise, which is exactly what is in dispute.",
+      "q": "Others affirm that the rule of a master over slaves is contrary to nature, and that the distinction between slave and freeman exists by law only, and not by nature",
+      "p": "Book One, Part III"
+     },
+     {
+      "t": "The same move that grounds the city grounds slavery",
+      "l": "Aristotle's method, reading nature for purposes, is what makes both the city and slavery look natural, and the book cannot separate them.",
+      "b": "This is the lesson a modern reader should take, and it is bigger than slavery. A method that finds purposes in nature will find them everywhere.\n\nThe city survives the method. Slavery does not, which is why later readers keep the first claim and drop the second."
+     },
+     {
+      "t": "Nature can be made to justify whatever the argument needs",
+      "l": "The method that makes the city natural also makes slavery natural, and the book cannot tell the two apart.",
+      "b": "This is the most useful lesson in Book One for a modern reader. Aristotle is careful, honest about the counterargument, and still wrong.\n\nWhat fails is not his observation but his method. Reading purposes out of nature gives you whatever purposes you were looking for, which is why the claim that something is natural deserves suspicion in politics.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Getting wealth is natural; money for its own sake is not",
+    "l": "There is a natural art of acquiring what a household needs, and an unnatural one that chases money without limit.",
+    "b": "Book One turns to property, because a household needs things. Aristotle then makes a distinction that still runs through arguments about economics.",
+    "c": [
+     {
+      "t": "Natural acquisition has a limit",
+      "l": "Getting food, tools and land for a household is part of managing it, and it stops where need stops.",
+      "b": "This kind of acquisition has an obvious end. You need enough to live and to live well, and beyond that the household does not need more.\n\nBecause it has an end, it also has a limit, which is the property Aristotle cares about.",
+      "q": "the art of acquiring property is a part of the art of managing the household",
+      "p": "Book One, Part IV"
+     },
+     {
+      "t": "Trade and usury have no limit",
+      "l": "Exchange for need is natural. Retail trade and lending at interest aim at money itself, which has no natural stopping point.",
+      "b": "He is hardest on usury, because it makes money breed from money rather than from the thing money was made to exchange for.\n\nThis is the first version of a criticism you still hear: finance as an activity that has lost its purpose.",
+      "q": "The most hated sort, and with the greatest reason, is usury, which makes a gain out of money itself",
+      "p": "Book One, Part X"
+     },
+     {
+      "t": "Wealth-getting is not statecraft",
+      "l": "The art of making money is a different skill from the art of ruling, and confusing them is a political error.",
+      "b": "Aristotle separates the household's economy from the statesman's work. A good businessman is not therefore a good ruler.\n\nThat distinction is worth holding on to. Much of modern politics assumes that running a country is like running a firm, which is exactly the confusion he warns about.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Household rule and political rule are not the same",
+    "l": "A master rules slaves, a father rules children, a husband rules a wife, and a statesman rules free equals. Each is a different rule.",
+    "b": "The book closes by sorting the kinds of rule inside the household and contrasting them with rule in the city.",
+    "c": [
+     {
+      "t": "Three rules inside one house",
+      "l": "The master, the father and the husband all rule, but over different people and with different limits.",
+      "b": "Rule over a slave is for the master's use. Rule over a child is for the child's growth. Rule over a wife, in Aristotle's account, respects her reasoning but gives it less authority.\n\nHe is honest that these are different, and he uses the difference to argue that household management is not a template for politics.",
+      "q": "another of a father, and the third of a husband",
+      "p": "Book One, Part XII"
+     },
+     {
+      "t": "Political rule is over free equals",
+      "l": "A statesman rules people who are free and who take turns ruling, which is why politics needs a different skill.",
+      "b": "This is the answer to the question the book opened with. Politics is rule over people who are not your property and who will one day rule you.\n\nThat is why it is harder than running a household. You cannot command your way through it."
+     },
+     {
+      "t": "The point of politics is ruling free people",
+      "l": "Book One ends with politics defined by its subject, free people, and by its aim, their living well together.",
+      "b": "The definition is thin by modern standards, and it is still the one most arguments start from. Politics is about a community of free people and how they order their shared life."
+     },
+     {
+      "t": "All rule is not the same, and politics is the hardest kind",
+      "l": "Because political rule is over free equals who take turns, it needs persuasion rather than command.",
+      "b": "The book's closing move is to define politics by contrast. It is not mastery, because the ruled are not property. It is not fatherhood, because the ruled are not children.\n\nIt is rule over people who could rule you. That is why it runs on argument, and why it is unstable by design.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Book One answers what politics is, and carries its own refutation",
+    "l": "Politics is the rule of free people in a city that exists by nature. The same method that proves this also produces the book's defence of slavery.",
+    "b": "The book's strength is its question: what is a city made of, and what kind of rule is politics? Its weakness is its method: reading purpose out of nature lets Aristotle justify almost any arrangement that exists.\n\nRead together, they teach the first lesson in political thinking. The claim that something is natural is never neutral. It is the most powerful move in the argument, and it can be used for anything.",
+    "k": "join"
+   }
+  ]
+ }
+}

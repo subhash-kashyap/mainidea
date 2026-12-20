@@ -39,6 +39,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(8px)}
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
 [hidden]{display:none!important}
+.barright{display:flex;align-items:center;gap:12px;min-width:0}
+.srclink{font-size:12px;color:var(--ink-2);text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:5px 11px;white-space:nowrap;background:var(--sheet)}
+.srclink:hover{color:var(--ink);border-color:var(--ink-3)}
 .brand{display:flex;flex-direction:column;line-height:1.15;min-width:0}
 .brand b{font-family:var(--serif);font-weight:500;font-size:19px;white-space:nowrap}
 .brand span{font-size:12px;color:var(--ink-3)}
@@ -216,7 +219,10 @@ blockquote cite{display:block;margin-top:6px;font-family:var(--sans);font-style:
 
 <div class="bar"><div class="wrap">
   <a class="brand" href="../" title="All main ideas"><b id="bookTitle"></b><span id="bookAuthor"></span></a>
-  <nav class="depthbar" id="depthbar" aria-label="Depth"></nav>
+  <div class="barright">
+    <a class="srclink" id="srcLink" href="#" target="_blank" rel="noopener" hidden>Read the original <span aria-hidden="true">&#8599;</span></a>
+    <nav class="depthbar" id="depthbar" aria-label="Depth"></nav>
+  </div>
 </div></div>
 
 <div class="wrap">
@@ -732,6 +738,15 @@ $("#bookTitle").textContent = BOOK.title;
    error, stale cache or missing key file can leave it showing on a hosted copy. */
 const askBtn = $("#askBtn");
 if (askBtn) askBtn.hidden = !window.ASK_KEY;
+
+/* The original: every paper or article carries a link back to its source, so a reader can go and read it. */
+const SRC = (BOOK.source && BOOK.source.url) || ((BOOK.sources || []).map(x => x.url).filter(Boolean)[0] || "");
+const srcLink = $("#srcLink");
+if (SRC && srcLink) {
+  srcLink.href = SRC;
+  srcLink.hidden = false;
+  srcLink.title = (BOOK.source && BOOK.source.label) || "Open the original source";
+}
 $("#bookAuthor").textContent = BOOK.author || SOURCES || "";
 current = byId.get(decodeURIComponent(location.hash.slice(1))) || TREE;
 pendingAnim = { cls: "a-fade" };

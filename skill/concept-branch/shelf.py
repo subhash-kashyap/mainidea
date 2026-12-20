@@ -24,6 +24,7 @@ THEMES = [  # name, colour (light), colour (dark)
     ("Psychedelics and plants", "#2f8a83", "#66c2b9"),
     ("Learning and memory", "#2f6f9f", "#6aa7d6"),
     ("Science and thinking", "#3d5a80", "#8fa9cf"),
+    ("Politics and power", "#6f3b4f", "#cf8ba3"),
     ("Design and products", "#c0582c", "#e8875a"),
     ("Work and building companies", "#8a6a1f", "#d9b04a"),
     ("Story, art and craft", "#b5476b", "#e07e9c"),
