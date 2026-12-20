@@ -48,6 +48,11 @@ def main():
                     (site / d.name / "img").mkdir(exist_ok=True)
                     shutil.copyfile(f, site / d.name / "img" / f.name)
         (site / ".nojekyll").write_text("")
+        # static routes that are not maps: the sign-in page (api/ functions are deployed by Vercel itself)
+        for extra in ("signin",):
+            src = HERE.parent.parent / extra
+            if src.is_dir():
+                shutil.copytree(src, site / extra, dirs_exist_ok=True)
     if bad:
         sys.exit(f"{len(bad)} map(s) failed: {', '.join(bad)}")
     print(f"built {len(list(root.glob('*/map.json')))} maps and the shelf")

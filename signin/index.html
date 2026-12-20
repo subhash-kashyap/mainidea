@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in with ChatGPT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f1e7;--sheet:#fffdf8;--ink:#22201c;--ink-2:#5b554b;--ink-3:#8c8478;--rule:#e3dacb;--accent:#b4532a;
+  --serif:"Newsreader",Georgia,serif;--sans:"Inter",system-ui,-apple-system,sans-serif}
+@media (prefers-color-scheme: dark){:root{--paper:#191714;--sheet:#221f1b;--ink:#ede6da;--ink-2:#b7ad9e;--ink-3:#857c6f;--rule:#36312a;--accent:#e08a5f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans)}
+.wrap{max-width:760px;margin:0 auto;padding:32px 18px 72px}
+a{color:var(--accent)}
+h1{font:500 34px/1.15 var(--serif);margin:8px 0 6px}
+h2{font:500 22px/1.25 var(--serif);margin:34px 0 8px}
+h3{font:600 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin:22px 0 6px}
+p{margin:8px 0;color:var(--ink-2)}
+.lede{font:400 18px/1.5 var(--serif);color:var(--ink)}
+.card{background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin:16px 0;box-shadow:0 1px 2px rgba(30,20,5,.04)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);text-decoration:none;border:0;border-radius:8px;padding:12px 18px;font:500 15px var(--sans);cursor:pointer}
+.btn:hover{opacity:.9}
+.btn[aria-disabled="true"]{opacity:.45;cursor:not-allowed}
+.note{font-size:13px;color:var(--ink-3)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 0}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font:600 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+code{font:13px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--paper);border:1px solid var(--rule);border-radius:5px;padding:1px 5px}
+pre{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:12px 14px;overflow:auto;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink-2)}
+details{margin:10px 0}
+summary{cursor:pointer;font-weight:500;color:var(--ink)}
+.back{font-size:13px;text-decoration:none;color:var(--ink-3)}
+ul{margin:6px 0 0 18px;padding:0;color:var(--ink-2)}
+li{margin:4px 0}
+.badge{display:inline-block;font:600 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--rule);border-radius:999px;padding:3px 9px;color:var(--ink-3)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="/">&larr; Main idea</a>
+  <h1>Sign in with ChatGPT</h1>
+  <p class="lede">A page for one question: when someone signs in with a ChatGPT account, what actually goes between ChatGPT and this app?</p>
+
+  <div class="card">
+    <p style="margin-top:0">This route is reachable only by typing it. Nothing on the shelf or the maps links here.</p>
+    <a class="btn" id="go" href="/api/signin/start" data-oai-siwc-button>Continue with ChatGPT</a>
+    <p class="note" id="goNote" style="margin-bottom:0">Needs an OpenAI OAuth client ID in this deployment. Without one the button returns a setup page instead of signing you in. The demo below always works.</p>
+  </div>
+
+  <h2>What the flow is</h2>
+  <p>Sign in with ChatGPT is OpenID Connect on top of OAuth 2.0, the same shape as "Sign in with Google", with OpenAI's auth server as the identity provider.</p>
+  <ol>
+    <li>The app sends the browser to OpenAI's authorization endpoint with a client ID, a callback URL, a scope, a random <code>state</code>, a <code>nonce</code>, and a PKCE challenge.</li>
+    <li>The person signs in to ChatGPT, or is already signed in, and consents to share their basic profile with the app.</li>
+    <li>OpenAI redirects back to the callback with a one-time <code>code</code> and the same <code>state</code>.</li>
+    <li>The app's backend swaps the code for tokens at the token endpoint, checking the PKCE verifier.</li>
+    <li>The app reads the ID token, checks who issued it and that it was meant for this client, and creates its own session. It never gets the person's password.</li>
+  </ol>
+  <p>The endpoints come from OpenAI's discovery document at <code>https://auth.openai.com/.well-known/openid-configuration</code>, so the app never hardcodes them.</p>
+
+  <h2>What data can be exchanged</h2>
+  <table>
+    <tr><th>Step</th><th>What travels</th></tr>
+    <tr><td>Authorize request</td><td><code>client_id</code>, <code>redirect_uri</code>, <code>response_type=code</code>, <code>scope=openid profile email</code>, <code>state</code>, <code>nonce</code>, <code>code_challenge</code>, <code>code_challenge_method=S256</code></td></tr>
+    <tr><td>Callback</td><td><code>code</code> (one use, short lived) and <code>state</code> echoed back</td></tr>
+    <tr><td>Token response</td><td><code>id_token</code>, <code>access_token</code>, <code>refresh_token</code> when <code>offline_access</code> is granted, <code>token_type</code>, <code>expires_in</code>, <code>scope</code></td></tr>
+    <tr><td>ID token claims</td><td><code>iss</code>, <code>aud</code>, <code>sub</code>, <code>iat</code>, <code>exp</code>, <code>nonce</code>, and with profile scopes <code>email</code>, <code>email_verified</code>, <code>name</code>, <code>picture</code></td></tr>
+    <tr><td>Not exchanged</td><td>Chat conversations, files, memories, the person's OpenAI API key. Identity scopes give an account identifier and a profile, nothing else.</td></tr>
+  </table>
+  <p class="note">ChatGPT plan usage (running model requests on the person's plan) is a separate authorization with its own scopes and its own approval. It is not part of plain sign-in.</p>
+
+  <h2>See a real exchange</h2>
+  <p>Sample payloads with a fake account, so the shape is visible before any client is registered.</p>
+  <details>
+    <summary>1. The app sends the browser to OpenAI</summary>
+    <pre>GET https://auth.openai.com/api/accounts/authorize
+  ?client_id=oaiapp_example
+  &amp;redirect_uri=https%3A%2F%2Fmainidea-sand.vercel.app%2Fapi%2Fsignin%2Fcallback
+  &amp;response_type=code
+  &amp;scope=openid%20profile%20email
+  &amp;state=8f2c1d0a6b4e4d0f9a1c
+  &amp;nonce=41b7e2c9d3a84f0e
+  &amp;code_challenge=QYPAZ5NU8yvtlQ9erXrUYRDSOWAQYweHy3ZQ9f1Yq6M
+  &amp;code_challenge_method=S256</pre>
+  </details>
+  <details>
+    <summary>2. OpenAI redirects back with a code</summary>
+    <pre>GET https://mainidea-sand.vercel.app/api/signin/callback
+  ?code=ac_9f3d...&amp;state=8f2c1d0a6b4e4d0f9a1c</pre>
+    <p class="note">The app checks that <code>state</code> matches the one it sent, and that it is still inside the ten minute window.</p>
+  </details>
+  <details>
+    <summary>3. The backend swaps the code for tokens</summary>
+    <pre>POST https://auth.openai.com/api/accounts/oauth/token
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=authorization_code
+&amp;code=ac_9f3d...
+&amp;redirect_uri=https%3A%2F%2Fmainidea-sand.vercel.app%2Fapi%2Fsignin%2Fcallback
+&amp;client_id=oaiapp_example
+&amp;code_verifier=2f9b8c... (the value behind the challenge)</pre>
+  </details>
+  <details>
+    <summary>4. What comes back</summary>
+    <pre>{
+  "id_token": "eyJhbGciOi...",
+  "access_token": "oa_sa_...",
+  "refresh_token": "oa_rt_...",   // only with offline_access
+  "token_type": "Bearer",
+  "expires_in": 3600,
+  "scope": "openid profile email"
+}</pre>
+    <p class="note">Decoded ID token payload:</p>
+    <pre>{
+  "iss": "https://auth.openai.com",
+  "aud": "oaiapp_example",
+  "sub": "user-3f9c1a2b7d4e",     // stable per account, the one to store
+  "email": "someone@example.com",
+  "email_verified": true,
+  "name": "Someone",
+  "picture": "https://...",
+  "iat": 1766217600,
+  "exp": 1766221200,
+  "nonce": "41b7e2c9d3a84f0e"
+}</pre>
+  </details>
+
+  <h2>What this app would do with it</h2>
+  <ul>
+    <li>Store the <code>sub</code> as the account id, plus the name and email for display. That is enough to greet a returning reader.</li>
+    <li>Keep the access and refresh tokens server side, never in the page, and only if plan usage is ever wanted.</li>
+    <li>Read and write the reader's own progress against that account, so it can sync across devices instead of living in <code>localStorage</code>.</li>
+  </ul>
+
+  <h2>What it takes on our side</h2>
+  <table>
+    <tr><th>Route</th><th>What it needs</th></tr>
+    <tr><td>A hosted sign-in on this domain</td><td>An OpenAI OAuth client: register an app under OAuth apps in the OpenAI Platform dashboard, give the exact callback URL, and publish it. Sign in with ChatGPT is currently offered to selected partners through a limited trial, so this may need a request to OpenAI first.</td></tr>
+    <tr><td>A local or open-source client</td><td>The open-source registration flow takes <code>client_id=dynamic_agent_client</code> with an agent name and host id, and a loopback callback on <code>127.0.0.1</code>. No client secret. This is the route for a desktop tool, not for a site on Vercel, because the callback has to be loopback.</td></tr>
+    <tr><td>Either way</td><td>A backend to hold the transaction state and exchange the code. On Vercel that is the two functions under <code>api/signin/</code>.</td></tr>
+  </table>
+
+  <p class="note" style="margin-top:28px">Nothing on this page is stored. The callback renders the exchange it just made and keeps no session.</p>
+</div>
+</body>
+</html>
